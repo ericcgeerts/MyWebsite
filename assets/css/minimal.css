@@ -109,6 +109,14 @@ h2 {
 
 .date { font-variant-numeric: tabular-nums; }
 
+.promo {
+  display: block;
+  margin-top: .1rem;
+  font-size: .8rem;
+  color: var(--faint);
+}
+.promo::before { content: "↑ "; color: #3fae6a; }
+
 .rows li { transition: padding-left .2s ease; }
 .rows li:hover { padding-left: .35rem; }
 
