@@ -109,16 +109,25 @@ h2 {
 
 .date { font-variant-numeric: tabular-nums; }
 
-.promo {
+.rows li.group { display: block; }
+.co { display: block; }
+.sub {
   display: block;
-  margin-top: .1rem;
-  font-size: .8rem;
-  color: var(--faint);
+  margin-top: .35rem;
+  padding-left: .9rem;
+  border-left: 1px solid var(--line);
 }
-.promo::before { content: "↑ "; color: #3fae6a; }
+.subrow {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: .9rem;
+}
 
 .rows li { transition: padding-left .2s ease; }
-.rows li:hover { padding-left: .35rem; }
+@media (hover: hover) {
+  .rows li:hover { padding-left: .35rem; }
+}
 
 .live {
   display: inline-block;
