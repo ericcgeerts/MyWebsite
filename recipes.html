@@ -79,7 +79,20 @@
     .featured-row { position:relative; }
     .featured-row .fav-star { position:absolute; top:.6rem; right:.6rem; }
     .featured-row:has(.feature[hidden]) { display:none; }
+    .recipe-shop { margin:1rem 0 1.25rem; background:var(--wash); padding:0 1rem; border-radius:8px; }
+    .recipe-shop summary { cursor:pointer; padding:.85rem 0; color:var(--accent); font-weight:600; }
+    .recipe-shop summary span { float:right; font-weight:400; font-variant-numeric:tabular-nums; }
+    .recipe-shop p { margin:0 0 .6rem; font-size:.925rem; }
+    .recipe-shop p.meta { padding:.7rem 0 1rem; font-size:.83rem; }
+    .recipe-shop .stores { padding:0; margin:.5rem 0; gap:.4rem; }
+    .recipe-shop .stores button { border:1px solid var(--line); min-height:42px; padding:.55rem; }
+    .recipe-shop .stores [aria-pressed=true] { color:var(--bg); background:var(--accent); }
+    .recipe-shop.shopping li[data-store] label span::after { content:none; }
+    .recipe-shop ul { margin:.5rem 0; }
     @media print {
+      .recipe-shop:not([open]), .recipe-shop summary span { display:none; }
+      .recipe-shop { padding:0; background:white; }
+      .recipe-shop summary { color:black; }
       header, nav, .bar, button, .refs, .check input, #library, .no-print { display:none !important; }
       .page, article { margin:0; padding:0; max-width:none; }
       body, article, .meta, .amounts, article a, input:checked + span { background:white; color:black; font-size:10pt; text-decoration:none; }
@@ -996,6 +1009,729 @@
   search.oninput = group.onchange = time.onchange = filter;
   document.querySelector('#reset').onclick = () => { onlyFavourites = false; search.value = group.value = time.value = ''; filter(); search.focus(); };
   filter();
+  const shoppingPlans = {
+  "hibachi-steak": {
+    "note": "Shop the whole dinner, including the rice, vegetables and mustard dip. Buy one strip cut to thickness at the meat counter, or use a Costco pack and freeze the extras. Check the international aisle for Japanese short-grain rice and the wine section for dry sake. If needed, check an Asian grocer for the rice and sake together.",
+    "walmart": [
+      "5 scallions",
+      "1 yellow onion",
+      "1 carrot",
+      "1 zucchini",
+      "8 oz cremini",
+      "2 garlic bulbs (1 whole plus 6 cloves)",
+      "1 lemon",
+      "1 stick unsalted butter (8 tbsp)",
+      "2 eggs",
+      "3 tbsp heavy cream",
+      "Japanese short-grain rice for 3 cups cooked, about 1 cup dry",
+      "1 tsp Dijon",
+      "Dry sake, 1 tbsp plus 1 tsp"
+    ],
+    "whole": [
+      "20 oz New York strip, 1½ inches thick"
+    ],
+    "home": [
+      "Avocado oil, 2 tbsp",
+      "Olive oil, a drizzle",
+      "Japanese soy sauce, 5 tbsp plus ½ tsp",
+      "Toasted sesame oil, ¾ tsp",
+      "Toasted sesame seeds, 2 tbsp plus 1 tsp",
+      "Dry mustard powder, 1 tsp",
+      "Rice vinegar, ½ tsp",
+      "White pepper, ½ tsp plus extra",
+      "MSG, ¼ tsp plus ½ tsp optional",
+      "Kosher salt, ½ tsp",
+      "Black pepper, ½ tsp"
+    ]
+  },
+  "short-ribs": {
+    "note": "Costco for the beef and Walmart for the rest. Order dried porcini ahead if the grocery aisle comes up short. The quantity includes the potato purée and garnish. Buy the dried mushrooms and gelatin once for future braises. Buy at least 60 ml Cognac if the cupboard is empty.",
+    "costco": [
+      "5 lb thick boneless chuck short ribs or 7 lb thick English-cut bone-in ribs. Skip the thin flanken cut."
+    ],
+    "walmart": [
+      "2 large yellow onions",
+      "4 shallots",
+      "3 carrots",
+      "3 celery stalks",
+      "1 large leek",
+      "2 garlic bulbs (1 head plus 3 cloves)",
+      "10 sprigs thyme",
+      "1 sprig rosemary",
+      "1 bunch flat-leaf parsley, including 8 stems",
+      "3 lb Yukon Gold potatoes",
+      "1 lb cremini",
+      "12 oz peeled pearl onions, frozen is fine",
+      "4 oz pancetta or thick-cut bacon",
+      "1 lb unsalted butter (about 321 g used)",
+      "¾ cup whole milk",
+      "½ cup heavy cream",
+      "3 bay leaves",
+      "2 tbsp double-concentrated tomato paste",
+      "1 quart unsalted beef stock",
+      "14 g unflavoured gelatin (skip if stock sets firmly)",
+      "750 ml dry red wine, ideally Côtes du Rhône",
+      "1 cup ruby port"
+    ],
+    "order": [
+      "10 g dried porcini"
+    ],
+    "abc": [
+      "¼ cup Cognac (60 ml), if needed"
+    ],
+    "home": [
+      "Kosher salt, 18 g plus extra",
+      "Fine sea salt for potatoes",
+      "Black peppercorns, 1 tsp whole plus enough to grind 2 tsp and season",
+      "Beef tallow or avocado oil, 3 tbsp",
+      "Red wine vinegar, 1–2 tsp"
+    ],
+    "links": [
+      [
+        "Costco short ribs",
+        "https://sameday.costco.com/store/costco/products/32652-beef-boneless-chuck-short-ribs-per-lb"
+      ],
+      [
+        "Whole Foods porcini",
+        "https://www.wholefoodsmarket.com/grocery/product/igda-igda-dried-porcini-mushrooms-1-oz-b008xnkrfy"
+      ]
+    ]
+  },
+  "blackened-salmon": {
+    "note": "Check the seafood and produce departments together. Keep the pomegranate molasses for its tart finish. Order a bottle ahead if the shelf is empty. A small bag of plain pre-cut squash saves peeling.",
+    "whole": [
+      "2 centre-cut Atlantic salmon fillets, 7 oz each",
+      "1 bunch rainbow chard",
+      "2–3 tsp pomegranate molasses"
+    ],
+    "walmart": [
+      "350 g peeled butternut squash",
+      "3 fresh sage leaves",
+      "1 large shallot",
+      "3 garlic cloves",
+      "1 lemon (use half)",
+      "Unsalted butter, 4 tbsp plus 1 tsp",
+      "3½ cups low-sodium chicken stock",
+      "150 g Carnaroli or Arborio rice",
+      "40 g Parmigiano-Reggiano",
+      "1 tbsp heavy cream, optional",
+      "2 tbsp plain shelled pumpkin seeds",
+      "⅓ cup dry white wine"
+    ],
+    "home": [
+      "Smoked paprika, 1 tsp",
+      "Sweet paprika, 1 tsp",
+      "Garlic powder, ½ tsp",
+      "Onion powder, ½ tsp",
+      "Dried thyme, ½ tsp",
+      "Dried oregano, ¼ tsp",
+      "Cayenne, ¼ tsp",
+      "Fine sea salt and black pepper, ½ tsp each plus extra",
+      "Avocado oil, 1 tbsp",
+      "Olive oil, 2 tbsp"
+    ],
+    "links": [
+      [
+        "Pomegranate molasses",
+        "https://www.wholefoodsmarket.com/grocery/product/pomegranate-molasses-b004yfbjoi"
+      ]
+    ]
+  },
+  "picanha": {
+    "note": "Ask for a whole top sirloin cap with the fat still on. Pick up the farinha with other Brazilian staples or order it ahead. Check for toasted, medium-grind meal. Tapioca starch will not make farofa.",
+    "costco": [
+      "2 lb picanha with at least a ¼-inch fat cap"
+    ],
+    "walmart": [
+      "1 lime",
+      "6 garlic cloves",
+      "2 tbsp chopped parsley",
+      "3 tbsp unsalted butter"
+    ],
+    "brazil": [
+      "1½ cups farinha de mandioca torrada, medium grind"
+    ],
+    "home": [
+      "Fine sea salt, 8 g plus extra"
+    ],
+    "links": [
+      [
+        "Toasted farinha",
+        "https://www.masgusto.com/en/product/Mineiro-Toasted-Cassava-Flour/109260"
+      ]
+    ]
+  },
+  "brazilian-stroganoff": {
+    "note": "One Walmart order works if the potato sticks are the thin, plain, crisp kind. For Brazilian batata palha, order a bag with your farinha and calabresa.",
+    "walmart": [
+      "1½ lb sirloin steak",
+      "8 oz cremini mushrooms",
+      "1 small yellow onion",
+      "2 garlic cloves",
+      "2 tbsp unsalted butter",
+      "1 cup heavy cream",
+      "1 tbsp tomato paste",
+      "2 tsp Dijon mustard",
+      "¼ cup unsalted beef stock",
+      "1 cup plain shoestring potato sticks"
+    ],
+    "home": [
+      "White rice for 3 cups cooked, about 1 cup dry",
+      "Ketchup, 1 tbsp",
+      "Worcestershire sauce, 2 tsp",
+      "Neutral oil, 1 tbsp",
+      "Fine salt, ¾ tsp",
+      "Black pepper, ½ tsp"
+    ],
+    "links": [
+      [
+        "Yoki batata palha",
+        "https://m.masgusto.com/en/product/Yoki-Potato-Sticks/109309"
+      ]
+    ]
+  },
+  "birria": {
+    "note": "Check Walmart’s Mexican aisle before making another stop. If a pepper is missing, order dried whole chiles or check a Latin market. The chile weights are after stemming and seeding, so buy a little extra.",
+    "walmart": [
+      "3 lb boneless beef chuck",
+      "1 pack dried guajillos, about 3 oz (40 g cleaned)",
+      "1 pack dried anchos, about 2 oz (25 g cleaned)",
+      "1 dried chile de árbol, optional",
+      "2 Roma tomatoes",
+      "1 white onion",
+      "5 garlic cloves",
+      "½ cup chopped cilantro",
+      "2 limes",
+      "1 quart unsalted beef stock",
+      "2 bay leaves",
+      "Mexican oregano, 2 tsp",
+      "16 small corn tortillas",
+      "12 oz Oaxaca cheese"
+    ],
+    "home": [
+      "Fine salt, 12 g plus extra",
+      "Neutral oil, 1 tbsp",
+      "Apple cider vinegar, 2 tbsp",
+      "Cumin, 1 tsp",
+      "Black pepper, ½ tsp",
+      "Cinnamon, ¼ tsp",
+      "1 whole clove"
+    ]
+  },
+  "montreal-smoked-meat": {
+    "note": "Arrange the brisket first. For this sandwich, look for actual fully cooked Montréal smoked meat. Check chilled shipping and the delivery date before buying the rye. Freeze spare portions if the pack is large.",
+    "order": [
+      "1 lb cooked Montréal smoked brisket, medium-fat, sliced across the grain about ⅛ inch thick"
+    ],
+    "walmart": [
+      "4 slices fresh light rye",
+      "2 sour dill pickles"
+    ],
+    "home": [
+      "Yellow mustard, 2 tbsp"
+    ],
+    "links": [
+      [
+        "Dakin Farm smoked meat",
+        "https://www.dakinfarm.com/Montreal-Smoked-Meat%2C3740.html"
+      ]
+    ]
+  },
+  "shepherds-pie": {
+    "note": "Look for ground lamb in the Walmart order. If unavailable, check the Whole Foods meat counter before committing to the rest. Lamb is what makes this shepherd’s pie.",
+    "walmart": [
+      "2 lb ground lamb",
+      "1 large onion",
+      "2 carrots",
+      "2 celery ribs",
+      "3 garlic cloves",
+      "2 tsp fresh thyme leaves",
+      "1 cup frozen peas",
+      "2½ lb Yukon Gold potatoes",
+      "5 tbsp unsalted butter",
+      "½ cup whole milk",
+      "1 egg for the yolk",
+      "⅓ cup finely grated Parmesan",
+      "1½ cups unsalted beef stock",
+      "7 g unflavoured gelatin",
+      "2 tbsp tomato paste",
+      "1 cup dry red wine"
+    ],
+    "home": [
+      "Fine salt, 1 tsp plus extra",
+      "Black pepper, ½ tsp",
+      "Worcestershire sauce, 1 tbsp"
+    ]
+  },
+  "swedish-meatballs": {
+    "note": "This can be a single Walmart order. Freeze the extra ground pork if the smallest pack is a pound. The side quantities are for four.",
+    "walmart": [
+      "1 lb ground beef",
+      "½ lb ground pork",
+      "1 small onion",
+      "45 g soft white bread",
+      "⅓ cup whole milk",
+      "1 large egg",
+      "4 tbsp unsalted butter",
+      "½ cup heavy cream",
+      "2 cups unsalted beef stock",
+      "Mashed potatoes for 4, homemade or prepared",
+      "Sliced pickled cucumber for 4"
+    ],
+    "home": [
+      "Fine salt, 7 g plus extra",
+      "White pepper, ½ tsp",
+      "Ground allspice, ¼ tsp",
+      "Nutmeg, a pinch",
+      "Neutral oil, 1 tbsp",
+      "All-purpose flour, 3 tbsp",
+      "Soy sauce, 2 tsp",
+      "Cider vinegar, 1 tsp"
+    ]
+  },
+  "fried-chicken": {
+    "note": "A supermarket pack of similar-sized thighs helps the chicken cook evenly. Check your frying oil before ordering. The bottle size depends on your pot.",
+    "walmart": [
+      "8 medium chicken thighs, bone-in and skin-on, about 3½ lb",
+      "2 cups cultured buttermilk",
+      "Peanut or canola oil for 1½ inches in the pot, no more than one-third full"
+    ],
+    "home": [
+      "Fine salt, 15 g plus 1 tsp",
+      "Louisiana-style hot sauce, 2 tbsp",
+      "All-purpose flour, 2 cups",
+      "Cornstarch, ½ cup",
+      "Baking powder, 2 tsp",
+      "Sweet paprika, 2 tsp",
+      "Garlic powder, 2 tsp",
+      "Black pepper, 2 tsp",
+      "Onion powder, 1 tsp",
+      "Dried thyme, 1 tsp",
+      "Cayenne, ½ tsp"
+    ]
+  },
+  "chicken-pot-pie": {
+    "note": "Get a full pound of unsalted European-style butter for the pastry and filling. If you already have regular butter, one 8 oz European block covers the laminated centre. Check for fresh tarragon before checkout.",
+    "walmart": [
+      "1½ lb boneless skinless chicken thighs",
+      "About 252 g total unsalted butter, including 170 g European-style for laminating",
+      "1 egg",
+      "½ cup heavy cream",
+      "2 leeks",
+      "2 carrots",
+      "1 celery stalk",
+      "¾ cup frozen peas",
+      "1 tbsp chopped fresh tarragon",
+      "2 cups unsalted chicken stock",
+      "1 tsp Dijon"
+    ],
+    "home": [
+      "All-purpose flour, 225 g plus ⅓ cup and extra for rolling",
+      "Fine salt, 4 g plus ¾ tsp",
+      "Black pepper, ½ tsp",
+      "Neutral oil, 1 tbsp"
+    ]
+  },
+  "prime-rib-dip": {
+    "note": "Ask the meat counter for a small tied roast. A larger Costco roast only makes sense if you will portion and freeze the extra. Pick up the rolls fresh.",
+    "whole": [
+      "3 lb boneless rib roast, tied every 1½ inches"
+    ],
+    "walmart": [
+      "6 crusty French rolls",
+      "5 tbsp butter",
+      "3 garlic cloves",
+      "1 shallot",
+      "2 tsp minced rosemary",
+      "2 tsp fresh thyme leaves plus 2 sprigs",
+      "1 quart unsalted beef stock",
+      "½ cup dry red wine"
+    ],
+    "home": [
+      "Fine salt, 12 g plus extra",
+      "Cracked black pepper, 2 tsp",
+      "Neutral oil, 1 tbsp",
+      "Worcestershire sauce, 2 tsp"
+    ]
+  },
+  "ribeye": {
+    "note": "Ask for the marrow bones and steak at the same counter. Request a lengthwise split. If only cross-cut marrow bones are available, roast enough to yield 2 tbsp soft marrow. Start checking smaller pieces earlier.",
+    "whole": [
+      "1 boneless ribeye, 20–24 oz and 1¾–2 inches thick",
+      "2 beef marrow bones about 6 inches long, split lengthwise"
+    ],
+    "walmart": [
+      "4 tbsp unsalted butter",
+      "1 tbsp chopped flat-leaf parsley",
+      "1 tsp drained capers",
+      "1 lemon for zest and juice",
+      "1 garlic clove (use half)"
+    ],
+    "home": [
+      "Fine salt, 6 g",
+      "Cracked black pepper",
+      "Avocado oil, 2 tsp"
+    ]
+  },
+  "lobster-mac": {
+    "note": "Buy by the weight of the picked meat. Freshly cooked claw and knuckle meat works beautifully here. Ask the counter to steam and pick if available. A pound of shell-on lobster will not yield a pound of meat.",
+    "whole": [
+      "12 oz freshly cooked, picked lobster meat",
+      "3 oz Gruyère, in a block"
+    ],
+    "walmart": [
+      "12 oz cavatappi or small shells",
+      "1 can unsweetened evaporated milk, 12 fl oz",
+      "5 oz sharp white cheddar, in a block",
+      "1 tsp Dijon",
+      "2 tbsp unsalted butter",
+      "¾ cup panko",
+      "1 garlic clove",
+      "1 lemon for zest",
+      "2 tbsp chopped chives"
+    ],
+    "home": [
+      "Salt for pasta water",
+      "Cornstarch, 2 tsp",
+      "Cayenne, a pinch"
+    ]
+  },
+  "yakisoba": {
+    "note": "If you need several Japanese items, check one Asian grocer such as H Mart for the entire basket. If you have the condiments already, check the refrigerated noodle case at Wegmans. Keep the wheat noodles and red ginger.",
+    "asian": [
+      "300 g steamed yakisoba wheat noodles (2 portions). Set seasoning packets aside.",
+      "6 oz thinly sliced pork belly",
+      "2 tbsp Japanese Worcestershire sauce (usutā)",
+      "1 tbsp oyster sauce",
+      "2 tbsp beni shoga (pickled red ginger)",
+      "1 tsp aonori flakes",
+      "3 fresh shiitakes"
+    ],
+    "walmart": [
+      "1 small onion (use half)",
+      "1 carrot (use half)",
+      "2 cups chopped green cabbage",
+      "2 scallions"
+    ],
+    "home": [
+      "Ketchup, 1 tbsp",
+      "Soy sauce, 1 tsp",
+      "Black pepper, ½ tsp",
+      "Neutral oil, 2 tsp"
+    ],
+    "links": [
+      [
+        "H Mart noodles",
+        "https://www.hmart.com/yaki-soba-shio-3-pc-16-82-oz--480-g--1/p"
+      ],
+      [
+        "Wegmans noodles",
+        "https://www.wegmans.com/shop/product/569597-Noodle-Yakisoba"
+      ]
+    ]
+  },
+  "lobster-ravioli": {
+    "note": "Pick up the lobster and pasta flours together. Look for fine 00 flour suitable for fresh pasta. The lobster quantity is picked meat, weighed without shell.",
+    "whole": [
+      "180 g (about 6½ oz) chilled cooked lobster meat",
+      "200 g Italian 00 flour plus extra for rolling",
+      "Semolina for dusting"
+    ],
+    "walmart": [
+      "3 large eggs (weigh out 110 g beaten)",
+      "100 g drained whole-milk ricotta",
+      "1 lemon for zest and juice",
+      "1 tbsp chopped chives",
+      "10 small fresh sage leaves",
+      "6 tbsp unsalted butter"
+    ],
+    "home": [
+      "Olive oil, 1 tsp",
+      "Salt and black pepper"
+    ]
+  },
+  "beef-bourguignon": {
+    "note": "Start with one Walmart order. Frozen peeled pearl onions save time and hold their shape in the garnish. Keep the chuck in large pieces for browning.",
+    "walmart": [
+      "3 lb boneless chuck roast",
+      "5 oz thick-cut bacon",
+      "2 cups unsalted beef stock",
+      "7 g plain powdered gelatin if the stock is thin",
+      "1 large onion",
+      "4 carrots",
+      "1 celery stalk",
+      "4 garlic cloves",
+      "5 thyme sprigs",
+      "2 bay leaves",
+      "1 lb small cremini",
+      "10 oz peeled pearl onions",
+      "¼ cup chopped parsley",
+      "2 tbsp tomato paste",
+      "750 ml dry Pinot Noir",
+      "2 tbsp unsalted butter"
+    ],
+    "home": [
+      "Fine salt, 10 g",
+      "Black pepper, 1 tsp",
+      "All-purpose flour, 2 tbsp",
+      "Red wine vinegar, 1 tsp"
+    ]
+  },
+  "steak-au-poivre": {
+    "note": "Choose two equally thick strips. If the meat counter has a single 1 lb strip of the right thickness, split it into two portions. A 50 ml miniature covers the Cognac.",
+    "walmart": [
+      "2 boneless New York strips, 8–10 oz each and 1–1¼ inches thick",
+      "1 tbsp unsalted butter",
+      "1 small shallot",
+      "½ cup unsalted beef stock",
+      "⅓ cup heavy cream",
+      "½ tsp Dijon",
+      "1 tbsp snipped chives"
+    ],
+    "abc": [
+      "3 tbsp Cognac (45 ml), if needed"
+    ],
+    "home": [
+      "Fine salt, 4 g",
+      "Whole black peppercorns, 1½ tbsp",
+      "Neutral oil, 1 tbsp"
+    ]
+  },
+  "beef-cheeks": {
+    "note": "Check Walmart first for beef cheek meat. If the packs are trimmings, ask a local meat counter to reserve four whole cheeks. Confirm the cut before you go. The weight here is after trimming.",
+    "walmart": [
+      "4 whole beef cheeks, 2½–3 lb trimmed, allow extra weight for trimming",
+      "1 carrot",
+      "1 celery rib",
+      "3 garlic cloves",
+      "2 lb yellow onions",
+      "4 sprigs thyme",
+      "1 bay leaf",
+      "1 tbsp tomato paste",
+      "2½ cups unsalted beef stock",
+      "1½ cups dry red wine",
+      "¼ cup dry drinking sherry",
+      "1 tsp sherry vinegar",
+      "3 tbsp unsalted butter",
+      "4 thick slices of baguette",
+      "3 oz Gruyère"
+    ],
+    "home": [
+      "Fine salt, 10 g plus a pinch",
+      "Black pepper, 1 tsp",
+      "Neutral oil, 2 tbsp"
+    ]
+  },
+  "macarona-bechamel": {
+    "note": "One Walmart order covers this bake. A quart of milk makes the whole sauce. Check for white pepper and nutmeg before ordering.",
+    "walmart": [
+      "1 lb dried penne",
+      "1 lb ground beef, ideally 85% lean",
+      "1 large yellow onion",
+      "3 garlic cloves",
+      "3 tbsp tomato paste",
+      "½ cup unsalted beef stock",
+      "1 stick unsalted butter (5 tbsp plus a little for the dish)",
+      "1 quart whole milk"
+    ],
+    "home": [
+      "Fine salt, 1¼ tsp plus pasta water seasoning",
+      "Olive oil, 1 tbsp",
+      "Black pepper, ½ tsp",
+      "Ground allspice, ½ tsp",
+      "All-purpose flour, ½ cup",
+      "White pepper, ¼ tsp",
+      "Nutmeg, a small pinch"
+    ]
+  },
+  "carbonara": {
+    "note": "Check Wegmans for guanciale and Pecorino together. Confirm pasteurized shell eggs before making the trip. Keep the cured pork jowl for its fat and flavour. If shelf stock is limited, ask the department to order it.",
+    "wegmans": [
+      "90 g trimmed guanciale, allow extra for rind",
+      "50 g Pecorino Romano",
+      "3 pasteurized shell eggs for 1 whole egg plus 2 yolks",
+      "200 g dried spaghetti or rigatoni"
+    ],
+    "home": [
+      "Whole black peppercorns for 1 tsp freshly cracked pepper",
+      "Fine salt, 8 g"
+    ],
+    "links": [
+      [
+        "Wegmans guanciale",
+        "https://www.wegmans.com/shop/product/919431-Uncured-All-Natural-Guanciale-Jowl-Bacon"
+      ]
+    ]
+  },
+  "french-dip-sliders": {
+    "note": "Walmart bakery and deli first. Look for plain savoury rolls joined in a sheet. Buy a block of Gruyère and slice it yourself if the deli only sells it by the wedge.",
+    "walmart": [
+      "12 connected savoury dinner rolls",
+      "1 lb shaved cooked roast beef",
+      "8 oz Gruyère",
+      "2 large yellow onions",
+      "2 garlic cloves",
+      "1 tsp chopped thyme plus 2 sprigs",
+      "3 tbsp unsalted butter",
+      "2 tsp Dijon",
+      "3 cups unsalted beef stock"
+    ],
+    "home": [
+      "Fine salt, ¼ tsp plus extra",
+      "Worcestershire sauce, 2 tsp",
+      "Black pepper, ½ tsp"
+    ]
+  },
+  "short-rib-risotto": {
+    "note": "Using leftover short ribs? Skip the braise group and use 1 lb cooked ribs with ¾ cup jus. For a fresh batch, portion a Costco pack or ask for 1½ lb at the meat counter on your mushroom run. Check for Carnaroli before you go.",
+    "braise": [
+      "1½ lb boneless chuck short ribs (Costco or Whole Foods)",
+      "1 onion (this and the rest of the braise staples from Walmart)",
+      "1 carrot",
+      "2 garlic cloves",
+      "1 tbsp tomato paste",
+      "1 cup dry red wine",
+      "2 cups unsalted beef stock",
+      "3 thyme sprigs",
+      "1 tbsp neutral oil"
+    ],
+    "whole": [
+      "15 g dried porcini",
+      "12 oz fresh mixed oyster, shiitake and maitake mushrooms",
+      "300 g Carnaroli rice"
+    ],
+    "walmart": [
+      "1 quart unsalted chicken stock",
+      "3 tbsp unsalted butter",
+      "1 shallot",
+      "½ cup dry white wine",
+      "50 g Parmesan",
+      "1 tbsp snipped chives"
+    ],
+    "home": [
+      "Olive oil, 2 tbsp",
+      "Salt and black pepper (include 6 g fine salt and ½ tsp pepper if braising)"
+    ],
+    "links": [
+      [
+        "Dried porcini",
+        "https://www.wholefoodsmarket.com/grocery/product/igda-igda-dried-porcini-mushrooms-1-oz-b008xnkrfy"
+      ]
+    ]
+  },
+  "porcini-tenderloin": {
+    "note": "Ask for a trimmed centre cut at the counter while picking up dried porcini. If you are buying a whole tenderloin at Costco, cut a 2 lb roast from the centre and save the ends for stroganoff.",
+    "whole": [
+      "2 lb centre-cut beef tenderloin, trimmed and tied",
+      "20 g dried porcini"
+    ],
+    "walmart": [
+      "1 cup unsalted beef stock",
+      "8 oz cremini mushrooms",
+      "2 tbsp unsalted butter",
+      "1 shallot",
+      "1 garlic clove",
+      "1 tsp fresh thyme leaves",
+      "½ cup heavy cream",
+      "1 tsp Dijon",
+      "1 tbsp chopped parsley"
+    ],
+    "abc": [
+      "¼ cup Cognac (60 ml), if needed"
+    ],
+    "home": [
+      "Fine salt, 9 g plus extra",
+      "Black pepper, 1 tsp plus extra",
+      "Neutral oil, 1 tbsp"
+    ],
+    "links": [
+      [
+        "Dried porcini",
+        "https://www.wholefoodsmarket.com/grocery/product/igda-igda-dried-porcini-mushrooms-1-oz-b008xnkrfy"
+      ]
+    ]
+  },
+  "feijao-fradinho": {
+    "note": "Get the fully cooked smoked Brazilian sausage first. Check the label for linguiça calabresa and fully cooked. Combine a chilled delivery with pantry items for picanha and stroganoff if that saves a trip.",
+    "brazil": [
+      "300 g fully cooked Brazilian linguiça calabresa"
+    ],
+    "walmart": [
+      "3 cans plain black-eyed peas, 15 oz each",
+      "200 g thick-cut smoked bacon",
+      "1 medium red onion",
+      "1 red bell pepper (use half)",
+      "1 yellow bell pepper (use half)",
+      "4 garlic cloves",
+      "2 Roma tomatoes",
+      "3 scallions",
+      "½ bunch flat-leaf parsley",
+      "1 lime for 1 tbsp juice"
+    ],
+    "home": [
+      "Extra-virgin olive oil, 3 tbsp",
+      "Red wine vinegar, 2 tbsp",
+      "Black pepper, ½ tsp",
+      "Salt"
+    ],
+    "links": [
+      [
+        "Brazilian sausages",
+        "https://www.masgusto.com/en/grocery-near-me/lang-en/explore/sausage"
+      ]
+    ]
+  }
+};
+  const shopGroups = {
+    walmart: 'Walmart', whole: 'Whole Foods', costco: 'Costco', wegmans: 'Wegmans',
+    home: 'At home', abc: 'Virginia ABC', order: 'Order ahead', brazil: 'Brazilian market',
+    asian: 'Asian market', braise: 'Fresh braise'
+  };
+  function buildList(article, plan) {
+    const panel = document.createElement('details');
+    panel.className = 'shopping recipe-shop';
+    const summary = document.createElement('summary');
+    summary.innerHTML = 'Grocery list <span class="meta"></span>';
+    const note = document.createElement('p');
+    note.textContent = plan.note;
+    panel.append(summary, note);
+    const stores = document.createElement('div');
+    stores.className = 'stores no-print';
+    stores.setAttribute('role', 'group');
+    stores.setAttribute('aria-label', 'Filter grocery checklist');
+    const groups = Object.keys(plan).filter(id => shopGroups[id]);
+    for (const id of ['all', ...groups]) {
+      const button = document.createElement('button');
+      button.dataset.view = id;
+      button.textContent = shopGroups[id] || 'All';
+      button.setAttribute('aria-pressed', String(id === 'all'));
+      stores.append(button);
+    }
+    panel.append(stores);
+    for (const id of groups) {
+      const heading = document.createElement('h4');
+      heading.textContent = id === 'home' ? 'Check at home first' : shopGroups[id];
+      const list = document.createElement('ul');
+      for (const item of plan[id]) {
+        const li = document.createElement('li');
+        li.dataset.store = id;
+        li.textContent = item;
+        list.append(li);
+      }
+      panel.append(heading, list);
+    }
+    const foot = document.createElement('p');
+    foot.className = 'meta';
+    foot.textContent = 'Suggested sources only. Check stock before making a trip.';
+    for (const [name,url] of plan.links || []) {
+      const link = document.createElement('a');
+      link.href = url;
+      link.textContent = name;
+      foot.append(' · ',link);
+    }
+    panel.append(foot);
+    article.querySelector('.fav-choice').after(panel);
+  }
   function route() {
     const target = document.getElementById(location.hash.slice(1));
     const active = target?.closest('article');
@@ -1004,6 +1740,8 @@
     document.title = (active ? active.querySelector('h2').textContent : 'Recipes') + ' — Eric Connelly';
     if (active && !active.dataset.ready) {
       active.dataset.ready = 'true';
+      const plan = shoppingPlans[active.id];
+      if (plan) buildList(active, plan);
       active.querySelectorAll('.shopping ul, ul.ingredients').forEach(list => {
         list.classList.add('check');
         for (const li of list.children) {
@@ -1024,21 +1762,22 @@
         status.className = 'meta';
         const clear = document.createElement('button');
         clear.textContent = 'Reset all';
-        const key = 'recipes:christmas:2026:v1';
+        const key = plan ? 'recipes:grocery:' + active.id + ':v1' : 'recipes:christmas:2026:v1';
+        const itemKeys = boxes.map((box, i) => plan ? box.parentElement.textContent : i);
         const row = document.createElement('div');
         row.className = 'intro-top no-print';
         row.append(status,clear);
         groceries.querySelector('p').after(row);
         try {
           const saved = JSON.parse(localStorage.getItem(key) || '[]');
-          boxes.forEach((b,i) => b.checked = saved.includes(i));
+          boxes.forEach((b,i) => b.checked = saved.includes(itemKeys[i]));
         } catch {}
         const stores = groceries.querySelector('.stores');
         stores.hidden = false;
         let view = 'all';
         const matches = box => {
           const store = box.closest('li').dataset.store;
-          return view === 'all' || store === view || (view === 'walmart' && store === 'home');
+          return view === 'all' || store === view || (!plan && view === 'walmart' && store === 'home');
         };
         stores.addEventListener('click', e => {
           const button = e.target.closest('button');
@@ -1053,9 +1792,10 @@
           update();
         });
         function update() {
-          const checked = boxes.flatMap((b,i) => b.checked ? [i] : []);
+          const checked = boxes.flatMap((b,i) => b.checked ? [itemKeys[i]] : []);
           const visible = boxes.filter(matches);
           status.textContent = visible.filter(box => box.checked).length + ' of ' + visible.length + ' checked';
+          if (plan) groceries.querySelector('summary span').textContent = checked.length + ' / ' + boxes.length;
           clear.disabled = !checked.length;
           try {
             localStorage.setItem(key,JSON.stringify(checked));
@@ -1064,7 +1804,7 @@
         }
         groceries.addEventListener('change',update);
         clear.onclick = () => {
-          if (confirm('Clear the Christmas grocery checklist on this device?')) {
+          if (confirm('Clear all grocery checks for this recipe on this device?')) {
             boxes.forEach(b => b.checked = false);
             update();
           }
