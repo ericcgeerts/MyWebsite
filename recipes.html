@@ -65,6 +65,20 @@
     .shopping li[data-store=whole] label span::after { content:" · Whole Foods"; font-size:.8rem; color:var(--accent); }
     .shopping li[data-store=home] label span::after { content:" · Check first"; font-size:.8rem; color:var(--muted); }
     .shopping[data-filter=whole] li label span::after, .shopping[data-filter=home] li label span::after { content:none; }
+    .fav-line { display:flex; align-items:center; border-top:1px solid var(--line); }
+    .fav-line .entry { flex:1; border:0; }
+    .fav-line:has(.entry[hidden]) { display:none; }
+    .fav-star { width:44px; min-height:44px; flex:none; font-size:1.3rem; color:var(--muted); }
+    .fav-star[aria-pressed=true] { color:var(--accent); }
+    .fav-choice { padding:.45rem .7rem; font-size:.9rem; border-radius:1.4rem; border:1px solid var(--line); min-height:42px; }
+    .fav-choice[aria-pressed=true] { background:var(--accent); border-color:var(--accent); color:var(--bg); }
+    .result-tools { display:flex; align-items:center; gap:.6rem; flex-wrap:wrap; margin-top:.65rem; }
+    .result-tools .count { margin:0; }
+    .result-tools #reset { margin-left:auto; font-size:.85rem; }
+    .feature small { padding-right:2rem; display:block; }
+    .featured-row { position:relative; }
+    .featured-row .fav-star { position:absolute; top:.6rem; right:.6rem; }
+    .featured-row:has(.feature[hidden]) { display:none; }
     @media print {
       header, nav, .bar, button, .refs, .check input, #library, .no-print { display:none !important; }
       .page, article { margin:0; padding:0; max-width:none; }
@@ -80,7 +94,7 @@
 <div id="library">
 <a class="feature" data-key="christmas-dinner" data-category="Holiday" data-speed="long" href="#christmas-dinner"><small>Christmas Eve · December 24</small><strong>Christmas dinner</strong><span>Garlic and herb roast chicken, mustard-crusted ham, brown butter stuffing and duck-fat potatoes.</span><em>Grocery list &amp; 6 pm timetable →</em></a>
 <div class="filters" hidden><input id="search" type="search" placeholder="Search recipes or ingredients" aria-label="Search recipes or ingredients"><select id="group" aria-label="Category"><option value="">All categories</option><option>Brazilian</option><option>Comfort food</option><option>Holiday</option><option>Noodles &amp; pasta</option><option>Sandwiches</option><option>Seafood</option><option>Slow cooking</option><option>Steakhouse</option></select><select id="time" aria-label="Total time"><option value="">Any time</option><option value="fast">Up to 1 hour</option><option value="mid">Over 1 to 2 hr</option><option value="long">Over 2 hours</option></select></div>
-<div class="intro-top"><span class="count" id="count" role="status"></span><button hidden id="reset">Clear filters</button></div>
+<div class="result-tools"><button class="fav-choice" id="fav-filter" aria-pressed="false" hidden>★ Favourites</button><span class="count" id="count" role="status"></span><button hidden id="reset">Clear filters</button></div>
 <section class="group"><h3>Brazilian</h3>
 <a class="entry" data-key="picanha" data-category="Brazilian" data-speed="fast" href="#picanha"><span>Brazilian Picanha with Garlic Farofa</span><small>50 min</small></a>
 <a class="entry" data-key="brazilian-stroganoff" data-category="Brazilian" data-speed="fast" href="#brazilian-stroganoff"><span>Brazilian Beef Stroganoff</span><small>35 min</small></a>
@@ -904,22 +918,83 @@
   const time = document.querySelector('#time');
   const normalize = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[-’]/g,' ');
   const words = items.map(el => normalize(document.getElementById(el.dataset.key).textContent + ' ' + el.dataset.category));
+  const storageKey = 'recipes:favourites:v1';
+  const defaults = ['macarona-bechamel', 'hibachi-steak', 'short-ribs', 'blackened-salmon'];
+  const favFilter = document.querySelector('#fav-filter');
+  let onlyFavourites = false;
+  function readFavourites() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(storageKey));
+      if (Array.isArray(saved)) return new Set(saved);
+    } catch {}
+    return new Set(defaults);
+  }
+  let favourites = readFavourites();
+  function refreshStars() {
+    document.querySelectorAll('[data-favourite]').forEach(button => {
+      const id = button.dataset.favourite;
+      const on = favourites.has(id);
+      const name = document.getElementById(id).querySelector('h2').textContent;
+      button.setAttribute('aria-pressed', String(on));
+      button.setAttribute('aria-label', 'Favourite: ' + name);
+      button.title = on ? 'Remove from favourites' : 'Add to favourites';
+      button.textContent = (on ? '★' : '☆') + (button.classList.contains('fav-star') ? '' : on ? ' Favourite' : ' Add to favourites');
+    });
+    favFilter.textContent = '★ Favourites (' + items.filter(el => favourites.has(el.dataset.key)).length + ')';
+  }
+  function favouriteButton(id, className) {
+    const button = document.createElement('button');
+    button.className = className;
+    button.dataset.favourite = id;
+    button.onclick = () => {
+      if (favourites.has(id)) favourites.delete(id);
+      else favourites.add(id);
+      try {
+        localStorage.setItem(storageKey, JSON.stringify([...favourites]));
+      } catch {
+        button.insertAdjacentText('afterend', ' Saved for this visit only.');
+      }
+      refreshStars();
+      filter();
+      if (!library.hidden && onlyFavourites && !favourites.has(id)) favFilter.focus();
+    };
+    return button;
+  }
+  items.forEach(link => {
+    const row = document.createElement('div');
+    row.className = link.classList.contains('feature') ? 'featured-row' : 'fav-line';
+    link.before(row);
+    row.append(link, favouriteButton(link.dataset.key, 'fav-star'));
+  });
+  articles.forEach(article => {
+    article.querySelector('.meta').after(favouriteButton(article.id, 'fav-choice'));
+  });
+  window.addEventListener('storage', e => {
+    if (e.key !== storageKey && e.key !== null) return;
+    favourites = readFavourites();
+    refreshStars();
+    filter();
+  });
+  favFilter.hidden = false;
+  favFilter.onclick = () => { onlyFavourites = !onlyFavourites; filter(); };
+  refreshStars();
   function filter() {
+    favFilter.setAttribute('aria-pressed', String(onlyFavourites));
     const terms = normalize(search.value).trim().split(/\s+/);
     let n = 0;
     items.forEach((el,i) => {
-      el.hidden = !terms.every(t => words[i].includes(t)) ||
+      el.hidden = (onlyFavourites && !favourites.has(el.dataset.key)) || !terms.every(t => words[i].includes(t)) ||
         (group.value && group.value !== el.dataset.category) ||
         (time.value && time.value !== el.dataset.speed);
       if (!el.hidden) n++;
     });
     library.querySelectorAll('.group').forEach(el => el.hidden = !el.querySelector('.entry:not([hidden])'));
-    document.querySelector('#count').textContent = n ? n + (n === 1 ? ' recipe' : ' recipes') : 'No matches. Try another ingredient or clear the filters.';
-    document.querySelector('#reset').hidden = !(search.value || group.value || time.value);
+    document.querySelector('#count').textContent = n ? n + (n === 1 ? ' recipe' : ' recipes') : onlyFavourites && !favourites.size ? 'No favourites yet. Clear filters and tap a star to add one.' : 'No matches. Try another ingredient or clear the filters.';
+    document.querySelector('#reset').hidden = !(onlyFavourites || search.value || group.value || time.value);
   }
   document.querySelector('.filters').hidden = false;
   search.oninput = group.onchange = time.onchange = filter;
-  document.querySelector('#reset').onclick = () => { search.value = group.value = time.value = ''; filter(); search.focus(); };
+  document.querySelector('#reset').onclick = () => { onlyFavourites = false; search.value = group.value = time.value = ''; filter(); search.focus(); };
   filter();
   function route() {
     const target = document.getElementById(location.hash.slice(1));
