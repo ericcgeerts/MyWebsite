@@ -109,15 +109,20 @@
 <div class="filters" hidden><input id="search" type="search" placeholder="Search recipes or ingredients" aria-label="Search recipes or ingredients"><select id="group" aria-label="Category"><option value="">All categories</option><option>Brazilian</option><option>Comfort food</option><option>Holiday</option><option>Noodles &amp; pasta</option><option>Sandwiches</option><option>Seafood</option><option>Slow cooking</option><option>Steakhouse</option></select><select id="time" aria-label="Total time"><option value="">Any time</option><option value="fast">Up to 1 hour</option><option value="mid">Over 1 to 2 hr</option><option value="long">Over 2 hours</option></select></div>
 <div class="result-tools"><button class="fav-choice" id="fav-filter" aria-pressed="false" hidden>★ Favourites</button><span class="count" id="count" role="status"></span><button hidden id="reset">Clear filters</button></div>
 <section class="group"><h3>Brazilian</h3>
+<a class="entry" data-key="chicken-stroganoff" data-category="Brazilian" data-speed="fast" href="#chicken-stroganoff"><span>Brazilian Chicken Stroganoff</span><small>30 min</small></a>
 <a class="entry" data-key="picanha" data-category="Brazilian" data-speed="fast" href="#picanha"><span>Brazilian Picanha with Garlic Farofa</span><small>50 min</small></a>
 <a class="entry" data-key="brazilian-stroganoff" data-category="Brazilian" data-speed="fast" href="#brazilian-stroganoff"><span>Brazilian Beef Stroganoff</span><small>35 min</small></a>
 <a class="entry" data-key="feijao-fradinho" data-category="Brazilian" data-speed="fast" href="#feijao-fradinho"><span>Salada de Feijão-Fradinho com Bacon e Calabresa</span><small>45 min</small></a></section>
 <section class="group"><h3>Comfort food</h3>
+<a class="entry" data-key="chicken-madeira" data-category="Comfort food" data-speed="fast" href="#chicken-madeira"><span>Chicken Madeira with Mushrooms and Mashed Potatoes</span><small>50 min</small></a>
 <a class="entry" data-key="shepherds-pie" data-category="Comfort food" data-speed="mid" href="#shepherds-pie"><span>Shepherd’s Pie with Red Wine Gravy</span><small>1 hr 45 min</small></a>
 <a class="entry" data-key="swedish-meatballs" data-category="Comfort food" data-speed="fast" href="#swedish-meatballs"><span>Swedish Meatballs with Cream Gravy</span><small>55 min</small></a>
 <a class="entry" data-key="fried-chicken" data-category="Comfort food" data-speed="long" href="#fried-chicken"><span>Southern Buttermilk Fried Chicken</span><small>1 hr 15 min + 8–18 hr brine</small></a>
 <a class="entry" data-key="chicken-pot-pie" data-category="Comfort food" data-speed="long" href="#chicken-pot-pie"><span>Chicken Pot Pie with Homemade Puff Pastry</span><small>4 hr 30 min</small></a></section>
 <section class="group"><h3>Noodles &amp; pasta</h3>
+<a class="entry" data-key="steak-udon" data-category="Noodles &amp; pasta" data-speed="fast" href="#steak-udon"><span>Steak and Mushroom Garlic Butter Udon</span><small>25 min</small></a>
+<a class="entry" data-key="blackened-chicken-alfredo" data-category="Noodles &amp; pasta" data-speed="fast" href="#blackened-chicken-alfredo"><span>Blackened Chicken Alfredo</span><small>30 min</small></a>
+<a class="entry" data-key="short-rib-pappardelle" data-category="Noodles &amp; pasta" data-speed="long" href="#short-rib-pappardelle"><span>Short Rib Pappardelle</span><small>4 hr</small></a>
 <a class="entry" data-key="yakisoba" data-category="Noodles &amp; pasta" data-speed="fast" href="#yakisoba"><span>Japanese Steakhouse Yakisoba</span><small>30 min</small></a>
 <a class="entry" data-key="lobster-ravioli" data-category="Noodles &amp; pasta" data-speed="mid" href="#lobster-ravioli"><span>Brown Butter Lobster Ravioli</span><small>2 hr</small></a>
 <a class="entry" data-key="macarona-bechamel" data-category="Noodles &amp; pasta" data-speed="mid" href="#macarona-bechamel"><span>Egyptian Béchamel Pasta with Ground Beef</span><small>1 hr 30 min</small></a>
@@ -136,6 +141,9 @@
 <a class="entry" data-key="beef-cheeks" data-category="Slow cooking" data-speed="long" href="#beef-cheeks"><span>French Onion Braised Beef Cheeks</span><small>5 hr</small></a>
 <a class="entry" data-key="short-rib-risotto" data-category="Slow cooking" data-speed="long" href="#short-rib-risotto"><span>Braised Short Rib and Wild Mushroom Risotto</span><small>4 hr</small></a></section>
 <section class="group"><h3>Steakhouse</h3>
+<a class="entry" data-key="prime-rib" data-category="Steakhouse" data-speed="long" href="#prime-rib"><span>Prime Rib with Yorkshire Puddings and Beef Gravy</span><small>3½–4½ hr + overnight</small></a>
+<a class="entry" data-key="steak-frites" data-category="Steakhouse" data-speed="mid" href="#steak-frites"><span>Steak Frites with Garlic Herb Butter</span><small>1 hr 20 min</small></a>
+<a class="entry" data-key="steak-bites" data-category="Steakhouse" data-speed="fast" href="#steak-bites"><span>Garlic Butter Steak Bites with Parmesan Orzo</span><small>30 min</small></a>
 <a class="entry" data-key="hibachi-steak" data-category="Steakhouse" data-speed="fast" href="#hibachi-steak"><span>Hibachi steak with roasted garlic butter</span><small>1 hr</small></a>
 <a class="entry" data-key="ribeye" data-category="Steakhouse" data-speed="mid" href="#ribeye"><span>Reverse-Seared Ribeye with Bone Marrow Butter</span><small>1 hr 45 min</small></a>
 <a class="entry" data-key="steak-au-poivre" data-category="Steakhouse" data-speed="fast" href="#steak-au-poivre"><span>Steak au Poivre with Cognac Cream Sauce</span><small>40 min</small></a>
@@ -920,6 +928,166 @@
 <p class="refs">Recipe inspiration · <a href="https://receitas.globo.com/tipos-de-prato/saladas/salada-de-feijao-fradinho-com-calabresa-e-bacon-4d50fc9f52e0b252bc00a13e.ghtml">Receitas Globo</a> · <a href="https://receitas.globo.com/receitas-da-tv/tempero-de-familia/salada-de-feijao-fradinho-com-bacon-gnt.ghtml">Rodrigo Hilbert</a> · <a href="https://panelinha.com.br/receita/salada-feijao-fradinho-vinagrete">Panelinha</a></p>
 <div class="bar"><a href="#library">← All recipes</a><a href="#feijao-fradinho">Back to top ↑</a></div>
 </article>
+
+<article id="short-rib-pappardelle">
+<div class="bar"><a href="#library">← All recipes</a></div>
+<h2>Short Rib Pappardelle</h2>
+<p class="meta">4–6 servings · 4 hr</p>
+<p>Wide egg noodles catch the strands of beef in this red wine ragù. Save a pound of meat and half a cup of jus from the <a href="#short-ribs">French short ribs</a> for the 30-minute version below.</p>
+<h3>Ingredients</h3>
+<h4>Main ingredients</h4><ul class="ingredients"><li>1 lb dried egg pappardelle</li><li>1 lemon</li><li>1 bunch flat-leaf parsley</li><li>2 oz Parmesan</li><li>2 tbsp unsalted butter</li></ul>
+<h4>Pantry</h4><ul class="ingredients"><li>Salt and black pepper</li><li>1 tbsp olive oil</li></ul>
+<h4>For the fresh braise only</h4><ul class="ingredients"><li>3½ lb bone-in beef short ribs or 2¼ lb boneless</li><li>1 onion</li><li>1 carrot</li><li>1 celery rib</li><li>4 garlic cloves</li><li>2 tbsp tomato paste</li><li>1 cup dry red wine</li><li>2 cups unsalted beef stock</li><li>14 oz crushed tomatoes</li><li>2 thyme sprigs</li><li>1 bay leaf</li></ul>
+<h3>Method</h3>
+<ol>
+<li><strong>Brown the ribs.</strong> Heat the oven to 300°F. Dry the beef, season with salt and pepper and brown in the oil in a Dutch oven over medium-high heat, about 10–15 minutes in batches. Remove the ribs and leave 2 tbsp fat.</li>
+<li><strong>Build the sauce.</strong> Finely dice the onion, carrot and celery. Soften over medium heat for 8 minutes. Add minced garlic and tomato paste and stir until brick red, 2 minutes. Scrape up the brown bits with the wine and reduce by half.</li>
+<li><strong>Braise gently.</strong> Add tomatoes, herbs and ribs. Pour in enough stock to come two-thirds up the meat. Bring to a simmer, cover and bake until a fork turns easily in the beef, about 2½–3¼ hours. Check after 2 hours and top up if dry.</li>
+<li><strong>Shred and reduce.</strong> Discard herbs, bones and tough connective tissue. Pull the meat into short strands. Skim the sauce thoroughly and simmer uncovered until a spoon leaves a brief trail. Return the beef and taste for salt.</li>
+<li><strong>Or start here with leftover ribs.</strong> While the pasta water heats, shred 1 lb cooked ribs. Warm with ½ cup defatted jus and ½ cup water in a wide skillet. Bring to a simmer and heat through to 165°F. Reduce until glossy. Skip the olive oil and start the pasta.</li>
+<li><strong>Finish together.</strong> Cook noodles in salted water until a minute shy of tender. Reserve a mug of water. Toss noodles and ragù over medium heat for a minute with ¼ cup pasta water. Off heat, fold in butter and half the finely grated Parmesan. Loosen as needed and finish with the remaining cheese, 2 tbsp chopped parsley and 1 tsp lemon zest.</li>
+</ol>
+<p class="refs">Recipe inspiration · <a href="https://www.thekitchn.com/short-rib-pappardelle-23768996">thekitchn.com</a> · <a href="https://www.foodnetwork.com/recipes/short-rib-pappardelle-13843458">foodnetwork.com</a></p>
+<div class="bar"><a href="#library">← All recipes</a><a href="#short-rib-pappardelle">Back to top ↑</a></div>
+</article>
+
+<article id="blackened-chicken-alfredo">
+<div class="bar"><a href="#library">← All recipes</a></div>
+<h2>Blackened Chicken Alfredo</h2>
+<p class="meta">4 servings · 30 min</p>
+<p>A smoky crust on thin chicken cutlets, with a mild garlic Parmesan sauce underneath. Keep the two pans separate so the dark spices stay on the chicken.</p>
+<h3>Ingredients</h3>
+<h4>Main ingredients</h4><ul class="ingredients"><li>1¼ lb chicken breast cutlets</li><li>12 oz fettuccine</li><li>1¼ cups heavy cream</li><li>3 oz Parmesan wedge</li><li>2 tbsp unsalted butter</li><li>2 garlic cloves</li><li>1 lemon</li></ul>
+<h4>Pantry</h4><ul class="ingredients"><li>1 tbsp neutral oil</li><li>1½ tsp smoked paprika</li><li>½ tsp each garlic powder, onion powder and dried thyme</li><li>⅛ tsp cayenne</li><li>¾ tsp fine salt plus pasta salt</li><li>½ tsp black pepper</li></ul>
+<h3>Method</h3>
+<ol>
+<li><strong>Start the pasta.</strong> Boil salted water and cook fettuccine until just shy of al dente. Save a mug of cooking water. Meanwhile pound the cutlets to ½ inch, pat dry and coat with the spices, salt and pepper.</li>
+<li><strong>Sear the chicken.</strong> Heat oil in a heavy skillet over medium-high. Cook in a single layer, roughly 3–5 minutes per side to 165°F in the centre. Lower the heat if the paprika starts to burn. Rest 5 minutes before slicing.</li>
+<li><strong>Reduce the cream.</strong> In a separate wide pan, melt butter over medium-low. Add minced garlic for 30 seconds. Stir in cream and simmer gently for 3–5 minutes until it lightly coats a spoon. Finely grate the Parmesan.</li>
+<li><strong>Toss off heat.</strong> Finish the noodles in cream for a minute. Take the pan off the burner, wait for bubbling to stop and toss in cheese a handful at a time. Add hot pasta water by the spoonful until the sauce flows. Plate immediately, top with chicken and squeeze a little lemon over the meat.</li>
+</ol>
+<p class="refs">Recipe inspiration · <a href="https://brianlagerstrom.com/recipes/blackened-chicken-alfredo/">brianlagerstrom.com</a> · <a href="https://louisianacookin.com/blackened-chicken-alfredo/">louisianacookin.com</a></p>
+<div class="bar"><a href="#library">← All recipes</a><a href="#blackened-chicken-alfredo">Back to top ↑</a></div>
+</article>
+
+<article id="steak-bites">
+<div class="bar"><a href="#library">← All recipes</a></div>
+<h2>Garlic Butter Steak Bites with Parmesan Orzo</h2>
+<p class="meta">2–3 servings · 30 min</p>
+<p>Sear sirloin in small batches, then pour the garlicky pan juices over creamy orzo.</p>
+<h3>Ingredients</h3>
+<h4>Main ingredients</h4><ul class="ingredients"><li>1 lb top sirloin steak, 1 inch thick</li><li>1 cup orzo</li><li>2½ cups low-sodium chicken stock</li><li>1 oz Parmesan</li><li>3 tbsp butter</li><li>4 garlic cloves</li><li>1 lemon</li><li>Flat-leaf parsley, 2 tbsp chopped</li></ul>
+<h4>Pantry</h4><ul class="ingredients"><li>1 tbsp neutral oil</li><li>½ tsp fine salt and black pepper to taste</li></ul>
+<h3>Method</h3>
+<ol>
+<li><strong>Toast the orzo.</strong> Melt 1 tbsp butter in a saucepan. Toast orzo for 2 minutes, then stir in 2 cups stock. Simmer, stirring often, 9–12 minutes until tender. Add the remaining stock as needed to keep it loose.</li>
+<li><strong>Sear in batches.</strong> Meanwhile cut steak into 1-inch cubes. Dry well and season. Heat oil in a wide skillet over high heat. Brown half the cubes undisturbed for 90 seconds, then turn to colour the other sides. Transfer to a plate and repeat.</li>
+<li><strong>Baste gently.</strong> Lower heat and let the skillet cool briefly. Melt remaining butter and stir in finely chopped garlic for 30 seconds. Return beef and juices and toss to 145°F inside. Rest for 3 minutes.</li>
+<li><strong>Plate.</strong> Fold grated Parmesan and 1 tsp lemon zest into orzo. Spoon steak and pan butter over it, scatter with parsley and serve with lemon wedges.</li>
+</ol>
+<p class="refs">Recipe inspiration · <a href="https://www.jocooks.com/recipes/garlic-butter-steak-bites/">jocooks.com</a> · <a href="https://www.thekitchn.com/garlic-butter-steak-bites-22947830">thekitchn.com</a></p>
+<div class="bar"><a href="#library">← All recipes</a><a href="#steak-bites">Back to top ↑</a></div>
+</article>
+
+<article id="chicken-stroganoff">
+<div class="bar"><a href="#library">← All recipes</a></div>
+<h2>Brazilian Chicken Stroganoff</h2>
+<p class="meta">4 servings · 30 min</p>
+<p>Estrogonofe de frango with rice and crisp batata palha. Tomato paste and mustard keep the sauce savoury.</p>
+<h3>Ingredients</h3>
+<h4>Main ingredients</h4><ul class="ingredients"><li>1¼ lb boneless chicken thighs</li><li>1 cup long-grain white rice</li><li>8 oz sliced mushrooms</li><li>1 small onion</li><li>2 garlic cloves</li><li>2 tbsp tomato paste</li><li>1 tbsp Dijon mustard</li><li>¾ cup heavy cream</li><li>1 cup shoestring potato sticks</li></ul>
+<h4>Pantry</h4><ul class="ingredients"><li>1 tbsp oil</li><li>1 tsp Worcestershire sauce</li><li>½ tsp fine salt and pepper to taste</li></ul>
+<h3>Method</h3>
+<ol>
+<li><strong>Start the rice.</strong> Cook according to the packet and leave covered. Meanwhile cut chicken into ¾-inch pieces, season with salt and pepper and dice the onion.</li>
+<li><strong>Brown in batches.</strong> Heat oil in a large skillet over medium-high. Brown chicken in two batches for 3–4 minutes each. Transfer to a plate. Sear mushrooms in the same pan until golden, about 4 minutes.</li>
+<li><strong>Build the base.</strong> Add onion and soften for 3 minutes. Stir in minced garlic and tomato paste for a minute. Scrape up the browned bits with ½ cup water and add mustard and Worcestershire.</li>
+<li><strong>Finish gently.</strong> Return chicken and juices and simmer until the thickest pieces reach 165°F. Lower heat, stir in cream and let thicken for 2 minutes. Taste for salt. Serve beside rice, with the potato sticks added at the table.</li>
+</ol>
+<p class="refs">Recipe inspiration · <a href="https://braziliankitchenabroad.com/brazilian-chicken-stroganoff-recipe/">braziliankitchenabroad.com</a> · <a href="https://www.silveradovineyards.com/recipes/brazilian-chicken-stroganoff/">silveradovineyards.com</a></p>
+<div class="bar"><a href="#library">← All recipes</a><a href="#chicken-stroganoff">Back to top ↑</a></div>
+</article>
+
+<article id="steak-udon">
+<div class="bar"><a href="#library">← All recipes</a></div>
+<h2>Steak and Mushroom Garlic Butter Udon</h2>
+<p class="meta">2 servings · 25 min</p>
+<p>Chewy noodles, browned mushrooms and thinly sliced steak in a buttery soy glaze.</p>
+<h3>Ingredients</h3>
+<h4>Main ingredients</h4><ul class="ingredients"><li>12 oz sirloin steak</li><li>8 oz cremini mushrooms</li><li>3 scallions</li><li>4 garlic cloves</li><li>2 tbsp unsalted butter</li></ul>
+<h4>Also needed</h4><ul class="ingredients"><li>Two 7 oz packs plain precooked udon</li></ul>
+<h4>Pantry</h4><ul class="ingredients"><li>1 tbsp neutral oil</li><li>1½ tbsp low-sodium soy sauce</li><li>1 tsp rice vinegar</li><li>Black pepper</li></ul>
+<h3>Method</h3>
+<ol>
+<li><strong>Prepare everything first.</strong> Loosen udon according to the package, reserving ½ cup hot water. Drain well. Mix soy, vinegar and 3 tbsp of the water. Slice mushrooms, mince garlic and chop scallions, keeping greens separate.</li>
+<li><strong>Sear the steak.</strong> Slice thinly across the grain, pat dry and pepper. In a very hot skillet with half the oil, brown in batches, turning until cooked through to 145°F. Rest at least 3 minutes while the mushrooms cook.</li>
+<li><strong>Brown the mushrooms.</strong> Add remaining oil and spread mushrooms across the pan. Leave for 2 minutes before stirring. Once golden and dry, reduce heat to medium. Add scallion whites, garlic and 1 tbsp butter for 30 seconds.</li>
+<li><strong>Glaze.</strong> Add udon and soy mixture. Toss for a minute, scraping the pan. Return steak and juices. Off heat, swirl in remaining butter and just enough noodle water to make a glossy coating. Top with scallion greens.</li>
+</ol>
+<p class="refs">Recipe inspiration · <a href="https://www.pickuplimes.com/recipe/shoyu-butter-udon-noodles-1215">pickuplimes.com</a> · <a href="https://www.cookerru.com/creamy-mushroom-udon/">cookerru.com</a></p>
+<div class="bar"><a href="#library">← All recipes</a><a href="#steak-udon">Back to top ↑</a></div>
+</article>
+
+<article id="chicken-madeira">
+<div class="bar"><a href="#library">← All recipes</a></div>
+<h2>Chicken Madeira with Mushrooms and Mashed Potatoes</h2>
+<p class="meta">4 servings · 50 min</p>
+<p>Golden chicken under melted mozzarella with a mushroom and Madeira pan sauce. Dry Madeira keeps the finish savoury.</p>
+<h3>Ingredients</h3>
+<h4>Main ingredients</h4><ul class="ingredients"><li>1¼ lb thin chicken breast cutlets</li><li>1½ lb Yukon Gold potatoes</li><li>12 oz cremini mushrooms</li><li>8 oz asparagus</li><li>1 shallot</li><li>2 garlic cloves</li><li>1 cup unsalted beef stock</li><li>½ cup whole milk</li><li>4 tbsp butter</li><li>3 oz shredded mozzarella</li></ul>
+<h4>Also needed</h4><ul class="ingredients"><li>¾ cup dry Madeira, preferably Sercial</li></ul>
+<h4>Pantry</h4><ul class="ingredients"><li>1 tbsp oil</li><li>1 tbsp flour</li><li>Salt and pepper</li></ul>
+<h3>Method</h3>
+<ol>
+<li><strong>Make the mash.</strong> Cut potatoes into 1-inch chunks. Cover with cold salted water and simmer until tender, 15–20 minutes. Add trimmed asparagus for the last 2 minutes and lift it out. Drain potatoes, steam dry and mash with warmed milk, 2 tbsp butter and salt. Cover.</li>
+<li><strong>Sear the chicken.</strong> Meanwhile season cutlets. Heat oil over medium-high in a large ovenproof skillet. Brown the cutlets for about 3 minutes per side and transfer to a plate.</li>
+<li><strong>Brown the mushrooms.</strong> Slice mushrooms and cook in the remaining butter until their water evaporates and edges brown, 6–8 minutes. Soften minced shallot and garlic for 2 minutes. Stir in flour and cook 1 minute.</li>
+<li><strong>Reduce the sauce.</strong> Remove pan from heat to add wine. Return to heat and scrape the bottom. Reduce by half, stir in stock and simmer until the sauce coats a spoon, about 5 minutes.</li>
+<li><strong>Melt and serve.</strong> Return chicken and juices and simmer to 165°F. Drape asparagus and mozzarella over the cutlets. Broil briefly in a broiler-safe pan or cover over low heat until melted. Spoon the mushroom sauce over the mash.</li>
+</ol>
+<p class="refs">Recipe inspiration · <a href="https://natashaskitchen.com/chicken-madeira-recipe/">natashaskitchen.com</a> · <a href="https://www.saltandlavender.com/chicken-madeira/">saltandlavender.com</a></p>
+<div class="bar"><a href="#library">← All recipes</a><a href="#chicken-madeira">Back to top ↑</a></div>
+</article>
+
+<article id="steak-frites">
+<div class="bar"><a href="#library">← All recipes</a></div>
+<h2>Steak Frites with Garlic Herb Butter</h2>
+<p class="meta">2 servings · 1 hr 20 min</p>
+<p>A flat iron steak sliced across the grain with a cold pat of lemony herb butter. The potatoes get their second fry as the steak rests.</p>
+<h3>Ingredients</h3>
+<h4>Main ingredients</h4><ul class="ingredients"><li>1 lb flat iron steak</li><li>1½ lb russet potatoes</li><li>3 tbsp softened butter</li><li>1 garlic clove</li><li>2 tbsp chopped parsley</li><li>1 tbsp chopped chives</li><li>1 lemon</li><li>2 qt canola oil for frying</li></ul>
+<h4>Pantry</h4><ul class="ingredients"><li>Salt and cracked pepper</li></ul>
+<h3>Method</h3>
+<ol>
+<li><strong>Season and soak.</strong> Salt steak. Cut potatoes into ¼-inch sticks and soak in cold water for 30 minutes. Mix butter with grated garlic, herbs, ½ tsp lemon zest and a pinch of salt. Roll in parchment and chill.</li>
+<li><strong>First fry.</strong> Drain potatoes and dry thoroughly with towels. In a heavy deep pot filled no more than a third with oil, heat to 325°F. Fry in small batches until flexible and pale, about 4–6 minutes. Drain on a rack, letting oil recover between batches.</li>
+<li><strong>Cook the steak.</strong> Turn off the frying burner while searing. Pat steak dry and pepper it. Sear in a lightly oiled hot skillet, turning every minute until 145°F in the centre. Rest on a board for at least 3 minutes.</li>
+<li><strong>Second fry.</strong> Bring oil to 375°F. Fry potatoes again in small batches until golden and crisp, about 2 minutes. Drain and salt immediately. Slice steak across the grain, top with rounds of herb butter and serve with fries and lemon wedges.</li>
+</ol>
+<p class="refs">Recipe inspiration · <a href="https://www.wineenthusiast.com/recipe/steak-frites-double-fry/">wineenthusiast.com</a> · <a href="https://nickskitchen.com/steak-frites-recipe/">nickskitchen.com</a></p>
+<div class="bar"><a href="#library">← All recipes</a><a href="#steak-frites">Back to top ↑</a></div>
+</article>
+
+<article id="prime-rib">
+<div class="bar"><a href="#library">← All recipes</a></div>
+<h2>Prime Rib with Yorkshire Puddings and Beef Gravy</h2>
+<p class="meta">6 servings · 3½–4½ hr + overnight</p>
+<p>A boneless rib roast with twelve crisp Yorkshire puddings. Use any extra slices for the <a href="#prime-rib-dip">prime rib French dip</a>.</p>
+<h3>Ingredients</h3>
+<h4>Also needed</h4><ul class="ingredients"><li>4 lb boneless rib roast</li></ul>
+<h4>Main ingredients</h4><ul class="ingredients"><li>4 large eggs</li><li>¾ cup whole milk</li><li>3 cups unsalted beef stock</li><li>1 shallot</li><li>3 tbsp butter</li><li>2 thyme sprigs</li></ul>
+<h4>Pantry</h4><ul class="ingredients"><li>14 g fine salt for beef plus ½ tsp for batter</li><li>2 tsp cracked pepper</li><li>140 g all-purpose flour plus 3 tbsp for gravy</li><li>¼ cup canola oil</li><li>1 tsp Worcestershire sauce</li></ul>
+<h3>Method</h3>
+<ol>
+<li><strong>The night before.</strong> Salt roast all over with 14 g salt and refrigerate uncovered on a rack over a pan. Whisk eggs, milk, ¼ cup water, 140 g flour and ½ tsp salt until smooth. Cover and refrigerate separately.</li>
+<li><strong>Roast slowly.</strong> Heat oven to 250°F. Pepper beef and roast fat side up on a rack until the centre reaches 145°F. Start checking at 2 hours and allow 2½–3½ hours depending on thickness. Tent loosely and rest while you bake the puddings.</li>
+<li><strong>Heat the tin.</strong> Raise oven to 450°F. Put 1 tsp oil in each well of a metal 12-cup muffin tin and heat for 10 minutes. Whisk batter again. Working carefully, divide it evenly among the hot wells and bake 20–25 minutes without opening the door until tall and deeply browned.</li>
+<li><strong>Make the gravy.</strong> Meanwhile soften minced shallot in butter over medium heat for 3 minutes. Stir in 3 tbsp flour until nutty, about 3 minutes. Gradually whisk in stock and defatted roast juices. Add thyme and simmer 8–10 minutes. Remove thyme, add Worcestershire and season to taste.</li>
+<li><strong>Crust and carve.</strong> Transfer puddings to a rack. Raise oven to 500°F. Brown roast on a clean roasting tray for 5–8 minutes, watching closely. Rest at least 3 minutes. Slice across the grain and serve with hot gravy alongside the puddings.</li>
+</ol>
+<p class="refs">Recipe inspiration · <a href="https://www.seriouseats.com/food-lab-guide-to-prime-rib">seriouseats.com</a> · <a href="https://www.seriouseats.com/how-to-make-perfect-prime-rib-for-christmas-dinner">seriouseats.com</a></p>
+<div class="bar"><a href="#library">← All recipes</a><a href="#prime-rib">Back to top ↑</a></div>
+</article>
 </main>
 <script>
 (() => {
@@ -932,13 +1100,22 @@
   const normalize = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[-’]/g,' ');
   const words = items.map(el => normalize(document.getElementById(el.dataset.key).textContent + ' ' + el.dataset.category));
   const storageKey = 'recipes:favourites:v1';
-  const defaults = ['macarona-bechamel', 'hibachi-steak', 'short-ribs', 'blackened-salmon'];
+  const defaults = ['macarona-bechamel', 'hibachi-steak', 'short-ribs', 'blackened-salmon', 'blackened-chicken-alfredo'];
   const favFilter = document.querySelector('#fav-filter');
   let onlyFavourites = false;
   function readFavourites() {
     try {
       const saved = JSON.parse(localStorage.getItem(storageKey));
-      if (Array.isArray(saved)) return new Set(saved);
+      if (Array.isArray(saved)) {
+        const migrated = storageKey + ':alfredo';
+        if (!localStorage.getItem(migrated)) {
+          if (!saved.includes('blackened-chicken-alfredo')) saved.push('blackened-chicken-alfredo');
+          localStorage.setItem(storageKey, JSON.stringify(saved));
+          localStorage.setItem(migrated, '1');
+        }
+        return new Set(saved);
+      }
+      localStorage.setItem(storageKey + ':alfredo', '1');
     } catch {}
     return new Set(defaults);
   }
@@ -1010,6 +1187,168 @@
   document.querySelector('#reset').onclick = () => { onlyFavourites = false; search.value = group.value = time.value = ''; filter(); search.focus(); };
   filter();
   const shoppingPlans = {
+  "prime-rib": {
+  "note": "Check Costco for a small roast. If only large packs are available, ask for a cut-to-size roast at the Whole Foods counter and get the rest at Walmart.",
+  "costco": [
+    "4 lb boneless rib roast"
+  ],
+  "walmart": [
+    "4 large eggs",
+    "¾ cup whole milk",
+    "3 cups unsalted beef stock",
+    "1 shallot",
+    "3 tbsp butter",
+    "2 thyme sprigs"
+  ],
+  "home": [
+    "14 g fine salt for beef plus ½ tsp for batter",
+    "2 tsp cracked pepper",
+    "140 g all-purpose flour plus 3 tbsp for gravy",
+    "¼ cup canola oil",
+    "1 tsp Worcestershire sauce"
+  ]
+},
+  "steak-frites": {
+  "note": "Start at Walmart. A well-marbled strip steak works if the meat case is out of flat iron.",
+  "walmart": [
+    "1 lb flat iron steak",
+    "1½ lb russet potatoes",
+    "3 tbsp softened butter",
+    "1 garlic clove",
+    "2 tbsp chopped parsley",
+    "1 tbsp chopped chives",
+    "1 lemon",
+    "2 qt canola oil for frying"
+  ],
+  "home": [
+    "Salt and cracked pepper"
+  ]
+},
+  "chicken-madeira": {
+  "note": "Check the wine section for dry Madeira before ordering groceries. If needed, do one Wegmans trip for the entire meal. Avoid salted cooking wine.",
+  "walmart": [
+    "1¼ lb thin chicken breast cutlets",
+    "1½ lb Yukon Gold potatoes",
+    "12 oz cremini mushrooms",
+    "8 oz asparagus",
+    "1 shallot",
+    "2 garlic cloves",
+    "1 cup unsalted beef stock",
+    "½ cup whole milk",
+    "4 tbsp butter",
+    "3 oz shredded mozzarella"
+  ],
+  "wegmans": [
+    "¾ cup dry Madeira, preferably Sercial"
+  ],
+  "home": [
+    "1 tbsp oil",
+    "1 tbsp flour",
+    "Salt and pepper"
+  ]
+},
+  "steak-udon": {
+  "note": "Check Walmart for vacuum-packed udon first. If unavailable, pick up plain frozen or precooked udon at Whole Foods. Skip the seasoning packets.",
+  "walmart": [
+    "12 oz sirloin steak",
+    "8 oz cremini mushrooms",
+    "3 scallions",
+    "4 garlic cloves",
+    "2 tbsp unsalted butter"
+  ],
+  "whole": [
+    "Two 7 oz packs plain precooked udon"
+  ],
+  "home": [
+    "1 tbsp neutral oil",
+    "1½ tbsp low-sodium soy sauce",
+    "1 tsp rice vinegar",
+    "Black pepper"
+  ]
+},
+  "chicken-stroganoff": {
+  "note": "Try Walmart for the whole meal. Plain canned shoestring potato sticks give the right crunch if Brazilian batata palha is unavailable.",
+  "walmart": [
+    "1¼ lb boneless chicken thighs",
+    "1 cup long-grain white rice",
+    "8 oz sliced mushrooms",
+    "1 small onion",
+    "2 garlic cloves",
+    "2 tbsp tomato paste",
+    "1 tbsp Dijon mustard",
+    "¾ cup heavy cream",
+    "1 cup shoestring potato sticks"
+  ],
+  "home": [
+    "1 tbsp oil",
+    "1 tsp Worcestershire sauce",
+    "½ tsp fine salt and pepper to taste"
+  ]
+},
+  "steak-bites": {
+  "note": "Walmart should have everything. A whole steak gives you more even cubes than stew meat.",
+  "walmart": [
+    "1 lb top sirloin steak, 1 inch thick",
+    "1 cup orzo",
+    "2½ cups low-sodium chicken stock",
+    "1 oz Parmesan",
+    "3 tbsp butter",
+    "4 garlic cloves",
+    "1 lemon",
+    "Flat-leaf parsley, 2 tbsp chopped"
+  ],
+  "home": [
+    "1 tbsp neutral oil",
+    "½ tsp fine salt and black pepper to taste"
+  ]
+},
+  "blackened-chicken-alfredo": {
+  "note": "One Walmart order should cover it. Choose a wedge you can grate finely so it melts evenly.",
+  "walmart": [
+    "1¼ lb chicken breast cutlets",
+    "12 oz fettuccine",
+    "1¼ cups heavy cream",
+    "3 oz Parmesan wedge",
+    "2 tbsp unsalted butter",
+    "2 garlic cloves",
+    "1 lemon"
+  ],
+  "home": [
+    "1 tbsp neutral oil",
+    "1½ tsp smoked paprika",
+    "½ tsp each garlic powder, onion powder and dried thyme",
+    "⅛ tsp cayenne",
+    "¾ tsp fine salt plus pasta salt",
+    "½ tsp black pepper"
+  ]
+},
+  "short-rib-pappardelle": {
+  "note": "Buy the beef at Costco if you’re stocking up. Otherwise try Walmart for the whole list, including the fresh braise section. Whole Foods is a backup for egg pappardelle. With leftover ribs, skip the entire fresh braise section.",
+  "walmart": [
+    "1 lb dried egg pappardelle",
+    "1 lemon",
+    "1 bunch flat-leaf parsley",
+    "2 oz Parmesan",
+    "2 tbsp unsalted butter"
+  ],
+  "home": [
+    "Salt and black pepper",
+    "1 tbsp olive oil"
+  ],
+  "braise": [
+    "3½ lb bone-in beef short ribs or 2¼ lb boneless",
+    "1 onion",
+    "1 carrot",
+    "1 celery rib",
+    "4 garlic cloves",
+    "2 tbsp tomato paste",
+    "1 cup dry red wine",
+    "2 cups unsalted beef stock",
+    "14 oz crushed tomatoes",
+    "2 thyme sprigs",
+    "1 bay leaf"
+  ]
+},
   "hibachi-steak": {
     "note": "Shop the whole dinner, including the rice, vegetables and mustard dip. Buy one strip cut to thickness at the meat counter, or use a Costco pack and freeze the extras. Check the international aisle for Japanese short-grain rice and the wine section for dry sake. If needed, check an Asian grocer for the rice and sake together.",
     "walmart": [
