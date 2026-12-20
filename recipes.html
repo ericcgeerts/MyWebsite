@@ -4,48 +4,160 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Recipes — Eric Connelly</title>
-  <meta name="description" content="Hibachi steak with garlic fried rice, French red wine–braised short ribs and blackened salmon with roasted butternut squash risotto.">
+  <meta name="description" content="Christmas dinner for one oven, plus a collection of home recipes with grocery checklists, timings and cooking notes.">
   <link rel="canonical" href="https://ericconnelly.me/recipes.html">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/css/minimal.css?v=6">
   <style>
-    article { margin-top: 2rem; border-top: 1px solid var(--line); padding-top: 1.5rem; }
-    h2 { font-size: 1.45rem; line-height: 1.25; letter-spacing: -.025em; }
-    h2, h3, h4 { font-weight: 550; color: var(--ink); }
-    h3 { font-size: 1.1rem; margin: 2rem 0 .75rem; }
-    h4 { font-size: .9rem; margin: 1.25rem 0 .25rem; }
-    ul, ol { margin: 0; padding-left: 1.25rem; }
-    li { padding-left: .2rem; margin-bottom: .25rem; }
-    li::marker { color: var(--muted); }
+    :root { --accent: #844125; --wash: #f3ede2; color-scheme: light dark; }
+    @media(prefers-color-scheme: dark) { :root { --accent: #efb28e; --wash: #26211e; } }
+    .page { max-width: 45rem; padding-top: clamp(2rem,6vw,4rem); }
+    h1 { font-size: 1.5rem; }
+    h2, h3, h4 { color: var(--ink); font-weight: 580; line-height: 1.25; }
+    h2, .feature strong { font: 500 clamp(1.9rem,5vw,2.45rem)/1.1 Georgia,serif; letter-spacing: -.03em; text-wrap: balance; }
+    h3 { margin: 2rem 0 .8rem; font-size: 1.2rem; }
+    h4 { margin: 1.4rem 0 .5rem; font-size: .96rem; }
+    a, button, input, select { touch-action: manipulation; }
+    .feature { display: block; margin: 1.65rem 0; background: var(--wash); padding: 1.45rem; border-radius: 6px; }
+    .feature small { color: var(--accent); text-transform: uppercase; font-size: .69rem; font-weight: 650; letter-spacing: .11em; }
+    .feature strong { display: block; margin: .55rem 0; }
+    .feature span { display: block; max-width: 32rem; }
+    .feature em { display: block; font-style: normal; font-size: .86rem; margin-top: 1rem; color: var(--accent); }
+    .feature:hover, .entry:hover { text-decoration: none; }
+    .feature:hover strong, .entry:hover span { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+    .filters { display: grid; gap: .55rem; grid-template-columns: 1fr 1fr; }
+    input, select, button { font: inherit; color: inherit; }
+    .filters > * { background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: .56rem; min-width: 0; font-size: 1rem; }
+    input[type=search] { grid-column: 1/-1; width: 100%; }
+    button { border: none; background: transparent; color: var(--accent); cursor: pointer; padding: .55rem 0; }
+    .count, .refs, .meta, .entry small { color: var(--muted); font-size: .85rem; }
+    .count { margin: 1rem 0; }
+    .group { margin: 2rem 0 0; }
+    .group h3 { font-size: .83rem; color: var(--accent); letter-spacing: .03em; }
+    .entry { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: .6rem; padding: .85rem 0; border-top: 1px solid var(--line); line-height: 1.45; }
+    .entry small { text-align: right; font-variant-numeric: tabular-nums; }
+    article { max-width: 40rem; margin: 1.25rem auto; font-size: 1rem; }
+    article :is(h2,h3) { scroll-margin-top: 1.5rem; }
+    article a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+    .jump, .bar { flex-wrap: wrap; align-items: center; gap: .55rem 1rem; }
+    .bar { display:flex; justify-content:space-between; margin-bottom: 1.5rem; padding: .3rem 0; border-block: 1px solid var(--line); font-size:.88rem; }
+    .bar a { text-decoration: none; padding: .55rem 0; }
+    .refs { margin: 2rem 0 1rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+    .amounts { color: var(--accent); }
+    ol, ul { padding-left: 1.25rem; }
+    li { margin-bottom: .4rem; padding-left: .15rem; }
     ol li { margin-bottom: 1rem; }
-    .meta { color: var(--muted); font-size: .875rem; }
+    li::marker { color: var(--accent); }
+    .check { list-style: none; padding: 0; }
+    .check li { margin: 0; padding: 0; }
+    .check label { display: flex; align-items: baseline; gap: .65rem; padding: .34rem 0; cursor: pointer; }
+    .check input { flex: none; margin: 0; width: 1rem; height: 1rem; accent-color: var(--accent); }
+    input:checked + span { color: var(--muted); text-decoration: line-through; }
+    [hidden] { display:none !important; }
+    @media(min-width:650px) { .filters { grid-template-columns: 1fr auto auto; } input[type=search] { grid-column:auto; } }
+    @media(max-width:420px) { .entry small { max-width: 6.5rem; } .feature { padding: 1.15rem; } }
     @media print {
-      nav, h1 { display: none; }
-      .page, article { padding: 0; margin: 0; max-width: none; border: none; }
-      body { font-size: 10pt; background: white; color: black; }
-      li { break-inside: avoid; }
-      h3, h4 { break-after: avoid; }
+      header, nav, .bar, button, .refs, .check input, #library { display:none !important; }
+      .page, article { margin:0; padding:0; max-width:none; }
+      body, article, .meta, .amounts, article a, input:checked + span { background:white; color:black; font-size:10pt; text-decoration:none; }
+      li, .amounts { break-inside:avoid; }
+      h2,h3,h4,.amounts { break-after:avoid; }
     }
   </style>
 </head>
 <body>
   <main class="page">
-    <header class="intro-top">
-      <h1>Recipes</h1>
-      <nav><a href="/">← Eric Connelly</a></nav>
-    </header>
-    <nav aria-label="Recipes" style="margin-top: 1rem; flex-wrap: wrap">
-      <a href="#hibachi-steak">Hibachi steak</a>
-      <a href="#short-ribs">Short ribs</a>
-      <a href="#blackened-salmon">Blackened salmon</a>
-    </nav>
-    <article id="hibachi-steak">
-      <h2>Hibachi steak with roasted garlic butter</h2>
+    <header class="intro-top"><h1>Recipes</h1><nav><a href="/">← Eric Connelly</a></nav></header>
+<div id="library">
+<a class="feature" data-key="christmas-dinner" data-category="Holiday" data-speed="long" href="#christmas-dinner"><small>Christmas Day · One oven</small><strong>Christmas dinner</strong><span>Garlic and herb roast chicken, mustard-crusted ham, brown butter stuffing and duck-fat potatoes.</span><em>Grocery list &amp; dinner timetable →</em></a>
+<div class="filters" hidden><input id="search" type="search" placeholder="Search recipes or ingredients" aria-label="Search recipes or ingredients"><select id="group" aria-label="Category"><option value="">All categories</option><option>Holiday</option><option>Seafood</option><option>Slow cooking</option><option>Steakhouse</option></select><select id="time" aria-label="Total time"><option value="">Any time</option><option value="fast">Up to 1 hour</option><option value="mid">Over 1 to 2 hr</option><option value="long">Over 2 hours</option></select></div>
+<div class="intro-top"><span class="count" id="count" role="status"></span><button hidden id="reset">Clear filters</button></div>
+<section class="group"><h3>Seafood</h3>
+<a class="entry" data-key="blackened-salmon" data-category="Seafood" data-speed="fast" href="#blackened-salmon"><span>Blackened salmon with roasted butternut squash risotto</span><small>1 hr</small></a></section>
+<section class="group"><h3>Slow cooking</h3>
+<a class="entry" data-key="short-ribs" data-category="Slow cooking" data-speed="long" href="#short-ribs"><span>French red wine–braised short ribs</span><small>36–48 hr</small></a></section>
+<section class="group"><h3>Steakhouse</h3>
+<a class="entry" data-key="hibachi-steak" data-category="Steakhouse" data-speed="fast" href="#hibachi-steak"><span>Hibachi steak with roasted garlic butter</span><small>1 hr</small></a></section>
+</div>
+<article id="christmas-dinner">
+<div class="bar"><a href="#library">← All recipes</a></div>
+<h2>Christmas dinner</h2>
+<p class="meta">4 generous portions · One oven · Dinner around 6 pm</p>
+<p>Roast chicken with garlic and herb butter, a small mustard-crusted ham and plenty of brown butter stuffing. A savoury dinner for two with Boxing Day leftovers.</p>
+<nav class="jump" aria-label="Christmas dinner sections"><a href="#x-shopping">Grocery list</a><a href="#x-timing">Timetable</a><a href="#x-temps">Temperatures</a><a href="#x-recipes">Recipes</a></nav>
+<h3>The menu</h3>
+<ul><li><a href="#x-roast">24-hour dry-brined whole chicken with roasted garlic and fresh herb butter</a></li><li><a href="#x-ham">Small smoked ham with Dijon, whole-grain mustard, rosemary, black pepper and a garlic panko crust</a></li><li><a href="#x-stuffing">Brown butter, Italian sausage, mushroom, sage and sourdough stuffing</a></li><li><a href="#x-potatoes">Crispy duck-fat Yukon Gold potatoes</a></li><li><a href="#x-carrots">Stovetop carrots with garlic butter, thyme and Parmesan</a></li><li><a href="#x-beans">French green beans almondine with shallots and lemon</a></li><li><a href="#x-gravy">Roast chicken pan gravy with homemade stock and dry white wine</a></li><li><a href="#x-rolls">Warm French rolls with salted European butter</a></li></ul>
+<div class="shopping"><h3 id="x-shopping">Grocery checklist</h3>
+<p>Totals include the stock and a little margin. Choose plain ham, mustard and sausage without added sweeteners. Use the amounts in each recipe from this list.</p>
+
+<h4>Meat and poultry</h4><ul><li>1 unseasoned air-chilled whole chicken, 4–4½ lb, Bell & Evans or similar</li><li>1 fully cooked, unsliced, boneless plain smoked mini ham, 1–1½ lb. Check for added sugar and avoid sweet cures.</li><li>2 lb raw chicken wings for stock</li><li>½ lb mild Italian pork sausage with fennel, preferably fresh from the butcher</li></ul>
+<h4>Produce</h4><ul><li>2 lb Yukon Gold potatoes</li><li>2 lb carrots (reserve ¾ lb for the side, plus 4 medium carrots for stock and pan)</li><li>12 oz haricots verts (thin French green beans)</li><li>8 oz cremini or baby bella mushrooms</li><li>4 oz shiitake mushrooms</li><li>3 large yellow onions</li><li>4 shallots</li><li>4 whole garlic bulbs (recipes use 1 bulb plus 19 cloves)</li><li>1 bunch celery with at least 7 stalks</li><li>1 lemon</li></ul>
+<h4>Herbs</h4><ul><li>1 oz fresh rosemary</li><li>1½ oz fresh thyme</li><li>1 oz fresh sage</li><li>1 bunch fresh Italian flat-leaf parsley</li><li>1 small pack dried bay leaves, 2 needed</li></ul>
+<h4>Dairy, eggs and fats</h4><ul><li>16 oz unsalted European butter, e.g. two 8 oz Kerrygold blocks</li><li>8 oz salted European butter for rolls</li><li>4 oz wedge Parmigiano Reggiano</li><li>2 large eggs</li><li>1 jar duck fat, 7–10 oz, 4 tbsp needed</li></ul>
+<h4>Bakery</h4><ul><li>1 lb rustic sourdough loaf, 12 oz needed before drying</li><li>4–6 crusty French dinner rolls</li><li>1 small box plain Japanese panko, ⅓ cup needed</li></ul>
+<h4>Wine and condiments</h4><ul><li>1 bottle dry Sauvignon Blanc or Pinot Grigio, 1¼ cups total for cooking</li><li>1 small jar Dijon, 2 tbsp plus 1 tsp needed</li><li>1 small jar whole-grain mustard, 1 tbsp needed.</li><li>¼ cup extra-virgin olive oil on hand</li><li>2 tbsp neutral high-heat oil such as avocado</li></ul>
+<h4>Pantry</h4><ul><li>Kosher salt, at least ¼ cup on hand plus salt for boiling water</li><li>2 tbsp whole black peppercorns, grind as needed</li><li>½ tsp smoked paprika</li><li>3 tbsp all-purpose flour</li><li>½ tsp baking soda</li><li>¼ cup unsalted sliced almonds</li><li>Optional Maldon flaky sea salt</li><li>1 quart unsalted chicken stock for backup only</li></ul>
+</div><h3 id="x-timing">One-oven timetable</h3>
+<p><strong>December 23 · Shop and check the pans.</strong> Fit the roasting pan below the potato tray, then below the shallow 9 × 13-inch stuffing dish. The potato tray and small ham dish will share the oven at the end. Have a thermometer, scale, rack, foil, stockpot, deep skillet with lid, saucepan and strainer ready. Buy fresh chicken within 1–2 days of cooking and refrigerate at 40°F or colder.</p>
+<p><strong>December 24 · Start in the morning.</strong> Roast the wings for <a href="#x-stock">stock</a>, then the garlic as the oven cools to 400°F. Lower to 250°F to dry the bread. While stock simmers, make the herb butter and mustard paste, cook and chill the sausage mixture, prep vegetables, toast almonds and grate cheese. Keep dried bread airtight and separate. Start the chicken dry brine between 4 and 10 pm.</p>
+<h4>December 25</h4>
+<ol>
+<li><strong>3:00 pm.</strong> Check the ham label and work backwards from 5:35 pm. If it requires oven heating, you can serve a factory-sealed, fully cooked ready-to-eat ham cold with the mustard and skillet-toasted crumbs instead, or plan a separate heating window. Preheat to 425°F. Soften herb butter. Parboil the potatoes and infuse the fat. Prepare the chicken and clean the work surface.</li>
+<li><strong>4:00 pm.</strong> Roast the chicken below the tray of potatoes. At 4:20 lower to 375°F and turn potatoes. At 4:35–4:40 remove potatoes, lightly golden, and leave spread out on the tray. Keep track of their time out of the oven.</li>
+<li><strong>4:40 pm.</strong> Mix the stuffing with eggs and stock just before baking. Put the covered dish above the chicken. Blanch and chill the beans. Warm the ham according to its label, starting earlier if necessary.</li>
+<li><strong>5:00–5:30 pm.</strong> Begin checking the chicken. Uncover stuffing at 5:05. Check its centre from 5:25. Start the carrots at about 5:25 and warm the gravy stock. Have the strainer, wine and flour ready.</li>
+<li><strong>When the chicken is done, around 5:35 pm.</strong> Rest 20–25 minutes. Raise the oven to 425°F and return potatoes for about 15–20 minutes. Brown the hot ham’s crust on the other rack, checking after 5 minutes. Rest ham 10 minutes. Make gravy while the potatoes crisp.</li>
+<li><strong>Last 10 minutes.</strong> Finish beans and carrots. Once the ham is out, warm the foil-wrapped rolls for 3–5 minutes. Carve and serve.</li>
+</ol>
+<p><strong>If timing slips</strong> pull the bird as soon as it reaches temperature. Leave any unfinished stuffing covered on the upper rack until 165°F and crisp potatoes below it. If both racks are busy, toast the buttered panko in a skillet and press it onto the hot mustard-coated ham. If a long delay is likely, refrigerate the potatoes promptly in a shallow container and reheat to 165°F. Let dinner move with the chicken.</p>
+<h3 id="x-temps">Thermometer checks</h3>
+<ul>
+<li>Chicken · 165°F in the thickest breast and innermost thigh and wing away from bone. Thighs can go to 175–180°F for texture.</li>
+<li>Ground pork sausage · 160°F before mixing. Stuffing · 165°F in the centre.</li>
+<li>Fully cooked smoked ham · 140°F if originally sealed at a USDA-inspected plant and still in that original package at purchase. For repackaged cooked ham or leftovers, use 165°F. Follow higher label instructions. This plan requires a fully cooked ham.</li>
+<li>Hold hot dishes at 140°F or above. Refrigerate leftovers in shallow containers within 2 hours, or 1 hour above 90°F. Use within 3–4 days. Reheat to 165°F and boil leftover gravy.</li>
+</ul>
+<h3 id="x-recipes">Recipes and quantities</h3>
+<h3 id="x-stock">Roasted chicken stock · Christmas Eve</h3>
+<p class="amounts">2 lb wings, 1 onion, 2 carrots, 2 celery stalks, 4 garlic cloves, 6 thyme sprigs, 4 parsley stems, 2 bay leaves, 1 tsp black peppercorns, 1 tbsp neutral oil and 10 cups water.</p>
+<p>Coat the wings and roughly chopped vegetables lightly in oil. Roast the wings at 425°F for 20 minutes, then add the vegetables for the last 25–30 minutes so the garlic doesn’t scorch. Deglaze the pan with some of the measured water. Transfer everything to a pot with the remaining water, herbs and peppercorns. Simmer gently for 3–4 hours. Strain, aiming for 5–6 cups, ideally 6. Leave unsalted. Divide into shallow containers, cool rapidly in an ice bath and refrigerate within 2 hours. Reserve ½ cup for chicken, 1½–2 cups for stuffing and 2–2½ cups for gravy.</p>
+<h3 id="x-roast">1 · Whole roast chicken</h3>
+<p class="amounts">4–4½ lb chicken, 13–15 g kosher salt, 6 tbsp softened unsalted butter, 1 whole roasted garlic bulb, 2 grated fresh garlic cloves, 1 tbsp each chopped rosemary, thyme and sage, 2 tbsp chopped parsley, zest of ½ lemon, 1 tsp Dijon, 1 tsp cracked black pepper and 1 tbsp olive oil. For the pan use 1 quartered onion, 2 carrots, 2 celery stalks, ½ cup dry white wine and ½ cup stock.</p>
+<p>On Christmas Eve, remove giblets and pat dry. Loosen the skin over the breast and thighs, salt evenly under and over the skin, and refrigerate uncovered on a rack over a tray on the bottom shelf for 18–24 hours. Use the salt quantity only for an unseasoned bird. Skip enhanced, pre-brined or injected birds. Roast a garlic bulb wrapped in foil with a little oil until soft, about 40–50 minutes at 400°F. Cool and mash the cloves into the butter with fresh garlic, herbs, zest, Dijon and pepper. Refrigerate separately.</p>
+<p>Soften the butter and spread under the skin. Oil the exterior lightly. Tuck wings, tie legs loosely and leave the cavity free of stuffing. Set breast up on a rack over the vegetables, wine and stock. Roast 20 minutes at 425°F, then lower to 375°F. Start checking at about 60 minutes total. Allow roughly 75–100 minutes total depending on the bird and oven. Avoid frequent basting. Check for 165°F in the thickest breast and innermost thigh and wing, clear of bone, then rest 20–25 minutes before carving. Save the drippings.</p>
+<h3 id="x-ham">2 · Savory mini ham</h3>
+<p class="amounts">1–1½ lb fully cooked plain smoked ham, 2 tbsp Dijon, 1 tbsp whole-grain mustard, 2 tbsp melted unsalted butter, 2 grated garlic cloves, 2 tsp chopped rosemary, 1 tsp thyme, 1 tsp coarsely cracked pepper, ½ tsp smoked paprika, ⅓ cup panko and ¼ cup dry white wine. No extra salt or Parmesan.</p>
+<p>Mix mustards, garlic, herbs, pepper and paprika. Keep panko separate and toss with melted butter just before crusting. Follow the package reheating instructions. For a ham suitable for stovetop warming, use a covered skillet with the wine and a splash of water over gentle heat. Check the liquid regularly. Bring the centre to the target temperature before crusting. Pat surface dry, spread mustard paste over the top and press on crumbs. Transfer to a small oven-safe dish and brown at 425°F during the chicken rest, checking after 5 minutes. Watch closely. Recheck for 140°F for a fully cooked ham in the original USDA-inspected plant packaging, or 165°F for repackaged cooked ham or leftovers. Rest 10 minutes before slicing.</p>
+<h3 id="x-stuffing">3 · Brown butter sausage and mushroom stuffing</h3>
+<p class="amounts">12 oz sourdough, 8 oz mild Italian sausage, 8 oz cremini, 4 oz shiitake, 5 tbsp unsalted butter, 1 large onion, 1 shallot, 3 celery stalks, 4 garlic cloves, 2 tbsp fresh sage, 1 tbsp thyme, 3 tbsp parsley, 1½–2 cups cooled stock, 2 eggs, ½ tsp pepper and salt to taste.</p>
+<p>Tear bread into irregular 1-inch pieces and dry at 250°F for 45–60 minutes, tossing occasionally. Remove casings and brown sausage to 160°F. Trim tough shiitake stems. Sear sliced mushrooms in batches until moisture evaporates and edges brown. Reserve a little butter for the dish. Brown the rest until nutty, reduce the heat, then immediately soften diced onion, celery and shallot in it. Add minced garlic, sage and thyme for the last minute. If preparing ahead, cool and refrigerate cooked filling separately from dry bread.</p>
+<p>Just before baking, toss filling with bread and parsley. Whisk eggs with 1½ cups cooled stock. Fold through bread and add more stock gradually until moist with no pooling. Spread loosely in the buttered 9×13-inch dish with uneven peaks. Cover with foil and bake at 375°F for 25 minutes. Uncover for 20–25 minutes or until browned and 165°F in the center. Cold filling may take longer.</p>
+<h3 id="x-potatoes">4 · Duck-fat potatoes</h3>
+<p class="amounts">2 lb Yukon Gold potatoes, 4 tbsp duck fat, ½ tsp baking soda, 4 garlic cloves, 2 rosemary sprigs, 4 thyme sprigs, 1 tbsp chopped parsley, salt and pepper.</p>
+<p>Peel and cut into large even chunks. Parboil in 2 quarts of salted water with baking soda about 10 minutes until edges soften. Drain, steam dry and shake vigorously to roughen the edges. Warm duck fat with garlic, rosemary and thyme, then strain to keep the aromatics from burning. Toss potatoes in fat, space on a rimmed sheet and roast above the bird at 425°F for 20 minutes and 375°F for 15–20 minutes. Remove the tray for the stuffing, then crisp at 425°F for 15–20 minutes as the chicken rests. Turn once the first side releases easily. Finish when deeply golden outside and fluffy inside. Finish with parsley, pepper and optional flaky salt.</p>
+<h3 id="x-carrots">5 · Stovetop Parmesan carrots</h3>
+<p class="amounts">¾ lb carrots, 1 tbsp olive oil, 1 tbsp unsalted butter, 2 minced garlic cloves, 2 tsp thyme, ¼ cup freshly grated Parmesan, salt and pepper.</p>
+<p>Cut into ½-inch diagonal slices, sauté in oil for 3 minutes, then add 3 tbsp water and cover until just tender, about 5–8 minutes. Uncover to evaporate water. Add butter, garlic and thyme for the last minute. Toss with Parmesan off heat and season after tasting.</p>
+<h3 id="x-beans">6 · Green beans almondine</h3>
+<p class="amounts">12 oz French green beans, 2 shallots, ¼ cup sliced almonds, 2 tbsp unsalted butter, 1 garlic clove, 1 tsp lemon juice, salt and pepper.</p>
+<p>Toast almonds separately. Blanch trimmed beans in boiling salted water until bright green and barely tender, about 2–3 minutes. Chill in ice water and drain well. Sauté sliced shallots in butter, briefly add minced garlic, then toss in beans to heat through. Finish with lemon juice and almonds.</p>
+<h3 id="x-gravy">7 · Pan gravy</h3>
+<p class="amounts">Chicken pan juices, 3 tbsp skimmed chicken fat or unsalted butter, 3 tbsp flour, 1 minced shallot, ½ cup dry white wine, 2–2½ cups stock, 2 thyme sprigs, 1 tbsp cold unsalted butter and black pepper.</p>
+<p>Strain drippings and separate fat. Deglaze roasting pan with wine, scrape up browned bits and reduce by half. Use a saucepan if the roasting pan cannot go on the burner. Soften shallot in the measured fat, stir in flour and cook 3–4 minutes. Whisk in the reduced wine and defatted drippings. Add stock gradually, stopping when the gravy lightly coats a spoon. Reserve any unused stock. Bring to a boil. Add thyme and simmer 10–15 minutes. Strain and whisk in cold butter off heat. Taste before adding salt because the bird was dry-brined.</p>
+<h3 id="x-rolls">8 · Dinner rolls</h3>
+<p class="amounts">Warm 4–6 crusty French rolls briefly in foil as the oven cools. Serve with salted European butter.</p>
+<p class="refs">Cooking guidance · <a href="https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures">FoodSafety.gov</a> · <a href="https://ask.fsis.usda.gov/article/Can-you-stuff-a-turkey">Stuffing</a> · <a href="https://ask.fsis.usda.gov/article/What-is-the-difference-between-ready-to-cook-and-ready-to-eat-hams">Ham</a> · <a href="https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely">Storage</a> · <a href="https://ask.fsis.usda.gov/article/What-methods-of-reheating-food-are-safe">Reheating</a></p>
+<div class="bar"><a href="#library">← All recipes</a><a href="#christmas-dinner">Back to top ↑</a></div>
+</article>
+
+<article id="hibachi-steak">
+      <div class="bar"><a href="#library">← All recipes</a></div>
+<h2>Hibachi steak with roasted garlic butter</h2>
       <p class="meta">Serves 2 generously · About 1 hour with cooked, chilled rice</p>
       <p>Sear the strip steak whole for a deep brown crust, then cut it into bites for a quick toss in garlic butter, soy and sake. Serve with crispy garlic chips, egg fried rice, seared vegetables and a creamy mustard dip.</p>
       <h3>Ingredients</h3>
       <h4>Steak and finishing sauce</h4>
-      <ul>
+      <ul class="ingredients">
         <li>20 oz New York strip steak, about 1½ inches thick</li>
         <li>½ tsp each kosher salt and freshly ground black pepper</li>
         <li>1 tbsp avocado oil and 3 garlic cloves, thinly sliced</li>
@@ -55,7 +167,7 @@
       </ul>
       <h4>Roasted garlic butter</h4>
       <p class="meta">A double batch for the full dinner, with a little left over. Halve it for the steak alone.</p>
-      <ul>
+      <ul class="ingredients">
         <li>1 whole head of garlic and a drizzle of olive oil</li>
         <li>8 tbsp softened unsalted butter</li>
         <li>2 fresh garlic cloves, finely grated</li>
@@ -63,7 +175,7 @@
         <li>½ tsp white pepper and ½ tsp MSG (optional)</li>
       </ul>
       <h4>Garlic fried rice</h4>
-      <ul>
+      <ul class="ingredients">
         <li>3 cups cooked, chilled Japanese short-grain rice</li>
         <li>2 eggs, lightly beaten</li>
         <li>1 tbsp avocado oil and 2 tbsp of the roasted garlic butter</li>
@@ -73,13 +185,13 @@
         <li>½ tsp toasted sesame oil and 3 green onions, sliced</li>
       </ul>
       <h4>Hibachi vegetables</h4>
-      <ul>
+      <ul class="ingredients">
         <li>1 zucchini, cut into batons</li>
         <li>8 oz cremini mushrooms, sliced, and ½ yellow onion, cut into wedges</li>
         <li>1 tbsp of the roasted garlic butter, 2 tsp soy sauce and 1 tsp dry sake</li>
       </ul>
       <h4>Creamy mustard dipping sauce</h4>
-      <ul>
+      <ul class="ingredients">
         <li>2 tbsp toasted sesame seeds and 1 tbsp Japanese soy sauce</li>
         <li>1 tsp each dry mustard powder and Dijon mustard</li>
         <li>1 garlic clove, 3 tbsp heavy cream, 1 tbsp water and ½ tsp rice vinegar</li>
@@ -96,15 +208,17 @@
         <li><strong>Cook the vegetables.</strong> While the steak rests, brown the mushrooms in the hot rice skillet. Add the onion wedges and zucchini and sear until crisp-tender. Toss with 1 tbsp garlic butter, soy sauce and sake.</li>
         <li><strong>Finish the steak.</strong> Over medium-high heat, melt 1½ tbsp garlic butter in the steak skillet. Toss the cubes for 15–20 seconds. Pour the finishing sauce around the edge of the pan and toss for another 15–20 seconds. Take off the heat and fold in the last 1 tbsp of reserved steak butter. Top with garlic chips, green onions and sesame seeds. Serve immediately with the rice, vegetables and chilled dip.</li>
       </ol>
-    </article>
+    <div class="bar"><a href="#library">← All recipes</a><a href="#hibachi-steak">Back to top ↑</a></div>
+</article>
 
-    <article id="short-ribs">
-      <h2>French red wine–braised short ribs</h2>
+<article id="short-ribs">
+      <div class="bar"><a href="#library">← All recipes</a></div>
+<h2>French red wine–braised short ribs</h2>
       <p class="meta">Serves 6 · 2 hours active · 36–48 hours including overnight rests</p>
       <p>Serve the glazed beef over silky pommes purée with browned mushrooms, pearl onions and crisp pancetta. Start two evenings ahead so you can salt the beef overnight and chill the braise before finishing the sauce.</p>
       <h3>Ingredients</h3>
       <h4>Beef and aromatics</h4>
-      <ul>
+      <ul class="ingredients">
         <li>5 lb thick boneless beef chuck short ribs or 7 lb thick English-cut bone-in short ribs</li>
         <li>18 g kosher salt, plus more to taste</li>
         <li>2 tsp freshly ground black pepper</li>
@@ -117,7 +231,7 @@
         <li>2 tbsp double-concentrated tomato paste</li>
       </ul>
       <h4>Braising liquid and finishing sauce</h4>
-      <ul>
+      <ul class="ingredients">
         <li>1 bottle (750 ml) dry red wine, preferably Côtes du Rhône</li>
         <li>4 cups unsalted beef stock</li>
         <li>14 g unflavoured powdered gelatin (two 7 g packets), optional if the stock sets firmly when cold</li>
@@ -128,7 +242,7 @@
         <li>1–2 tsp red wine vinegar, to taste</li>
       </ul>
       <h4>Pommes purée</h4>
-      <ul>
+      <ul class="ingredients">
         <li>3 lb Yukon Gold potatoes, scrubbed</li>
         <li>250 g cold unsalted butter, cubed</li>
         <li>¾ cup whole milk and ½ cup heavy cream</li>
@@ -136,7 +250,7 @@
         <li>Fine sea salt to taste</li>
       </ul>
       <h4>Mushroom and pearl onion garnish</h4>
-      <ul>
+      <ul class="ingredients">
         <li>4 oz pancetta or thick-cut bacon, diced</li>
         <li>1 lb cremini mushrooms, halved</li>
         <li>12 oz peeled pearl onions</li>
@@ -164,15 +278,17 @@
         <li><strong>Cook the garnish.</strong> Crisp the pancetta in a skillet and set aside. Brown the mushrooms in batches in the rendered fat and 1 tbsp butter. Remove. Sauté the pearl onions in the remaining butter until golden, then add a splash of reserved stock or water and simmer until tender. Toss with the mushrooms, pancetta and chopped parsley.</li>
         <li><strong>Finish with cold butter.</strong> Bring the reserved sauce back to a boil, then remove from the heat. Whisk in the 3 tbsp cold butter a cube at a time. The sauce should coat a spoon. If too thick, loosen with a splash of hot water. Spoon the purée into shallow bowls, add the glazed ribs and garnish, and pour the sauce over the beef.</li>
       </ol>
-    </article>
+    <div class="bar"><a href="#library">← All recipes</a><a href="#short-ribs">Back to top ↑</a></div>
+</article>
 
-    <article id="blackened-salmon">
-      <h2>Blackened salmon with roasted butternut squash risotto</h2>
+<article id="blackened-salmon">
+      <div class="bar"><a href="#library">← All recipes</a></div>
+<h2>Blackened salmon with roasted butternut squash risotto</h2>
       <p class="meta">Serves 2 generously · 60 minutes</p>
       <p>A home version of a dinner I loved at Sandbar on Anna Maria Island, Florida. The finishing touch is a drizzle of tart pomegranate molasses over the buttery rice.</p>
       <h3>Ingredients</h3>
       <h4>Salmon and blackening spices</h4>
-      <ul>
+      <ul class="ingredients">
         <li>2 centre-cut Atlantic salmon fillets, 7 oz each</li>
         <li>1 tsp each smoked paprika and sweet paprika</li>
         <li>½ tsp each garlic powder, onion powder, dried thyme, black pepper and fine sea salt</li>
@@ -180,7 +296,7 @@
         <li>1 tbsp avocado oil and 1 tbsp unsalted butter</li>
       </ul>
       <h4>Butternut squash risotto</h4>
-      <ul>
+      <ul class="ingredients">
         <li>350 g peeled butternut squash, cut into ½-inch cubes</li>
         <li>1 tbsp olive oil, salt and black pepper</li>
         <li>3½ cups low-sodium chicken stock</li>
@@ -193,7 +309,7 @@
         <li>1 tbsp heavy cream, optional</li>
       </ul>
       <h4>Rainbow chard and toppings</h4>
-      <ul>
+      <ul class="ingredients">
         <li>2 tbsp shelled pumpkin seeds (pepitas)</li>
         <li>1 bunch rainbow chard, stems and leaves chopped separately</li>
         <li>1 tbsp olive oil and 1 garlic clove, minced</li>
@@ -211,7 +327,67 @@
         <li><strong>Finish the risotto.</strong> Off the heat, beat in the remaining 2 tbsp cold butter and Parmesan. Fold in the squash cubes and optional cream. Taste for salt. Loosen with warm stock or water until the rice spreads slowly across a plate.</li>
         <li><strong>Serve.</strong> Divide the risotto between two shallow bowls. Add the chard and salmon, crust facing up. Scatter the pepitas and drizzle 1 tsp pomegranate molasses around each bowl. Taste before adding more.</li>
       </ol>
-    </article>
-  </main>
+    <div class="bar"><a href="#library">← All recipes</a><a href="#blackened-salmon">Back to top ↑</a></div>
+</article>
+</main>
+<script>
+(() => {
+  const library = document.querySelector('#library');
+  const articles = [...document.querySelectorAll('article')];
+  const items = [...library.querySelectorAll('[data-key]')];
+  const search = document.querySelector('#search');
+  const group = document.querySelector('#group');
+  const time = document.querySelector('#time');
+  const normalize = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[-’]/g,' ');
+  const words = items.map(el => normalize(document.getElementById(el.dataset.key).textContent + ' ' + el.dataset.category));
+  function filter() {
+    const terms = normalize(search.value).trim().split(/\s+/);
+    let n = 0;
+    items.forEach((el,i) => {
+      el.hidden = !terms.every(t => words[i].includes(t)) ||
+        (group.value && group.value !== el.dataset.category) ||
+        (time.value && time.value !== el.dataset.speed);
+      if (!el.hidden) n++;
+    });
+    library.querySelectorAll('.group').forEach(el => el.hidden = !el.querySelector('.entry:not([hidden])'));
+    document.querySelector('#count').textContent = n ? n + (n === 1 ? ' recipe' : ' recipes') : 'No matches. Try another ingredient or clear the filters.';
+    document.querySelector('#reset').hidden = !(search.value || group.value || time.value);
+  }
+  document.querySelector('.filters').hidden = false;
+  search.oninput = group.onchange = time.onchange = filter;
+  document.querySelector('#reset').onclick = () => { search.value = group.value = time.value = ''; filter(); search.focus(); };
+  filter();
+  function route() {
+    const target = document.getElementById(location.hash.slice(1));
+    const active = target?.closest('article');
+    library.hidden = !!active;
+    articles.forEach(a => a.hidden = a !== active);
+    document.title = (active ? active.querySelector('h2').textContent : 'Recipes') + ' — Eric Connelly';
+    if (active && !active.dataset.ready) {
+      active.dataset.ready = 'true';
+      active.querySelectorAll('.shopping ul, ul.ingredients').forEach(list => {
+        list.classList.add('check');
+        for (const li of list.children) {
+          const label = document.createElement('label');
+          const box = document.createElement('input');
+          box.type = 'checkbox';
+          const span = document.createElement('span');
+          span.textContent = li.textContent;
+          label.append(box,span);
+          li.replaceChildren(label);
+        }
+      });
+      const print = document.createElement('button');
+      print.textContent = 'Print recipe';
+      print.onclick = () => window.print();
+      active.querySelector('.bar').append(print);
+    }
+    if (active && target !== active) target.scrollIntoView();
+    else window.scrollTo(0,0);
+  }
+  window.addEventListener('hashchange',route);
+  route();
+})();
+</script>
 </body>
 </html>
