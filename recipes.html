@@ -114,6 +114,7 @@
 <a class="entry" data-key="brazilian-stroganoff" data-category="Brazilian" data-speed="fast" href="#brazilian-stroganoff"><span>Brazilian Beef Stroganoff</span><small>35 min</small></a>
 <a class="entry" data-key="feijao-fradinho" data-category="Brazilian" data-speed="fast" href="#feijao-fradinho"><span>Salada de Feijão-Fradinho com Bacon e Calabresa</span><small>45 min</small></a></section>
 <section class="group"><h3>Comfort food</h3>
+<a class="entry" data-key="marry-me-chicken" data-category="Comfort food" data-speed="fast" href="#marry-me-chicken"><span>One-Pan Marry Me Chicken with Orzo</span><small>35 min</small></a>
 <a class="entry" data-key="chicken-madeira" data-category="Comfort food" data-speed="fast" href="#chicken-madeira"><span>Chicken Madeira with Mushrooms and Mashed Potatoes</span><small>50 min</small></a>
 <a class="entry" data-key="shepherds-pie" data-category="Comfort food" data-speed="mid" href="#shepherds-pie"><span>Shepherd’s Pie with Red Wine Gravy</span><small>1 hr 45 min</small></a>
 <a class="entry" data-key="swedish-meatballs" data-category="Comfort food" data-speed="fast" href="#swedish-meatballs"><span>Swedish Meatballs with Cream Gravy</span><small>55 min</small></a>
@@ -1038,6 +1039,25 @@
 <div class="bar"><a href="#library">← All recipes</a><a href="#steak-udon">Back to top ↑</a></div>
 </article>
 
+<article id="marry-me-chicken">
+<div class="bar"><a href="#library">← All recipes</a></div>
+<h2>One-Pan Marry Me Chicken with Orzo</h2>
+<p class="meta">2 generous servings · 35 min · One 12-inch skillet</p>
+<p>The orzo cooks in the browned chicken juices and garlic broth. Finely chopping half the sun-dried tomatoes gives the Parmesan sauce a rosy colour while thin strips give each bowl a few tangy bites.</p>
+<h3>Ingredients</h3>
+<ul class="ingredients"><li>12 oz boneless skinless chicken thighs</li><li>1 small jar oil-packed sun-dried tomatoes (¼ cup drained, plus 1 tbsp oil)</li><li>1 small shallot</li><li>3 garlic cloves</li><li>¾ cup dry orzo (about 5 oz)</li><li>2 cups low-sodium chicken broth</li><li>⅓ cup heavy cream</li><li>1 oz Parmesan, finely grated</li><li>2 packed handfuls baby spinach (about 2 oz)</li><li>6 fresh basil leaves</li><li>¼ tsp fine salt, plus more to taste</li><li>¼ tsp black pepper</li><li>½ tsp dried oregano</li><li>Pinch of red pepper flakes, optional</li></ul>
+<h3>Method</h3>
+<ol>
+<li><strong>Prep the sauce ingredients.</strong> Save a tablespoon of oil from the tomato jar. Finely chop half the drained tomatoes and slice the rest into ribbons. Mince the shallot and garlic separately. Grate the Parmesan.</li>
+<li><strong>Brown the chicken.</strong> Pat the thighs dry, cut into 1-inch pieces and season with salt and black pepper. Heat the tomato oil in a wide skillet over medium-high. Spread the chicken in one layer and let it brown for 3 minutes. Turn and cook another 2–3 minutes. Transfer to a plate. It will finish in the sauce.</li>
+<li><strong>Toast the orzo.</strong> Lower the heat to medium. Soften the shallot in the pan for 2 minutes. Stir in the orzo for a minute, then add the garlic, chopped tomatoes, oregano and optional pepper flakes. Stir for 30 seconds.</li>
+<li><strong>Simmer together.</strong> Add 1½ cups broth and scrape up the browned bits. Return the chicken and juices. Simmer gently, uncovered, for 8–12 minutes, stirring along the bottom every minute or two. Add extra broth a splash at a time if the pan starts to dry out. The orzo should be just tender and the thickest chicken pieces should reach 165°F.</li>
+<li><strong>Keep it silky.</strong> Stir in the cream, tomato ribbons and spinach over low heat for a minute, until the leaves wilt. Take the skillet off the heat and stir in Parmesan in two batches. Loosen with a splash of broth so the sauce still flows when you tilt the pan. Taste for salt, tear the basil over both bowls and serve right away.</li>
+</ol>
+<p class="refs">Recipe inspiration · <a href="https://www.modernhoney.com/marry-me-chicken-orzo/">Modern Honey</a> · <a href="https://www.evolvingtable.com/marry-me-chicken-orzo/">Evolving Table</a></p>
+<div class="bar"><a href="#library">← All recipes</a><a href="#marry-me-chicken">Back to top ↑</a></div>
+</article>
+
 <article id="chicken-madeira">
 <div class="bar"><a href="#library">← All recipes</a></div>
 <h2>Chicken Madeira with Mushrooms and Mashed Potatoes</h2>
@@ -1110,22 +1130,23 @@
   const normalize = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[-’]/g,' ');
   const words = items.map(el => normalize(document.getElementById(el.dataset.key).textContent + ' ' + el.dataset.category));
   const storageKey = 'recipes:favourites:v1';
-  const defaults = ['macarona-bechamel', 'hibachi-steak', 'short-ribs', 'blackened-salmon', 'blackened-chicken-alfredo'];
+  const defaults = ['macarona-bechamel', 'hibachi-steak', 'short-ribs', 'blackened-salmon', 'blackened-chicken-alfredo', 'marry-me-chicken'];
   const favFilter = document.querySelector('#fav-filter');
   let onlyFavourites = false;
   function readFavourites() {
     try {
       const saved = JSON.parse(localStorage.getItem(storageKey));
-      if (Array.isArray(saved)) {
-        const migrated = storageKey + ':alfredo';
-        if (!localStorage.getItem(migrated)) {
-          if (!saved.includes('blackened-chicken-alfredo')) saved.push('blackened-chicken-alfredo');
-          localStorage.setItem(storageKey, JSON.stringify(saved));
-          localStorage.setItem(migrated, '1');
+      const selected = new Set(Array.isArray(saved) ? saved : defaults);
+      const additions = [['alfredo', 'blackened-chicken-alfredo'], ['marry-me-chicken', 'marry-me-chicken']];
+      for (const [tag, id] of additions) {
+        const marker = storageKey + ':' + tag;
+        if (!localStorage.getItem(marker)) {
+          selected.add(id);
+          if (Array.isArray(saved)) localStorage.setItem(storageKey, JSON.stringify([...selected]));
+          localStorage.setItem(marker, '1');
         }
-        return new Set(saved);
       }
-      localStorage.setItem(storageKey + ':alfredo', '1');
+      return selected;
     } catch {}
     return new Set(defaults);
   }
@@ -1197,6 +1218,27 @@
   document.querySelector('#reset').onclick = () => { onlyFavourites = false; search.value = group.value = time.value = ''; filter(); search.focus(); };
   filter();
   const shoppingPlans = {
+  "marry-me-chicken": {
+  "note": "One Walmart order should cover dinner. Look for orzo in the pasta aisle and a small jar of sun-dried tomatoes packed in oil near the olives. Use the oil for searing. If basil is out, the oregano in the sauce is enough.",
+  "walmart": [
+    "12 oz boneless skinless chicken thighs",
+    "1 small jar oil-packed sun-dried tomatoes (¼ cup drained, plus 1 tbsp oil)",
+    "1 small shallot",
+    "3 garlic cloves",
+    "¾ cup dry orzo (about 5 oz)",
+    "2 cups low-sodium chicken broth",
+    "⅓ cup heavy cream",
+    "1 oz Parmesan, finely grated",
+    "2 packed handfuls baby spinach (about 2 oz)",
+    "6 fresh basil leaves"
+  ],
+  "home": [
+    "¼ tsp fine salt, plus more to taste",
+    "¼ tsp black pepper",
+    "½ tsp dried oregano",
+    "Pinch of red pepper flakes, optional"
+  ]
+},
   "prime-rib": {
   "note": "Check Costco for a small roast. If only large packs are available, ask for a cut-to-size roast at the Whole Foods counter and get the rest at Walmart.",
   "costco": [
