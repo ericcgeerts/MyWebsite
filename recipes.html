@@ -57,6 +57,14 @@
     [hidden] { display:none !important; }
     @media(min-width:650px) { .filters { grid-template-columns: 1fr auto auto; } input[type=search] { grid-column:auto; } }
     @media(max-width:420px) { .entry small { max-width: 6.5rem; } .feature { padding: 1.15rem; } }
+    .backups { margin: 1rem 0; font-size: .92rem; }
+    .backups summary { cursor: pointer; color: var(--accent); padding: .4rem 0; }
+    .stores { display:flex; gap:.2rem; flex-wrap:wrap; padding:.25rem; background:var(--wash); border-radius:.55rem; }
+    .stores button { flex:1 0 auto; font-size:.85rem; padding:.6rem .32rem; border-radius:.4rem; color:var(--ink); }
+    .stores [aria-pressed=true] { background:var(--bg); color:var(--accent); font-weight:600; box-shadow:0 1px 3px #0002; }
+    .shopping li[data-store=whole] label span::after { content:" · Whole Foods"; font-size:.8rem; color:var(--accent); }
+    .shopping li[data-store=home] label span::after { content:" · Check first"; font-size:.8rem; color:var(--muted); }
+    .shopping[data-filter=whole] li label span::after, .shopping[data-filter=home] li label span::after { content:none; }
     @media print {
       header, nav, .bar, button, .refs, .check input, #library, .no-print { display:none !important; }
       .page, article { margin:0; padding:0; max-width:none; }
@@ -110,25 +118,41 @@
 <h2>Christmas dinner</h2>
 <p class="meta">December 24 · 4 generous portions · One oven · 6 pm</p>
 <p>Roast chicken with garlic and herb butter, a small mustard-crusted ham and plenty of brown butter stuffing. A savoury dinner for two with Christmas Day leftovers.</p>
-<nav class="jump" aria-label="Christmas dinner sections"><a href="#x-shopping">Grocery list</a><a href="#x-timing">Timetable</a><a href="#x-temps">Temperatures</a><a href="#x-recipes">Recipes</a></nav>
+<nav class="jump" aria-label="Christmas dinner sections"><a href="#x-stores">Where to shop</a><a href="#x-shopping">Grocery list</a><a href="#x-timing">Timetable</a><a href="#x-temps">Temperatures</a><a href="#x-recipes">Recipes</a></nav>
 <h3>The menu</h3>
 <ul><li><a href="#x-roast">24-hour dry-brined whole chicken with roasted garlic and fresh herb butter</a></li><li><a href="#x-ham">Small smoked ham with Dijon, whole-grain mustard, rosemary, black pepper and a garlic panko crust</a></li><li><a href="#x-stuffing">Brown butter, Italian sausage, mushroom, sage and sourdough stuffing</a></li><li><a href="#x-potatoes">Crispy duck-fat Yukon Gold potatoes</a></li><li><a href="#x-carrots">Stovetop carrots with garlic butter, thyme and Parmesan</a></li><li><a href="#x-beans">French green beans almondine with shallots and lemon</a></li><li><a href="#x-gravy">Roast chicken pan gravy with homemade stock and dry white wine</a></li><li><a href="#x-rolls">Warm French rolls with salted European butter</a></li></ul>
+<h3 id="x-stores">Where to shop</h3>
+<p><strong>December 22 · Walmart+ delivery.</strong> Book a slot early. Order the smoked ham, wings, sausage, produce, bread, dairy and missing staples. Choose plain smoked ham. A little sugar in the cure is fine. Turn off sweet ham substitutions.</p>
+<p><strong>December 23 · Whole Foods.</strong> Pick the 4–4½ lb chicken by weight. Check for duck fat and fill any delivery gaps on the same trip. Olive oil works for the potatoes if a whole jar feels expensive.</p>
+<details class="backups"><summary>Product links and backup options</summary>
+<p>Check local availability before heading out. If Walmart misses the ham, ask at Whole Foods first. Choose one backup only if needed.</p>
+<p><a href="https://www.walmart.com/ip/Frick-s-Quality-Meats-Petite-Boneless-Half-Ham-1-3-2-lb-9g-Protein-per-Serving-2oz-serving-size/20926750">Walmart · Frick’s petite ham</a> · <a href="https://www.wholefoodsmarket.com/grocery/product/epic-provisions-duck-fat-11-oz-b01b8v7aca">Whole Foods · EPIC duck fat</a></p>
+<p><strong>Missing just the ham?</strong> Check <a href="https://giantfood.com/groceries/product/natures-promise-fully-cooked-boneless-uncured-ham-quarter-apx-1-5-lb/326683">Giant’s Nature’s Promise boneless quarter ham</a>, about 1½ lb.</p>
+<p><strong>Several items missing?</strong> Wegmans can replace the specialty stop. Check the <a href="https://www.wegmans.com/shop/product/795723">air-chilled whole chicken</a>, <a href="https://www.wegmans.com/shop/product/753408-Country-14-Ham">John F. Martin quarter ham</a> and <a href="https://www.wegmans.com/shop/product/280398">7 oz D’Artagnan duck fat</a>.</p>
+<p>For the herbs, compare two 1½ oz poultry blends plus extra thyme with separate packs. Check that the blends contain rosemary, sage and thyme. Buy parsley separately.</p>
+</details>
 <div class="shopping"><h3 id="x-shopping">Grocery checklist</h3>
-<p>Totals include the stock and a little margin. Choose plain ham, mustard and sausage without added sweeteners. Use the amounts in each recipe from this list.</p>
+<p>Check off what you have at home first. Add the remaining staples to Walmart. Switch stores below without losing your checks.</p>
+<div class="stores no-print" role="group" aria-label="Filter grocery checklist" hidden>
+<button data-view="all" aria-pressed="true">All</button>
+<button data-view="home" aria-pressed="false">At home</button>
+<button data-view="walmart" aria-pressed="false">Walmart</button>
+<button data-view="whole" aria-pressed="false">Whole Foods</button>
+</div>
 
-<h4>Meat and poultry</h4><ul><li>1 unseasoned air-chilled whole chicken, 4–4½ lb, Bell & Evans or similar</li><li>1 fully cooked, unsliced, boneless plain smoked mini ham, 1–1½ lb. Check for added sugar and avoid sweet cures.</li><li>2 lb raw chicken wings for stock</li><li>½ lb mild Italian pork sausage with fennel, preferably fresh from the butcher</li></ul>
-<h4>Produce</h4><ul><li>2 lb Yukon Gold potatoes</li><li>2 lb carrots (reserve ¾ lb for the side, plus 4 medium carrots for stock and pan)</li><li>12 oz haricots verts (thin French green beans)</li><li>8 oz cremini or baby bella mushrooms</li><li>4 oz shiitake mushrooms</li><li>3 large yellow onions</li><li>4 shallots</li><li>4 whole garlic bulbs (recipes use 1 bulb plus 19 cloves)</li><li>1 bunch celery with at least 7 stalks</li><li>1 lemon</li></ul>
-<h4>Herbs</h4><ul><li>1 oz fresh rosemary</li><li>1½ oz fresh thyme</li><li>1 oz fresh sage</li><li>1 bunch fresh Italian flat-leaf parsley</li><li>1 small pack dried bay leaves, 2 needed</li></ul>
-<h4>Dairy, eggs and fats</h4><ul><li>16 oz unsalted European butter, e.g. two 8 oz Kerrygold blocks</li><li>8 oz salted European butter for rolls</li><li>4 oz wedge Parmigiano Reggiano</li><li>2 large eggs</li><li>1 jar duck fat, 7–10 oz, 4 tbsp needed</li></ul>
-<h4>Bakery</h4><ul><li>1 lb rustic sourdough loaf, 12 oz needed before drying</li><li>4–6 crusty French dinner rolls</li><li>1 small box plain Japanese panko, ⅓ cup needed</li></ul>
-<h4>Wine and condiments</h4><ul><li>1 bottle dry Sauvignon Blanc or Pinot Grigio, 1¼ cups total for cooking</li><li>1 small jar Dijon, 2 tbsp plus 1 tsp needed</li><li>1 small jar whole-grain mustard, 1 tbsp needed</li><li>¼ cup extra-virgin olive oil on hand</li><li>2 tbsp neutral high-heat oil such as avocado</li></ul>
-<h4>Pantry</h4><ul><li>Kosher salt, at least ¼ cup on hand plus salt for boiling water</li><li>2 tbsp whole black peppercorns, grind as needed</li><li>½ tsp smoked paprika</li><li>3 tbsp all-purpose flour</li><li>½ tsp baking soda</li><li>¼ cup unsalted sliced almonds</li><li>Optional Maldon flaky sea salt</li><li>1 quart unsalted chicken stock for backup only</li></ul>
+<h4>Meat and poultry</h4><ul><li data-store="whole">1 plain air-chilled whole chicken, 4–4½ lb. Pick by weight and avoid added brine or seasoning.</li><li data-store="walmart">1 fully cooked plain smoked ham, ideally 1–1½ lb. Look for Frick’s Petite Boneless Half Ham, the smallest available. Skip honey, maple and sweet glazes.</li><li data-store="walmart">2 lb plain raw wings for stock. Wing sections work too.</li><li data-store="walmart">½ lb mild Italian pork sausage with fennel. Use half of a 1 lb pack and freeze the rest.</li></ul>
+<h4>Produce</h4><ul><li data-store="walmart">2 lb Yukon Gold or yellow potatoes</li><li data-store="walmart">2 lb carrots (reserve ¾ lb for the side, plus 4 medium carrots for stock and pan)</li><li data-store="walmart">12 oz thin French green beans or regular fresh green beans</li><li data-store="walmart">8 oz cremini or baby bella mushrooms</li><li data-store="walmart">4 oz shiitakes, or buy 12–16 oz baby bellas total and use 12 oz</li><li data-store="walmart">3 large yellow onions</li><li data-store="walmart">4 shallots</li><li data-store="walmart">4 whole garlic bulbs (recipes use 1 bulb plus 19 cloves)</li><li data-store="walmart">1 bunch celery with at least 7 stalks</li><li data-store="walmart">1 lemon</li></ul>
+<h4>Herbs</h4><ul><li data-store="walmart">1 oz fresh rosemary</li><li data-store="walmart">1½ oz fresh thyme</li><li data-store="walmart">1 oz fresh sage</li><li data-store="walmart">1 bunch fresh Italian flat-leaf parsley</li><li data-store="home">1 small pack dried bay leaves, 2 needed</li></ul>
+<h4>Dairy, eggs and fats</h4><ul><li data-store="walmart">1 lb Great Value or other unsalted butter. Four sticks cover the cooking and leave some for the rolls.</li><li data-store="home">Salted butter for the rolls if already on hand. Otherwise soften some of the unsalted butter and add a pinch of salt.</li><li data-store="walmart">1 small Parmesan wedge for the carrots, enough to grate ¼ cup</li><li data-store="home">2 large eggs</li><li data-store="whole">1 jar rendered duck fat, 4 tbsp needed. EPIC 11 oz works. If pricey, use 4 tbsp olive oil from the order.</li></ul>
+<h4>Bakery</h4><ul><li data-store="walmart">1 lb crusty sourdough or plain French loaf. Weigh out 12 oz before drying.</li><li data-store="walmart">4–6 crusty rolls or 1 small baguette cut into portions</li><li data-store="walmart">1 small box plain Japanese panko, ⅓ cup needed</li></ul>
+<h4>Wine and condiments</h4><ul><li data-store="home">1 dry Sauvignon Blanc or Pinot Grigio, 1 cup for chicken and gravy, plus ¼ cup for stovetop ham only. Use an open bottle if fresh. If delivery excludes wine, pick it up with the chicken.</li><li data-store="home">1 small jar Dijon, 2 tbsp plus 1 tsp needed</li><li data-store="home">1 tbsp whole-grain mustard. Use an extra tbsp of regular Dijon if buying a second jar just for this.</li><li data-store="home">¼ cup extra-virgin olive oil or ½ cup if also using it for the potatoes</li><li data-store="home">2 tbsp neutral high-heat oil such as avocado</li></ul>
+<h4>Pantry</h4><ul><li data-store="home">Kosher salt, at least ¼ cup on hand plus salt for boiling water</li><li data-store="home">2 tbsp whole black peppercorns, grind as needed</li><li data-store="home">½ tsp smoked paprika</li><li data-store="home">3 tbsp all-purpose flour</li><li data-store="home">½ tsp baking soda</li><li data-store="home">¼ cup unsalted sliced almonds</li><li data-store="home">Flaky salt if already on hand. Kosher salt works too.</li><li data-store="home">1 quart unsalted chicken stock for backup only</li></ul>
 </div><h3 id="x-timing">One-oven timetable</h3>
 <h4>December 22 · Shopping and equipment</h4>
-<p>Buy the pantry items and check the ham’s warming instructions. Save fresh poultry and sausage for tomorrow. Check that the roasting pan fits under the potato tray and the 9 × 13-inch stuffing dish fits in place of the tray. Set out a thermometer, scale, rack, foil, stockpot, two skillets, saucepan and strainer.</p>
+<p>Unpack the Walmart order. Refrigerate wings and sausage immediately for tomorrow morning and check the ham’s warming instructions. Check that the roasting pan fits under the potato tray and the 9 × 13-inch stuffing dish fits in place of the tray. Set out a thermometer, scale, rack, foil, stockpot, two skillets, saucepan and strainer.</p>
 <h4>December 23 · Prep at an easy pace</h4>
 <ol>
-<li><strong>9:00 am.</strong> Pick up the chicken, wings and sausage. Refrigerate at 40°F or colder. Clear space on the bottom shelf for the chicken and make room for shallow containers of stock and filling.</li>
+<li><strong>9:00 am.</strong> Pick up the chicken, duck fat if using and any missing groceries. Refrigerate at 40°F or colder. Clear space on the bottom shelf for the chicken and make room for shallow containers of stock and filling.</li>
 <li><strong>10:00 am.</strong> Start the <a href="#x-stock">stock</a>. Once the wings are out, roast the garlic at 400°F. Lower the oven to 250°F and dry the bread. Cool it completely before sealing it in an airtight container.</li>
 <li><strong>Noon.</strong> Make the herb butter and mustard paste. Refrigerate them separately. Pause for lunch while the stock simmers, checking the pot occasionally.</li>
 <li><strong>1:30–4:00 pm.</strong> Cook the sausage, mushrooms and aromatics for the stuffing. Keep them separate from the dry bread, eggs and stock. Strain the stock when ready. Cool both stock and cooked filling promptly in shallow containers and refrigerate.</li>
@@ -138,9 +162,9 @@
 <p>Start at noon so the last hour is mostly reheating and finishing. The oven times are targets. If prep runs late, shift the roasting schedule together and serve a little later.</p>
 <ol>
 <li><strong>Noon–1:00 pm.</strong> Set the table and lay out serving dishes. Blanch the beans, cool in ice water, drain well and refrigerate. Measure the gravy and stuffing ingredients, keeping the eggs, stock and filling chilled and separate. Wrap rolls in foil.</li>
-<li><strong>1:00–2:00 pm.</strong> Break for lunch. Work backwards from 5:30 pm using the ham label. Reserve one covered skillet for the ham if stovetop warming is suitable. If the label requires oven heating, use a separate earlier oven window and hold hot, or serve a fully cooked ready-to-eat ham cold with skillet-toasted crumbs and mustard.</li>
+<li><strong>1:00–2:00 pm.</strong> Break for lunch. Work backwards from 5:30 pm using the ham label. For a 1½ lb Frick’s ham, start the microwave method around 5:05 pm. For other hams check the package. If the label requires oven heating, use a separate earlier oven window and hold hot, or serve a fully cooked ready-to-eat ham cold with skillet-toasted crumbs and mustard.</li>
 <li><strong>2:00–3:00 pm.</strong> Make the <a href="#x-gravy">gravy base</a> with butter and stock. Save the wine, drippings and cold finishing butter for later. Cool the base promptly in a shallow container over ice and refrigerate. Peel and cut potatoes, then cover with cold water.</li>
-<li><strong>3:00–3:50 pm.</strong> Preheat to 425°F. Soften the herb butter. Parboil the potatoes, roughen the edges and toss with infused duck fat. Spread on the tray. Prepare the chicken and roasting pan last. Wash hands and clean the work surface.</li>
+<li><strong>3:00–3:50 pm.</strong> Preheat to 425°F. Soften the herb butter. Parboil the potatoes, roughen the edges and toss with the infused fat. Spread on the tray. Prepare the chicken and roasting pan last. Wash hands and clean the work surface.</li>
 <li><strong>3:55 pm.</strong> Put the chicken on the lower rack and potatoes above it. At 4:15 pm turn the potatoes and lower to 375°F. Remove the tray at 4:30–4:35 pm. Leave the potatoes spread out for their final crisping.</li>
 <li><strong>4:35 pm.</strong> Combine the stuffing with the eggs and stock and put it straight into the oven, covered, above the chicken. Set a timer for 25 minutes. Warm the ham at the time you worked out earlier.</li>
 <li><strong>4:55–5:30 pm.</strong> Start checking chicken temperature at 4:55. Uncover the stuffing around 5:00 and check its centre from 5:20. Start the carrots around 5:20, leaving the Parmesan for serving. Bring the gravy base back to a boil, stirring, then keep it hot.</li>
@@ -164,21 +188,24 @@
 <p>On December 23 at 5 pm, remove giblets and pat dry. Loosen the skin over the breast and thighs, salt evenly under and over the skin, and refrigerate uncovered on a rack over a tray on the bottom shelf for 18–24 hours. Use the salt quantity only for an unseasoned bird. Skip enhanced, pre-brined or injected birds. Roast a garlic bulb wrapped in foil with a little oil until soft, about 40–50 minutes at 400°F. Cool and mash the cloves into the butter with fresh garlic, herbs, zest, Dijon and pepper. Refrigerate separately.</p>
 <p>Soften the butter and spread under the skin. Oil the exterior lightly. Tuck wings, tie legs loosely and leave the cavity free of stuffing. Set breast up on a rack over the vegetables, wine and stock. Roast 20 minutes at 425°F, then lower to 375°F. Start checking at about 60 minutes total. Allow roughly 75–100 minutes total depending on the bird and oven. Avoid frequent basting. Check for 165°F in the thickest breast and innermost thigh and wing, clear of bone, then rest 20–25 minutes before carving. Save the drippings.</p>
 <h3 id="x-ham">2 · Savory mini ham</h3>
-<p class="amounts">1–1½ lb fully cooked plain smoked ham, 2 tbsp Dijon, 1 tbsp whole-grain mustard, 2 tbsp melted unsalted butter, 2 grated garlic cloves, 2 tsp chopped rosemary, 1 tsp thyme, 1 tsp coarsely cracked pepper, ½ tsp smoked paprika, ⅓ cup panko and ¼ cup dry white wine. No extra salt or Parmesan.</p>
-<p>Mix mustards, garlic, herbs, pepper and paprika. Keep panko separate and toss with melted butter just before crusting. Follow the package reheating instructions. For a ham suitable for stovetop warming, use a covered skillet with the wine and a splash of water over gentle heat. Check the liquid regularly. Bring the centre to the target temperature before crusting. Pat surface dry, spread mustard paste over the top and press on crumbs. Transfer to a small oven-safe dish and brown at 425°F during the chicken rest, checking after 5 minutes. Watch closely. Recheck for 140°F for a fully cooked ham in the original USDA-inspected plant packaging, or 165°F for repackaged cooked ham or leftovers. Rest 10 minutes before slicing.</p>
+<p class="amounts">1–1½ lb fully cooked plain smoked ham (up to 2 lb if needed), 2 tbsp Dijon, 1 tbsp whole-grain mustard, 2 tbsp melted unsalted butter, 2 grated garlic cloves, 2 tsp chopped rosemary, 1 tsp thyme, 1 tsp coarsely cracked pepper, ½ tsp smoked paprika, ⅓ cup panko and ¼ cup dry white wine. No extra salt or Parmesan.</p>
+<p>Mix mustards, garlic, herbs, pepper and paprika. Keep panko separate and toss with melted butter just before crusting. Follow the package reheating instructions.</p>
+<p><strong>Microwave option.</strong> For <a href="https://fricksqualitymeats.com/product/petite-ham-half/">Frick’s petite half ham</a>, this keeps the oven free. Remove all packaging and use a covered microwave-safe dish with ¼ cup water instead of wine. Allow 6–8 minutes per pound, check the centre in several places and continue heating if needed. Rest covered 5–10 minutes before applying the crust. </p>
+<p><strong>Stovetop option.</strong> For a ham suitable for stovetop warming, use a covered skillet with the wine and a splash of water over gentle heat. Check the liquid regularly.</p>
+<p><strong>Finish either way.</strong> Bring the centre to the target temperature before crusting. Pat surface dry, spread mustard paste over the top and press on crumbs. Transfer to a small oven-safe dish and brown at 425°F during the chicken rest, checking after 5 minutes. Watch closely. Recheck for 140°F for a fully cooked ham in the original USDA-inspected plant packaging, or 165°F for repackaged cooked ham or leftovers. Rest 10 minutes before slicing.</p>
 <h3 id="x-stuffing">3 · Brown butter sausage and mushroom stuffing</h3>
 <p class="amounts">12 oz sourdough, 8 oz mild Italian sausage, 8 oz cremini, 4 oz shiitake, 5 tbsp unsalted butter, 1 large onion, 1 shallot, 3 celery stalks, 4 garlic cloves, 2 tbsp fresh sage, 1 tbsp thyme, 3 tbsp parsley, 1½–2 cups cooled stock, 2 eggs, ½ tsp pepper and salt to taste.</p>
 <p>Tear bread into irregular 1-inch pieces and dry at 250°F for 45–60 minutes, tossing occasionally. Remove casings and brown sausage to 160°F. Trim tough shiitake stems. Sear sliced mushrooms in batches until moisture evaporates and edges brown. Reserve a little butter for the dish. Brown the rest until nutty, reduce the heat, then immediately soften diced onion, celery and shallot in it. Add minced garlic, sage and thyme for the last minute. If preparing ahead, cool and refrigerate cooked filling separately from dry bread.</p>
 <p>Just before baking, toss filling with bread and parsley. Whisk eggs with 1½ cups cooled stock. Fold through bread and add more stock gradually until moist with no pooling. Spread loosely in the buttered 9×13-inch dish with uneven peaks. Cover with foil and bake at 375°F for 25 minutes. Uncover for 20–25 minutes or until browned and 165°F in the center. Cold filling may take longer.</p>
 <h3 id="x-potatoes">4 · Duck-fat potatoes</h3>
-<p class="amounts">2 lb Yukon Gold potatoes, 4 tbsp duck fat, ½ tsp baking soda, 4 garlic cloves, 2 rosemary sprigs, 4 thyme sprigs, 1 tbsp chopped parsley, salt and pepper.</p>
-<p>Peel and cut into large even chunks. Parboil in 2 quarts of salted water with baking soda about 10 minutes until tender enough for a knife to enter with little resistance. Drain, steam dry and shake vigorously to roughen the edges. Warm duck fat with garlic, rosemary and thyme, then strain to keep the aromatics from burning. Toss potatoes in fat, space on a rimmed sheet and roast above the bird at 425°F for 20 minutes and 375°F for 15–20 minutes. Remove the tray for the stuffing, then crisp at 425°F for 15–20 minutes as the chicken rests. Turn once the first side releases easily. Finish when deeply golden outside and fluffy inside. Finish with parsley, pepper and optional flaky salt.</p>
+<p class="amounts">2 lb Yukon Gold potatoes, 4 tbsp duck fat or olive oil, ½ tsp baking soda, 4 garlic cloves, 2 rosemary sprigs, 4 thyme sprigs, 1 tbsp chopped parsley, salt and pepper.</p>
+<p>Peel and cut into large even chunks. Parboil in 2 quarts of salted water with baking soda about 10 minutes until tender enough for a knife to enter with little resistance. Drain, steam dry and shake vigorously to roughen the edges. Warm the chosen fat with garlic, rosemary and thyme, then strain to keep the aromatics from burning. Toss potatoes in fat, space on a rimmed sheet and roast above the bird at 425°F for 20 minutes and 375°F for 15–20 minutes. Remove the tray for the stuffing, then crisp at 425°F for 15–20 minutes as the chicken rests. Turn once the first side releases easily. Finish when deeply golden outside and fluffy inside. Finish with parsley, pepper and optional flaky salt.</p>
 <h3 id="x-carrots">5 · Stovetop Parmesan carrots</h3>
 <p class="amounts">¾ lb carrots, 1 tbsp olive oil, 1 tbsp unsalted butter, 2 minced garlic cloves, 2 tsp thyme, ¼ cup freshly grated Parmesan, salt and pepper.</p>
 <p>Cut into ½-inch diagonal slices, sauté in oil for 3 minutes, then add 3 tbsp water and cover until just tender, about 5–8 minutes. Uncover to evaporate water. Add butter, garlic and thyme for the last minute. Toss with Parmesan off heat and season after tasting.</p>
 <h3 id="x-beans">6 · Green beans almondine</h3>
 <p class="amounts">12 oz French green beans, 2 shallots, ¼ cup sliced almonds, 2 tbsp unsalted butter, 1 garlic clove, 1 tsp lemon juice, salt and pepper.</p>
-<p>Toast almonds separately. Blanch trimmed beans in boiling salted water until bright green and barely tender, about 2–3 minutes. Chill in ice water and drain well. Sauté sliced shallots in butter, briefly add minced garlic, then toss in beans to heat through. Finish with lemon juice and almonds.</p>
+<p>Toast almonds separately. Blanch trimmed beans in boiling salted water until bright green and barely tender, about 2–3 minutes for thin beans or 4–5 minutes for regular ones. Chill in ice water and drain well. Sauté sliced shallots in butter, briefly add minced garlic, then toss in beans to heat through. Finish with lemon juice and almonds.</p>
 <h3 id="x-gravy">7 · Pan gravy</h3>
 <p class="amounts">Chicken pan juices, 3 tbsp unsalted butter for the base, 3 tbsp flour, 1 minced shallot, ½ cup dry white wine, 2–2½ cups stock, 2 thyme sprigs, 1 tbsp cold unsalted butter and black pepper.</p>
 <p><strong>At 2 pm,</strong> soften the shallot in 3 tbsp butter. Stir in flour for 3–4 minutes. Gradually whisk in 2 cups stock. Bring to a boil, add thyme and simmer 10–15 minutes. Strain, cool rapidly and refrigerate. Reserve the remaining ½ cup stock for adjusting the consistency.</p>
@@ -884,7 +911,7 @@
         status.setAttribute('role','status');
         status.className = 'meta';
         const clear = document.createElement('button');
-        clear.textContent = 'Reset list';
+        clear.textContent = 'Reset all';
         const key = 'recipes:christmas:2026:v1';
         const row = document.createElement('div');
         row.className = 'intro-top no-print';
@@ -894,9 +921,29 @@
           const saved = JSON.parse(localStorage.getItem(key) || '[]');
           boxes.forEach((b,i) => b.checked = saved.includes(i));
         } catch {}
+        const stores = groceries.querySelector('.stores');
+        stores.hidden = false;
+        let view = 'all';
+        const matches = box => {
+          const store = box.closest('li').dataset.store;
+          return view === 'all' || store === view || (view === 'walmart' && store === 'home');
+        };
+        stores.addEventListener('click', e => {
+          const button = e.target.closest('button');
+          if (!button) return;
+          view = button.dataset.view;
+          groceries.dataset.filter = view;
+          for (const b of stores.children) b.setAttribute('aria-pressed', String(b === button));
+          boxes.forEach(box => box.closest('li').hidden = !matches(box));
+          groceries.querySelectorAll('ul').forEach(list => {
+            list.hidden = list.previousElementSibling.hidden = !list.querySelector('li:not([hidden])');
+          });
+          update();
+        });
         function update() {
           const checked = boxes.flatMap((b,i) => b.checked ? [i] : []);
-          status.textContent = checked.length + ' of ' + boxes.length + ' checked';
+          const visible = boxes.filter(matches);
+          status.textContent = visible.filter(box => box.checked).length + ' of ' + visible.length + ' checked';
           clear.disabled = !checked.length;
           try {
             localStorage.setItem(key,JSON.stringify(checked));
