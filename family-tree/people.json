@@ -625,15 +625,16 @@
    "line": "connelly",
    "x": 492,
    "gen": -3,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
-   "note": "Came from Glasgow in 1920 with Margaret and three sons. The 1931 census has him as a stationary engineer at a saw mill, renting in downtown Toronto. They were Catholic. Larry isn’t in that June 1931 census, so he was either born that summer or belongs to another family.",
+   "note": "Came from Glasgow in 1920 with Margaret and three sons. The 1931 census has him as a stationary engineer at a saw mill, renting in downtown Toronto. They were Catholic. Larry isn’t in that June 1931 census, so he was probably their youngest, born that summer.",
    "sources": [
     "john",
     "a_john",
     "tree",
     "fs_c31",
-    "fs_c21"
+    "fs_c21",
+    "family"
    ],
    "born": "About 1889",
    "died": "1953"
@@ -647,7 +648,7 @@
    "line": "connelly",
    "x": 908,
    "gen": -3,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
    "note": "Born in Glasgow. The 1931 census lists her ancestry as Irish. She came to Canada in 1920 and outlived John by 22 years. Her grave gives 1888 as her birth year, and Ancestry gives September 28, 1889.",
    "sources": [
@@ -655,7 +656,8 @@
     "a_marg",
     "tree",
     "fs_c31m",
-    "fs_c21"
+    "fs_c21",
+    "family"
    ],
    "born": "1888",
    "died": "1975"

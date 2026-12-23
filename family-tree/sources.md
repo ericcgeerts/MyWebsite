@@ -39,8 +39,10 @@ Eric has a free FamilySearch account. These come from its record indexes, so the
 - [1931 census](https://www.familysearch.org/ark:/61903/1:1:6R3S-HF4W), 49 Cameron Street, Toronto, indexed as "Conlley". John, 44, is a stationary engineer at a saw mill. He and Margaret were born in Scotland, arrived in 1920 and were Roman Catholic. Their children at home were John, Edward, Francis, Kathleen, Lillian, Hugh and Leonard. [1921](https://www.familysearch.org/ark:/61903/1:1:X7NJ-P9BD) lists the first three.
 - [Margaret's own entry](https://www.familysearch.org/ark:/61903/1:1:6R3S-H7DX) gives her racial origin as Irish. This is the first record of Irish ancestry. It says both her parents were born in Scotland, which counts against the Irish-born Edward Malone of the 1881 census.
 - **Larry is not in this household on June 1, 1931.** His obituary says he was 81 on September 20, 2012, so he was born between September 21, 1930 and September 20, 1931. He fits this family only if he was born after the census. His exact birthday, or his siblings' names, would settle it.
-- Eric says Larry had many brothers and sisters, but doesn't know their names. That fits this household of seven children. It isn't proof, so the link stays `likely`.
-- Eric is sure Larry was the last of them alive, so all of his siblings died before September 20, 2012. That fits him being the youngest, born after the June 1931 census. Leave dates off the seven children until the family is confirmed.
+- Eric says Larry had many brothers and sisters, but doesn't know their names. That fits this household of seven children. 
+- **Confirmed by the family, December 23, 2026.** Larry's mother was named Margaret. Together with the points here, that is why John and Margaret are now marked `confirmed` as his parents. The basis is family knowledge plus a good fit. No record naming Larry with them has been seen, so a birth record or a sibling's obituary is still worth finding.
+- The generations above John and Margaret stay `likely`, because they rest on Ancestry's compiled records.
+- Eric is sure Larry was the last of them alive, so all of his siblings died before September 20, 2012. That fits him being the youngest, born after the June 1931 census. Leave dates off the seven children until their deaths are confirmed.
 - Ruled out: Francis Connelly of the Cameronians, killed January 21, 1945 and buried at Sittard. His parents were Peter and Elizabeth, of Glasgow.
 - No matching graves were found on Find a Grave or FamilySearch for Hugh, Edward, Francis or John.
 - Lead: a [Leonard B. Connelly, 1929–2006](https://www.myheritage.com/names/leonard_connelly), husband of Mary A., is buried at Innisvale Cemetery in Innisfil, Ontario. His age matches the Leonard in the census. His obituary may name a brother Larry. It wasn't found online, and the Our Stories Innisfil archive doesn't have it.
@@ -108,7 +110,7 @@ Eric has a free FamilySearch account. These come from its record indexes, so the
 - John's parents are unknown. The Rowntrees of Lanercost on WikiTree were checked and ruled out. See the FamilySearch findings.
 - This isn't known to be the same family as the Rowntree's chocolate makers of York.
 
-### Connelly and Malone line (Glasgow, then Ontario; likely)
+### Connelly and Malone line (Glasgow, then Ontario)
 
 - Eric's Ancestry tree has John Connelly and Margaret Malone as Larry's parents. The tree cites no record for this.
 - Another member's tree, "McIntosh / Masterman Family Tree", also has a Larry Connelly who died in Peel, Ontario, along with a Francis Connelly.
@@ -129,7 +131,7 @@ Eric has a free FamilySearch account. These come from its record indexes, so the
 - Was Sarah's father one of the Greens of Point Verde?
 - Who were John Rowntree's parents?
 - Which Connelly, Malone or Muldoon came over from Ireland, and from where?
-- **When exactly was Larry born, and who were his brothers and sisters?** This decides whether the Connelly and Malone line is right.
+- When exactly was Larry born, and who were his brothers and sisters?
 - Where did the Fountain, Brown, Davis and Weigle families come from?
 - When did Mary die?
 
