@@ -120,6 +120,14 @@ Eric has a free FamilySearch account. These come from its record indexes, so the
 - The [Nova Scotia Archives entry](https://archives.novascotia.ca/remembrance/list/?ID=941) adds his address, 49 Maynard Street, and children Blanche, Emma and George. Blanche is also on the family headstone at Camp Hill, which ties the two records together. The Halifax Relief Commission has a claim file, number 744.
 - Occupations and French ancestry come from the 1881 and 1901 censuses, transcribed on WikiTree. John E. was a sailmaker and William a shoemaker.
 
+### Kop and Bijl line (the Netherlands)
+
+- Added December 23, 2026, at Eric's request. The whole line is `likely`.
+- **Hendrik Kop and Maria Magdalena Bijl** [married in The Hague](https://www.openarchieven.nl/seek-set.php?record_archive=hga&identifier=61E4E13C-51CF-42ED-BEAE-73E3F52AB725&six=2&name=Johannes+Kop+%26+Maria+Wilhelmina+Eelders) on November 23, 1910, both 23. He was a messenger and she was a mending seamstress. The record names all four parents. Johannes Kop was a cigar maker and Pieter Bijl a laborer.
+- Hendrik [died in Baarle-Nassau](https://www.openarchieven.nl/seek-set.php?record_archive=bhi&identifier=66d44b40-a0f9-81b7-3afd-4c07a6d186c3&six=10&name=Hendrik+Kop+%26+Maria+Magdalena+Bijl) on May 5, 1953.
+- **The link to Johanna is the weak point.** A Dutch marriage record of the 1940s has a daughter of this couple with the right name, and the names in her husband's family fit her sons'. No record places her in Canada. That marriage record isn't linked here, because she may still be living. Johanna's birthday, or Paul's birth registration, would settle it.
+- Johanna is shown by first name only, without dates, for the same reason. Update her if the family confirms she has died.
+
 ### Bates line (Hesse, Germany, then Halifax)
 
 - **Emma's parents.** Her [grave page](https://www.findagrave.com/memorial/83603344/emma-sarah-lemee) transcribes a baptism at St. George's Anglican Church, Halifax: Emma Sarah Bates, born August 11, 1839, baptized November 3, 1839, daughter of George, a carpenter, and Sophia Malone. The name, city and age fit the Emma S. Bates who married William LeMee in Halifax on [January 28, 1863](https://www.familysearch.org/ark:/61903/1:1:DX61-DLZM). No record found names both her parents and her husband, so George and Sophia are `likely`. The Camp Hill headstone gives 1842, and her [death record](https://www.familysearch.org/ark:/61903/1:1:QK9S-F9YW) of May 12, 1910 gives age 68, which also means about 1842. The tree uses the baptism, but this three-year gap is the main point against the match.

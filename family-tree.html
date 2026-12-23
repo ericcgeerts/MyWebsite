@@ -4,150 +4,308 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <title>Family tree | Eric Connelly</title>
 <style>
-:root{color-scheme:light dark;--bg:#fbfaf7;--ink:#191919;--sub:#5f5f5f;--line:#dedede;--accent:#21745a;--card:#fff;--connelly:#21745a;--lemee:#8a5a12;--violet:#75497f;--geerts:#2e5c8a}
-@media(prefers-color-scheme:dark){:root{--bg:#141414;--ink:#ececec;--sub:#a6a6a6;--line:#303030;--accent:#93cdb4;--card:#1c1c1c;--connelly:#93cdb4;--lemee:#dcb36c;--violet:#cba3d4;--geerts:#94bce4}}
+:root{color-scheme:light dark;--bg:#fbfaf7;--band:#f3f1ea;--ink:#191919;--sub:#5f5f5f;--line:#dedede;--accent:#21745a;--card:#fff;--connelly:#21745a;--lemee:#8a5a12;--violet:#75497f;--geerts:#2e5c8a}
+@media(prefers-color-scheme:dark){:root{--bg:#141414;--band:#1a1a1a;--ink:#ececec;--sub:#a6a6a6;--line:#303030;--accent:#93cdb4;--card:#1f1f1f;--connelly:#93cdb4;--lemee:#dcb36c;--violet:#cba3d4;--geerts:#94bce4}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
-.head{max-width:576px;margin:auto;padding:clamp(36px,8vw,84px) 24px 20px}
-a{font-size:12px;color:var(--sub);text-decoration:none}a:hover,a:focus-visible{color:var(--ink);text-decoration:underline}
-h1{font-size:20px;font-weight:500;letter-spacing:-.2px;margin:28px 0 4px}
-p{margin:0;color:var(--sub)}
-.key{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;margin-top:18px;font-size:12px;color:var(--sub)}
-.key span::before{content:"";display:inline-block;width:10px;height:10px;margin-right:6px;border:2px solid var(--c);border-radius:3px}
-.key .dash::before{border-style:dashed}
-select{font:inherit;color:var(--ink);max-width:100%;padding:4px 8px;border:1px solid var(--line);border-radius:6px;background:var(--card)}
-.find{display:flex;align-items:center;gap:8px;margin-top:18px;font-size:12px;color:var(--sub)}
-#tree.picked i:not(.on){opacity:.28}#tree.picked .person:not(.on,:hover,:focus-visible){border-color:color-mix(in srgb,var(--c) 30%,var(--card))}#tree.picked .person:not(.on,:hover,:focus-visible)>*{opacity:.4}#tree i.on{z-index:1}#tree .person{z-index:2}
-button{font:inherit;color:inherit;cursor:pointer}
-#fit{margin-left:auto;padding:4px 10px;border:1px solid var(--line);border-radius:6px;background:none}
-.scroll{overflow:auto;border-block:1px solid var(--line);overscroll-behavior-x:contain}
-.scroll:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-#size{position:relative;margin:auto}
-#tree{position:absolute;top:0;left:0;transform-origin:0 0}
-#tree i{position:absolute;background:var(--c)}
-.person{position:absolute;width:168px;height:92px;padding:4px 6px;border:1.5px solid var(--c);border-radius:8px;background:var(--card);text-align:center;line-height:1.35}
-.person:hover{background:var(--bg)}
-.person b{display:block;font-size:15px;font-weight:600}.person small{display:block;font-size:12px;color:var(--sub)}
-.person .tag{color:var(--c)}.person.me small{color:inherit}
-.person.unverified{border-style:dashed}
-.person.me{background:var(--accent);color:var(--bg);border-color:var(--accent)}
-.person[aria-expanded=true]{outline:2px solid var(--c);outline-offset:2px}
-.foot{max-width:576px;margin:auto;padding:20px 24px 84px}
-#info{position:fixed;z-index:2;left:50%;bottom:16px;transform:translateX(-50%);width:min(520px,calc(100% - 32px));max-height:60vh;overflow:auto;padding:16px 20px;border:1px solid var(--line);border-radius:12px;background:var(--card);box-shadow:0 8px 32px #0003}
-#info h2{margin:0;font-size:16px;font-weight:600;padding-right:52px}
-#info p{margin-top:6px;font-size:14px}#info ul{margin:10px 0 0;padding:0;list-style:none}#info li{padding:2px 0;font-size:12px;color:var(--sub)}
-#info li a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
-#info dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin:10px 0 0;font-size:13px}#info dt{color:var(--sub)}#info dd{margin:0}
-#info dd button{padding:0;border:0;background:none;color:var(--accent);text-decoration:underline;text-underline-offset:2px;text-align:left}
-#close{position:absolute;top:10px;right:10px;padding:4px 10px;border:0;background:none;color:var(--sub);font-size:12px}
+html,body{height:100%}
+body{margin:0;display:grid;grid-template:auto minmax(0,1fr)/minmax(0,1fr) 380px;height:100dvh;overflow:hidden;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+button,input{font:inherit;color:inherit}button{cursor:pointer}
+a{color:var(--accent);text-underline-offset:2px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 [hidden]{display:none!important}
+.dot{flex:none;width:10px;height:10px;border-radius:3px;background:var(--c)}.dot.unsure{background:none;border:1.5px dashed var(--c)}
+
+.bar{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;padding:12px 20px;border-bottom:1px solid var(--line);background:var(--bg);position:relative;z-index:5}
+.bar h1{margin:0;font-size:17px;font-weight:600;letter-spacing:-.2px}
+.home{font-size:13px;color:var(--sub);text-decoration:none}.home:hover{color:var(--ink);text-decoration:underline}
+.lines{display:flex;flex-wrap:wrap;gap:6px}
+.lines button{display:flex;align-items:center;gap:7px;padding:5px 11px;border:1px solid var(--line);border-radius:99px;background:none;font-size:13px}
+.lines button:hover{border-color:var(--c)}
+.lines button[aria-pressed=true]{border-color:var(--c);background:color-mix(in srgb,var(--c) 14%,var(--card));font-weight:600}
+.search{position:relative;margin-left:auto;width:min(260px,100%)}
+.search input{width:100%;height:36px;padding:0 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);font-size:14px}
+#hits{position:absolute;top:42px;left:0;right:0;min-width:280px;max-height:min(420px,60vh);overflow:auto;margin:0;padding:6px;list-style:none;border:1px solid var(--line);border-radius:10px;background:var(--card);box-shadow:0 10px 30px #0003}
+#hits li{display:flex;gap:10px;align-items:baseline;padding:7px 10px;border-radius:6px;cursor:pointer;font-size:14px;line-height:1.35}
+#hits li small{display:block;color:var(--sub);font-size:12px}
+#hits li[aria-selected=true]{background:color-mix(in srgb,var(--accent) 14%,var(--card))}
+#hits li.none{cursor:default;color:var(--sub)}
+.view{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.view button{height:34px;padding:0 14px;border:0;background:none;font-size:13px;color:var(--sub)}
+.view button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:600}
+.view button:focus-visible{outline-offset:-3px}
+
+#stage{position:relative;min-width:0;min-height:0}
+#scroll{position:absolute;inset:0;overflow:auto;overscroll-behavior:contain;cursor:grab;scrollbar-width:thin}
+#scroll.drag{cursor:grabbing;user-select:none}#scroll.drag .person{cursor:grabbing}
+#size{position:relative;overflow:clip}
+#gens div{position:absolute;left:0;width:100%}#gens div:nth-child(odd){background:var(--band)}
+#gens span{position:sticky;left:0;z-index:3;display:inline-block;padding:4px 14px 2px;font-size:12px;line-height:1.35;color:var(--sub)}
+#gens b,#gens span i{padding:1px 0;font-style:normal;background:var(--bg)}#gens div:nth-child(odd) :is(b,i){background:var(--band)}
+#gens b{font-weight:600;color:var(--ink);margin-right:8px}
+.wide #gens span{width:158px;height:100%;padding:8px 8px 0 14px;background:var(--bg)}.wide #gens div:nth-child(odd) span{background:var(--band)}.wide #gens b{display:block;margin:0}
+#tree{position:absolute;transform-origin:0 0}
+#tree svg{position:absolute;inset:0;overflow:visible}
+#tree path{fill:none;stroke:var(--c);stroke-width:2;transition:opacity .15s}
+.person{position:absolute;width:160px;height:92px;padding:4px 6px;border:1.5px solid var(--c);border-radius:8px;background:color-mix(in srgb,var(--c) 8%,var(--card));text-align:center;line-height:1.35}
+.person.unsure{border-style:dashed;background:var(--card)}
+.person:hover{background:color-mix(in srgb,var(--c) 18%,var(--card))}
+.person b{display:block;font-size:15px;font-weight:600}
+.person.long b{font-size:13.5px;line-height:20px}
+.person small{display:block;font-size:12px;color:var(--sub)}
+.person .tag{color:var(--c)}
+.person.me{background:var(--accent);color:var(--bg)}.person.me small{color:inherit}
+.person[aria-pressed=true]{box-shadow:0 0 0 3px var(--bg),0 0 0 6px var(--c)}
+.far .person small{display:none}
+.far .person{border-width:3px;padding:0;display:grid;place-items:center}
+.far .person b{font-size:25px;line-height:1.04;letter-spacing:-.7px}
+.far path{stroke-width:4}
+.picked .person:not(.on,:hover,:focus-visible){border-color:color-mix(in srgb,var(--c) 28%,var(--card));background:var(--card)}.picked .person:not(.on,:hover,:focus-visible)>*{opacity:.38}.picked path:not(.on){opacity:.18}
+.picked path.on{stroke-width:3.5}.far.picked path.on{stroke-width:8}
+
+#tools{position:absolute;right:16px;bottom:16px;display:flex;border:1px solid var(--line);border-radius:9px;background:var(--card);overflow:hidden;z-index:4}
+#tools button{height:38px;min-width:40px;padding:0 12px;border:0;border-left:1px solid var(--line);background:none;font-size:13px}
+#tools button:first-child{border:0}#tools button:hover{background:var(--band)}#tools button:focus-visible{outline-offset:-3px}
+#tools .sign{font-size:19px;line-height:1;padding:0}
+#map{position:absolute;left:16px;bottom:16px;width:230px;border:1px solid var(--line);border-radius:9px;background:var(--card);z-index:4;cursor:crosshair;touch-action:none;display:block}
+#map .you{fill:color-mix(in srgb,var(--ink) 9%,transparent);stroke:var(--ink);stroke-width:14}
+
+#list{position:absolute;inset:0;overflow:auto;padding:8px 24px 60px}
+#list section{max-width:860px;margin:0 auto}
+#list h2{position:sticky;top:-8px;z-index:1;margin:0;padding:18px 0 8px;font-size:14px;font-weight:600;background:var(--bg)}
+#list h2 span{font-weight:400;color:var(--sub);margin-left:8px}
+#list ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:0 28px;margin:0;padding:0;list-style:none}
+#list li button,.start button{display:grid;grid-template-columns:10px 1fr auto;gap:0 10px;align-items:baseline;width:100%;padding:9px 4px;border:0;border-top:1px solid var(--line);background:none;text-align:left;font-size:14px;line-height:1.35}
+#list li button:hover b,.start button:hover b{text-decoration:underline;text-underline-offset:2px}
+#list b,.start b{font-weight:600}#list small,.start small{color:var(--sub);font-size:12px}#list small:last-child,.start small:last-child{grid-column:2/-1}
+.start{margin:0;padding:0;list-style:none}
+#list button[aria-pressed=true]{background:color-mix(in srgb,var(--accent) 12%,var(--bg))}
+
+#panel{overflow:auto;border-left:1px solid var(--line);padding:24px 24px 40px;background:var(--card)}
+#panel h2{margin:0;font-size:22px;line-height:1.25;font-weight:600;letter-spacing:-.4px;text-wrap:balance}
+#panel h3{margin:26px 0 8px;font-size:13px;font-weight:600}
+#panel p{margin:10px 0 0}
+#panel .rel{margin-top:2px;color:var(--c);font-weight:500}
+#panel .life{font-size:14px;color:var(--sub);margin-top:8px}
+#panel .doubt{margin-top:14px;padding:8px 12px;border:1.5px dashed var(--c);border-radius:8px;font-size:13px}
+#shut{float:right;margin:-4px -8px 0 12px;padding:5px 10px;border:0;border-radius:6px;background:none;color:var(--sub);font-size:13px}#shut:hover{background:var(--band);color:var(--ink)}
+#panel dl{display:grid;grid-template-columns:auto 1fr;gap:5px 16px;margin:0;font-size:14px}
+#panel dt{color:var(--sub)}#panel dd{margin:0}
+.link{padding:0;border:0;background:none;color:var(--accent);text-decoration:underline;text-underline-offset:2px;text-align:left}
+.descent{margin:0;padding:0;list-style:none;font-size:14px}
+.descent li{position:relative;padding:0 0 10px 22px}
+.descent li::before{content:"";position:absolute;left:0;top:6px;width:10px;height:10px;border-radius:3px;background:var(--c)}
+.descent li:not(:last-child)::after{content:"";position:absolute;left:4px;top:18px;bottom:-4px;width:2px;background:color-mix(in srgb,var(--c) 45%,var(--card))}
+.descent small{color:var(--sub);font-size:12px;margin-left:6px}
+details{margin-top:24px;font-size:14px}summary{cursor:pointer;font-size:13px;font-weight:600}
+details ul{margin:8px 0 0;padding-left:18px;font-size:13px}details li{padding:2px 0}
+.swatch{display:inline-block;width:26px;height:15px;margin-right:8px;border:1.5px dashed var(--sub);border-radius:4px;vertical-align:-2px}
+
+@media(max-width:820px){
+  body{grid-template-columns:minmax(0,1fr)}
+  .bar{padding:10px 14px;gap:8px 12px}
+  .view{margin-left:auto;order:1}.search{order:2;width:100%;margin:0}.search input{height:40px;font-size:16px}
+  .lines{order:3;flex-wrap:nowrap;overflow-x:auto;margin:0 -14px;padding:1px 14px;scrollbar-width:none}.lines button{flex:none}
+  #map{display:none}
+  #list{padding:0 14px 60px}#list h2{top:0}
+  #panel{position:fixed;inset:auto 0 0;z-index:6;max-height:58dvh;padding:18px 18px 28px;border:0;border-top:1px solid var(--line);border-radius:16px 16px 0 0;box-shadow:0 -10px 40px #0004}
+  #panel.intro{display:none}
+  .person:hover{background:color-mix(in srgb,var(--c) 8%,var(--card))}.person.me:hover{background:var(--accent)}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<header class="head">
-<a href="/">← Eric Connelly</a>
+<header class="bar">
+<a class="home" href="/">Eric Connelly</a>
 <h1>Family tree</h1>
-<p>Scottish and Irish on the Connelly side. French Canadian, English and Newfoundland roots on the LeMee and Rowntree side. Select anyone to see their story, sources and line to Eric.</p>
-<label class="find">Find someone <select id="find"><option value="">Choose a name</option></select></label>
-<div class="key" id="key"></div>
+<div class="lines" id="lines" role="group" aria-label="Highlight a side of the family"></div>
+<div class="search"><input id="q" type="search" placeholder="Find someone" aria-label="Find someone" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list" autocomplete="off"><ul id="hits" role="listbox" aria-label="Matching people" hidden></ul></div>
+<div class="view" role="group" aria-label="View"><button type="button" id="asTree" aria-pressed="true">Tree</button><button type="button" id="asList" aria-pressed="false">List</button></div>
 </header>
-<main>
-<div class="scroll" id="scroll" tabindex="0" role="region" aria-label="Family tree, scrolls sideways"><div id="size"><div id="tree"></div></div></div>
+<main id="stage">
+<div id="scroll" tabindex="0" role="region" aria-label="Family tree. Scroll or drag to move around."><div id="size"><div id="gens" aria-hidden="true"></div><div id="tree"></div></div></div>
+<svg id="map" aria-hidden="true"></svg>
+<div id="tools"><button type="button" class="sign" id="out" aria-label="Zoom out">−</button><button type="button" class="sign" id="in" aria-label="Zoom in">+</button><button type="button" id="all">Whole tree</button><button type="button" id="me">Back to Eric</button></div>
+<div id="list" hidden></div>
 </main>
-<footer class="foot"><a href="https://github.com/ericcgeerts/MyWebsite/blob/main/family-tree/sources.md">Research notes</a> &nbsp; <a href="/family-tree/people.json">Data</a></footer>
-<section id="info" aria-live="polite" hidden><button type="button" id="close">Close</button><h2></h2><p class="rel"></p><p class="note"></p><dl></dl><ul></ul></section>
-<noscript><p class="head">The tree needs JavaScript. The research notes above have the same information.</p></noscript>
+<aside id="panel" class="intro" aria-live="polite"></aside>
+<noscript><p style="padding:24px">The tree needs JavaScript. The <a href="https://github.com/ericcgeerts/MyWebsite/blob/main/family-tree/sources.md">research notes</a> have the same information.</p></noscript>
 <script>
-const CW=168,CH=92,ROW=158,PAD=28,$=s=>document.querySelector(s);
-const STATUS={likely:'Likely, but not fully proven.',unverified:'Unverified suggestion.'};
-const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e};
-fetch('/family-tree/people.json?v=16',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
-  const tree=$('#tree'),by=Object.fromEntries(d.people.map(p=>[p.id,p]));
-  const top=Math.min(...d.people.map(p=>p.gen)),rows=Math.max(...d.people.map(p=>p.gen))-top;
-  const left=Math.min(...d.people.map(p=>p.x))-CW/2-PAD,W=Math.max(...d.people.map(p=>p.x))+CW/2+PAD-left,H=PAD*2+rows*ROW+CH;
-  const X=p=>p.x-left,Y=p=>PAD+(p.gen-top)*ROW;
-  const edges=[];
-  const seg=(x1,y1,x2,y2,c,u,k)=>{const i=el('i');edges.push([i,u,k]);i.style.cssText=`left:${Math.min(x1,x2)-1}px;top:${Math.min(y1,y2)-1}px;width:${Math.abs(x2-x1)+2}px;height:${Math.abs(y2-y1)+2}px;--c:var(--${c})`;tree.append(i)};
+const CW=160,CH=92,ROW=180,SQ=.88,PX=60,TOP=70,END=120,NS='http://www.w3.org/2000/svg',$=s=>document.querySelector(s);
+const NEAR=.88,FAR=.62,START=['nikolaus-batz','william-lemee','david-rowntree','john-connelly','larry'];
+const GEN=['Eric’s generation','Parents, aunts and uncles','Grandparents','Great-grandparents'];
+const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e};
+const btn=(cls,text,fn)=>{const b=el('button',cls,text);b.type='button';b.onclick=fn;return b};
+const sv=(tag,at)=>{const e=document.createElementNS(NS,tag);for(const k in at)e.setAttribute(k,at[k]);return e};
+const calm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',small=()=>innerWidth<=820;
+fetch('/family-tree/people.json?v=17',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
+  const by=Object.fromEntries(d.people.map(p=>[p.id,p])),box=$('#scroll'),tree=$('#tree'),panel=$('#panel'),map=$('#map');
+  const gens=d.people.map(p=>p.gen),xs=(d.people.forEach(p=>p.x*=SQ),d.people.map(p=>p.x)),top=Math.min(...gens),rows=Math.max(...gens)-top+1;
+  const left=Math.min(...xs)-CW/2-PX,W=Math.max(...xs)+CW/2+PX-left,H=TOP+rows*ROW+END;
+  const X=p=>p.x-left,Y=p=>TOP+(p.gen-top)*ROW,col=p=>`var(--${p.line==='eric'?'accent':p.line})`;
+  const genName=g=>GEN[-g]||(-g-2)+'x great-grandparents';
+  const years=g=>{const y=d.people.filter(p=>p.gen===g).map(p=>+(p.born||'').match(/\d{4}/)?.[0]).filter(Boolean);if(!y.length)return'';const a=Math.min(...y),b=Math.max(...y);return a===b?'born '+a:`born ${a} to ${b}`};
+
+  // Lines between people
+  const svg=sv('svg',{width:W,height:H}),edges=[];tree.append(svg);
+  const path=(D,c,u,k)=>{const e=sv('path',{d:D});e.style.setProperty('--c',`var(--${c})`);svg.append(e);edges.push([e,u,k])};
   for(const u of d.unions){
     const a=u.partners.map(i=>by[i]),k=u.children.map(i=>by[i]),y=Y(a[0]);
-    if(a[1])seg(X(a[0]),y+CH/2,X(a[1]),y+CH/2,u.line,u);
+    if(a[1])path(`M${X(a[0])} ${y+CH/2}H${X(a[1])}`,u.line,u);
     if(!k.length)continue;
-    const mid=u.drop!=null?u.drop-left:a[1]?(X(a[0])+X(a[1]))/2:X(a[0]),bus=Y(k[0])-(ROW-CH)/2;
-    k.forEach(c=>{seg(mid,y+(a[1]?CH/2:CH),mid,bus,u.line,u,c.id);seg(mid,bus,X(c),bus,u.line,u,c.id);seg(X(c),bus,X(c),Y(c),u.line,u,c.id)});
+    const mid=u.drop!=null?u.drop*SQ-left:a[1]?(X(a[0])+X(a[1]))/2:X(a[0]),bus=Y(k[0])-22;
+    k.forEach(c=>{const x=X(c),r=Math.min(10,Math.abs(x-mid)/2),s=Math.sign(x-mid);path(`M${mid} ${y+(a[1]?CH/2:CH)}`+(r<1?`V${Y(c)}`:`V${bus-r}Q${mid} ${bus} ${mid+s*r} ${bus}H${x-s*r}Q${x} ${bus} ${x} ${bus+r}V${Y(c)}`),u.line,u,c.id)});
   }
-  // Shortest route from anyone to Eric, through parents, children and partners.
+  // Cards
+  const cards={},rowsOf={};
+  for(const p of [...d.people].sort((a,b)=>b.gen-a.gen||a.x-b.x)){
+    const b=btn('person'+(p.status!=='confirmed'?' unsure':'')+(p.line==='eric'?' me':'')+(p.name.length>17?' long':''),null,()=>open===p.id?shut():show(p.id));
+    b.setAttribute('aria-pressed','false');b.style.cssText=`left:${X(p)-CW/2}px;top:${Y(p)}px;--c:${col(p)}`;
+    b.append(el('b','',p.name));for(const [t,c] of [[p.relation,''],[p.tag,'tag'],[p.dates,'']])if(t)b.append(el('small',c,t));
+    cards[p.id]=b;tree.append(b);
+  }
+  for(let g=top;g<top+rows;g++){const v=el('div'),s=el('span');s.append(el('b','',genName(g)),el('i','',years(g)));v.append(s);v.dataset.g=g;$('#gens').append(v)}
+
+  // Small map of the whole tree
+  map.setAttribute('viewBox',`0 0 ${W} ${H}`);
+  for(const p of d.people){const r=sv('rect',{x:X(p)-CW/2,y:Y(p),width:CW,height:CH,rx:14});r.style.fill=col(p);map.append(r)}
+  const you=sv('rect',{class:'you',rx:20});map.append(you);
+
+  // Zoom and movement
+  let z=1,ox=0,oy=0;
+  const gut=()=>small()?0:158,fitZ=()=>Math.min((box.clientWidth-gut())/W,box.clientHeight/H);
+  const seen=()=>{const v={x:(box.scrollLeft-ox)/z,y:(box.scrollTop-oy)/z,width:box.clientWidth/z,height:box.clientHeight/z};v.x=Math.max(8,v.x);v.y=Math.max(8,v.y);v.width=Math.min(v.width,W-v.x-8);v.height=Math.min(v.height,H-v.y-8);for(const k in v)you.setAttribute(k,Math.max(0,v[k]))};
+  const draw=()=>{
+    const far=z<FAR,g0=far?gut():0,w=Math.max(W*z+g0,box.clientWidth),h=Math.max(H*z,box.clientHeight);ox=g0+(w-g0-W*z)/2;oy=(h-H*z)/2;$('#size').classList.toggle('wide',far&&!!g0);$('#gens').hidden=far&&!g0;map.toggleAttribute('hidden',W*z+g0<=box.clientWidth+1);
+    $('#size').style.cssText=`width:${w}px;height:${h}px`;tree.style.cssText=`width:${W}px;height:${H}px;left:${ox}px;top:${oy}px;transform:scale(${z})`;
+    tree.classList.toggle('far',far);
+    for(const v of $('#gens').children){const g=+v.dataset.g;v.style.top=oy+(TOP-62+(g-top)*ROW)*z+'px';v.style.height=ROW*z+'px'}
+    seen();
+  };
+  const zoom=(nz,cx=box.clientWidth/2,cy=box.clientHeight/2)=>{
+    nz=Math.min(1.5,Math.max(Math.min(fitZ(),NEAR),nz));const tx=(box.scrollLeft+cx-ox)/z,ty=(box.scrollTop+cy-oy)/z;
+    z=nz;draw();box.scrollLeft=tx*z+ox-cx;box.scrollTop=ty*z+oy-cy;seen();
+  };
+  const look=(x,y,how=calm(),at=.5)=>box.scrollTo({left:x*z+ox-box.clientWidth/2,top:y*z+oy-box.clientHeight*at,behavior:how});
+  const frame=ps=>{
+    if(small()){const q=ps.filter(p=>p.id!=='eric').sort((a,b)=>a.x-b.x),m=q[q.length>>1];z=.5;draw();return look(X(m),Y(m)+CH/2,'auto')}
+    const a=Math.min(...ps.map(X))-CW/2-40,b=Math.max(...ps.map(X))+CW/2+40,c=Math.min(...ps.map(Y))-64,e=Math.max(...ps.map(Y))+CH+90;
+    z=Math.max(fitZ(),Math.min(NEAR,box.clientWidth/(b-a),box.clientHeight/(e-c)));if(z<FAR)z=Math.max(fitZ(),Math.min(z,(box.clientWidth-gut())/(b-a)));draw();look((a+b)/2-(z<FAR?gut()/2/z:0),(c+e)/2,'auto');
+  };
+  const home=(how=calm())=>{z=small()?.72:NEAR;draw();look(small()?X(by.eric):(X(by.larry)+X(by.eleanor))/2,H,how)};
+  box.addEventListener('scroll',seen,{passive:true});
+  $('#in').onclick=()=>zoom(z*1.3);$('#out').onclick=()=>zoom(z/1.3);
+  $('#all').onclick=()=>{z=fitZ();draw()};$('#me').onclick=()=>{shut();home()};
+  box.addEventListener('wheel',e=>{if(!e.ctrlKey&&!e.metaKey)return;e.preventDefault();const r=box.getBoundingClientRect();zoom(z*Math.exp(-e.deltaY*.008),e.clientX-r.left,e.clientY-r.top)},{passive:false});
+  let from=null,moved=false;
+  box.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.button)return;moved=false;from=[e.clientX,e.clientY,box.scrollLeft,box.scrollTop]});
+  addEventListener('pointermove',e=>{if(!from)return;const dx=e.clientX-from[0],dy=e.clientY-from[1];if(!moved&&Math.hypot(dx,dy)<5)return;moved=true;box.classList.add('drag');box.scrollLeft=from[2]-dx;box.scrollTop=from[3]-dy});
+  addEventListener('pointerup',()=>{from=null;box.classList.remove('drag')});
+  box.addEventListener('click',e=>{if(moved){e.stopPropagation();e.preventDefault();moved=false}},true);
+  let pinch=null;
+  const two=t=>[Math.hypot(t[0].clientX-t[1].clientX,t[0].clientY-t[1].clientY),(t[0].clientX+t[1].clientX)/2,(t[0].clientY+t[1].clientY)/2];
+  box.addEventListener('touchstart',e=>{if(e.touches.length===2)pinch=[two(e.touches)[0],z]},{passive:true});
+  box.addEventListener('touchmove',e=>{if(e.touches.length!==2||!pinch)return;e.preventDefault();const [s,x,y]=two(e.touches),r=box.getBoundingClientRect();zoom(pinch[1]*s/pinch[0],x-r.left,y-r.top)},{passive:false});
+  box.addEventListener('touchend',()=>pinch=null);
+  const jump=e=>{const r=map.getBoundingClientRect();look((e.clientX-r.left)/r.width*W,(e.clientY-r.top)/r.height*H,'auto')};
+  map.onpointerdown=e=>{map.setPointerCapture(e.pointerId);jump(e)};map.onpointermove=e=>{if(e.buttons)jump(e)};
+
+  // Shortest route from anyone to Eric, through parents, children and partners
   const route=id=>{
     const from={[id]:null},queue=[id];
     for(const n of queue){
       if(n==='eric')break;
       for(const u of d.unions){
         const all=[...u.partners,...u.children];if(!all.includes(n))continue;
-        const next=u.partners.includes(n)?all:u.partners;
-        for(const m of next)if(!(m in from)){from[m]=[n,u];queue.push(m)}
+        for(const m of u.partners.includes(n)?all:u.partners)if(!(m in from)){from[m]=[n,u];queue.push(m)}
       }
     }
     const steps=[];let n='eric';while(from[n]){steps.unshift([from[n][0],n,from[n][1]]);n=from[n][0]}
     return steps;
   };
-  const light=id=>{
-    const steps=route(id),on=new Set([id,...steps.map(s=>s[1])]);
-    tree.classList.add('picked');
-    for(const p of d.people)cards[p.id].classList.toggle('on',on.has(p.id));
-    for(const [i,u,k] of edges)i.classList.toggle('on',steps.some(([a,b,w])=>w===u&&(!k||(k===a||k===b))));
-    return [id,...steps.map(s=>s[1])];
+  let open=null,side=null;
+  const paint=()=>{
+    const steps=open?route(open):[],on=open?new Set([open,...steps.map(s=>s[1])]):side?new Set(d.people.filter(p=>p.line===side||p.id==='eric').map(p=>p.id)):null;
+    tree.classList.toggle('picked',!!on);
+    for(const p of d.people){for(const b of [cards[p.id],rowsOf[p.id]])b?.setAttribute('aria-pressed',p.id===open);cards[p.id].classList.toggle('on',!!on?.has(p.id))}
+    for(const [e,u,k] of edges)e.classList.toggle('on',open?steps.some(([a,b,w])=>w===u&&(!k||k===a||k===b)):u.line===side);
+    for(const b of $('#lines').children)b.setAttribute('aria-pressed',b.dataset.id===side);
+    return steps;
   };
-  const cards={};
-  let open=null;
-  const shut=()=>{if(!open)return;open.setAttribute('aria-expanded','false');open=null;$('#info').hidden=true;tree.classList.remove('picked');$('#find').value=''};
-  for(const p of [...d.people].sort((a,b)=>b.gen-a.gen||a.x-b.x)){
-    const b=el('button','person'+(p.status==='unverified'?' unverified':'')+(p.line==='eric'?' me':''));
-    b.type='button';b.setAttribute('aria-expanded','false');
-    b.style.cssText=`left:${X(p)-CW/2}px;top:${Y(p)}px;--c:var(--${p.line==='eric'?'accent':p.line})`;
-    b.append(el('b','',p.name));if(p.relation)b.append(el('small','',p.relation));if(p.tag)b.append(el('small','tag',p.tag));if(p.dates)b.append(el('small','',p.dates));
-    b.onclick=()=>{
-      if(open===b)return shut();shut();open=b;b.setAttribute('aria-expanded','true');
-      $('#info h2').textContent=p.name;$('#info .rel').textContent=[p.relation,p.born&&'Born '+p.born.replace('About','about'),p.died&&'Died '+p.died].filter(Boolean).join(' · ');
-      $('#info .note').textContent=[p.note||(p.living?'Living relatives are shown by first name only, without dates.':''),STATUS[p.status]].filter(Boolean).join(' ');
-      const ul=$('#info ul');ul.replaceChildren(...p.sources.map(id=>{const s=d.sources[id],li=el('li');if(s.url){const a=el('a','',s.title+' ↗');a.href=s.url;li.append(a)}else li.textContent=s.title;return li}));
-      const dl=$('#info dl');dl.replaceChildren();
-      const row=(label,ids,more=[],sep=', ')=>{
-        if(!ids.length&&!more.length)return;
-        const dd=el('dd');[...ids,...more].forEach((v,n)=>{if(n)dd.append(sep);if(n<ids.length){const q=el('button','',by[v].name);q.type='button';q.onclick=()=>go(v);dd.append(q)}else dd.append(v.replace('–','\u2060–\u2060'))});
-        dl.append(el('dt','',label),dd);
-      };
-      const mine=d.unions.filter(u=>u.partners.includes(p.id)),up=d.unions.find(u=>u.children.includes(p.id));
-      const line=light(p.id);
-      row('Parents',up?up.partners:[]);
-      row('Partner',mine.flatMap(u=>u.partners).filter(i=>i!==p.id));
-      row('Children',mine.flatMap(u=>u.children),mine.flatMap(u=>u.others||[]));
-      if(up)row('Siblings',up.children.filter(i=>i!==p.id),up.others||[]);
-      if(line.length>2)row('Line to Eric',line.slice(1),[],' → ');
-      $('#find').value=p.id;$('#info').scrollTop=0;$('#info').hidden=false;
-    };
-    cards[p.id]=b;tree.append(b);
-  }
-  const go=id=>{
-    const b=cards[id];if(open!==b)b.click();
-    const z=fitted?Math.min(1,box.clientWidth/W):1,calm=matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
-    box.scrollTo({left:X(by[id])*z-box.clientWidth/2,behavior:calm});
-    scrollTo({top:box.getBoundingClientRect().top+scrollY+Y(by[id])*z-90,behavior:calm});
-    b.focus({preventScroll:true});
+
+  const entry=(p,fn)=>{const b=btn('',null,fn);b.style.setProperty('--c',col(p));b.append(el('span','dot'+(p.status!=='confirmed'?' unsure':'')),el('b','',p.name),el('small','',p.dates||''),el('small','',p.tag||p.relation||''));return b};
+  // Panel
+  const intro=()=>{
+    panel.className='intro';panel.style.removeProperty('--c');
+    const ul=el('ul','start');
+    for(const id of START.filter(i=>by[i])){const li=el('li');li.append(entry(by[id],()=>go(id)));ul.append(li)}
+    const how=el('p','','Older generations are at the top of the tree. Select anyone for their story and how they connect to Eric.'),dash=el('p','');
+    dash.append(el('span','swatch'),'Likely, but not fully proven');
+    const more=el('p','life'),a=el('a','','Research notes'),b=el('a','','data');a.href='https://github.com/ericcgeerts/MyWebsite/blob/main/family-tree/sources.md';b.href='/family-tree/people.json';more.append(a,' and ',b);
+    panel.replaceChildren(el('h2','',`${d.people.length} people across ${rows} generations`),how,el('h3','','Good people to start with'),ul,dash,more);
   };
-  for(const p of [...d.people].sort((a,b)=>a.name.localeCompare(b.name)||a.gen-b.gen)){const o=el('option','',p.name+(p.relation?', '+p.relation.replace(/^[A-Z]/,c=>/^(Mary|Larry|Kelly|David)/.test(p.relation)?c:c.toLowerCase()):''));o.value=p.id;$('#find').append(o)}
-  $('#find').onchange=e=>{const id=e.target.value;id?go(id):shut()};
-  $('#close').onclick=()=>{const b=open;shut();b&&b.focus()};
-  addEventListener('keydown',e=>{if(e.key==='Escape'&&open){const b=open;shut();b.focus()}});
-  for(const [id,t] of Object.entries(d.lines)){const s=el('span','',t);s.style.setProperty('--c',`var(--${id})`);$('#key').append(s)}
-  const s=el('span','dash','Unverified');s.style.setProperty('--c','var(--sub)');$('#key').append(s);
-  const fit=el('button','','Fit to screen');fit.type='button';fit.id='fit';$('#key').append(fit);
-  const box=$('#scroll');let fitted=false;
-  const draw=()=>{const z=fitted?Math.min(1,box.clientWidth/W):1;tree.style.cssText=`width:${W}px;height:${H}px;transform:scale(${z})`;$('#size').style.cssText=`width:${W*z}px;height:${H*z}px`};
-  const centre=()=>{box.scrollLeft=X(by[box.clientWidth>900?'emma-bates':'david-rowntree'])-box.clientWidth/2};
-  fit.onclick=()=>{fitted=!fitted;fit.textContent=fitted?'Full size':'Fit to screen';draw();if(!fitted)centre()};
-  addEventListener('resize',draw);draw();centre();
-}).catch(()=>{$('#scroll').replaceChildren(el('p','head','The tree didn’t load. Refresh the page to try again.'))});
+  const shut=()=>{if(!open)return;const b=cards[open];open=null;history.replaceState(null,'',location.pathname+location.search);paint();intro();return b};
+  const show=id=>{
+    const p=by[id];open=id;history.replaceState(null,'','#'+id);const steps=paint();
+    panel.className='';panel.style.setProperty('--c',col(p));
+    const out=[btn('','Close',()=>{const b=shut();b&&!$('#list').hidden?rowsOf[id].focus():b?.focus({preventScroll:true})}),el('h2','',p.name)];out[0].id='shut';
+    if(p.relation)out.push(el('p','rel',p.relation));
+    const life=[p.born&&(/^Bap/.test(p.born)?p.born:'Born '+p.born.replace('About','about')),p.died&&'Died '+p.died].filter(Boolean);
+    if(life.length){const e=el('p','life');life.forEach((t,n)=>{if(n)e.append(el('br'));e.append(t)});out.push(e)}
+    const note=p.note||(p.living?'Living relatives are shown by first name only, without dates.':'');if(note)out.push(el('p','',note));
+    if(p.status!=='confirmed')out.push(el('p','doubt',p.status==='likely'?'Likely, but not fully proven.':'An unverified suggestion.'));
+    const dl=el('dl'),mine=d.unions.filter(u=>u.partners.includes(id)),up=d.unions.find(u=>u.children.includes(id));
+    const row=(label,ids,more=[])=>{if(!ids.length&&!more.length)return;const dd=el('dd');[...ids,...more].forEach((v,n)=>{if(n)dd.append(', ');dd.append(n<ids.length?btn('link',by[v].name,()=>go(v)):v.replace('–','\u2060–\u2060'))});dl.append(el('dt','',label),dd)};
+    row('Parents',up?up.partners:[]);row('Partner',mine.flatMap(u=>u.partners).filter(i=>i!==id));
+    row('Children',mine.flatMap(u=>u.children),mine.flatMap(u=>u.others||[]));if(up)row('Siblings',up.children.filter(i=>i!==id),up.others||[]);
+    if(dl.children.length)out.push(el('h3','','Family'),dl);
+    if(steps.length>1){const ol=el('ol','descent');for(const i of [id,...steps.map(s=>s[1])]){const li=el('li');li.style.setProperty('--c',col(by[i]));li.append(i===id?el('b','',by[i].name):btn('link',by[i].name,()=>go(i)));if(by[i].dates)li.append(el('small','',by[i].dates));ol.append(li)}out.push(el('h3','','Connection to Eric'),ol)}
+    if(p.sources.length){const D=el('details'),ul=el('ul');for(const i of p.sources){const s=d.sources[i],li=el('li');if(s.url){const a=el('a','',s.title);a.href=s.url;li.append(a)}else li.textContent=s.title;ul.append(li)}D.append(el('summary','',`Sources (${p.sources.length})`),ul);out.push(D)}
+    panel.replaceChildren(...out);panel.scrollTop=0;
+  };
+  const go=id=>{show(id);if($('#list').hidden){if(z<FAR)zoom(small()?.72:NEAR);look(X(by[id]),Y(by[id])+CH/2,calm(),small()?.22:.5)}else rowsOf[id].scrollIntoView({block:'center',behavior:calm()})};
+
+  // Side filters
+  for(const [id,t] of Object.entries(d.lines)){const b=btn('',null,()=>{side=side===id?null:id;if(open)shut();paint();fillList();if(side&&$('#list').hidden)frame(d.people.filter(p=>p.line===side||p.id==='eric'))});b.dataset.id=id;b.style.setProperty('--c',`var(--${id})`);b.setAttribute('aria-pressed','false');b.append(el('span','dot'),t);$('#lines').append(b)}
+
+  // List
+  const fillList=()=>{
+    const list=$('#list');list.replaceChildren();for(const k in rowsOf)delete rowsOf[k];
+    for(let g=top+rows-1;g>=top;g--){
+      const ps=d.people.filter(p=>p.gen===g&&(!side||p.line===side)).sort((a,b)=>a.x-b.x);if(!ps.length)continue;
+      const s=el('section'),h=el('h2','',genName(g)),ul=el('ul');if(years(g))h.append(el('span','',years(g)));
+      for(const p of ps){const li=el('li'),b=entry(p,()=>open===p.id?shut():show(p.id));b.setAttribute('aria-pressed',open===p.id);rowsOf[p.id]=b;li.append(b);ul.append(li)}
+      s.append(h,ul);list.append(s);
+    }
+  };
+  const view=list=>{$('#list').hidden=!list;box.hidden=$('#tools').hidden=list;map.toggleAttribute('hidden',list);$('#asList').setAttribute('aria-pressed',list);$('#asTree').setAttribute('aria-pressed',!list);if(!list){draw();open?go(open):home('auto')}else if(open)rowsOf[open]?.scrollIntoView({block:'center'})};
+  $('#asList').onclick=()=>view(true);$('#asTree').onclick=()=>view(false);
+
+  // Search
+  const q=$('#q'),hits=$('#hits');let found=[],at=0;
+  const plain=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+  const close=()=>{hits.hidden=true;q.setAttribute('aria-expanded','false');q.removeAttribute('aria-activedescendant')};
+  const pick=p=>{q.value='';close();q.blur();if(side&&p.line!==side){side=null;fillList()}go(p.id)};
+  const mark=n=>{at=n;[...hits.children].forEach((li,i)=>li.setAttribute('aria-selected',i===n));hits.children[n]?.scrollIntoView({block:'nearest'});if(found.length)q.setAttribute('aria-activedescendant','hit'+n)};
+  q.oninput=()=>{
+    const w=plain(q.value).split(/\s+/).filter(Boolean);if(!w.length)return close();
+    const has=s=>w.every(t=>plain(s).includes(t));
+    const rank=p=>has(p.name)?0:plain(p.tag||'').startsWith(w[0])?1:has(p.name+' '+p.tag)?2:has([p.name,p.relation,p.tag,p.note].join(' '))?3:9;
+    found=d.people.map(p=>[rank(p),p]).filter(x=>x[0]<9).sort((a,b)=>a[0]-b[0]).map(x=>x[1]).slice(0,12);
+    hits.replaceChildren(...(found.length?found.map((p,n)=>{const li=el('li'),t=el('span','',p.name);li.id='hit'+n;li.setAttribute('role','option');li.style.setProperty('--c',col(p));t.append(el('small','',[p.relation,p.dates].filter(Boolean).join(', ')));li.append(el('span','dot'),t);li.onpointerdown=e=>{e.preventDefault();pick(p)};return li}):[el('li','none','No one matches. Try a first name, a place or a job.')]));
+    hits.hidden=false;q.setAttribute('aria-expanded','true');mark(0);
+  };
+  q.onkeydown=e=>{if(hits.hidden)return;if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(found.length)mark((at+(e.key==='ArrowDown'?1:-1)+found.length)%found.length)}else if(e.key==='Enter'&&found[at]){e.preventDefault();pick(found[at])}else if(e.key==='Escape'){e.stopPropagation();close()}};
+  q.onblur=close;q.onfocus=()=>q.value&&q.oninput();
+  addEventListener('keydown',e=>{if(e.key==='Escape'&&open)shut()?.focus({preventScroll:true});if(e.key==='/'&&!/INPUT/.test(document.activeElement.tagName)){e.preventDefault();q.focus()}});
+
+  fillList();intro();new ResizeObserver(()=>{if(!box.hidden)zoom(z)}).observe(box);
+  const want=()=>by[decodeURIComponent(location.hash.slice(1))]?.id;
+  home('auto');if(want())go(want());addEventListener('hashchange',()=>want()&&want()!==open&&go(want()));
+}).catch(e=>{console.error(e);$('#stage').replaceChildren(Object.assign(el('p','','The tree didn’t load. Refresh the page to try again.'),{style:'padding:24px'}))});
 </script>
 </body>
 </html>

@@ -5,7 +5,7 @@
   "connelly": "Connelly and Malone",
   "lemee": "LeMee and Rowntree",
   "violet": "Violet’s line",
-  "geerts": "Geerts"
+  "geerts": "Geerts and Kop"
  },
  "sources": {
   "egan": {
@@ -235,6 +235,14 @@
   "cameron": {
    "title": "Cameron Street, Toronto (Architectural Conservancy)",
    "url": "https://acotoronto.ca/building.php?ID=13024"
+  },
+  "kopm": {
+   "title": "Hendrik Kop and Maria Bijl, 1910 marriage, The Hague (Open Archives)",
+   "url": "https://www.openarchieven.nl/seek-set.php?record_archive=hga&identifier=61E4E13C-51CF-42ED-BEAE-73E3F52AB725&six=2&name=Johannes+Kop+%26+Maria+Wilhelmina+Eelders"
+  },
+  "kopd": {
+   "title": "Hendrik Kop, 1953 death, Baarle-Nassau (Open Archives)",
+   "url": "https://www.openarchieven.nl/seek-set.php?record_archive=bhi&identifier=66d44b40-a0f9-81b7-3afd-4c07a6d186c3&six=10&name=Hendrik+Kop+%26+Maria+Magdalena+Bijl"
   },
   "dir40": {
    "title": "Toronto city directory, 1940 (Internet Archive)",
@@ -895,11 +903,11 @@
    "tag": "Dutch",
    "dates": "",
    "line": "geerts",
-   "x": 2152,
+   "x": 3242,
    "gen": -2,
    "status": "likely",
    "living": true,
-   "note": "",
+   "note": "Born in the Netherlands. Her sons are Alphonse, Jake and Paul.",
    "sources": [
     "tree"
    ],
@@ -1542,9 +1550,151 @@
    ],
    "born": "About 1760",
    "died": "1826"
+  },
+  {
+   "id": "hendrik-kop",
+   "name": "Hendrik Kop",
+   "relation": "Great-grandfather",
+   "tag": "Messenger in The Hague",
+   "dates": "c. 1887–1953",
+   "line": "geerts",
+   "x": 3034,
+   "gen": -3,
+   "status": "likely",
+   "living": false,
+   "note": "He was working as a messenger when he married Maria in The Hague on November 23, 1910. He died in Baarle-Nassau, a town woven through with pieces of Belgium. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "sources": [
+    "kopm",
+    "kopd"
+   ],
+   "born": "About 1887",
+   "died": "May 5, 1953"
+  },
+  {
+   "id": "maria-bijl",
+   "name": "Maria Bijl",
+   "relation": "Great-grandmother",
+   "tag": "Mending seamstress",
+   "dates": "Born c. 1887",
+   "line": "geerts",
+   "x": 3450,
+   "gen": -3,
+   "status": "likely",
+   "living": false,
+   "note": "Full name Maria Magdalena Bijl. She earned her living mending clothes when she married Hendrik in 1910. Both were 23. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "sources": [
+    "kopm",
+    "kopd"
+   ],
+   "born": "About 1887",
+   "died": ""
+  },
+  {
+   "id": "johannes-kop",
+   "name": "Johannes Kop",
+   "relation": "2x great-grandfather",
+   "tag": "Cigar maker",
+   "dates": "",
+   "line": "geerts",
+   "x": 2930,
+   "gen": -4,
+   "status": "likely",
+   "living": false,
+   "note": "His son’s 1910 marriage record gives his trade as cigar maker. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "sources": [
+    "kopm",
+    "kopd"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "maria-eelders",
+   "name": "Maria Eelders",
+   "relation": "2x great-grandmother",
+   "tag": "Dutch",
+   "dates": "",
+   "line": "geerts",
+   "x": 3138,
+   "gen": -4,
+   "status": "likely",
+   "living": false,
+   "note": "Full name Maria Wilhelmina Eelders. Named as Hendrik’s mother in his 1910 marriage and 1953 death records. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "sources": [
+    "kopm",
+    "kopd"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "pieter-bijl",
+   "name": "Pieter Bijl",
+   "relation": "2x great-grandfather",
+   "tag": "Dutch laborer",
+   "dates": "",
+   "line": "geerts",
+   "x": 3346,
+   "gen": -4,
+   "status": "likely",
+   "living": false,
+   "note": "Full name Pieter Johannes Bijl. His daughter’s 1910 marriage record lists him as a laborer. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "sources": [
+    "kopm"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "pieternella-gijsen",
+   "name": "Pieternella Gijsen",
+   "relation": "2x great-grandmother",
+   "tag": "Dutch",
+   "dates": "",
+   "line": "geerts",
+   "x": 3554,
+   "gen": -4,
+   "status": "likely",
+   "living": false,
+   "note": "Full name Pieternella Cornelia Gijsen. Named as Maria’s mother in the 1910 marriage record. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "sources": [
+    "kopm"
+   ],
+   "born": "",
+   "died": ""
   }
  ],
  "unions": [
+  {
+   "partners": [
+    "johannes-kop",
+    "maria-eelders"
+   ],
+   "children": [
+    "hendrik-kop"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "pieter-bijl",
+    "pieternella-gijsen"
+   ],
+   "children": [
+    "maria-bijl"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "hendrik-kop",
+    "maria-bijl"
+   ],
+   "children": [
+    "johanna"
+   ],
+   "line": "geerts"
+  },
   {
    "partners": [
     "nikolaus-batz",
