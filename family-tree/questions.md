@@ -17,7 +17,7 @@ Written December 23, 2026. Eric is asking his mom these. Add each answer here wi
 ## Eleanor and Violet
 
 7. When and where was Eleanor born?
-8. Did Eleanor have brothers or sisters?
+8. Did Eleanor have brothers or sisters? Does she remember an Uncle Ron LeMee, a Toronto police officer who died in 2017?
 9. What was Violet's last name before she married Larry?
 
 ## Loose ends

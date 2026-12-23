@@ -54,6 +54,10 @@ Eric has a free FamilySearch account. These come from its record indexes, so the
 - Ruled out: [Stoker John Connelly](https://www.veterans.gc.ca/en/remembrance/memorials/canadian-virtual-war-memorial/650217), died June 4, 1943 and buried at Mount Hope. His mother lived in Glasgow and his wife was Ann.
 - Find a Grave's Connelly lists for Mount Hope and Holy Cross show no grave that fits Larry or his brothers and sisters. Both lists are incomplete.
 
+- Francis's brothers, all born in Glasgow to John Connelly and Rose Ann Marron, were Thomas (1864), John (June 2, 1867), James (May 23, 1869) and Peter (April 2, 1874). They are Larry's great-uncles, and old enough to be considered for the Russia story.
+- A possible [Alice Logan](https://www.familysearch.org/en/search/record/results?q.givenName=Alice&q.surname=Logan&q.surname.exact=on&q.birthLikePlace=Scotland&q.birthLikeDate.from=1860&q.birthLikeDate.to=1872) was born September 12, 1871 in High Church, Glasgow, to Charles Logan and Rose Ann Quigley. She would have been about 17 when John was born. Not proven, so not on the tree.
+- FamilySearch has no indexed record of the marriages of Francis and Alice, or of Edward Malone and Margaret Muldoon.
+
 #### Family story: submarines in Russia (unproven)
 
 - Eric has heard that Larry's father or a brother built submarines in Russia, but isn't sure of the details. Don't put it on the tree as fact.
@@ -96,6 +100,9 @@ Eric has a free FamilySearch account. These come from its record indexes, so the
 - Two separate Ancestry trees list her as a child of Alphonse LeMee and Ila Marie Rowntree. One calls her "Eleanor LeMee Connelly" and the other "Eleanor Deloris LeMee". Their titles are "chouinard Family Tree" and "Joseph & John Fountain & Descendants".
 - Eric recognized the LeMee surname.
 - Her parents' grave pages don't list her as a child. They list Ronald and a baby girl who died in 1934.
+
+- **Her brother Ronald A. LeMee**, April 30, 1936 to June 6, 2017. His [grave page](https://www.findagrave.com/memorial/273323654/ronald-a-lemee) links him to Alphonse and Ila, and he shares their plot, Section 8, Lot 391, at Prospect Cemetery, Toronto. His [obituary](https://www.humphreymiles.com/obituaries/Ronald-LeMee?obId=27110741) says he was a retired Toronto police officer with 34 years of service. It doesn't mention Eleanor. It names living relatives, so keep them off the site.
+- That Eleanor is his sister still rests on the two Ancestry trees and the LeMee name. If Eric's mom remembers an Uncle Ron in the Toronto police, that confirms it.
 
 ### LeMee line (Halifax, then Toronto)
 
