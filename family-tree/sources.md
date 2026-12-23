@@ -38,11 +38,11 @@ Eric has a free FamilySearch account. These come from its record indexes, so the
 **Connelly and Malone**
 - [1931 census](https://www.familysearch.org/ark:/61903/1:1:6R3S-HF4W), 49 Cameron Street, Toronto, indexed as "Conlley". John, 44, is a stationary engineer at a saw mill. He and Margaret were born in Scotland, arrived in 1920 and were Roman Catholic. Their children at home were John, Edward, Francis, Kathleen, Lillian, Hugh and Leonard. [1921](https://www.familysearch.org/ark:/61903/1:1:X7NJ-P9BD) lists the first three. It gives John's job as printing worker, his origin as Irish, his arrival as 1919 and both his parents' birthplace as Scotland. It is indexed under Cameron, Kawartha Lakes, which looks like a mix-up, since the entry also says Ward 4.
 - [Margaret's own entry](https://www.familysearch.org/ark:/61903/1:1:6R3S-H7DX) gives her racial origin as Irish. It says both her parents were born in Scotland, which counts against the Irish-born Edward Malone of the 1881 census.
-- **Larry is not in this household on June 1, 1931.** His obituary says he was 81 on September 20, 2012, so he was born between September 21, 1930 and September 20, 1931. He fits this family only if he was born after the census. His exact birthday, or his siblings' names, would settle it.
-- Eric says Larry had many brothers and sisters, but doesn't know their names. That fits this household of seven children. 
-- **Confirmed by the family, December 23, 2026.** Larry's mother was named Margaret. Together with the points here, that is why John and Margaret are now marked `confirmed` as his parents. The basis is family knowledge plus a good fit. No record naming Larry with them has been seen, so a birth record or a sibling's obituary is still worth finding.
+- **Larry was born August 15, 1931** (Eric's mom, December 23, 2026). That is ten weeks after the census, which is why he isn't in it. It also fits his obituary's age of 81.
+- **Confirmed by the family, December 23, 2026.** Larry's mother was named Margaret. His daughter also remembers his brothers as "Lenny", "Hughy", John, Edward and Francis, which are all five sons in this census. The question she was sent included the census names, so John, Edward and Francis may have been prompted. The nicknames look like her own memory. No record naming Larry with John and Margaret has been seen.
+- Larry was the second youngest, so there should be one more child, born after August 1931.
 - The generations above John and Margaret stay `likely`, because they rest on Ancestry's compiled records.
-- Eric is sure Larry was the last of them alive, so all of his siblings died before September 20, 2012. That fits him being the youngest, born after the June 1931 census. Leave dates off the seven children until their deaths are confirmed.
+- Eric is sure Larry was the last of them alive, so all of his siblings died before September 20, 2012. Leave dates off the seven children until their deaths are confirmed.
 - Ruled out: Francis Connelly of the Cameronians, killed January 21, 1945 and buried at Sittard. His parents were Peter and Elizabeth, of Glasgow.
 - No matching graves were found on Find a Grave or FamilySearch for Hugh, Edward, Francis or John.
 - Lead: a [Leonard B. Connelly, 1929–2006](https://www.myheritage.com/names/leonard_connelly), husband of Mary A., is buried at Innisvale Cemetery in Innisfil, Ontario. His age matches the Leonard in the census. His obituary may name a brother Larry. It wasn't found online, and the Our Stories Innisfil archive doesn't have it.
@@ -60,7 +60,7 @@ Eric has a free FamilySearch account. These come from its record indexes, so the
 
 #### Family story: submarines in Russia (unproven)
 
-- Eric has heard that Larry's father or a brother built submarines in Russia, but isn't sure of the details. Don't put it on the tree as fact.
+- Larry's daughter says it was his father, John, who went to Russia to build submarines, and that his mother raised him. Larry never talked about it. The date isn't known. It could be about 1911 to 1918, before Canada, or the 1930s, after Larry was born.
 - John himself fits less well than it first seemed. In 1921 he was a printing worker. His engineer job in 1931 was running steam plant at a Toronto saw mill, not shipbuilding. A brother or uncle may be the one in the story.
 - Glasgow did have a link to Russian shipyards. In November 1910 the [Times reported](https://www.russianbattleships.com/home/newsclips-1/newspaper-clips-1909---1910/1910-11-14) that Russia proposed a 15-year contract with John Brown and Co., the Clydebank shipbuilder, to equip the naval port workshops at Nicolaieff (now Mykolaiv, Ukraine).
 - The other route is Canada. [Submarines for Russia](https://ojs.library.ubc.ca/index.php/bcstudies/article/download/1247/1290/) were built near Vancouver and in Montreal in 1915 to 1917, then shipped for assembly. John only came to Canada in 1920, so this fits him less well.
