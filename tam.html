@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Google Cloud TAM preparation | Eric Connelly</title>
+<style>
+:root{color-scheme:light dark;--bg:#fbfaf7;--ink:#191919;--sub:#656565;--line:#dedede;--accent:#21745a}
+@media(prefers-color-scheme:dark){:root{--bg:#141414;--ink:#ececec;--sub:#a6a6a6;--line:#303030;--accent:#93cdb4}}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:576px;margin:auto;padding:clamp(36px,8vw,84px) 24px}
+a,small,time,footer{font-size:12px;color:var(--sub)}
+a{text-decoration:none}a:hover,a:focus-visible{color:var(--ink);text-decoration:underline}
+h1{font-size:20px;font-weight:500;letter-spacing:-.2px;margin:28px 0 4px}
+p{margin:0;color:var(--sub)}
+
+main{max-width:656px;overflow-wrap:anywhere}
+nav{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+nav a:hover{color:var(--ink)} h1{font-size:clamp(24px,5vw,32px);line-height:1.22;letter-spacing:-.75px;margin:34px 0 10px}
+h2{font-size:19px;font-weight:550;letter-spacing:-.3px;margin:36px 0 10px;padding-top:20px;border-top:1px solid var(--line);scroll-margin-top:10px}
+h3{font-size:15px;margin:20px 0 4px;font-weight:600}
+p{margin:8px 0;color:inherit}a{font-size:inherit;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+nav a,footer a{font-size:13px;text-decoration:none}small,footer{display:block;margin-top:14px}
+header p,details p{color:var(--sub)} details{border-bottom:1px solid var(--line);padding:12px 0}
+summary{cursor:pointer;font-weight:500}summary::marker{color:var(--accent)}summary:hover{color:var(--accent)}
+label{display:flex;align-items:baseline;gap:10px;margin:12px 0;cursor:pointer}
+input{flex:none;accent-color:var(--accent);width:16px;height:16px;margin:0;transform:translateY(2px)}
+input:checked+span{color:var(--sub)}
+progress{width:100%;height:8px;accent-color:var(--accent)}
+aside{border-left:2px solid var(--accent);padding-left:16px;margin:21px 0}
+footer{border-top:1px solid var(--line);padding-top:16px;margin-top:35px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+@media print{details>p{display:block}nav,footer{display:none}}
+</style></head><body><main>
+<nav><a href="/cert-plan.html">← Cert plan</a><a href="/">Home</a></nav>
+<header><h1>Google Cloud TAM preparation</h1><p>An 18-month plan for moving from scaled cloud security work into sustained customer ownership.</p></header>
+<nav><a href="#pilot">90-day pilot</a><a href="#stories">Story bank</a><a href="#people">Candidate reports</a><a href="#case">Mock cases</a></nav>
+<aside><b>The next assignment to seek</b> is a customer rollout that starts with a stalled deployment and ends with a sponsor decision and a measured result. Repeat the intervention with a second customer. This combines technical depth with the reach of a scaled portfolio.</aside>
+<h2>What the role asks for</h2>
+<p>The Austin TAM I listing (Google Careers 92895900849840838) asked for five years of customer-facing implementation or transformation work. A <a href="https://jobs.anitab.org/companies/google-2-6e248a84-5b9b-4601-aff7-7c2e9e285b9c/jobs/96421897-technical-account-manager-ii-google-cloud-consulting">TAM II posting</a> asked for eight. These are examples from 2026. Titles and requirements vary. Check <a href="https://www.google.com/about/careers/applications/jobs/results/?q=Technical%20Account%20Manager%20Google%20Cloud&amp;location=Austin%2C%20TX%2C%20USA">current Austin roles</a> and confirm internal eligibility with a recruiter.</p>
+<p>Build an experience timeline by month. For each role, identify who the customer was, what changed in production, which decision you owned and who could confirm it. Avoid double-counting concurrent roles. Flag internal-only work separately and ask how it is assessed.</p>
+<p><a href="https://docs.cloud.google.com/support/docs/premium">Google’s Premium Support guide</a> describes an adoption roadmap, recurring operational reviews and preparation for launches. A useful operational review checks cases, spend, service health and owners. A quarterly business review asks a sponsor to decide what happens next.</p>
+<h2 id="pilot">First 90 days</h2>
+<aside>“Can I own a 90-day adoption pilot for two customers with the same rollout blocker? I’ll agree on a baseline with the account teams, lead the technical follow-up, present a decision to the sponsor and turn the result into a playbook another teammate can test.”</aside>
+<small><output aria-live="polite"></output> · Checks stay in this browser when storage is available.</small><progress aria-label="Checklist completion" value="0" max="1"></progress>
+<label><input type="checkbox"><span><b>Week 1</b> · Find two willing customers and an account partner. Agree on responsibilities, communication channels and what can be measured. Ask a working TAM to critique the plan.</span></label>
+<label><input type="checkbox"><span><b>Weeks 2–3</b> · Document the business goal, current usage, eligible population and one barrier. Confirm the customer's priorities. Choose one main outcome and a guardrail such as operational burden.</span></label>
+<label><input type="checkbox"><span><b>Weeks 4–5</b> · Lead a design discussion. Compare a fast limited rollout with a broader rollout. Capture the decision, owner, deadline, risk and rollback conditions. Run the first health review.</span></label>
+<label><input type="checkbox"><span><b>Weeks 6–8</b> · Coordinate the change. Track a product gap or escalation to closure. Hold a second health review. Verify the customer can operate the solution without your help.</span></label>
+<label><input type="checkbox"><span><b>Weeks 9–12</b> · Recheck sustained usage. Present the result, cost and remaining risk. Ask the sponsor to expand, change or stop. Have a colleague try the playbook independently.</span></label>
+<p><b>Example metric.</b> Choose a stable set of eligible projects. Count how many have a working integration that produced the expected signal in the past seven days. Report the fraction at baseline and 30 days after rollout. Explain exclusions, external changes and what remains uncertain.</p>
+<p><b>If the role is mostly asynchronous</b>, offer the account lead a decision memo and ask to present the technical portion of their next call. If calls are unavailable, secure a written decision and own implementation follow-up. Preserve the distinction between writing a brief and leading a meeting.</p>
+<h3>From pilot to application</h3>
+<label><input type="checkbox"><span><b>Months 4–6</b> · Own launch readiness or a migration milestone. Shadow a TAM and lead part of a review. Get feedback on whether the recommendation was clear.</span></label>
+<label><input type="checkbox"><span><b>Months 7–12</b> · Repeat the pilot with another team. Lead a difficult stakeholder conversation and a follow-up review. Find a Google Cloud workload where you can own a real operational decision.</span></label>
+<label><input type="checkbox"><span><b>Months 13–18</b> · Compare your evidence with a live posting. Ask a recruiter to review relevant months and scope. Run two technical mocks and two case interviews with people who will challenge assumptions.</span></label>
+<h2 id="stories">Eight stories to earn and rehearse</h2>
+<p>These are prompts for finding real evidence. Keep work records in approved systems. Use anonymized examples in interviews. Never invent results or imply someone else’s decision was yours.</p>
+<details open><summary>1 · A customer stalled after onboarding</summary><p>Choose an adoption problem where the initial explanation was wrong. What evidence distinguished a technical barrier from unclear ownership? Describe the first customer conversation, the option rejected, who agreed to change and how you checked usage a month later.</p><p><b>Follow-up</b> — What would have happened without your intervention?</p></details>
+<details><summary>2 · A migration with a hard trade-off</summary><p>Use a real cloud engineering project. Draw the original dependencies, outage budget and data path. Explain why you selected a migration wave, how you tested recovery and who accepted residual risk. Identify the customer-facing part explicitly.</p><p><b>Follow-up</b> — What requirement would reverse your recommendation?</p></details>
+<details><summary>3 · An escalation with incomplete evidence</summary><p>Choose a cloud support case. Reconstruct the impact, your first hypothesis, what disproved it, immediate mitigation and next update. Separate work you did from what engineering fixed. End with evidence of recovery and a prevention owner.</p><p><b>Follow-up</b> — What did you tell the customer when there was no estimate?</p></details>
+<details><summary>4 · A sponsor had to choose</summary><p>Find a disagreement between security, operations and a deadline. State the cost of delay, two viable paths and your recommendation. Who held the decision right? Give the resulting decision and what you did next.</p><p><b>Follow-up</b> — How did you respond when the sponsor disagreed?</p></details>
+<details><summary>5 · Product influence without authority</summary><p>Show how you separated configuration errors from a product limitation. Bring a minimal reproduction, impact across customers, a safe interim path and a specific engineering request. Include how you closed the loop even if the request was declined.</p><p><b>Follow-up</b> — Why should this have displaced another priority?</p></details>
+<details><summary>6 · A launch that could have failed</summary><p>Describe forecast demand, capacity, dependencies, observability, go/no-go criteria and rollback ownership. Explain what rehearsal uncovered and what changed before launch.</p><p><b>Follow-up</b> — Who could stop the launch, and on what evidence?</p></details>
+<details><summary>7 · A fix other teams could repeat</summary><p>Use portfolio breadth to spot a repeated issue. Explain how you segmented customers, piloted a change and enabled a colleague to run it independently. Compare completion time or durable activation with a baseline and discuss selection bias.</p><p><b>Follow-up</b> — Did accounts improve after someone else used the playbook?</p></details>
+<details><summary>8 · A mistake or uncomfortable feedback</summary><p>Pick a decision you genuinely got wrong. Name the consequence and the person who surfaced it. Explain the repair, the process you changed and a later example where the change mattered.</p><p><b>Follow-up</b> — What would your teammate say you still need to improve?</p></details>
+<h3>A 90-second first answer</h3>
+<p>Spend 15 seconds on the customer’s goal, stakes and your responsibility. Use 45 seconds for the evidence, competing options and your personal intervention. Spend 20 seconds on a verified result and 10 on what you changed afterward. Prepare a five-minute technical version for follow-ups.</p>
+<h2 id="people">What applicants actually described</h2>
+<p>These individual accounts cover different locations and hiring cycles. They offer rehearsal themes. Confirm the format, tools and evaluation criteria for the specific opening with recruiting.</p>
+<details open><summary>Technical screens and short cases</summary>
+<p><a href="https://www.linkedin.com/posts/aditi-vats-b1962591_tam-taminterview-googleinterview-activity-7247849679546126337-f9IN">Aditi Vats</a> joined as a TAM. She recalled migration, service models and containers during screening, followed by role questions and a case with up to 15 minutes to prepare. Practice explaining a migration without relying on a product list.</p>
+<p><a href="https://www.linkedin.com/posts/sakshamkaul_google-technicalaccountmanager-learning-activity-7247455335433601024-POBV">Saksham K.</a> described designing a three-tier application, preparing a short case and discussing migration conflicts. He said he did not clear the final culture round. Practice a conflict or mistake as carefully as a design.</p>
+<p>A <a href="https://www.glassdoor.com/Interview/Google-Interview-Questions-E9079.htm?filter.jobTitleExact=Technical+Account+Manager+%28TAM%29">San Francisco Google TAM candidate</a> in January 2026 reported a no-offer interview touching on managed versus self-managed compute and migration strategy. The anonymous report gives no causal explanation for the outcome.</p></details>
+<details><summary>Two hires describe a different sequence</summary>
+<p><a href="https://www.linkedin.com/pulse/tamtales-lee-pothuru-technical-account-manager-google-simpal-kumari-phlac">Lee Pothuru</a> described a recruiter conversation, role knowledge, reasoning, a case and leadership, in that order. <a href="https://www.linkedin.com/pulse/tamtales-meet-simpal-kumari-technical-account-manager-abbasi">Simpal Kumari</a> described two role assessments together, including a case that tested delivery and communication. Prepare for each skill and expect the order to vary.</p></details>
+<details><summary>Two career moves from adjacent roles</summary>
+<p><a href="https://www.linkedin.com/pulse/tamtales-meet-sri-kumar-p-technical-account-manager-abbasi-givfe">Sri Kumar P.</a> moved from support at Dell EMC and migration support at Atlassian. He mentioned an internal shadowing program. Ask whether a similar opportunity exists locally today.</p>
+<p><a href="https://www.linkedin.com/pulse/tamtales-meet-caroline-seilern-technical-account-manager-kumari-4hkbc">Caroline Seilern</a> came from cybersecurity consulting. She wanted longer customer relationships spanning migration and operations. That is a useful way to explain a move from a security specialty into account ownership.</p></details>
+<h3>What strong work looks like after hiring</h3>
+<p><a href="https://cloud.google.com/blog/topics/customers/mercari-relies-on-google-cloud-premium-support-and-technical-account-management">Mercari</a> described its TAM connecting engineers to a Spanner client issue and planning capacity for major campaigns. The improvement concerned a specific client delay. Be equally precise about the metric in your story.</p>
+<p><a href="https://cloud.google.com/blog/topics/training-certifications/snap-partners-with-google-cloud-to-upskill-teams-around-the-globe">Snap</a> used tailored training across teams. <a href="https://www.linkedin.com/pulse/tamtales-meet-sam-doan-seasoned-technical-account-manager-poulose">Sam Doan</a> described enablement spanning 100 business units that led to workflow automation. Track what people actually do differently after training.</p>
+<p><a href="https://www.linkedin.com/pulse/tamtales-meet-bernard-chang-technical-account-manager-tang-ptilc">Bernard Chang</a> described moving between an ML pipeline, a load balancer discussion and executive strategy. Rehearse the same recommendation at engineer and sponsor level.</p>
+<h2 id="case">Three original mock interviews</h2>
+<p>Set a 15-minute prep timer. Use three minutes to identify missing information, four to sketch dependencies and options, four for your recommendation and rollout, and four for risks, success metrics and the decision you need. Present in five minutes. Have a partner introduce the complication only afterward.</p>
+<h3>01 · A hybrid migration</h3>
+<p>A retailer runs a containerized API on AWS with SQL Server on premises. It wants to pilot Google Cloud in eight weeks. Writes must survive a failed cutover and the operations team is small. Which component moves first?</p>
+<details><summary>Reveal complication and review</summary><p>Private connectivity will arrive six weeks late. Explain what can be tested safely now. Compare Cloud Run with GKE and retaining the existing deployment. Ask about protocols, state, identity, transaction latency, recovery objectives and compliance. Separate a reversible read-only pilot from migrating writes. Define the stop condition and who signs off.</p></details>
+<h3>02 · A launch at risk</h3>
+<p>A campaign launches tomorrow. At twice normal load, p95 latency triples but average CPU is low. The sponsor asks for a guarantee. Give the engineering lead a plan and the sponsor a 45-second update.</p>
+<details><summary>Reveal complication and review</summary><p>The database team cannot join for 30 minutes. Check the impact by endpoint, recent releases, traces, queue depth, connection pools and quotas. Assign parallel owners. Offer a traffic cap or staged launch with a rollback trigger. Name the next update time and what would change your recommendation.</p></details>
+<h3>03 · A security rollout is stuck</h3>
+<p>Only 12 of 40 eligible projects are onboarded. Security wants full coverage this quarter. Platform engineering rejects the permission scope. Lead the decision meeting.</p>
+<details><summary>Reveal complication and review</summary><p>The sponsor cuts engineering capacity in half. Reconfirm the denominator, tier projects by business risk, compare narrower permissions with a phased rollout, agree on an exception owner and review date. Report working coverage and operational burden after 30 days.</p></details>
+<aside><b>Self-score each mock.</b> Give 0 for missing, 1 for partial or 2 for clear evidence in each area — discovery, technical trade-offs, operational safety, stakeholder communication and measurable follow-through. Aim for 8/10 with no zeros on two unfamiliar cases. This is a practice rubric, not Google’s.</aside>
+<footer><a href="/cert-plan.html">← Cert plan</a> · Research checked December 2026</footer>
+</main>
+<script>
+const checks=Array.from(document.querySelectorAll('input')),out=document.querySelector('output'),bar=document.querySelector('progress')
+function update(){
+ const n=checks.filter(c=>c.checked).length
+ bar.max=checks.length
+ bar.value=n
+ out.textContent=n+' of '+checks.length+' complete'
+}
+checks.forEach((c,i)=>{
+ const k='tam-v1-'+i
+ try{c.checked=localStorage.getItem(k)==='1'}catch{}
+ c.onchange=()=>{update();try{localStorage.setItem(k,c.checked?'1':'0')}catch{}}
+})
+update()
+</script></body></html>
