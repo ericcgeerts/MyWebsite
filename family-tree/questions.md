@@ -12,7 +12,7 @@ Written December 23, 2026. Eric is asking his mom these. Add each answer here wi
 - 7: Ontario, about 1936, a Pisces, so between about February 19 and March 20. She died in June.
 - 8: A half-sister, a daughter of Alphonse, called Colleen or something close.
 - 9: Not sure.
-- 11: Answered. He may be living, so his name isn't kept in this public repo.
+- 11: Answered. Eric wants him left off the tree.
 - Geerts side: Paul's brothers are Al and Jake, and their mother was Johanna Copp.
 - Still open: 10, 12, 13, the youngest child's name, and whether she remembers Ron.
 
