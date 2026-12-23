@@ -164,6 +164,50 @@
    "title": "David Rowntree, History of Toronto and County of York (1885)",
    "url": "https://historyoftoronto.ca/history/bios/yorktwpwry"
   },
+  "emma_g": {
+   "title": "Emma Sarah Bates LeMee, with her 1839 baptism (Find a Grave)",
+   "url": "https://www.findagrave.com/memorial/83603344/emma-sarah-lemee"
+  },
+  "bates_a": {
+   "title": "The Hessian Bates line, Bates Association newsletter, 2016",
+   "url": "https://batesassociation.org/wp-content/uploads/2016/09/SERIES-ELEVEN-VOLUME-THREE-FALL-2016-NUMBER-THREE2.pdf"
+  },
+  "fs_bates": {
+   "title": "George William Bates, shared tree (FamilySearch, free sign-in)",
+   "url": "https://www.familysearch.org/en/tree/person/details/KJ5C-3JK"
+  },
+  "fs_jrow": {
+   "title": "James Rowntree and Elizabeth Armstrong, 1783 marriage, Lanercost (FamilySearch, free sign-in)",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:N2KY-HZL"
+  },
+  "fs_jrowt": {
+   "title": "James Rowntree and his eight children, shared tree (FamilySearch, free sign-in)",
+   "url": "https://www.familysearch.org/en/tree/person/details/K2L2-K5V"
+  },
+  "fs_j51": {
+   "title": "John Rowntree, 1851 census, Cumberland (FamilySearch, free sign-in)",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:SG22-BT1"
+  },
+  "fs_wfish": {
+   "title": "William James Fisher, shared tree (FamilySearch, free sign-in)",
+   "url": "https://www.familysearch.org/en/tree/person/details/MG2V-N61"
+  },
+  "laird": {
+   "title": "EM Plastic sold to Laird Plastics, Canadian Plastics, 2013",
+   "url": "https://www.canplastics.com/construction/ontarios-em-plastic-electric-products-acquired-by-laird-plastics/1002612423/"
+  },
+  "saturnia": {
+   "title": "The Saturnia, 1910 to 1929 (GG Archives)",
+   "url": "https://www.ggarchives.com/OceanTravel/ImmigrantShips/Saturnia.html"
+  },
+  "rivet": {
+   "title": "Riveting squads and their pay (Inverclyde Shipbuilding)",
+   "url": "https://inverclydeshipbuilding.com/wages-in-1900"
+  },
+  "cameron": {
+   "title": "Cameron Street, Toronto (Architectural Conservancy)",
+   "url": "https://acotoronto.ca/building.php?ID=13024"
+  },
   "fs_form": {
    "title": "John Connelly’s signed arrival form, August 1920 (FamilySearch, free sign-in)",
    "url": "https://www.familysearch.org/ark:/61903/1:1:68DL-54BQ"
@@ -250,22 +294,23 @@
    "id": "william-fisher",
    "name": "William James Fisher",
    "relation": "3x great-grandfather",
-   "tag": "Haligonian",
-   "dates": "Born 1843",
+   "tag": "Halifax blacksmith",
+   "dates": "1843–1926",
    "line": "lemee",
    "x": 1532,
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Halifax. He was baptized a Catholic at St. Mary’s on November 5, 1865, the same day he married Sarah there. He was 22.",
+   "note": "Born in Halifax. He was baptized a Catholic at St. Mary’s on November 5, 1865, the same day he married Sarah there. He was 22. Census records list him as a blacksmith.",
    "sources": [
     "fishmar",
     "wjohne",
     "sarahg",
-    "fs_marg87"
+    "fs_marg87",
+    "fs_wfish"
    ],
    "born": "October 16, 1843",
-   "died": ""
+   "died": "February 18, 1926"
   },
   {
    "id": "john-rowntree",
@@ -352,7 +397,7 @@
    "tag": "Halifax Explosion victim",
    "dates": "c. 1844–1917",
    "line": "lemee",
-   "x": 1116,
+   "x": 892,
    "gen": -5,
    "status": "confirmed",
    "living": false,
@@ -370,18 +415,20 @@
    "id": "emma-bates",
    "name": "Emma S. Bates",
    "relation": "3x great-grandmother",
-   "tag": "",
-   "dates": "1842–1910",
+   "tag": "Hessian’s granddaughter",
+   "dates": "1839–1910",
    "line": "lemee",
-   "x": 1324,
+   "x": 1100,
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "Married William in Halifax in 1863. They are named together on a headstone at Camp Hill Cemetery.",
+   "note": "Baptized at St. George’s Anglican Church in Halifax on November 3, 1839. She married William in Halifax in 1863. They are named together on a headstone at Camp Hill Cemetery, which gives her birth year as 1842.",
    "sources": [
-    "will"
+    "will",
+    "emma_g",
+    "fs_bates"
    ],
-   "born": "1842",
+   "born": "August 11, 1839",
    "died": "1910"
   },
   {
@@ -408,7 +455,7 @@
    "id": "david-rowntree",
    "name": "David Rowntree",
    "relation": "3x great-grandfather",
-   "tag": "Clydesdale horse breeder",
+   "tag": "Clydesdale breeder",
    "dates": "1819–1904",
    "line": "lemee",
    "x": 2156,
@@ -635,7 +682,7 @@
    "gen": -3,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Glasgow and worked as a riveter. He sailed to Quebec on the Saturnia in August 1920 with Margaret and three sons, on a passage paid by the government, and was headed to his brother-in-law in Toronto. The 1921 census has him as a printing worker and the 1931 census as a stationary engineer at a saw mill. The censuses record both him and Margaret as Irish by ancestry. Larry was born ten weeks after the 1931 census.",
+   "note": "Born in Glasgow and worked as a riveter. He sailed to Quebec on the Saturnia in August 1920 with Margaret and three sons, on a passage paid by the government, and was headed to his brother-in-law in Toronto. He worked at a printing works in 1921 and as a stationary engineer at a saw mill in 1931, and the family lived at 49 Cameron Street both times. Riveters worked in squads and were paid by the rivet. The Saturnia was also built on the Clyde, in 1910. The censuses record both him and Margaret as Irish by ancestry. Larry was born ten weeks after the 1931 census.",
    "sources": [
     "john",
     "a_john",
@@ -644,6 +691,8 @@
     "fs_ship",
     "fs_c31",
     "fs_c21",
+    "rivet",
+    "saturnia",
     "family"
    ],
    "born": "About 1889",
@@ -744,12 +793,14 @@
    "gen": -2,
    "status": "confirmed",
    "living": false,
-   "note": "His full first name was Lawrence, but he went by Larry. He was the youngest of eight. He was President of EM Plastics & Electric Products in Downsview, Toronto. The company began in 1967 and still operates across Canada. One former employee called him “a boss, a mentor, a friend.” He later lived in Bolton, Ontario.",
+   "note": "His full first name was Lawrence, but he went by Larry. He was the youngest of eight, raised at 49 Cameron Street, near Queen and Spadina in Toronto. Most of that street was later cleared for the Alexandra Park housing project. He was President of EM Plastics & Electric Products in Downsview, Toronto. The company dates from 1967 or earlier, and Laird Plastics bought it in 2013. One former employee called him “a boss, a mentor, a friend.” He later lived in Bolton, Ontario.",
    "sources": [
     "egan",
     "card",
     "em",
     "emco",
+    "laird",
+    "cameron",
     "family"
    ],
    "born": "August 15, 1931",
@@ -1334,9 +1385,184 @@
    ],
    "born": "About 1867",
    "died": ""
+  },
+  {
+   "id": "george-bates",
+   "name": "George Bates",
+   "relation": "4x great-grandfather",
+   "tag": "Halifax carpenter",
+   "dates": "1797–1864",
+   "line": "lemee",
+   "x": 788,
+   "gen": -6,
+   "status": "likely",
+   "living": false,
+   "note": "Full name George William Bates. Son of a German soldier who settled in Nova Scotia. He married Sophia Malone in Halifax on October 14, 1832. Emma’s 1839 baptism calls him a carpenter.",
+   "sources": [
+    "emma_g",
+    "bates_a",
+    "fs_bates"
+   ],
+   "born": "January 3, 1797",
+   "died": "July 14, 1864"
+  },
+  {
+   "id": "sophia-malone",
+   "name": "Sophia Malone",
+   "relation": "4x great-grandmother",
+   "tag": "Another Malone",
+   "dates": "1810–1891",
+   "line": "lemee",
+   "x": 996,
+   "gen": -6,
+   "status": "likely",
+   "living": false,
+   "note": "Named as Emma’s mother in the 1839 baptism. She and George had eleven children, and at least four died young. She has the same surname as Larry’s mother, Margaret Malone, but no family link is known.",
+   "sources": [
+    "emma_g",
+    "fs_bates"
+   ],
+   "born": "1810",
+   "died": "1891"
+  },
+  {
+   "id": "nikolaus-batz",
+   "name": "Nikolaus Batz",
+   "relation": "5x great-grandfather",
+   "tag": "Hessian soldier, 1776",
+   "dates": "1754–1811",
+   "line": "lemee",
+   "x": 684,
+   "gen": -7,
+   "status": "likely",
+   "living": false,
+   "note": "Full name Johann Nikolaus Batz. Born in Hesse, in what is now Germany. He came to New York in 1776 with the German troops hired to fight for Britain in the American Revolution, and served in Halifax from 1778 to 1783. After the war he stayed, became Nicholas Bates, and was granted 100 acres at Harrietsfield, outside Halifax.",
+   "sources": [
+    "bates_a",
+    "fs_bates"
+   ],
+   "born": "September 20, 1754",
+   "died": "March 7, 1811"
+  },
+  {
+   "id": "sophia-katzenbauer",
+   "name": "Sophia Katzenbauer",
+   "relation": "5x great-grandmother",
+   "tag": "Married in Halifax, 1787",
+   "dates": "c. 1770–1858",
+   "line": "lemee",
+   "x": 892,
+   "gen": -7,
+   "status": "likely",
+   "living": false,
+   "note": "Also recorded as Elizabeth Sophia and Hannah. She married Nikolaus at Halifax’s Little Dutch Church on December 9, 1787, and outlived him by almost 47 years. She died at her son John Valentine’s home in Middle Musquodoboit.",
+   "sources": [
+    "bates_a",
+    "fs_bates"
+   ],
+   "born": "About 1770",
+   "died": "January 6, 1858"
+  },
+  {
+   "id": "james-rowntree",
+   "name": "James Rowntree",
+   "relation": "5x great-grandfather",
+   "tag": "Lanercost, Cumberland",
+   "dates": "1751–1838",
+   "line": "lemee",
+   "x": 1948,
+   "gen": -7,
+   "status": "likely",
+   "living": false,
+   "note": "Married Elizabeth Armstrong at Lanercost on June 4, 1783. Their other children’s baptisms leave a gap exactly where John belongs, in early 1790, and John told the 1851 census he was born in Lanercost. His own baptism hasn’t been found.",
+   "sources": [
+    "fs_jrow",
+    "fs_jrowt",
+    "fs_j51"
+   ],
+   "born": "Baptized March 10, 1751",
+   "died": "December 31, 1838"
+  },
+  {
+   "id": "elizabeth-armstrong",
+   "name": "Elizabeth Armstrong",
+   "relation": "5x great-grandmother",
+   "tag": "Lanercost, Cumberland",
+   "dates": "c. 1760–1826",
+   "line": "lemee",
+   "x": 2156,
+   "gen": -7,
+   "status": "likely",
+   "living": false,
+   "note": "She and James had at least eight children at Lanercost between 1784 and 1800. The Armstrongs were one of the best-known families of the old Anglo-Scottish border.",
+   "sources": [
+    "fs_jrow",
+    "fs_jrowt"
+   ],
+   "born": "About 1760",
+   "died": "1826"
   }
  ],
  "unions": [
+  {
+   "partners": [
+    "nikolaus-batz",
+    "sophia-katzenbauer"
+   ],
+   "children": [
+    "george-bates"
+   ],
+   "line": "lemee",
+   "others": [
+    "Magdalena Elizabeth (1789–1824)",
+    "George Henry (born 1791)",
+    "John Valentine (1792–1870)",
+    "Henry John (1799–1837)",
+    "Rebecca Elizabeth (1803–1861)",
+    "Elizabeth Sophia (1805–1843)"
+   ]
+  },
+  {
+   "partners": [
+    "george-bates",
+    "sophia-malone"
+   ],
+   "children": [
+    "emma-bates"
+   ],
+   "line": "lemee",
+   "others": [
+    "John Henry (born 1833)",
+    "Harriet Ann (1834–1841)",
+    "George William (1835–1836)",
+    "Henry Marshall (1837–1841)",
+    "William Daniel (1841)",
+    "George William (born 1842)",
+    "Mary Ann (1843–1924)",
+    "Dorothy Sophia (born 1844)",
+    "John Albert (1849–1888)",
+    "Eliza Jane (1850–1894)"
+   ]
+  },
+  {
+   "partners": [
+    "james-rowntree",
+    "elizabeth-armstrong"
+   ],
+   "children": [
+    "john-rowntree"
+   ],
+   "line": "lemee",
+   "others": [
+    "James (1784–1857)",
+    "Isabella (born 1786)",
+    "Mary (1788–1854)",
+    "Betsey (born 1792)",
+    "Thomas (1795–1878)",
+    "Joseph (born 1797)",
+    "George (1800–1871)"
+   ]
+  },
   {
    "partners": [
     "joseph-fountain",
@@ -1345,7 +1571,11 @@
    "children": [
     "john-fountain"
    ],
-   "line": "lemee"
+   "line": "lemee",
+   "others": [
+    "Sarah Bice (born c. 1841)",
+    "Joseph (born c. 1845)"
+   ]
   },
   {
    "partners": [
@@ -1355,7 +1585,11 @@
    "children": [
     "eliza-brown"
    ],
-   "line": "lemee"
+   "line": "lemee",
+   "others": [
+    "Mary Jane McArthur (born c. 1847)",
+    "Ann Shannon (born c. 1854)"
+   ]
   },
   {
    "partners": [
@@ -1422,7 +1656,8 @@
    ],
    "line": "lemee",
    "others": [
-    "Margaret McCready"
+    "Margaret McCready",
+    "Jane (born c. 1854)"
    ]
   },
   {
@@ -1457,7 +1692,7 @@
     "Thomas (born 1864)",
     "John (born 1867)",
     "James (born 1869)",
-    "Mary (born 1872)",
+    "Mary (1872–1873)",
     "Peter (born 1874)"
    ]
   },

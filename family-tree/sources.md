@@ -28,7 +28,7 @@ This folder keeps the research behind [/family-tree.html](https://ericconnelly.m
 - Larry's [2012 obituary](https://www.eganfuneralhome.com/larry-connelly/) is the anchor. It gives his death as September 20, 2012, aged 81. It names Eleanor and Violet as his late wives, Valerie Wren as his partner, and his children and grandchildren.
 - The obituary also lists Keren as a daughter and Aislyn as a grandchild. Eric says they are Valerie's daughter and granddaughter, so they aren't on the tree.
 - Eric supplied which children belong to which wife. Violet was the mother of Nancy and Mary. Eleanor was the mother of Kelly and Tracey.
-- Larry's business card names him as President of EM Plastics & Electric Products Limited, 430 Norfinch Drive, Downsview. The company was [incorporated in 1967](https://www.can1business.com/en/company/Inactive-Amalgamated/Em-Plastic-Electric-Products-Limited) and [still operates](https://ca.linkedin.com/company/em_plastic_electric). Nothing found says whether he founded it or when he ran it.
+- Larry's business card names him as President of EM Plastics & Electric Products Limited, 430 Norfinch Drive, Downsview. The company was [incorporated in 1967](https://www.can1business.com/en/company/Inactive-Amalgamated/Em-Plastic-Electric-Products-Limited) and [still operates](https://ca.linkedin.com/company/em_plastic_electric). Nothing found says whether he founded it or when he ran it. It changed hands in December 2002, and [Laird Plastics bought it in 2013](https://www.canplastics.com/construction/ontarios-em-plastic-electric-products-acquired-by-laird-plastics/1002612423/). That article says it had been in business for over 50 years, which would be before 1967.
 - Eric's Ancestry tree gives Larry's death as August 20, 2012. The obituary says September 20, so use September.
 
 ### FamilySearch findings, December 23, 2026
@@ -36,7 +36,7 @@ This folder keeps the research behind [/family-tree.html](https://ericconnelly.m
 Eric has a free FamilySearch account. These come from its record indexes, so the spelling is the indexer's. Nothing was added to its shared public tree.
 
 **Connelly and Malone**
-- [1931 census](https://www.familysearch.org/ark:/61903/1:1:6R3S-HF4W), 49 Cameron Street, Toronto, indexed as "Conlley". John, 44, is a stationary engineer at a saw mill. He and Margaret were born in Scotland, arrived in 1920 and were Roman Catholic. Their children at home were John, Edward, Francis, Kathleen, Lillian, Hugh and Leonard. [1921](https://www.familysearch.org/ark:/61903/1:1:X7NJ-P9BD) lists the first three. It gives John's job as printing worker, his origin as Irish, his arrival as 1919 and both his parents' birthplace as Scotland. It is indexed under Cameron, Kawartha Lakes, which looks like a mix-up, since the entry also says Ward 4.
+- [1931 census](https://www.familysearch.org/ark:/61903/1:1:6R3S-HF4W), 49 Cameron Street, Toronto, indexed as "Conlley". John, 44, is a stationary engineer at a saw mill. He and Margaret were born in Scotland, arrived in 1920 and were Roman Catholic. Their children at home were John, Edward, Francis, Kathleen, Lillian, Hugh and Leonard. [1921](https://www.familysearch.org/ark:/61903/1:1:X7NJ-P9BD) lists the first three. It gives John's job as printing worker, his origin as Irish, his arrival as 1919 and both his parents' birthplace as Scotland. It is indexed under Cameron, Kawartha Lakes, but the page image reads 49 Cameron, Toronto, Ward 4, the same address as 1931. The image was also read as "Engineer" at a printing works. The 1920 passenger list, not the 1919 in this census, has the arrival right.
 - [Margaret's own entry](https://www.familysearch.org/ark:/61903/1:1:6R3S-H7DX) gives her racial origin as Irish. It says both her parents were born in Scotland, which counts against the Irish-born Edward Malone of the 1881 census.
 - **Larry was born August 15, 1931** (Eric's mom, December 23, 2026). That is ten weeks after the census, which is why he isn't in it. It also fits his obituary's age of 81.
 - **Confirmed by the family, December 23, 2026.** Larry's mother was named Margaret. His daughter also remembers his brothers as "Lenny", "Hughy", John, Edward and Francis, which are all five sons in this census. The question she was sent included the census names, so John, Edward and Francis may have been prompted. The nicknames look like her own memory. No record naming Larry with John and Margaret has been seen.
@@ -80,7 +80,9 @@ Eric has a free FamilySearch account. These come from its record indexes, so the
 
 **Rowntree**
 - John Rowntree married Mary Bell at Brampton, Cumberland, on December 2, 1815.
-- **Ruled out:** John and Jane Rowntree of Lanercost as his parents. They baptized a son John in 1777 and a son Nathan on May 24, 1789, too close to a February 1790 birth. No baptism for our John was found.
+- **Ruled out:** John and Jane Rowntree of Lanercost as his parents. They baptized a son John in 1777 and a son Nathan on May 24, 1789, too close to a February 1790 birth.
+- **Likely parents: James Rowntree and Elizabeth Armstrong**, married at Lanercost on [June 4, 1783](https://www.familysearch.org/ark:/61903/1:1:N2KY-HZL). They baptized children there in 1784, 1786, [January 3, 1788](https://www.familysearch.org/ark:/61903/1:1:6KHT-FV1G), March 26, 1792, 1795, 1797 and 1800, which leaves a gap where a February 1790 birth fits. The [1851 census](https://www.familysearch.org/ark:/61903/1:1:SG22-BT1) has John, 61, widower and retired farmer, born at Lanercost. The [shared FamilySearch tree](https://www.familysearch.org/en/tree/person/details/K2L2-K5V) lists John (1790–1868) as their son. His own baptism hasn't been found, so they are `likely`. That tree gives James's parents as James Rowntree (1718–1782) and Margaret Armstrong (1716–1751), not checked.
+- Mary Bell's parents can't be chosen yet. Two Mary Bells were baptized on July 31, 1791: at Farlam to John Bell and Mary Graham, and at Irthington to Thomas Bell and Martha Smalwood.
 - The 1901 and 1911 censuses put Elijah's birth in October 1879, not 1878. The tree keeps the grave's year.
 
 ### Violet
@@ -116,6 +118,19 @@ Eric has a free FamilySearch account. These come from its record indexes, so the
 - The [Nova Scotia Archives entry](https://archives.novascotia.ca/remembrance/list/?ID=941) adds his address, 49 Maynard Street, and children Blanche, Emma and George. Blanche is also on the family headstone at Camp Hill, which ties the two records together. The Halifax Relief Commission has a claim file, number 744.
 - Occupations and French ancestry come from the 1881 and 1901 censuses, transcribed on WikiTree. John E. was a sailmaker and William a shoemaker.
 
+### Bates line (Hesse, Germany, then Halifax)
+
+- **Emma's parents.** Her [grave page](https://www.findagrave.com/memorial/83603344/emma-sarah-lemee) transcribes a baptism at St. George's Anglican Church, Halifax: Emma Sarah Bates, born August 11, 1839, baptized November 3, 1839, daughter of George, a carpenter, and Sophia Malone. The name, city and age fit the Emma S. Bates who married William LeMee in Halifax on [January 28, 1863](https://www.familysearch.org/ark:/61903/1:1:DX61-DLZM). No record found names both her parents and her husband, so George and Sophia are `likely`. The Camp Hill headstone gives 1842. The tree uses the baptism.
+- **George William Bates**, January 3, 1797 to July 14, 1864, married Sophia Malone on October 14, 1832. The [shared FamilySearch tree](https://www.familysearch.org/en/tree/person/details/KJ5C-3JK) lists their eleven children, Emma included.
+- **Johann Nikolaus Batz, later Nicholas Bates**, September 20, 1754 to March 7, 1811. The [Bates Association](https://batesassociation.org/wp-content/uploads/2016/09/SERIES-ELEVEN-VOLUME-THREE-FALL-2016-NUMBER-THREE2.pdf) says he came to New York with the Hessian troops in 1776, served with the von Seitz regiment at Halifax from 1778 to 1783, and received 100 acres at Harrietsfield. He is also indexed as a [Hessian of Nova Scotia](https://freepages.rootsweb.com/~amrevhessians/military/a/amhessians2.htm). It names George as his son. No muster roll or land grant has been seen.
+- The same newsletter takes the Batz line back to Niederaula, Hesse, in the 1600s: Johann Heinrich Batz (1720–1775) and Maria Koch (1713–1781), then Johannes Batz (1684–1756), a professional soldier. Not checked, so not on the page.
+
+### LeMee and Fisher, more details
+
+- William LeMee was American-born. The shared tree says Manhattan. His parents are unknown. A William Lemee appears in New York City directories from 1846 to 1854, and a Peter Lemee born in France was naturalized there in 1857. Neither is tied to him.
+- William James Fisher's death, February 18, 1926, comes from the [shared tree](https://www.familysearch.org/en/tree/person/details/MG2V-N61), which cites one record for it. Not opened.
+- Jane, born about 1854 to John Green and Mary Miller, married Samuel Cooper in Halifax in 1885. She is probably Sarah's sister.
+
 ### Rowntree line (Cumbria, then Toronto)
 
 - Grave pages link each step: [Ila](https://www.findagrave.com/memorial/273323653/ila-marie-lemee), [Elijah](https://www.findagrave.com/memorial/66364228/elijah-rowntree), [David](https://www.findagrave.com/memorial/66363516/david-rowntree), then [John](https://www.findagrave.com/memorial/164208636/john-rowntree) and [Mary Bell](https://www.findagrave.com/memorial/97335263/mary-rowntree).
@@ -149,7 +164,8 @@ Eric has a free FamilySearch account. These come from its record indexes, so the
 - Which of Larry's children is Jennifer's parent? She is listed as a grandchild in the obituary.
 - What was Violet's maiden name, and does her marriage record name Larry?
 - Was Sarah's father one of the Greens of Point Verde?
-- Who were John Rowntree's parents?
+- Where is John Rowntree's 1790 baptism?
+- Who were William LeMee's parents in New York?
 - Which Connelly, Malone or Muldoon came over from Ireland, and from where?
 - Where did the Fountain, Brown, Davis and Weigle families come from?
 - When did Mary die?
