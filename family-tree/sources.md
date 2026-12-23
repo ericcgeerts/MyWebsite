@@ -36,8 +36,8 @@ This folder keeps the research behind [/family-tree.html](https://ericconnelly.m
 Eric has a free FamilySearch account. These come from its record indexes, so the spelling is the indexer's. Nothing was added to its shared public tree.
 
 **Connelly and Malone**
-- [1931 census](https://www.familysearch.org/ark:/61903/1:1:6R3S-HF4W), 49 Cameron Street, Toronto, indexed as "Conlley". John, 44, is a stationary engineer at a saw mill. He and Margaret were born in Scotland, arrived in 1920 and were Roman Catholic. Their children at home were John, Edward, Francis, Kathleen, Lillian, Hugh and Leonard. [1921](https://www.familysearch.org/ark:/61903/1:1:X7NJ-P9BD) lists the first three.
-- [Margaret's own entry](https://www.familysearch.org/ark:/61903/1:1:6R3S-H7DX) gives her racial origin as Irish. This is the first record of Irish ancestry. It says both her parents were born in Scotland, which counts against the Irish-born Edward Malone of the 1881 census.
+- [1931 census](https://www.familysearch.org/ark:/61903/1:1:6R3S-HF4W), 49 Cameron Street, Toronto, indexed as "Conlley". John, 44, is a stationary engineer at a saw mill. He and Margaret were born in Scotland, arrived in 1920 and were Roman Catholic. Their children at home were John, Edward, Francis, Kathleen, Lillian, Hugh and Leonard. [1921](https://www.familysearch.org/ark:/61903/1:1:X7NJ-P9BD) lists the first three. It gives John's job as printing worker, his origin as Irish, his arrival as 1919 and both his parents' birthplace as Scotland. It is indexed under Cameron, Kawartha Lakes, which looks like a mix-up, since the entry also says Ward 4.
+- [Margaret's own entry](https://www.familysearch.org/ark:/61903/1:1:6R3S-H7DX) gives her racial origin as Irish. It says both her parents were born in Scotland, which counts against the Irish-born Edward Malone of the 1881 census.
 - **Larry is not in this household on June 1, 1931.** His obituary says he was 81 on September 20, 2012, so he was born between September 21, 1930 and September 20, 1931. He fits this family only if he was born after the census. His exact birthday, or his siblings' names, would settle it.
 - Eric says Larry had many brothers and sisters, but doesn't know their names. That fits this household of seven children. 
 - **Confirmed by the family, December 23, 2026.** Larry's mother was named Margaret. Together with the points here, that is why John and Margaret are now marked `confirmed` as his parents. The basis is family knowledge plus a good fit. No record naming Larry with them has been seen, so a birth record or a sibling's obituary is still worth finding.
@@ -51,12 +51,16 @@ Eric has a free FamilySearch account. These come from its record indexes, so the
 - Searching FamilySearch for Lawrence Connelly, born 1930 to 1932 in Ontario, found no birth record or other match for him. Find a Grave has no Ontario match for a 2012 death.
 - Ruled out: [Lawrence Connolly](https://www.familysearch.org/ark:/61903/1:1:6R3M-FP6T), son of Philip and Margaret, in the 1931 census at 124 Hinchey, Carleton. He was already 10.
 
+- Ruled out: [Stoker John Connelly](https://www.veterans.gc.ca/en/remembrance/memorials/canadian-virtual-war-memorial/650217), died June 4, 1943 and buried at Mount Hope. His mother lived in Glasgow and his wife was Ann.
+- Find a Grave's Connelly lists for Mount Hope and Holy Cross show no grave that fits Larry or his brothers and sisters. Both lists are incomplete.
+
 #### Family story: submarines in Russia (unproven)
 
 - Eric has heard that Larry's father or a brother built submarines in Russia, but isn't sure of the details. Don't put it on the tree as fact.
-- It is plausible for a Glasgow engineer. In November 1910 the [Times reported](https://www.russianbattleships.com/home/newsclips-1/newspaper-clips-1909---1910/1910-11-14) that Russia proposed a 15-year contract with John Brown and Co., the Clydebank shipbuilder, to equip the naval port workshops at Nicolaieff (now Mykolaiv, Ukraine).
+- John himself fits less well than it first seemed. In 1921 he was a printing worker. His engineer job in 1931 was running steam plant at a Toronto saw mill, not shipbuilding. A brother or uncle may be the one in the story.
+- Glasgow did have a link to Russian shipyards. In November 1910 the [Times reported](https://www.russianbattleships.com/home/newsclips-1/newspaper-clips-1909---1910/1910-11-14) that Russia proposed a 15-year contract with John Brown and Co., the Clydebank shipbuilder, to equip the naval port workshops at Nicolaieff (now Mykolaiv, Ukraine).
 - The other route is Canada. [Submarines for Russia](https://ojs.library.ubc.ca/index.php/bcstudies/article/download/1247/1290/) were built near Vancouver and in Montreal in 1915 to 1917, then shipped for assembly. John only came to Canada in 1920, so this fits him less well.
-- The census shows sons born in Scotland about 1911 and 1919 with nobody between them. That leaves room for years away, but proves nothing.
+- The census shows sons born in Scotland about 1911 and 1918 with nobody between them. That leaves room for years away, but proves nothing.
 - No record found names a Connelly in Russia. To check: which firm John worked for in Glasgow, and whether the story is about him or a brother.
 - [Francis Connolly](https://www.familysearch.org/ark:/61903/1:1:FQNR-X58) was born July 20, 1865 in Glasgow to John Connolly and Rose Ann Marran. Brothers and sisters are indexed under Marron, Maran, Marne and Murne. This proves Francis's parents. That he is the Francis who married Alice Logan still rests on Ancestry.
 
@@ -83,6 +87,7 @@ Eric has a free FamilySearch account. These come from its record indexes, so the
 
 - Eric said she died long before Eleanor.
 - A [Violet Connelly, 1932–1958](https://www.findagrave.com/memorial/215872766/violet-connelly), is buried in Section 6 of Holy Cross Cemetery, Thornhill. The obituary gives the same cemetery for Larry's burial.
+- The [photo of her stone](https://www.findagrave.com/memorial/215872766/violet-connelly/photo), added in 2020, shows a family marker headed CONNELLY. Her nameplate is on the right and the left side is empty, as if kept for a second name. That suits a young wife whose husband lived on, but doesn't prove it. Larry's name isn't on it, so ask the cemetery where he is buried.
 - On December 23, 2026, Eric said to trust the graves, so she is marked `confirmed`. A record naming Larry as her husband, and her maiden name, would still be worth finding.
 
 ### Eleanor Deloris LeMee
@@ -128,7 +133,7 @@ Eric has a free FamilySearch account. These come from its record indexes, so the
 - Ancestry previews show a John and Margaret, both born in Scotland, in the 1921 and 1931 Canadian censuses. The spelling there is "Connely" or "Conlley".
 - [John, 1889–1953](https://www.findagrave.com/memorial/285249748/john-connelly), and [Margaret, 1888–1975](https://www.findagrave.com/memorial/285249763/margaret-connelly), are both buried at Mount Hope Cemetery, Toronto.
 - Ancestry's compiled records name [John's parents](https://www.ancestry.com/genealogy/records/john-connelly-24-475gq3) as Francis Connelly and Alice Logan, and [Margaret's parents](https://www.ancestry.com/genealogy/records/margaret-malone-24-23bglsh) as Edward Malone and Margaret Muldoon.
-- Irish ancestry is recorded for Margaret in the 1931 census. The surnames Connelly, Malone, Muldoon and Marron fit too. No Irish-born ancestor has been found yet.
+- Irish ancestry is recorded for John in the 1921 census and for Margaret in 1931. The surnames Connelly, Malone, Muldoon and Marron fit too. No Irish-born ancestor has been found yet.
 - Margaret Malone's grave says 1888 and Ancestry says September 28, 1889. The tree uses the grave.
 - **Possible Irish link, not proven.** The 1881 census has an [Edward Malone](https://findmypast.com.au/1881-census/edward-malone-0028057156), 29 and born in Ireland, in Camlachie, Glasgow, with his wife Margaret, 29 and born in England. Their children were Catherine, Hugh and Patrick. Margaret's later birth would fit. But the same census has an unmarried [Margaret Muldoon](https://findmypast.com.au/1881-census/margaret-muldoon-0028022307), 21 and born in Ireland, in nearby Bridgeton. She could be the mother instead. The couple's marriage record would settle it.
 - John Connelly and Rose Ann Marron are named as Francis's parents in his 1865 birth record.
