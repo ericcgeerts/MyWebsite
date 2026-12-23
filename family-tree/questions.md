@@ -26,6 +26,10 @@ Written December 23, 2026. Eric is asking his mom these. Add each answer here wi
 11. What was the name of Nancy's ex-husband?
 12. Who is Shawn, on the Geerts side?
 
+## Larry's grave
+
+13. Is Larry buried with Violet, with Eleanor, or on his own? If she doesn't know, ask the Holy Cross Cemetery office in Thornhill, which may also have his birth date.
+
 ## Things to look for
 
 Funeral cards, birth or marriage certificates, a family Bible, and old photos with writing on the back.
