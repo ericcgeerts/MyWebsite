@@ -148,11 +148,9 @@ Eric has a free FamilySearch account. These come from its record indexes, so the
 - When were Eleanor and Mary born? No public source found.
 - Which of Larry's children is Jennifer's parent? She is listed as a grandchild in the obituary.
 - What was Violet's maiden name, and does her marriage record name Larry?
-- Does a 1931 census page list Larry, or an older sibling, with John and Margaret?
 - Was Sarah's father one of the Greens of Point Verde?
 - Who were John Rowntree's parents?
 - Which Connelly, Malone or Muldoon came over from Ireland, and from where?
-- When exactly was Larry born, and who were his brothers and sisters?
 - Where did the Fountain, Brown, Davis and Weigle families come from?
 - When did Mary die?
 
