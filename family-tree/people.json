@@ -164,6 +164,34 @@
    "title": "David Rowntree, History of Toronto and County of York (1885)",
    "url": "https://historyoftoronto.ca/history/bios/yorktwpwry"
   },
+  "fs_emmad": {
+   "title": "Emma LeMee, 1910 death, Halifax (FamilySearch, free sign-in)",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:QK9S-F9YW"
+  },
+  "fs_nellie": {
+   "title": "Nellie LeMee and Bernard Heckles, 1918 marriage, Halifax (FamilySearch, free sign-in)",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:QVBK-8V1Q"
+  },
+  "fs_je21": {
+   "title": "John E. LeMee, 1921 census (FamilySearch, free sign-in)",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:X7NJ-XKLX"
+  },
+  "fs_je31": {
+   "title": "John E. LeMee, 1931 census, Toronto (FamilySearch, free sign-in)",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:6RSR-4RY9"
+  },
+  "dir87": {
+   "title": "McAlpine’s Halifax directory, 1887-88: the LeMees (Canadiana)",
+   "url": "https://www.canadiana.ca/view/oocihm.8_00225_17/198"
+  },
+  "dir00": {
+   "title": "McAlpine’s Halifax directory, 1900-01: the LeMees (Canadiana)",
+   "url": "https://www.canadiana.ca/view/oocihm.8_00225_30/325"
+  },
+  "lemeen": {
+   "title": "The surname Lemée (La Revue française de Généalogie)",
+   "url": "https://www.rfgenealogie.com/noms/lemee"
+  },
   "emma_g": {
    "title": "Emma Sarah Bates LeMee, with her 1839 baptism (Find a Grave)",
    "url": "https://www.findagrave.com/memorial/83603344/emma-sarah-lemee"
@@ -401,12 +429,13 @@
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "American-born shoemaker of French descent. He died at home, at 49 Maynard Street in Halifax, on December 29, 1917, aged 73. Nova Scotia’s official Remembrance Book counts him among the dead, “from effects of the Explosion” 23 days earlier.",
+   "note": "American-born shoemaker of French descent. In the late 1880s his shop was at 446 Upper Water Street, on the Halifax waterfront, and the family lived next door. He died at home, at 49 Maynard Street, on December 29, 1917, aged 73. Nova Scotia’s official Remembrance Book counts him among the dead, “from effects of the Explosion” 23 days earlier.",
    "sources": [
     "book",
     "will",
     "french",
-    "nsa"
+    "nsa",
+    "dir87"
    ],
    "born": "About September 1844",
    "died": "December 29, 1917"
@@ -422,14 +451,15 @@
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "Baptized at St. George’s Anglican Church in Halifax on November 3, 1839. She married William in Halifax in 1863. They are named together on a headstone at Camp Hill Cemetery, which gives her birth year as 1842.",
+   "note": "Baptized at St. George’s Anglican Church in Halifax on November 3, 1839. She married William in Halifax in 1863. They are named together on a headstone at Camp Hill Cemetery, which gives her birth year as 1842. Her death record also makes her about three years younger than the baptism does.",
    "sources": [
     "will",
     "emma_g",
+    "fs_emmad",
     "fs_bates"
    ],
    "born": "August 11, 1839",
-   "died": "1910"
+   "died": "May 12, 1910"
   },
   {
    "id": "sarah-greene",
@@ -596,17 +626,21 @@
    "id": "john-e-lemee",
    "name": "John E. LeMee",
    "relation": "2x great-grandfather",
-   "tag": "Halifax sailmaker",
+   "tag": "Sailmaker turned shipper",
    "dates": "1865–1942",
    "line": "lemee",
    "x": 1220,
    "gen": -4,
    "status": "confirmed",
    "living": false,
-   "note": "Listed as a sailmaker in the 1881 and 1901 censuses, with French ancestry. He later moved to Toronto, where he’s buried.",
+   "note": "Halifax directories list him as a sailmaker from 1887 to 1901, just as steam was replacing sail. He later moved to Toronto, where he worked as a trucker and then a shipper. In 1931, at 65, he was renting three rooms on McFarland Avenue with Margaret and their son Leo.",
    "sources": [
     "johne",
-    "wjohne"
+    "wjohne",
+    "dir87",
+    "dir00",
+    "fs_je21",
+    "fs_je31"
    ],
    "born": "October 12, 1865",
    "died": "August 2, 1942"
@@ -615,18 +649,19 @@
    "id": "margaret-fisher",
    "name": "Margaret Fisher",
    "relation": "2x great-grandmother",
-   "tag": "Nova Scotian",
+   "tag": "Halifax to Toronto",
    "dates": "1869–1945",
    "line": "lemee",
    "x": 1428,
    "gen": -4,
    "status": "confirmed",
    "living": false,
-   "note": "Married at 18 and raised a large family in Halifax before the move to Toronto.",
+   "note": "Married John in Halifax on July 14, 1887, at 18, and raised a large family there before the move to Toronto. Her daughter Nellie married in Halifax on January 2, 1918, four days after William died from the Explosion.",
    "sources": [
     "margf",
     "wjohne",
-    "fs_marg87"
+    "fs_marg87",
+    "fs_nellie"
    ],
    "born": "March 12, 1869",
    "died": "August 9, 1945"
@@ -733,12 +768,13 @@
    "gen": -3,
    "status": "confirmed",
    "living": false,
-   "note": "Moved from Halifax to Toronto with much of his family. The LeMee surname is French and is common in Brittany.",
+   "note": "Baptized in Halifax on March 5, 1906. He moved to Toronto as a boy with much of his family. Lemée is a Breton-area surname, most common in Côtes-d’Armor and Ille-et-Vilaine, and comes from an old word for a country house.",
    "sources": [
     "alph",
     "a_alph",
     "others",
-    "french"
+    "french",
+    "lemeen"
    ],
    "born": "February 28, 1906",
    "died": "October 1969"
@@ -839,7 +875,7 @@
    "gen": -2,
    "status": "confirmed",
    "living": false,
-   "note": "Eleanor’s brother. He retired after 34 years as a Toronto police officer and played tennis in Toronto and Naples, Florida. He shares a burial plot with his mother, Ila.",
+   "note": "Eleanor’s brother. He retired after 34 years as a Toronto police officer. He played tennis in Toronto and Naples, Florida, followed the Maple Leafs and enjoyed talking politics. He shares a burial plot with his mother, Ila.",
    "sources": [
     "ron",
     "ronobit"
@@ -1644,7 +1680,11 @@
    "children": [
     "william-fisher"
    ],
-   "line": "lemee"
+   "line": "lemee",
+   "others": [
+    "John Henry (born 1849)",
+    "Joseph Alexander"
+   ]
   },
   {
    "partners": [
@@ -1780,6 +1820,7 @@
    ],
    "line": "lemee",
    "others": [
+    "Nellie Heckles",
     "George (1887–1951)",
     "Emma Bragdon (1889–1968)",
     "Florence Marks (1891–1988)",
