@@ -17,10 +17,13 @@ p{margin:0;color:var(--sub)}
 .key{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;margin-top:18px;font-size:12px;color:var(--sub)}
 .key span::before{content:"";display:inline-block;width:10px;height:10px;margin-right:6px;border:2px solid var(--c);border-radius:3px}
 .key .dash::before{border-style:dashed}
+select{font:inherit;color:var(--ink);max-width:100%;padding:4px 8px;border:1px solid var(--line);border-radius:6px;background:var(--card)}
+.find{display:flex;align-items:center;gap:8px;margin-top:18px;font-size:12px;color:var(--sub)}
+#tree.picked i:not(.on){opacity:.28}#tree.picked .person:not(.on,:hover,:focus-visible){border-color:color-mix(in srgb,var(--c) 30%,var(--card))}#tree.picked .person:not(.on,:hover,:focus-visible)>*{opacity:.4}#tree i.on{z-index:1}#tree .person{z-index:2}
 button{font:inherit;color:inherit;cursor:pointer}
 #fit{margin-left:auto;padding:4px 10px;border:1px solid var(--line);border-radius:6px;background:none}
 .scroll{overflow:auto;border-block:1px solid var(--line);overscroll-behavior-x:contain}
-.scroll:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.scroll:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 #size{position:relative;margin:auto}
 #tree{position:absolute;top:0;left:0;transform-origin:0 0}
 #tree i{position:absolute;background:var(--c)}
@@ -36,7 +39,9 @@ button{font:inherit;color:inherit;cursor:pointer}
 #info h2{margin:0;font-size:16px;font-weight:600;padding-right:52px}
 #info p{margin-top:6px;font-size:14px}#info ul{margin:10px 0 0;padding:0;list-style:none}#info li{padding:2px 0;font-size:12px;color:var(--sub)}
 #info li a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
-#info button{position:absolute;top:10px;right:10px;padding:4px 10px;border:0;background:none;color:var(--sub);font-size:12px}
+#info dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin:10px 0 0;font-size:13px}#info dt{color:var(--sub)}#info dd{margin:0}
+#info dd button{padding:0;border:0;background:none;color:var(--accent);text-decoration:underline;text-underline-offset:2px;text-align:left}
+#close{position:absolute;top:10px;right:10px;padding:4px 10px;border:0;background:none;color:var(--sub);font-size:12px}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -44,35 +49,58 @@ button{font:inherit;color:inherit;cursor:pointer}
 <header class="head">
 <a href="/">← Eric Connelly</a>
 <h1>Family tree</h1>
-<p>Scottish and probably Irish on the Connelly side. French Canadian and English on the LeMee and Rowntree side. Select anyone for their story and sources.</p>
+<p>Scottish and probably Irish on the Connelly side. French Canadian and English on the LeMee and Rowntree side. Select anyone to see their story, sources and line to Eric.</p>
+<label class="find">Find someone <select id="find"><option value="">Choose a name</option></select></label>
 <div class="key" id="key"></div>
 </header>
 <main>
 <div class="scroll" id="scroll" tabindex="0" role="region" aria-label="Family tree, scrolls sideways"><div id="size"><div id="tree"></div></div></div>
 </main>
 <footer class="foot"><a href="https://github.com/ericcgeerts/MyWebsite/blob/main/family-tree/sources.md">Research notes</a> &nbsp; <a href="/family-tree/people.json">Data</a></footer>
-<section id="info" aria-live="polite" hidden><button type="button" id="close">Close</button><h2></h2><p class="rel"></p><p class="note"></p><ul></ul></section>
+<section id="info" aria-live="polite" hidden><button type="button" id="close">Close</button><h2></h2><p class="rel"></p><p class="note"></p><dl></dl><ul></ul></section>
 <noscript><p class="head">The tree needs JavaScript. The research notes above have the same information.</p></noscript>
 <script>
 const CW=168,CH=92,ROW=158,PAD=28,$=s=>document.querySelector(s);
 const STATUS={likely:'Likely, but not proven by a direct record.',unverified:'Unverified suggestion.'};
 const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e};
-fetch('/family-tree/people.json?v=2',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
+fetch('/family-tree/people.json?v=3',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
   const tree=$('#tree'),by=Object.fromEntries(d.people.map(p=>[p.id,p]));
   const top=Math.min(...d.people.map(p=>p.gen)),rows=Math.max(...d.people.map(p=>p.gen))-top;
   const left=Math.min(...d.people.map(p=>p.x))-CW/2-PAD,W=Math.max(...d.people.map(p=>p.x))+CW/2+PAD-left,H=PAD*2+rows*ROW+CH;
   const X=p=>p.x-left,Y=p=>PAD+(p.gen-top)*ROW;
-  const seg=(x1,y1,x2,y2,c)=>{const i=el('i');i.style.cssText=`left:${Math.min(x1,x2)-1}px;top:${Math.min(y1,y2)-1}px;width:${Math.abs(x2-x1)+2}px;height:${Math.abs(y2-y1)+2}px;--c:var(--${c})`;tree.append(i)};
+  const edges=[];
+  const seg=(x1,y1,x2,y2,c,u,k)=>{const i=el('i');edges.push([i,u,k]);i.style.cssText=`left:${Math.min(x1,x2)-1}px;top:${Math.min(y1,y2)-1}px;width:${Math.abs(x2-x1)+2}px;height:${Math.abs(y2-y1)+2}px;--c:var(--${c})`;tree.append(i)};
   for(const u of d.unions){
     const a=u.partners.map(i=>by[i]),k=u.children.map(i=>by[i]),y=Y(a[0]);
-    if(a[1])seg(X(a[0]),y+CH/2,X(a[1]),y+CH/2,u.line);
+    if(a[1])seg(X(a[0]),y+CH/2,X(a[1]),y+CH/2,u.line,u);
     if(!k.length)continue;
-    const mid=u.drop!=null?u.drop-left:a[1]?(X(a[0])+X(a[1]))/2:X(a[0]),bus=Y(k[0])-(ROW-CH)/2,xs=[mid,...k.map(X)];
-    seg(mid,y+(a[1]?CH/2:CH),mid,bus,u.line);seg(Math.min(...xs),bus,Math.max(...xs),bus,u.line);
-    k.forEach(c=>seg(X(c),bus,X(c),Y(c),u.line));
+    const mid=u.drop!=null?u.drop-left:a[1]?(X(a[0])+X(a[1]))/2:X(a[0]),bus=Y(k[0])-(ROW-CH)/2;
+    k.forEach(c=>{seg(mid,y+(a[1]?CH/2:CH),mid,bus,u.line,u,c.id);seg(mid,bus,X(c),bus,u.line,u,c.id);seg(X(c),bus,X(c),Y(c),u.line,u,c.id)});
   }
+  // Shortest route from anyone to Eric, through parents, children and partners.
+  const route=id=>{
+    const from={[id]:null},queue=[id];
+    for(const n of queue){
+      if(n==='eric')break;
+      for(const u of d.unions){
+        const all=[...u.partners,...u.children];if(!all.includes(n))continue;
+        const next=u.partners.includes(n)?all:u.partners;
+        for(const m of next)if(!(m in from)){from[m]=[n,u];queue.push(m)}
+      }
+    }
+    const steps=[];let n='eric';while(from[n]){steps.unshift([from[n][0],n,from[n][1]]);n=from[n][0]}
+    return steps;
+  };
+  const light=id=>{
+    const steps=route(id),on=new Set([id,...steps.map(s=>s[1])]);
+    tree.classList.add('picked');
+    for(const p of d.people)cards[p.id].classList.toggle('on',on.has(p.id));
+    for(const [i,u,k] of edges)i.classList.toggle('on',steps.some(([a,b,w])=>w===u&&(!k||(k===a||k===b))));
+    return [id,...steps.map(s=>s[1])];
+  };
+  const cards={};
   let open=null;
-  const shut=()=>{if(!open)return;open.setAttribute('aria-expanded','false');open=null;$('#info').hidden=true};
+  const shut=()=>{if(!open)return;open.setAttribute('aria-expanded','false');open=null;$('#info').hidden=true;tree.classList.remove('picked');$('#find').value=''};
   for(const p of [...d.people].sort((a,b)=>b.gen-a.gen||a.x-b.x)){
     const b=el('button','person'+(p.status==='unverified'?' unverified':'')+(p.line==='eric'?' me':''));
     b.type='button';b.setAttribute('aria-expanded','false');
@@ -83,10 +111,32 @@ fetch('/family-tree/people.json?v=2',{cache:'no-cache'}).then(r=>{if(!r.ok)throw
       $('#info h2').textContent=p.name;$('#info .rel').textContent=[p.relation,p.born&&'Born '+p.born.replace('About','about'),p.died&&'Died '+p.died].filter(Boolean).join(' · ');
       $('#info .note').textContent=[p.note||(p.living?'Living relatives are shown by first name only, without dates.':''),STATUS[p.status]].filter(Boolean).join(' ');
       const ul=$('#info ul');ul.replaceChildren(...p.sources.map(id=>{const s=d.sources[id],li=el('li');if(s.url){const a=el('a','',s.title+' ↗');a.href=s.url;li.append(a)}else li.textContent=s.title;return li}));
-      $('#info').hidden=false;
+      const dl=$('#info dl');dl.replaceChildren();
+      const row=(label,ids,more=[],sep=', ')=>{
+        if(!ids.length&&!more.length)return;
+        const dd=el('dd');[...ids,...more].forEach((v,n)=>{if(n)dd.append(sep);if(n<ids.length){const q=el('button','',by[v].name);q.type='button';q.onclick=()=>go(v);dd.append(q)}else dd.append(v.replace('–','\u2060–\u2060'))});
+        dl.append(el('dt','',label),dd);
+      };
+      const mine=d.unions.filter(u=>u.partners.includes(p.id)),up=d.unions.find(u=>u.children.includes(p.id));
+      const line=light(p.id);
+      row('Parents',up?up.partners:[]);
+      row('Partner',mine.flatMap(u=>u.partners).filter(i=>i!==p.id));
+      row('Children',mine.flatMap(u=>u.children),mine.flatMap(u=>u.others||[]));
+      if(up)row('Siblings',up.children.filter(i=>i!==p.id),up.others||[]);
+      if(line.length>2)row('Line to Eric',line.slice(1),[],' → ');
+      $('#find').value=p.id;$('#info').scrollTop=0;$('#info').hidden=false;
     };
-    tree.append(b);
+    cards[p.id]=b;tree.append(b);
   }
+  const go=id=>{
+    const b=cards[id];if(open!==b)b.click();
+    const z=fitted?Math.min(1,box.clientWidth/W):1,calm=matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
+    box.scrollTo({left:X(by[id])*z-box.clientWidth/2,behavior:calm});
+    scrollTo({top:box.getBoundingClientRect().top+scrollY+Y(by[id])*z-90,behavior:calm});
+    b.focus({preventScroll:true});
+  };
+  for(const p of [...d.people].sort((a,b)=>a.name.localeCompare(b.name)||a.gen-b.gen)){const o=el('option','',p.name+(p.relation?', '+p.relation.replace(/^[A-Z]/,c=>/^(Mary|Larry|Kelly|David)/.test(p.relation)?c:c.toLowerCase()):''));o.value=p.id;$('#find').append(o)}
+  $('#find').onchange=e=>{const id=e.target.value;id?go(id):shut()};
   $('#close').onclick=()=>{const b=open;shut();b&&b.focus()};
   addEventListener('keydown',e=>{if(e.key==='Escape'&&open){const b=open;shut();b.focus()}});
   for(const [id,t] of Object.entries(d.lines)){const s=el('span','',t);s.style.setProperty('--c',`var(--${id})`);$('#key').append(s)}

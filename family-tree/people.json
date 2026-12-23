@@ -122,7 +122,7 @@
   },
   "mpg": {
    "title": "David Rowntree, Mount Pleasant Group cemetery stories",
-   "url": "https://www.mountpleasantgroup.com/story-archives/rowntree-david"
+   "url": "https://www.mountpleasantgroup.com/node/665"
   },
   "ehs": {
    "title": "The Rowntree Family, Etobicoke Historical Society",
@@ -131,6 +131,26 @@
   "wgeorge": {
    "title": "George Albert Lemée, WikiTree, with census records",
    "url": "https://www.wikitree.com/wiki/Lem%C3%A9e-13"
+  },
+  "nsa": {
+   "title": "William LeMee, Halifax Explosion list, Nova Scotia Archives",
+   "url": "https://archives.novascotia.ca/remembrance/list/?ID=941"
+  },
+  "a_elijah": {
+   "title": "Elijah Rowntree, Ancestry compiled record",
+   "url": "https://www.ancestry.com/genealogy/records/results?firstName=elijah&lastName=rowntree"
+  },
+  "a_sarahr": {
+   "title": "Sarah Rossiter, Ancestry compiled record",
+   "url": "https://www.ancestry.com/genealogy/records/results?firstName=sarah&lastName=rossiter&birthYear=1840"
+  },
+  "rbook": {
+   "title": "The Rowntree Book (1985), Ontario Genealogical Society catalogue",
+   "url": "https://vitacollections.ca/ogscollections/2734362/data"
+  },
+  "malone81": {
+   "title": "Edward Malone household, 1881 census, Glasgow",
+   "url": "https://findmypast.com.au/1881-census/edward-malone-0028057156"
   },
   "card": {
    "title": "Larry's business card, kept by the family",
@@ -202,7 +222,8 @@
    "note": "Sailed to Canada in 1832 with his wife and seven children. An eighth, Rachel, was born and died on the voyage. They farmed in what is now downtown Toronto, then bought land by the Humber River. After Mary died he went back to England and remarried.",
    "sources": [
     "johnr",
-    "ehs"
+    "ehs",
+    "rbook"
    ],
    "born": "February 1790",
    "died": "December 12, 1868"
@@ -275,11 +296,12 @@
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "American-born shoemaker of French descent. He died at home on December 29, 1917, aged 73. Nova Scotia’s official Remembrance Book counts him among the dead, “from effects of the Explosion” 23 days earlier.",
+   "note": "American-born shoemaker of French descent. He died at home, at 49 Maynard Street in Halifax, on December 29, 1917, aged 73. Nova Scotia’s official Remembrance Book counts him among the dead, “from effects of the Explosion” 23 days earlier.",
    "sources": [
     "book",
     "will",
-    "french"
+    "french",
+    "nsa"
    ],
    "born": "About September 1844",
    "died": "December 29, 1917"
@@ -331,7 +353,7 @@
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "Came to Canada at 12. He farmed near Old Weston Road in Toronto, ran a brickyard, and bred prize-winning Clydesdales. He also judged horses and cattle at Toronto shows. Rowntree Avenue runs through the old farm, and his 1887 brick house was still standing there when the cemetery wrote his story.",
+   "note": "Came to Canada at 12. He farmed 200 acres near Old Weston Road in Toronto, ran a brickyard, and bred prize-winning Clydesdales. One won best Canadian yearling draft colt in 1878. He was elected a school trustee in 1874. When he turned 80 he had 60 grandchildren and 13 great-grandchildren. Rowntree Avenue runs through the old farm.",
    "sources": [
     "david",
     "mpg"
@@ -353,10 +375,11 @@
    "note": "She was the niece of David’s first wife, Sarah Lee. She married him in 1866, two years after her aunt died.",
    "sources": [
     "sarahm",
-    "mpg"
+    "mpg",
+    "a_sarahr"
    ],
-   "born": "1840",
-   "died": "1918"
+   "born": "June 18, 1840",
+   "died": "May 20, 1918"
   },
   {
    "id": "joseph-rowntree",
@@ -430,9 +453,10 @@
    "gen": -4,
    "status": "likely",
    "living": false,
-   "note": "Named as Margaret’s father. Malone is an Irish name, so the family probably came to Glasgow from Ireland.",
+   "note": "Named as Margaret’s father. The 1881 census lists an Irish-born Edward Malone, 29, in Glasgow’s Camlachie district with an English-born wife named Margaret. They may be this couple, but that isn’t proven.",
    "sources": [
-    "a_marg"
+    "a_marg",
+    "malone81"
    ],
    "born": "",
    "died": ""
@@ -498,19 +522,21 @@
    "id": "elijah-rowntree",
    "name": "Elijah Rowntree",
    "relation": "2x great-grandfather",
-   "tag": "Torontonian",
+   "tag": "Inherited the homestead",
    "dates": "1878–1957",
    "line": "lemee",
    "x": 2044,
    "gen": -4,
    "status": "confirmed",
    "living": false,
-   "note": "One of David’s youngest children. He and his brother Elisha share a birth year, so they may have been twins.",
+   "note": "He and Elisha were twins, among the youngest of David’s 21 children. Elijah inherited the family homestead near St. Clair Avenue and Old Weston Road.",
    "sources": [
-    "elijah"
+    "elijah",
+    "mpg",
+    "a_elijah"
    ],
-   "born": "1878",
-   "died": "1957"
+   "born": "October 22, 1878",
+   "died": "August 25, 1957"
   },
   {
    "id": "lulu-davis",
@@ -555,19 +581,19 @@
    "name": "Margaret Malone",
    "relation": "Great-grandmother",
    "tag": "Scottish, mother of seven",
-   "dates": "1889–1975",
+   "dates": "1888–1975",
    "line": "connelly",
    "x": 908,
    "gen": -3,
    "status": "likely",
    "living": false,
-   "note": "Left Glasgow for Ontario with John. She outlived him by 22 years. Ancestry lists seven children.",
+   "note": "Left Glasgow for Ontario with John. She outlived him by 22 years. Ancestry lists seven children. Her grave gives 1888 as her birth year, and Ancestry gives September 28, 1889.",
    "sources": [
     "margaret",
     "a_marg",
     "tree"
    ],
-   "born": "September 28, 1889",
+   "born": "1888",
    "died": "1975"
   },
   {
@@ -619,9 +645,9 @@
    "line": "violet",
    "x": 308,
    "gen": -2,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
-   "note": "Died in her mid-twenties. The dates come from a Violet Connelly buried in the cemetery where Larry was buried. The name, place and timing fit, but no record links the two.",
+   "note": "Died in her mid-twenties. She is buried at Holy Cross Cemetery in Thornhill, the cemetery where Larry was later buried.",
    "sources": [
     "violet",
     "egan",
@@ -985,7 +1011,14 @@
     "david-rowntree",
     "joseph-rowntree"
    ],
-   "line": "lemee"
+   "line": "lemee",
+   "others": [
+    "George (1818–1854)",
+    "John Jr. (1821–1867)",
+    "Elizabeth Foster (1824–1906)",
+    "Mary Miller (1826–1852)",
+    "Jane Modeland (1828–1856)"
+   ]
   },
   {
    "partners": [
@@ -1005,7 +1038,14 @@
    "children": [
     "john-e-lemee"
    ],
-   "line": "lemee"
+   "line": "lemee",
+   "others": [
+    "William N.",
+    "Laura M.",
+    "Blanche E.",
+    "Emma",
+    "George"
+   ]
   },
   {
    "partners": [
@@ -1025,7 +1065,18 @@
    "children": [
     "elijah-rowntree"
    ],
-   "line": "lemee"
+   "line": "lemee",
+   "others": [
+    "Jane Lankin (1866–1927)",
+    "Elizabeth Irvine (1868–1940)",
+    "Jeremiah (1869–1892)",
+    "Mary Watt (1870–1925)",
+    "Benjamin (1873–1886)",
+    "Josiah (1875–1928)",
+    "Elisha (1878–1947)",
+    "Annie Watt (1881–1938)",
+    "Annie Elizabeth (1885–1956)"
+   ]
   },
   {
    "partners": [
@@ -1055,7 +1106,15 @@
    "children": [
     "alphonse-lemee"
    ],
-   "line": "lemee"
+   "line": "lemee",
+   "others": [
+    "George (1887–1951)",
+    "Emma Bragdon (1889–1968)",
+    "Florence Marks (1891–1988)",
+    "Joseph (1899–1947)",
+    "Leo (1907–1974)",
+    "Frederick (1909–1965)"
+   ]
   },
   {
    "partners": [
@@ -1065,7 +1124,10 @@
    "children": [
     "ila-rowntree"
    ],
-   "line": "lemee"
+   "line": "lemee",
+   "others": [
+    "Kenneth (1912–1913)"
+   ]
   },
   {
    "partners": [
@@ -1086,7 +1148,10 @@
     "eleanor",
     "ronald"
    ],
-   "line": "lemee"
+   "line": "lemee",
+   "others": [
+    "a baby girl (1934)"
+   ]
   },
   {
    "partners": [

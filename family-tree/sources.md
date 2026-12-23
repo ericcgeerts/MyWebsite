@@ -14,6 +14,7 @@ This folder keeps the research behind [/family-tree.html](https://ericconnelly.m
 3. Don't add anything taken from private email or messages. Larry's business card is the one exception.
 4. Every new person needs at least one source in `people.json`.
 5. Cards show a short `tag` with nationality or something notable, then the years in `dates`. Full dates go in `born` and `died`. Leave all three date fields empty for living people.
+   Children who aren't on the tree go in a union's `others` list, but only if they have died.
 6. Use `status` honestly:
    - `confirmed`: an obituary, a grave page with family links, or first-hand family knowledge
    - `likely`: several clues agree, but no direct record has been seen
@@ -30,11 +31,11 @@ This folder keeps the research behind [/family-tree.html](https://ericconnelly.m
 - Larry's business card names him as President of EM Plastics & Electric Products Limited, 430 Norfinch Drive, Downsview. The company was [incorporated in 1967](https://www.can1business.com/en/company/Inactive-Amalgamated/Em-Plastic-Electric-Products-Limited) and [still operates](https://ca.linkedin.com/company/em_plastic_electric). Nothing found says whether he founded it or when he ran it.
 - Eric's Ancestry tree gives Larry's death as August 20, 2012. The obituary says September 20, so use September.
 
-### Violet (likely)
+### Violet
 
 - Eric said she died long before Eleanor.
 - A [Violet Connelly, 1932–1958](https://www.findagrave.com/memorial/215872766/violet-connelly), is buried in Section 6 of Holy Cross Cemetery, Thornhill. The obituary gives the same cemetery for Larry's burial.
-- Still needed: a record naming Larry as her husband, and her maiden name.
+- On December 23, 2026, Eric said to trust the graves, so she is marked `confirmed`. A record naming Larry as her husband, and her maiden name, would still be worth finding.
 
 ### Eleanor Deloris LeMee
 
@@ -50,13 +51,18 @@ This folder keeps the research behind [/family-tree.html](https://ericconnelly.m
 - [John E.](https://www.findagrave.com/memorial/285960048/john_e-lemee) was born in 1865 according to his grave page. [WikiTree](https://www.wikitree.com/wiki/Lem%C3%A9e-14) says about 1870, and notes that census ages disagree. It cites his 1887 marriage record, which names his father as William.
 - The 1887 marriage record, transcribed on WikiTree, names Margaret Fisher's parents as William and Sarah. That is the only source for William Fisher.
 - [William LeMee](https://www.wikitree.com/wiki/Lem%C3%A9e-15) died on December 29, 1917. WikiTree suspected the Halifax Explosion but wasn't sure the death record was his. The official [Remembrance Book data](https://data.novascotia.ca/resource/5rdj-x7jn.json?$q=lemee) settles it. It lists William Lemee, 73, a cobbler who died at home on that date "from effects of the Explosion".
+- The [Nova Scotia Archives entry](https://archives.novascotia.ca/remembrance/list/?ID=941) adds his address, 49 Maynard Street, and children Blanche, Emma and George. Blanche is also on the family headstone at Camp Hill, which ties the two records together. The Halifax Relief Commission has a claim file, number 744.
 - Occupations and French ancestry come from the 1881 and 1901 censuses, transcribed on WikiTree. John E. was a sailmaker and William a shoemaker.
 
 ### Rowntree line (Cumbria, then Toronto)
 
 - Grave pages link each step: [Ila](https://www.findagrave.com/memorial/273323653/ila-marie-lemee), [Elijah](https://www.findagrave.com/memorial/66364228/elijah-rowntree), [David](https://www.findagrave.com/memorial/66363516/david-rowntree), then [John](https://www.findagrave.com/memorial/164208636/john-rowntree) and [Mary Bell](https://www.findagrave.com/memorial/97335263/mary-rowntree).
 - David's brother [Joseph](https://www.findagrave.com/memorial/66938731/joseph-rowntree) built the mills that [Rowntree Mills Park](https://www.emeryvillagevoice.ca/Yesterday-and-Today--River-Bend---Rowntree-Mills-Park) is named after. A [local history](https://emeryvillagevoice.ca/Yesterday-and-Today--Rowntree-Family) says the mill owner came from Cumbria and married Ann McGhee. The grave page matches on both points.
-- David's horses, brickyard and house come from the [cemetery's story about him](https://www.mountpleasantgroup.com/story-archives/rowntree-david) and his grave page. The two disagree on the farm's size: 200 acres or 100.
+- David's horses, brickyard and house come from the [cemetery's story about him](https://www.mountpleasantgroup.com/node/665) and his grave page. The story says he lived on his father's 100 acres in Etobicoke, then got 200 of his own.
+- The same story confirms Elijah and Elisha were twins and says Elijah inherited the homestead. It gives his birth year as 1897. That looks like a slip for 1878, the year on his grave.
+- Exact dates for [Elijah](https://www.ancestry.com/genealogy/records/results?firstName=elijah&lastName=rowntree) and [Sarah Rossiter](https://www.ancestry.com/genealogy/records/results?firstName=sarah&lastName=rossiter&birthYear=1840) come from Ancestry compiled records and match the years on their graves. Elijah's record names his mother as Sarah Lee, but his grave page and the dates point to Sarah Rossiter. Sarah Lee died in 1864.
+- Ancestry gives David's birth as December 23, 1819. The tree uses December 4, from his grave page. Ancestry also has a Joseph Rowntree born August 14, 1816, but his father is Thomas, so that date wasn't used.
+- [*The Rowntree Book*](https://vitacollections.ca/ogscollections/2734362/data) (1985, 221 pages) covers John's descendants. The text isn't online. Its subject list includes a Davis family, so it may name Lulu's parents.
 - The [Etobicoke Historical Society](https://www.etobicokehistorical.com/rowntree-family.html) also covers John and Joseph.
 - This isn't known to be the same family as the Rowntree's chocolate makers of York.
 
@@ -68,6 +74,8 @@ This folder keeps the research behind [/family-tree.html](https://ericconnelly.m
 - [John, 1889–1953](https://www.findagrave.com/memorial/285249748/john-connelly), and [Margaret, 1888–1975](https://www.findagrave.com/memorial/285249763/margaret-connelly), are both buried at Mount Hope Cemetery, Toronto.
 - Ancestry's compiled records name [John's parents](https://www.ancestry.com/genealogy/records/john-connelly-24-475gq3) as Francis Connelly and Alice Logan, and [Margaret's parents](https://www.ancestry.com/genealogy/records/margaret-malone-24-23bglsh) as Edward Malone and Margaret Muldoon.
 - "Probably Irish" rests on the surnames Connelly, Malone and Muldoon and on Glasgow's large Irish population. No Irish-born ancestor has been found yet.
+- Margaret Malone's grave says 1888 and Ancestry says September 28, 1889. The tree uses the grave.
+- **Possible Irish link, not proven.** The 1881 census has an [Edward Malone](https://findmypast.com.au/1881-census/edward-malone-0028057156), 29 and born in Ireland, in Camlachie, Glasgow, with his wife Margaret, 29 and born in England. Their children were Catherine, Hugh and Patrick. Margaret's later birth would fit. But the same census has an unmarried [Margaret Muldoon](https://findmypast.com.au/1881-census/margaret-muldoon-0028022307), 21 and born in Ireland, in nearby Bridgeton. She could be the mother instead. The couple's marriage record would settle it.
 - John Connelly and Rose Ann Marne, as Francis's parents, are only an Ancestry suggestion.
 
 ## Open questions
@@ -78,7 +86,7 @@ This folder keeps the research behind [/family-tree.html](https://ericconnelly.m
 - Does a 1931 census page list Larry, or an older sibling, with John and Margaret?
 - Who was William Fisher, Sarah Greene's husband?
 - Which Connelly, Malone or Muldoon came over from Ireland, and from where?
-- Who were Lulu Davis's parents?
+- Who were Lulu Davis's parents? Try *The Rowntree Book*.
 - When did Mary die?
 
 ## Where to look next
@@ -86,5 +94,6 @@ This folder keeps the research behind [/family-tree.html](https://ericconnelly.m
 - **Ancestry (needs a paid membership):** Eleanor's obituary in the "Canada, Obituary Collection", which names Larry as her husband. Also the 1931 census page for John and Margaret, and Alphonse and Ila's Ontario marriage record.
 - **FamilySearch (free account):** Ontario marriages, and Nova Scotia births, marriages and deaths.
 - **Nova Scotia Archives (free):** William LeMee's 1917 death certificate, and his notice in the Halifax Herald, December 31, 1917, page 5.
-- **ScotlandsPeople (paid per record):** the marriages of John Connelly and Margaret Malone, and of Francis Connelly and Alice Logan.
+- **Toronto Reference Library:** *The Rowntree Book*, call number 929.2 Rowntree -M 1985.
+- **ScotlandsPeople (paid per record):** the marriage of Edward Malone and Margaret Muldoon, and Margaret's 1888 or 1889 birth. Also the marriages of John Connelly and Margaret Malone, and of Francis Connelly and Alice Logan.
 - **Holy Cross Cemetery, Thornhill:** the office can confirm who shares Larry's plot.
