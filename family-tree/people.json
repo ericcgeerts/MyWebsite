@@ -152,6 +152,18 @@
    "title": "Edward Malone household, 1881 census, Glasgow",
    "url": "https://findmypast.com.au/1881-census/edward-malone-0028057156"
   },
+  "fishmar": {
+   "title": "1865 marriage of William James Fisher and Sarah Green, St. Mary’s, Halifax",
+   "url": "https://ngb.chebucto.org/Parish/oc-halifax-rc-nfld-marriages1830-1900-oc.shtml"
+  },
+  "verde": {
+   "title": "The Greens of Point Verde, Placentia, Library and Archives Canada",
+   "url": "https://epe.lac-bac.gc.ca/100/205/301/ic/cdc/placentia/pntvrd.htm"
+  },
+  "h1885": {
+   "title": "David Rowntree, History of Toronto and County of York (1885)",
+   "url": "https://historyoftoronto.ca/history/bios/yorktwpwry"
+  },
   "card": {
    "title": "Larry's business card, kept by the family",
    "url": null
@@ -192,18 +204,20 @@
  "people": [
   {
    "id": "william-fisher",
-   "name": "William Fisher",
+   "name": "William James Fisher",
    "relation": "3x great-grandfather",
-   "tag": "",
+   "tag": "Haligonian",
    "dates": "",
    "line": "lemee",
    "x": 1532,
    "gen": -5,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
-   "note": "Named as Margaret’s father in her 1887 marriage record. Nothing else is known yet.",
+   "note": "Born in Halifax. He married Sarah Green at St. Mary’s, the Catholic basilica there, on November 5, 1865. Their first child was born the next year.",
    "sources": [
-    "wjohne"
+    "fishmar",
+    "wjohne",
+    "sarahg"
    ],
    "born": "",
    "died": ""
@@ -215,15 +229,16 @@
    "tag": "English settler, 1832",
    "dates": "1790–1868",
    "line": "lemee",
-   "x": 1836,
+   "x": 2044,
    "gen": -6,
    "status": "confirmed",
    "living": false,
-   "note": "Sailed to Canada in 1832 with his wife and seven children. An eighth, Rachel, was born and died on the voyage. They farmed in what is now downtown Toronto, then bought land by the Humber River. After Mary died he went back to England and remarried.",
+   "note": "Sailed to Canada in 1832 with his wife and seven children. An eighth, Rachel, was born and died on the voyage. They farmed in what is now downtown Toronto, then bought land by the Humber River. He once brought his son David a fine horse, named Cumberland, from a trip back to England. After Mary died he moved home and remarried.",
    "sources": [
     "johnr",
     "ehs",
-    "rbook"
+    "rbook",
+    "mpg"
    ],
    "born": "February 1790",
    "died": "December 12, 1868"
@@ -235,7 +250,7 @@
    "tag": "English settler, 1832",
    "dates": "1791–1850",
    "line": "lemee",
-   "x": 2044,
+   "x": 2252,
    "gen": -6,
    "status": "confirmed",
    "living": false,
@@ -335,9 +350,10 @@
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "Moved from St. John’s to Halifax, where she lived to 85.",
+   "note": "Came to Halifax from Newfoundland and lived to 85. Her marriage record says she was from Placentia, the old French capital. Her grave page says St. John’s.",
    "sources": [
-    "sarahg"
+    "sarahg",
+    "fishmar"
    ],
    "born": "March 1842",
    "died": "September 9, 1927"
@@ -353,10 +369,11 @@
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "Came to Canada at 12. He farmed 200 acres near Old Weston Road in Toronto, ran a brickyard, and bred prize-winning Clydesdales. One won best Canadian yearling draft colt in 1878. He was elected a school trustee in 1874. When he turned 80 he had 60 grandchildren and 13 great-grandchildren. Rowntree Avenue runs through the old farm.",
+   "note": "Came to Canada at 12. He farmed near Old Weston Road in Toronto, ran a brickyard, and bred prize-winning Clydesdales. One won best Canadian yearling draft colt in 1878. He was elected a school trustee in 1874. When he turned 80 he had 60 grandchildren and 13 great-grandchildren. Rowntree Avenue runs through the old farm.",
    "sources": [
     "david",
-    "mpg"
+    "mpg",
+    "h1885"
    ],
    "born": "December 4, 1819",
    "died": "March 30, 1904"
@@ -372,11 +389,12 @@
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "She was the niece of David’s first wife, Sarah Lee. She married him in 1866, two years after her aunt died.",
+   "note": "She was the niece of David’s first wife, Sarah Lee. She married him in 1866, two years after her aunt died. An 1885 county history says she was born in England.",
    "sources": [
     "sarahm",
     "mpg",
-    "a_sarahr"
+    "a_sarahr",
+    "h1885"
    ],
    "born": "June 18, 1840",
    "died": "May 20, 1918"
@@ -400,7 +418,7 @@
     "park",
     "ehs"
    ],
-   "born": "1816",
+   "born": "About July 1816",
    "died": "June 2, 1881"
   },
   {
@@ -999,9 +1017,105 @@
    ],
    "born": "",
    "died": ""
+  },
+  {
+   "id": "joseph-fisher",
+   "name": "Joseph Fisher",
+   "relation": "4x great-grandfather",
+   "tag": "",
+   "dates": "",
+   "line": "lemee",
+   "x": 1228,
+   "gen": -6,
+   "status": "likely",
+   "living": false,
+   "note": "Named as William’s father when William married in Halifax in 1865. William was born in Halifax.",
+   "sources": [
+    "fishmar"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "elizabeth-lyndsay",
+   "name": "Elizabeth Lyndsay",
+   "relation": "4x great-grandmother",
+   "tag": "",
+   "dates": "",
+   "line": "lemee",
+   "x": 1436,
+   "gen": -6,
+   "status": "likely",
+   "living": false,
+   "note": "Named as William’s mother in his 1865 marriage record. Lyndsay is an old spelling of Lindsay.",
+   "sources": [
+    "fishmar"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "john-green",
+   "name": "John Green",
+   "relation": "4x great-grandfather",
+   "tag": "Placentia, Newfoundland",
+   "dates": "",
+   "line": "lemee",
+   "x": 1636,
+   "gen": -6,
+   "status": "likely",
+   "living": false,
+   "note": "Named as Sarah’s father in her 1865 marriage record. A Quaker family of Greens with American Loyalist roots bought Point Verde, just outside Placentia, in 1803. He may have been one of them.",
+   "sources": [
+    "fishmar",
+    "verde"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "mary-miller",
+   "name": "Mary Miller",
+   "relation": "4x great-grandmother",
+   "tag": "Placentia, Newfoundland",
+   "dates": "",
+   "line": "lemee",
+   "x": 1844,
+   "gen": -6,
+   "status": "likely",
+   "living": false,
+   "note": "Named as Sarah’s mother in her 1865 marriage record. Another daughter, Margaret, married Thomas McCready in Halifax in 1878.",
+   "sources": [
+    "fishmar"
+   ],
+   "born": "",
+   "died": ""
   }
  ],
  "unions": [
+  {
+   "partners": [
+    "joseph-fisher",
+    "elizabeth-lyndsay"
+   ],
+   "children": [
+    "william-fisher"
+   ],
+   "line": "lemee"
+  },
+  {
+   "partners": [
+    "john-green",
+    "mary-miller"
+   ],
+   "children": [
+    "sarah-greene"
+   ],
+   "line": "lemee",
+   "others": [
+    "Margaret McCready"
+   ]
+  },
   {
    "partners": [
     "john-rowntree",
@@ -1055,7 +1169,13 @@
    "children": [
     "margaret-fisher"
    ],
-   "line": "lemee"
+   "line": "lemee",
+   "others": [
+    "William H. (1866–1926)",
+    "Annie Moody (1877–1944)",
+    "Ellen (1879–1948)",
+    "Emma Cash (1881–1967)"
+   ]
   },
   {
    "partners": [

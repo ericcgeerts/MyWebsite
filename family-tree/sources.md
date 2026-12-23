@@ -49,7 +49,11 @@ This folder keeps the research behind [/family-tree.html](https://ericconnelly.m
 - [Alphonse](https://www.findagrave.com/memorial/276495213/alphonse-lemee) links to his parents, John E. LeMee and Margaret Fisher, and to six siblings.
 - His death in October 1969 is given as the 21st in one Ancestry record and the 30th in another tree.
 - [John E.](https://www.findagrave.com/memorial/285960048/john_e-lemee) was born in 1865 according to his grave page. [WikiTree](https://www.wikitree.com/wiki/Lem%C3%A9e-14) says about 1870, and notes that census ages disagree. It cites his 1887 marriage record, which names his father as William.
-- The 1887 marriage record, transcribed on WikiTree, names Margaret Fisher's parents as William and Sarah. That is the only source for William Fisher.
+- The 1887 marriage record, transcribed on WikiTree, names Margaret Fisher's parents as William and Sarah.
+- **Fisher and Greene parents, found December 23, 2026.** An [1865 marriage at St. Mary's, Halifax](https://ngb.chebucto.org/Parish/oc-halifax-rc-nfld-marriages1830-1900-oc.shtml) (number M98, November 5) joins William James Fisher, born in Halifax to Joseph Fisher and Elizabeth Lyndsay, and Sarah Green, born in Placentia, Newfoundland, to John Green and Mary Miller. It fits [Sarah Greene Fisher's grave page](https://www.findagrave.com/memorial/288430154/sarah-fisher): the same names, a Newfoundland birth, life in Halifax, a Catholic cemetery, and a first child born in 1866. One mismatch: the grave page says St. John's, not Placentia. The parents are marked `likely` because this is a transcription and the match is by name.
+- The same list has a sister, Margaret Green, daughter of John Green and Mary Ann Miller of Placentia, who married Thomas McCready on November 14, 1878.
+- [Point Verde](https://epe.lac-bac.gc.ca/100/205/301/ic/cdc/placentia/pntvrd.htm), beside Placentia, was settled by John and Robert Green, Quakers of American Loyalist background, who bought it in 1803. Sarah's father could be a son or grandson. No record links them yet.
+- Checked with no match: the Argentia baptisms for 1838 to 1845. Placentia's own surviving baptisms start later, so Sarah's 1842 baptism may be lost.
 - [William LeMee](https://www.wikitree.com/wiki/Lem%C3%A9e-15) died on December 29, 1917. WikiTree suspected the Halifax Explosion but wasn't sure the death record was his. The official [Remembrance Book data](https://data.novascotia.ca/resource/5rdj-x7jn.json?$q=lemee) settles it. It lists William Lemee, 73, a cobbler who died at home on that date "from effects of the Explosion".
 - The [Nova Scotia Archives entry](https://archives.novascotia.ca/remembrance/list/?ID=941) adds his address, 49 Maynard Street, and children Blanche, Emma and George. Blanche is also on the family headstone at Camp Hill, which ties the two records together. The Halifax Relief Commission has a claim file, number 744.
 - Occupations and French ancestry come from the 1881 and 1901 censuses, transcribed on WikiTree. John E. was a sailmaker and William a shoemaker.
@@ -64,6 +68,9 @@ This folder keeps the research behind [/family-tree.html](https://ericconnelly.m
 - Ancestry gives David's birth as December 23, 1819. The tree uses December 4, from his grave page. Ancestry also has a Joseph Rowntree born August 14, 1816, but his father is Thomas, so that date wasn't used.
 - [*The Rowntree Book*](https://vitacollections.ca/ogscollections/2734362/data) (1985, 221 pages) covers John's descendants. The text isn't online. Its subject list includes a Davis family, so it may name Lulu's parents.
 - The [Etobicoke Historical Society](https://www.etobicokehistorical.com/rowntree-family.html) also covers John and Joseph.
+- The [1885 county history](https://historyoftoronto.ca/history/bios/yorktwpwry) confirms David's birth in Cumberland, his arrival in 1832 and both marriages. It says he owned 90 acres by then and that Sarah Rossiter was born in England. Her Ancestry record says Ontario, so treat its exact dates with some care.
+- Joseph's headstone gives his age as 64 years, 10 months and 18 days, which puts his birth in mid-July 1816.
+- **A lead on John's parents, not proven.** WikiTree has a [Rowntree family of Lanercost](https://www.wikitree.com/wiki/Category:Lanercost,_Cumberland), the parish where John is buried. It includes a John Rowntree (1746–1803) and a Jane Richardson Rowntree, born about 1750. They could be his parents. His 1790 baptism in the Lanercost register would settle it.
 - This isn't known to be the same family as the Rowntree's chocolate makers of York.
 
 ### Connelly and Malone line (Glasgow, then Ontario; likely)
@@ -84,7 +91,8 @@ This folder keeps the research behind [/family-tree.html](https://ericconnelly.m
 - Which of Larry's children is Jennifer's parent? She is listed as a grandchild in the obituary.
 - What was Violet's maiden name, and does her marriage record name Larry?
 - Does a 1931 census page list Larry, or an older sibling, with John and Margaret?
-- Who was William Fisher, Sarah Greene's husband?
+- Was Sarah's father one of the Greens of Point Verde?
+- Were John Rowntree's parents the John and Jane of Lanercost on WikiTree?
 - Which Connelly, Malone or Muldoon came over from Ireland, and from where?
 - Who were Lulu Davis's parents? Try *The Rowntree Book*.
 - When did Mary die?
@@ -92,7 +100,7 @@ This folder keeps the research behind [/family-tree.html](https://ericconnelly.m
 ## Where to look next
 
 - **Ancestry (needs a paid membership):** Eleanor's obituary in the "Canada, Obituary Collection", which names Larry as her husband. Also the 1931 census page for John and Margaret, and Alphonse and Ila's Ontario marriage record.
-- **FamilySearch (free account):** Ontario marriages, and Nova Scotia births, marriages and deaths.
+- **FamilySearch (free account):** Ontario marriages, the 1790 baptism of John Rowntree at Lanercost, Placentia church records, and Nova Scotia births, marriages and deaths.
 - **Nova Scotia Archives (free):** William LeMee's 1917 death certificate, and his notice in the Halifax Herald, December 31, 1917, page 5.
 - **Toronto Reference Library:** *The Rowntree Book*, call number 929.2 Rowntree -M 1985.
 - **ScotlandsPeople (paid per record):** the marriage of Edward Malone and Margaret Muldoon, and Margaret's 1888 or 1889 birth. Also the marriages of John Connelly and Margaret Malone, and of Francis Connelly and Alice Logan.
