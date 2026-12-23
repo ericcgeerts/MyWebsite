@@ -49,7 +49,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 <header class="head">
 <a href="/">← Eric Connelly</a>
 <h1>Family tree</h1>
-<p>Scottish and probably Irish on the Connelly side. French Canadian, English and Newfoundland roots on the LeMee and Rowntree side. Select anyone to see their story, sources and line to Eric.</p>
+<p>Scottish and Irish on the Connelly side. French Canadian, English and Newfoundland roots on the LeMee and Rowntree side. Select anyone to see their story, sources and line to Eric.</p>
 <label class="find">Find someone <select id="find"><option value="">Choose a name</option></select></label>
 <div class="key" id="key"></div>
 </header>
@@ -63,7 +63,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 const CW=168,CH=92,ROW=158,PAD=28,$=s=>document.querySelector(s);
 const STATUS={likely:'Likely, but not fully proven.',unverified:'Unverified suggestion.'};
 const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e};
-fetch('/family-tree/people.json?v=4',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
+fetch('/family-tree/people.json?v=5',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
   const tree=$('#tree'),by=Object.fromEntries(d.people.map(p=>[p.id,p]));
   const top=Math.min(...d.people.map(p=>p.gen)),rows=Math.max(...d.people.map(p=>p.gen))-top;
   const left=Math.min(...d.people.map(p=>p.x))-CW/2-PAD,W=Math.max(...d.people.map(p=>p.x))+CW/2+PAD-left,H=PAD*2+rows*ROW+CH;

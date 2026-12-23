@@ -14,7 +14,7 @@ This folder keeps the research behind [/family-tree.html](https://ericconnelly.m
 3. Don't add anything taken from private email or messages. Larry's business card is the one exception.
 4. Every new person needs at least one source in `people.json`.
 5. Cards show a short `tag` with nationality or something notable, then the years in `dates`. Full dates go in `born` and `died`. Leave all three date fields empty for living people.
-   Children who aren't on the tree go in a union's `others` list, but only if they have died.
+   Children who aren't on the tree go in a union's `others` list, but only if they have died. If someone might still be living, give the first name only, with no dates.
 6. Use `status` honestly:
    - `confirmed`: an obituary, a grave page with family links, or first-hand family knowledge
    - `likely`: several clues agree, but no direct record has been seen
@@ -30,6 +30,35 @@ This folder keeps the research behind [/family-tree.html](https://ericconnelly.m
 - Eric supplied which children belong to which wife. Violet was the mother of Nancy and Mary. Eleanor was the mother of Kelly and Tracey.
 - Larry's business card names him as President of EM Plastics & Electric Products Limited, 430 Norfinch Drive, Downsview. The company was [incorporated in 1967](https://www.can1business.com/en/company/Inactive-Amalgamated/Em-Plastic-Electric-Products-Limited) and [still operates](https://ca.linkedin.com/company/em_plastic_electric). Nothing found says whether he founded it or when he ran it.
 - Eric's Ancestry tree gives Larry's death as August 20, 2012. The obituary says September 20, so use September.
+
+### FamilySearch findings, December 23, 2026
+
+Eric has a free FamilySearch account. These come from its record indexes, so the spelling is the indexer's. Nothing was added to its shared public tree.
+
+**Connelly and Malone**
+- [1931 census](https://www.familysearch.org/ark:/61903/1:1:6R3S-HF4W), 49 Cameron Street, Toronto, indexed as "Conlley". John, 44, is a stationary engineer at a saw mill. He and Margaret were born in Scotland, arrived in 1920 and were Roman Catholic. Their children at home were John, Edward, Francis, Kathleen, Lillian, Hugh and Leonard. [1921](https://www.familysearch.org/ark:/61903/1:1:X7NJ-P9BD) lists the first three.
+- [Margaret's own entry](https://www.familysearch.org/ark:/61903/1:1:6R3S-H7DX) gives her racial origin as Irish. This is the first record of Irish ancestry. It says both her parents were born in Scotland, which counts against the Irish-born Edward Malone of the 1881 census.
+- **Larry is not in this household on June 1, 1931.** His obituary says he was 81 on September 20, 2012, so he was born between September 21, 1930 and September 20, 1931. He fits this family only if he was born after the census. His exact birthday, or his siblings' names, would settle it.
+- [Francis Connolly](https://www.familysearch.org/ark:/61903/1:1:FQNR-X58) was born July 20, 1865 in Glasgow to John Connolly and Rose Ann Marran. Brothers and sisters are indexed under Marron, Maran, Marne and Murne. This proves Francis's parents. That he is the Francis who married Alice Logan still rests on Ancestry.
+
+**LeMee, Fisher and Greene**
+- **Proof of the Fisher match:** the [1887 church marriage](https://www.familysearch.org/ark:/61903/1:1:DHVS-322M) of Margaret Fisher and John Edward LeMee names her parents as William Fisher and Sarah Green.
+- William James Fisher was born October 16, 1843 and baptized at Halifax on November 5, 1865, his wedding day.
+- Sarah's 1927 death record names her parents as Patrick Green and Sarah Miller. The surnames match her marriage record. The first names don't, and the marriage record was made in her own lifetime, so the tree uses John and Mary.
+- John E. LeMee's 1876 baptism gives his birth as October 12, 1865, which confirms his grave.
+- Parish records show a Margaret Joseph Fisher born June 29, 1867 to the same parents. She may be an older sister who died, or Margaret herself. The tree keeps the grave's March 12, 1869.
+- Alphonse had an earlier marriage, to Olive Irene Goheen in Toronto on January 23, 1924. It isn't shown on the page.
+
+**Davis, Fountain and Brown**
+- [Lulu's 1909 marriage](https://www.familysearch.org/ark:/61903/1:1:KSZJ-KKV) names her parents as Frank Davis and Mary Jane Fountain. Her [birth record](https://www.familysearch.org/ark:/61903/1:1:FMQY-SQS) says November 15, 1887, Fenelon Township. Her grave says 1888. The tree uses the birth record. She died March 6, 1920.
+- [Frank and Mary Jane's 1885 marriage](https://www.familysearch.org/ark:/61903/1:1:FMVM-L8N) names James Davis and Eliza Weigle, and John Fountain and Eliza Brown.
+- [John and Eliza's 1866 marriage](https://www.familysearch.org/ark:/61903/1:1:Q2YM-J176) names Joseph and Elizabeth Fountain, and Abraham and Ann Brown. John's birthplace is indexed as "Whittry", probably Whitby. This also explains why the "Joseph & John Fountain & Descendants" tree on Ancestry includes Eleanor.
+- A John Fountain with parents Joseph and Elizabeth married Hannah Batchford in the same county in 1860. That may be an earlier marriage of the same man.
+
+**Rowntree**
+- John Rowntree married Mary Bell at Brampton, Cumberland, on December 2, 1815.
+- **Ruled out:** John and Jane Rowntree of Lanercost as his parents. They baptized a son John in 1777 and a son Nathan on May 24, 1789, too close to a February 1790 birth. No baptism for our John was found.
+- The 1901 and 1911 censuses put Elijah's birth in October 1879, not 1878. The tree keeps the grave's year.
 
 ### Violet
 
@@ -70,7 +99,7 @@ This folder keeps the research behind [/family-tree.html](https://ericconnelly.m
 - The [Etobicoke Historical Society](https://www.etobicokehistorical.com/rowntree-family.html) also covers John and Joseph.
 - The [1885 county history](https://historyoftoronto.ca/history/bios/yorktwpwry) confirms David's birth in Cumberland, his arrival in 1832 and both marriages. It says he owned 90 acres by then and that Sarah Rossiter was born in England. Her Ancestry record says Ontario, so treat its exact dates with some care.
 - Joseph's headstone gives his age as 64 years, 10 months and 18 days, which puts his birth in mid-July 1816.
-- **A lead on John's parents, not proven.** WikiTree has a [Rowntree family of Lanercost](https://www.wikitree.com/wiki/Category:Lanercost,_Cumberland), the parish where John is buried. It includes a John Rowntree (1746–1803) and a Jane Richardson Rowntree, born about 1750. They could be his parents. His 1790 baptism in the Lanercost register would settle it.
+- John's parents are unknown. The Rowntrees of Lanercost on WikiTree were checked and ruled out. See the FamilySearch findings.
 - This isn't known to be the same family as the Rowntree's chocolate makers of York.
 
 ### Connelly and Malone line (Glasgow, then Ontario; likely)
@@ -80,10 +109,10 @@ This folder keeps the research behind [/family-tree.html](https://ericconnelly.m
 - Ancestry previews show a John and Margaret, both born in Scotland, in the 1921 and 1931 Canadian censuses. The spelling there is "Connely" or "Conlley".
 - [John, 1889–1953](https://www.findagrave.com/memorial/285249748/john-connelly), and [Margaret, 1888–1975](https://www.findagrave.com/memorial/285249763/margaret-connelly), are both buried at Mount Hope Cemetery, Toronto.
 - Ancestry's compiled records name [John's parents](https://www.ancestry.com/genealogy/records/john-connelly-24-475gq3) as Francis Connelly and Alice Logan, and [Margaret's parents](https://www.ancestry.com/genealogy/records/margaret-malone-24-23bglsh) as Edward Malone and Margaret Muldoon.
-- "Probably Irish" rests on the surnames Connelly, Malone and Muldoon and on Glasgow's large Irish population. No Irish-born ancestor has been found yet.
+- Irish ancestry is recorded for Margaret in the 1931 census. The surnames Connelly, Malone, Muldoon and Marron fit too. No Irish-born ancestor has been found yet.
 - Margaret Malone's grave says 1888 and Ancestry says September 28, 1889. The tree uses the grave.
 - **Possible Irish link, not proven.** The 1881 census has an [Edward Malone](https://findmypast.com.au/1881-census/edward-malone-0028057156), 29 and born in Ireland, in Camlachie, Glasgow, with his wife Margaret, 29 and born in England. Their children were Catherine, Hugh and Patrick. Margaret's later birth would fit. But the same census has an unmarried [Margaret Muldoon](https://findmypast.com.au/1881-census/margaret-muldoon-0028022307), 21 and born in Ireland, in nearby Bridgeton. She could be the mother instead. The couple's marriage record would settle it.
-- John Connelly and Rose Ann Marne, as Francis's parents, are only an Ancestry suggestion.
+- John Connelly and Rose Ann Marron are named as Francis's parents in his 1865 birth record.
 
 ## Open questions
 
@@ -92,9 +121,10 @@ This folder keeps the research behind [/family-tree.html](https://ericconnelly.m
 - What was Violet's maiden name, and does her marriage record name Larry?
 - Does a 1931 census page list Larry, or an older sibling, with John and Margaret?
 - Was Sarah's father one of the Greens of Point Verde?
-- Were John Rowntree's parents the John and Jane of Lanercost on WikiTree?
+- Who were John Rowntree's parents?
 - Which Connelly, Malone or Muldoon came over from Ireland, and from where?
-- Who were Lulu Davis's parents? Try *The Rowntree Book*.
+- **When exactly was Larry born, and who were his brothers and sisters?** This decides whether the Connelly and Malone line is right.
+- Where did the Fountain, Brown, Davis and Weigle families come from?
 - When did Mary die?
 
 ## Where to look next

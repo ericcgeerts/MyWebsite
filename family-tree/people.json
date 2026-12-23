@@ -164,6 +164,42 @@
    "title": "David Rowntree, History of Toronto and County of York (1885)",
    "url": "https://historyoftoronto.ca/history/bios/yorktwpwry"
   },
+  "fs_c31": {
+   "title": "John and Margaret Connelly, 1931 census, Toronto (FamilySearch, free sign-in)",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:6R3S-HF4W"
+  },
+  "fs_c31m": {
+   "title": "Margaret Connelly, 1931 census, Toronto (FamilySearch, free sign-in)",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:6R3S-H7DX"
+  },
+  "fs_c21": {
+   "title": "John and Margaret Connelly, 1921 census, Ontario (FamilySearch, free sign-in)",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:X7NJ-P9BD"
+  },
+  "fs_francis": {
+   "title": "Francis Connolly, 1865 birth, Glasgow (FamilySearch, free sign-in)",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:FQNR-X58"
+  },
+  "fs_marg87": {
+   "title": "Margaret Fisher and John LeMee, 1887 church marriage, Halifax (FamilySearch, free sign-in)",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:DHVS-322M"
+  },
+  "fs_lulum": {
+   "title": "Lulu Davis and Elijah Rowntree, 1909 marriage, York (FamilySearch, free sign-in)",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:KSZJ-KKV"
+  },
+  "fs_lulub": {
+   "title": "Lula Elsmith Davis, 1887 birth, Fenelon Township (FamilySearch, free sign-in)",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:FMQY-SQS"
+  },
+  "fs_mjf": {
+   "title": "Mary Jane Fountain and Frank Davis, 1885 marriage, Fenelon Falls (FamilySearch, free sign-in)",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:FMVM-L8N"
+  },
+  "fs_eliza": {
+   "title": "Eliza Brown and John Fountain, 1866 marriage, Victoria County (FamilySearch, free sign-in)",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:Q2YM-J176"
+  },
   "card": {
    "title": "Larry's business card, kept by the family",
    "url": null
@@ -207,19 +243,20 @@
    "name": "William James Fisher",
    "relation": "3x great-grandfather",
    "tag": "Haligonian",
-   "dates": "",
+   "dates": "Born 1843",
    "line": "lemee",
    "x": 1532,
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Halifax. He married Sarah Green at St. Mary’s, the Catholic basilica there, on November 5, 1865. Their first child was born the next year.",
+   "note": "Born in Halifax. He was baptized a Catholic at St. Mary’s on November 5, 1865, the same day he married Sarah there. He was 22.",
    "sources": [
     "fishmar",
     "wjohne",
-    "sarahg"
+    "sarahg",
+    "fs_marg87"
    ],
-   "born": "",
+   "born": "October 16, 1843",
    "died": ""
   },
   {
@@ -229,7 +266,7 @@
    "tag": "English settler, 1832",
    "dates": "1790–1868",
    "line": "lemee",
-   "x": 2044,
+   "x": 2052,
    "gen": -6,
    "status": "confirmed",
    "living": false,
@@ -250,11 +287,11 @@
    "tag": "English settler, 1832",
    "dates": "1791–1850",
    "line": "lemee",
-   "x": 2252,
+   "x": 2260,
    "gen": -6,
    "status": "confirmed",
    "living": false,
-   "note": "Made the 1832 crossing with seven children and lost a newborn at sea. The family burial ground where she was laid to rest in Etobicoke no longer has any markers.",
+   "note": "Married John in Brampton, Cumberland, on December 2, 1815. She made the 1832 crossing with seven children and lost a newborn at sea. The family burial ground where she was laid to rest in Etobicoke no longer has any markers.",
    "sources": [
     "maryb"
    ],
@@ -270,12 +307,12 @@
    "line": "connelly",
    "x": 284,
    "gen": -5,
-   "status": "unverified",
+   "status": "likely",
    "living": false,
-   "note": "Suggested by Ancestry as Francis’s father. No record checked yet.",
+   "note": "Named as Francis’s father in his 1865 Glasgow birth record.",
    "sources": [
+    "fs_francis",
     "a_francis",
-    "tree",
     "irish"
    ],
    "born": "",
@@ -283,19 +320,19 @@
   },
   {
    "id": "rose-marne",
-   "name": "Rose Ann Marne",
+   "name": "Rose Ann Marron",
    "relation": "3x great-grandmother",
    "tag": "From Glasgow",
    "dates": "Born c. 1842",
    "line": "connelly",
    "x": 492,
    "gen": -5,
-   "status": "unverified",
+   "status": "likely",
    "living": false,
-   "note": "Suggested by Ancestry as Francis’s mother. No record checked yet.",
+   "note": "Francis’s mother. Glasgow records spell her surname Marron, Marran, Maran and Marne.",
    "sources": [
-    "a_francis",
-    "tree"
+    "fs_francis",
+    "a_francis"
    ],
    "born": "About 1842",
    "died": ""
@@ -353,7 +390,8 @@
    "note": "Came to Halifax from Newfoundland and lived to 85. Her marriage record says she was from Placentia, the old French capital. Her grave page says St. John’s.",
    "sources": [
     "sarahg",
-    "fishmar"
+    "fishmar",
+    "fs_marg87"
    ],
    "born": "March 1842",
    "died": "September 9, 1927"
@@ -365,7 +403,7 @@
    "tag": "Clydesdale horse breeder",
    "dates": "1819–1904",
    "line": "lemee",
-   "x": 1940,
+   "x": 2156,
    "gen": -5,
    "status": "confirmed",
    "living": false,
@@ -385,7 +423,7 @@
    "tag": "Mother of ten",
    "dates": "1840–1918",
    "line": "lemee",
-   "x": 2148,
+   "x": 2364,
    "gen": -5,
    "status": "confirmed",
    "living": false,
@@ -406,7 +444,7 @@
    "tag": "Rowntree Mills founder",
    "dates": "1816–1881",
    "line": "lemee",
-   "x": 2356,
+   "x": 1948,
    "gen": -5,
    "status": "confirmed",
    "living": false,
@@ -432,12 +470,13 @@
    "gen": -4,
    "status": "likely",
    "living": false,
-   "note": "Raised a family in Glasgow. Connelly is an Irish name, and many Irish families moved to Glasgow for work in the 1800s, so his roots are probably Irish.",
+   "note": "Born in central Glasgow. His birth record names John Connolly and Rose Ann Marran as his parents. Connelly is an Irish name, and many Irish families moved to Glasgow for work in the 1800s.",
    "sources": [
     "a_john",
     "a_francis",
     "tree",
-    "irish"
+    "irish",
+    "fs_francis"
    ],
    "born": "July 20, 1865",
    "died": ""
@@ -531,7 +570,8 @@
    "note": "Married at 18 and raised a large family in Halifax before the move to Toronto.",
    "sources": [
     "margf",
-    "wjohne"
+    "wjohne",
+    "fs_marg87"
    ],
    "born": "March 12, 1869",
    "died": "August 9, 1945"
@@ -543,7 +583,7 @@
    "tag": "Inherited the homestead",
    "dates": "1878–1957",
    "line": "lemee",
-   "x": 2044,
+   "x": 2260,
    "gen": -4,
    "status": "confirmed",
    "living": false,
@@ -560,36 +600,40 @@
    "id": "lulu-davis",
    "name": "Lulu C. Davis",
    "relation": "2x great-grandmother",
-   "tag": "",
-   "dates": "1888–1920",
+   "tag": "From Fenelon Township",
+   "dates": "1887–1920",
    "line": "lemee",
-   "x": 2252,
+   "x": 2676,
    "gen": -4,
    "status": "confirmed",
    "living": false,
-   "note": "Died in her early thirties, when Ila was about ten. Her son Kenneth died as a baby. Her own parents haven’t been traced.",
+   "note": "Registered at birth as Lula Elsmith Davis, from Ontario’s Kawartha Lakes. She married Elijah on July 1, 1909. She died at 32, when Ila was ten. Her son Kenneth died as a baby.",
    "sources": [
-    "lulu"
+    "lulu",
+    "fs_lulub",
+    "fs_lulum"
    ],
-   "born": "1888",
-   "died": "1920"
+   "born": "November 15, 1887",
+   "died": "March 6, 1920"
   },
   {
    "id": "john-connelly",
    "name": "John Connelly",
    "relation": "Great-grandfather",
-   "tag": "Scottish immigrant",
+   "tag": "Scottish immigrant, 1920",
    "dates": "1889–1953",
    "line": "connelly",
    "x": 492,
    "gen": -3,
    "status": "likely",
    "living": false,
-   "note": "Left Glasgow for Ontario by 1921, when the Canadian census lists him with Margaret. Larry as their son comes from Ancestry trees, not a birth record.",
+   "note": "Came from Glasgow in 1920 with Margaret and three sons. The 1931 census has him as a stationary engineer at a saw mill, renting in downtown Toronto. They were Catholic. Larry isn’t in that June 1931 census, so he was either born that summer or belongs to another family.",
    "sources": [
     "john",
     "a_john",
-    "tree"
+    "tree",
+    "fs_c31",
+    "fs_c21"
    ],
    "born": "About 1889",
    "died": "1953"
@@ -598,18 +642,20 @@
    "id": "margaret-malone",
    "name": "Margaret Malone",
    "relation": "Great-grandmother",
-   "tag": "Scottish, mother of seven",
+   "tag": "Glaswegian, Irish roots",
    "dates": "1888–1975",
    "line": "connelly",
    "x": 908,
    "gen": -3,
    "status": "likely",
    "living": false,
-   "note": "Left Glasgow for Ontario with John. She outlived him by 22 years. Ancestry lists seven children. Her grave gives 1888 as her birth year, and Ancestry gives September 28, 1889.",
+   "note": "Born in Glasgow. The 1931 census lists her ancestry as Irish. She came to Canada in 1920 and outlived John by 22 years. Her grave gives 1888 as her birth year, and Ancestry gives September 28, 1889.",
    "sources": [
     "margaret",
     "a_marg",
-    "tree"
+    "tree",
+    "fs_c31m",
+    "fs_c21"
    ],
    "born": "1888",
    "died": "1975"
@@ -642,7 +688,7 @@
    "tag": "Lived to 95",
    "dates": "1910–2005",
    "line": "lemee",
-   "x": 2148,
+   "x": 2468,
    "gen": -3,
    "status": "confirmed",
    "living": false,
@@ -1027,7 +1073,7 @@
    "line": "lemee",
    "x": 1228,
    "gen": -6,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
    "note": "Named as William’s father when William married in Halifax in 1865. William was born in Halifax.",
    "sources": [
@@ -1045,7 +1091,7 @@
    "line": "lemee",
    "x": 1436,
    "gen": -6,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
    "note": "Named as William’s mother in his 1865 marriage record. Lyndsay is an old spelling of Lindsay.",
    "sources": [
@@ -1065,7 +1111,7 @@
    "gen": -6,
    "status": "likely",
    "living": false,
-   "note": "Named as Sarah’s father in her 1865 marriage record. A Quaker family of Greens with American Loyalist roots bought Point Verde, just outside Placentia, in 1803. He may have been one of them.",
+   "note": "Named as Sarah’s father in her 1865 marriage record. A Quaker family of Greens with American Loyalist roots bought Point Verde, just outside Placentia, in 1803. He may have been one of them. Sarah’s death record calls her father Patrick instead.",
    "sources": [
     "fishmar",
     "verde"
@@ -1082,17 +1128,266 @@
    "line": "lemee",
    "x": 1844,
    "gen": -6,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
-   "note": "Named as Sarah’s mother in her 1865 marriage record. Another daughter, Margaret, married Thomas McCready in Halifax in 1878.",
+   "note": "Named as Sarah’s mother in her 1865 marriage record. Sarah’s 1927 death record also gives her mother’s surname as Miller. Another daughter, Margaret, married Thomas McCready in Halifax in 1878.",
    "sources": [
     "fishmar"
    ],
    "born": "",
    "died": ""
+  },
+  {
+   "id": "joseph-fountain",
+   "name": "Joseph Fountain",
+   "relation": "5x great-grandfather",
+   "tag": "",
+   "dates": "",
+   "line": "lemee",
+   "x": 2780,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as John’s father when John married in 1866. John was living in Fenelon Township, in Ontario’s Kawartha Lakes, by 1861.",
+   "sources": [
+    "fs_eliza"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "elizabeth-fountain",
+   "name": "Elizabeth Fountain",
+   "relation": "5x great-grandmother",
+   "tag": "",
+   "dates": "",
+   "line": "lemee",
+   "x": 2988,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as John’s mother when he married in 1866. The record gives only her married name.",
+   "sources": [
+    "fs_eliza"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "abraham-brown",
+   "name": "Abraham Brown",
+   "relation": "5x great-grandfather",
+   "tag": "",
+   "dates": "",
+   "line": "lemee",
+   "x": 3196,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as Eliza’s father when she married in 1866. She was born in Cartwright, Ontario, so the family likely lived there in the 1840s. She named a son Joseph Abraham, which matches both of his grandfathers.",
+   "sources": [
+    "fs_eliza"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "ann-brown",
+   "name": "Ann Brown",
+   "relation": "5x great-grandmother",
+   "tag": "",
+   "dates": "",
+   "line": "lemee",
+   "x": 3404,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as Eliza’s mother when she married in 1866. The record gives only her married name.",
+   "sources": [
+    "fs_eliza"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "james-davis",
+   "name": "James Davis",
+   "relation": "4x great-grandfather",
+   "tag": "",
+   "dates": "",
+   "line": "lemee",
+   "x": 2468,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as Frank’s father when Frank married in 1885.",
+   "sources": [
+    "fs_mjf"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "eliza-weigle",
+   "name": "Eliza Weigle",
+   "relation": "4x great-grandmother",
+   "tag": "German surname",
+   "dates": "",
+   "line": "lemee",
+   "x": 2676,
+   "gen": -6,
+   "status": "likely",
+   "living": false,
+   "note": "Named as Frank’s mother when he married in 1885. Weigle is a German surname, but her own origins haven’t been traced.",
+   "sources": [
+    "fs_mjf"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "john-fountain",
+   "name": "John Fountain",
+   "relation": "4x great-grandfather",
+   "tag": "Kawartha Lakes",
+   "dates": "Born c. 1840",
+   "line": "lemee",
+   "x": 2884,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "note": "Married Eliza Brown in Victoria County, Ontario, on September 27, 1866. They had at least ten children.",
+   "sources": [
+    "fs_eliza",
+    "fs_mjf"
+   ],
+   "born": "About 1840",
+   "died": ""
+  },
+  {
+   "id": "eliza-brown",
+   "name": "Eliza Brown",
+   "relation": "4x great-grandmother",
+   "tag": "From Cartwright, Ontario",
+   "dates": "Born c. 1848",
+   "line": "lemee",
+   "x": 3092,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "note": "Married at about 18. She and John had at least ten children.",
+   "sources": [
+    "fs_eliza",
+    "fs_mjf"
+   ],
+   "born": "About 1848",
+   "died": ""
+  },
+  {
+   "id": "frank-davis",
+   "name": "Frank Davis",
+   "relation": "3x great-grandfather",
+   "tag": "Kawartha Lakes",
+   "dates": "Born c. 1864",
+   "line": "lemee",
+   "x": 2572,
+   "gen": -5,
+   "status": "confirmed",
+   "living": false,
+   "note": "Also recorded as Francis. He married Mary Jane Fountain in Fenelon Falls, Ontario, on October 21, 1885.",
+   "sources": [
+    "fs_mjf",
+    "fs_lulum"
+   ],
+   "born": "About 1864",
+   "died": ""
+  },
+  {
+   "id": "mary-jane-fountain",
+   "name": "Mary Jane Fountain",
+   "relation": "3x great-grandmother",
+   "tag": "Kawartha Lakes",
+   "dates": "Born c. 1867",
+   "line": "lemee",
+   "x": 2780,
+   "gen": -5,
+   "status": "confirmed",
+   "living": false,
+   "note": "Married Frank at about 18. Their marriage and Lulu’s both name her family.",
+   "sources": [
+    "fs_mjf",
+    "fs_lulum"
+   ],
+   "born": "About 1867",
+   "died": ""
   }
  ],
  "unions": [
+  {
+   "partners": [
+    "joseph-fountain",
+    "elizabeth-fountain"
+   ],
+   "children": [
+    "john-fountain"
+   ],
+   "line": "lemee"
+  },
+  {
+   "partners": [
+    "abraham-brown",
+    "ann-brown"
+   ],
+   "children": [
+    "eliza-brown"
+   ],
+   "line": "lemee"
+  },
+  {
+   "partners": [
+    "james-davis",
+    "eliza-weigle"
+   ],
+   "children": [
+    "frank-davis"
+   ],
+   "line": "lemee"
+  },
+  {
+   "partners": [
+    "john-fountain",
+    "eliza-brown"
+   ],
+   "children": [
+    "mary-jane-fountain"
+   ],
+   "line": "lemee",
+   "others": [
+    "Joseph Abraham",
+    "Matilda Ellen",
+    "Alizia Ann",
+    "Arthur Isaac",
+    "Fanny",
+    "Wilhelmina",
+    "Clara",
+    "Alexander",
+    "William"
+   ]
+  },
+  {
+   "partners": [
+    "frank-davis",
+    "mary-jane-fountain"
+   ],
+   "children": [
+    "lulu-davis"
+   ],
+   "line": "lemee",
+   "others": [
+    "Thomas",
+    "Ida May"
+   ]
+  },
   {
    "partners": [
     "joseph-fisher",
@@ -1142,7 +1437,15 @@
    "children": [
     "francis-connelly"
    ],
-   "line": "connelly"
+   "line": "connelly",
+   "others": [
+    "Elisabeth (born 1862)",
+    "Thomas (born 1864)",
+    "James",
+    "John",
+    "Mary (born 1872)",
+    "Peter (born 1874)"
+   ]
   },
   {
    "partners": [
@@ -1154,11 +1457,11 @@
    ],
    "line": "lemee",
    "others": [
-    "William N.",
-    "Laura M.",
-    "Blanche E.",
-    "Emma",
-    "George"
+    "William Napoleon",
+    "Florence Lavinia",
+    "George Welsford",
+    "Blanche Emma",
+    "Laura M."
    ]
   },
   {
@@ -1257,7 +1560,16 @@
    "children": [
     "larry"
    ],
-   "line": "connelly"
+   "line": "connelly",
+   "others": [
+    "John",
+    "Edward",
+    "Francis",
+    "Kathleen",
+    "Lillian",
+    "Hugh",
+    "Leonard"
+   ]
   },
   {
    "partners": [
