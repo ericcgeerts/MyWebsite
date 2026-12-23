@@ -148,9 +148,21 @@
    "title": "The Rowntree Book (1985), Ontario Genealogical Society catalogue",
    "url": "https://vitacollections.ca/ogscollections/2734362/data"
   },
-  "malone81": {
-   "title": "Edward Malone household, 1881 census, Glasgow",
-   "url": "https://findmypast.com.au/1881-census/edward-malone-0028057156"
+  "heg_g": {
+   "title": "Mary Ellen Malone Hegarty’s headstone, Mount Peace Cemetery (FamilySearch, free sign-in)",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:W9SW-DVMM"
+  },
+  "heg21": {
+   "title": "Hugh Hegarty household, 1921 census, Toronto (FamilySearch, free sign-in)",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:X7J9-Q9FN"
+  },
+  "fs_thomas": {
+   "title": "Thomas Connelly, 1864 birth, Central Glasgow (FamilySearch, free sign-in)",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:X9P8-Z77B"
+  },
+  "marron": {
+   "title": "The surname Marron (Surname Database)",
+   "url": "https://surnamedb.com/Surname/Marron"
   },
   "fishmar": {
    "title": "1865 marriage of William James Fisher and Sarah Green, St. Mary’s, Halifax",
@@ -239,6 +251,10 @@
   "kopm": {
    "title": "Hendrik Kop and Maria Bijl, 1910 marriage, The Hague (Open Archives)",
    "url": "https://www.openarchieven.nl/seek-set.php?record_archive=hga&identifier=61E4E13C-51CF-42ED-BEAE-73E3F52AB725&six=2&name=Johannes+Kop+%26+Maria+Wilhelmina+Eelders"
+  },
+  "kopreg": {
+   "title": "Hendrik Kop household, The Hague population register (Open Archives)",
+   "url": "https://www.openarchieven.nl/hga:C609C51E-C0B8-44E6-9528-AE10C7E11550/en"
   },
   "kopd": {
    "title": "Hendrik Kop, 1953 death, Baarle-Nassau (Open Archives)",
@@ -402,9 +418,10 @@
    "gen": -5,
    "status": "likely",
    "living": false,
-   "note": "Named as Francis’s father in his 1865 Glasgow birth record.",
+   "note": "Named as Francis’s father in his 1865 Glasgow birth record. He and Rose Ann had children in Glasgow from 1862 to 1874, first in the Central district and then in High Church, so they married about 1861 or 1862.",
    "sources": [
     "fs_francis",
+    "fs_thomas",
     "a_francis",
     "irish"
    ],
@@ -415,17 +432,18 @@
    "id": "rose-marne",
    "name": "Rose Ann Marron",
    "relation": "3x great-grandmother",
-   "tag": "From Glasgow",
+   "tag": "Mother of at least seven",
    "dates": "Born c. 1842",
    "line": "connelly",
    "x": 492,
    "gen": -5,
    "status": "likely",
    "living": false,
-   "note": "Francis’s mother. Glasgow records spell her surname Marron, Marran, Maran and Marne.",
+   "note": "Francis’s mother. Glasgow records spell her surname Marron, Marran, Maran and Marne. Marron is an Irish name from County Monaghan, and other Marron families in Glasgow at the time married into Monaghan families, so that is the best guess at where this line came from.",
    "sources": [
     "fs_francis",
-    "a_francis"
+    "a_francis",
+    "marron"
    ],
    "born": "About 1842",
    "died": ""
@@ -565,15 +583,13 @@
    "line": "connelly",
    "x": 388,
    "gen": -4,
-   "status": "likely",
+   "status": "unverified",
    "living": false,
    "note": "Born in central Glasgow. His birth record names John Connolly and Rose Ann Marran as his parents. Connelly is an Irish name, and many Irish families moved to Glasgow for work in the 1800s.",
    "sources": [
+    "fs_francis",
     "a_john",
-    "a_francis",
-    "tree",
-    "irish",
-    "fs_francis"
+    "irish"
    ],
    "born": "July 20, 1865",
    "died": ""
@@ -582,54 +598,16 @@
    "id": "alice-logan",
    "name": "Alice Logan",
    "relation": "2x great-grandmother",
-   "tag": "",
+   "tag": "Unproven",
    "dates": "",
    "line": "connelly",
    "x": 596,
    "gen": -4,
-   "status": "likely",
+   "status": "unverified",
    "living": false,
-   "note": "Named as John’s mother. A locked Ontario death record for a Connelly born in Scotland also names his wife as Alice.",
+   "note": "Ancestry names her as John’s mother, with no record behind it. No Scottish record has been found of a Francis Connelly marrying an Alice Logan, or of any child of theirs.",
    "sources": [
     "a_john"
-   ],
-   "born": "",
-   "died": ""
-  },
-  {
-   "id": "edward-malone",
-   "name": "Edward Malone",
-   "relation": "2x great-grandfather",
-   "tag": "Irish surname",
-   "dates": "",
-   "line": "connelly",
-   "x": 804,
-   "gen": -4,
-   "status": "likely",
-   "living": false,
-   "note": "Named as Margaret’s father. The 1881 census lists an Irish-born Edward Malone, 29, in Glasgow’s Camlachie district with an English-born wife named Margaret. They may be this couple, but that isn’t proven.",
-   "sources": [
-    "a_marg",
-    "malone81"
-   ],
-   "born": "",
-   "died": ""
-  },
-  {
-   "id": "margaret-muldoon",
-   "name": "Margaret Muldoon",
-   "relation": "2x great-grandmother",
-   "tag": "Irish surname",
-   "dates": "",
-   "line": "connelly",
-   "x": 1012,
-   "gen": -4,
-   "status": "likely",
-   "living": false,
-   "note": "Named as Margaret’s mother. Muldoon is an Irish name too.",
-   "sources": [
-    "a_marg",
-    "muldoon"
    ],
    "born": "",
    "died": ""
@@ -757,7 +735,7 @@
    "gen": -3,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Glasgow. The 1931 census lists her ancestry as Irish. She came to Canada with John and three sons in August 1920, and outlived him by 22 years. John’s arrival form names Edward Malone as their closest relative back in Scotland. Her grave gives 1888 as her birth year, and Ancestry gives September 28, 1889.",
+   "note": "Born in Glasgow. The 1931 census lists her ancestry as Irish. She came to Canada with John and three sons in August 1920, and outlived him by 22 years. On John’s arrival form the nearest relative back home is Edward Malone, described as John’s brother-in-law, so Edward was almost certainly Margaret’s brother. A Mary Ellen Malone, born in Scotland in 1884, married Hugh Hegarty, the brother-in-law John was heading to in Toronto, so she was probably Margaret’s sister too. Margaret’s own parents are still unknown. Her grave gives 1888 as her birth year, and Ancestry gives September 28, 1889.",
    "sources": [
     "margaret",
     "a_marg",
@@ -765,6 +743,8 @@
     "fs_form",
     "fs_c31m",
     "fs_c21",
+    "heg_g",
+    "heg21",
     "family"
    ],
    "born": "1888",
@@ -1556,18 +1536,19 @@
    "name": "Hendrik Kop",
    "relation": "Great-grandfather",
    "tag": "Hague messenger",
-   "dates": "c. 1887–1953",
+   "dates": "1887–1953",
    "line": "geerts",
    "x": 3034,
    "gen": -3,
    "status": "likely",
    "living": false,
-   "note": "He was working as a messenger when he married Maria in The Hague on November 23, 1910. He died in Baarle-Nassau, a town woven through with pieces of Belgium. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "note": "Born in Leiden on November 15, 1887. He was working as a messenger when he married Maria in The Hague on November 23, 1910. The Hague’s population register follows the family through Delft, Den Helder, Rotterdam and Schiedam as it grew to ten children. He died in Baarle-Nassau, a town woven through with pieces of Belgium. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
    "sources": [
     "kopm",
+    "kopreg",
     "kopd"
    ],
-   "born": "About 1887",
+   "born": "November 15, 1887",
    "died": "May 5, 1953"
   },
   {
@@ -1575,18 +1556,19 @@
    "name": "Maria Bijl",
    "relation": "Great-grandmother",
    "tag": "Mending seamstress",
-   "dates": "Born c. 1887",
+   "dates": "Born 1887",
    "line": "geerts",
    "x": 3450,
    "gen": -3,
    "status": "likely",
    "living": false,
-   "note": "Full name Maria Magdalena Bijl. She earned her living mending clothes when she married Hendrik in 1910. Both were 23. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "note": "Full name Maria Magdalena Bijl, born in Schiedam on August 2, 1887. She earned her living mending clothes when she married Hendrik in 1910. Both were 23, and they went on to have ten children. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
    "sources": [
     "kopm",
+    "kopreg",
     "kopd"
    ],
-   "born": "About 1887",
+   "born": "August 2, 1887",
    "died": ""
   },
   {
@@ -1883,7 +1865,7 @@
    ],
    "line": "connelly",
    "others": [
-    "Elisabeth (born 1862)",
+    "Elisabeth (1862–1863)",
     "Thomas (born 1864)",
     "John (born 1867)",
     "James (born 1869)",
@@ -1952,16 +1934,6 @@
    ],
    "children": [
     "john-connelly"
-   ],
-   "line": "connelly"
-  },
-  {
-   "partners": [
-    "edward-malone",
-    "margaret-muldoon"
-   ],
-   "children": [
-    "margaret-malone"
    ],
    "line": "connelly"
   },
