@@ -40,12 +40,16 @@ Eric has a free FamilySearch account. These come from its record indexes, so the
 - [Margaret's own entry](https://www.familysearch.org/ark:/61903/1:1:6R3S-H7DX) gives her racial origin as Irish. It says both her parents were born in Scotland, which counts against the Irish-born Edward Malone of the 1881 census.
 - **Larry was born August 15, 1931** (Eric's mom, December 23, 2026). That is ten weeks after the census, which is why he isn't in it. It also fits his obituary's age of 81.
 - **Confirmed by the family, December 23, 2026.** Larry's mother was named Margaret. His daughter also remembers his brothers as "Lenny", "Hughy", John, Edward and Francis, which are all five sons in this census. The question she was sent included the census names, so John, Edward and Francis may have been prompted. The nicknames look like her own memory. No record naming Larry with John and Margaret has been seen.
-- Larry was the second youngest, so there should be one more child, born after August 1931.
+- **Larry was the youngest of the eight.** His daughter remembers Leonard as the youngest and Larry as second youngest, but Leonard was already 2 in the June 1931 census. No younger child is known.
+- She also remembers a Frank, older than Larry. That is Francis, 12 in 1931. She links Frank and his father with somewhere that sounded like Red Deer or "deep wood". Not traced.
+- **August 1920 arrival, read from the original form.** [John's signed declaration](https://www.familysearch.org/ark:/61903/1:1:68DL-54BQ) says: age 32, riveter, born in Glasgow, Roman Catholic, 30 pounds, passage paid by "Government", going to his brother-in-law H. Hegarty (spelling unclear) in Toronto. It names Edward Malone as his nearest relative at home, which supports Margaret's maiden name. The [Saturnia passenger list](https://www.familysearch.org/ark:/61903/1:1:2HGX-ZR7) has the family at Quebec that month.
+- A government-paid passage may point to the free passages offered to ex-servicemen after the First World War. No service record has been found.
 - The generations above John and Margaret stay `likely`, because they rest on Ancestry's compiled records.
 - Eric is sure Larry was the last of them alive, so all of his siblings died before September 20, 2012. Leave dates off the seven children until their deaths are confirmed.
 - Ruled out: Francis Connelly of the Cameronians, killed January 21, 1945 and buried at Sittard. His parents were Peter and Elizabeth, of Glasgow.
 - No matching graves were found on Find a Grave or FamilySearch for Hugh, Edward, Francis or John.
 - Lead: a [Leonard B. Connelly, 1929–2006](https://www.myheritage.com/names/leonard_connelly), husband of Mary A., is buried at Innisvale Cemetery in Innisfil, Ontario. His age matches the Leonard in the census. His obituary may name a brother Larry. It wasn't found online, and the Our Stories Innisfil archive doesn't have it.
+- Leonard B.'s [grave](https://www.findagrave.com/memorial/252748244/leonard-b-connelly) shows a shared plaque with Mary A. (1929–2009). It names no parents or children, so he is still only a candidate.
 - Larry's own obituary and its condolence messages name no brothers or sisters.
 - Larry's formal name was Lawrence (from Eric, December 23, 2026). Search official records under Lawrence, and try the spellings Connolly and Conlley.
 - Searching FamilySearch for Lawrence Connelly, born 1930 to 1932 in Ontario, found no birth record or other match for him. Find a Grave has no Ontario match for a 2012 death.
@@ -94,6 +98,8 @@ Eric has a free FamilySearch account. These come from its record indexes, so the
 - Her parents' grave pages don't list her as a child. They list Ronald and a baby girl who died in 1934.
 
 - **Her brother Ronald A. LeMee**, April 30, 1936 to June 6, 2017. His [grave page](https://www.findagrave.com/memorial/273323654/ronald-a-lemee) links him to Alphonse and Ila, and he shares their plot, Section 8, Lot 391, at Prospect Cemetery, Toronto. His [obituary](https://www.humphreymiles.com/obituaries/Ronald-LeMee?obId=27110741) says he was a retired Toronto police officer with 34 years of service. It doesn't mention Eleanor. It names living relatives, so keep them off the site.
+- **Eleanor's birth year.** The family remembers about 1936 and a Pisces birthday, February 19 to March 20. If Ila was her mother, 1936 is impossible, because Ronald was born that April 30. Early 1937 would fit. No birth record has been found, so the page gives only her death. Her 1988 Ontario death registration should settle it.
+- **Half-sister.** The family remembers a daughter of Alphonse called Colleen. The 1931 census has a girl indexed as Collean, a niece in the household of William and Laura Walsh in Toronto. Laura is very likely Alphonse's sister. Alphonse's first wife, Olive, had died on October 30, 1930, so this fits a daughter of that marriage. No record names her parents, and she may be living, so she isn't on the page.
 - That Eleanor is his sister still rests on the two Ancestry trees and the LeMee name. If Eric's mom remembers an Uncle Ron in the Toronto police, that confirms it.
 
 ### LeMee line (Halifax, then Toronto)

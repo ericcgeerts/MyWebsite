@@ -164,6 +164,14 @@
    "title": "David Rowntree, History of Toronto and County of York (1885)",
    "url": "https://historyoftoronto.ca/history/bios/yorktwpwry"
   },
+  "fs_form": {
+   "title": "John Connelly’s signed arrival form, August 1920 (FamilySearch, free sign-in)",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:68DL-54BQ"
+  },
+  "fs_ship": {
+   "title": "John Connelly, passenger list of the Saturnia, August 1920 (FamilySearch, free sign-in)",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:2HGX-ZR7"
+  },
   "fs_c31": {
    "title": "John and Margaret Connelly, 1931 census, Toronto (FamilySearch, free sign-in)",
    "url": "https://www.familysearch.org/ark:/61903/1:1:6R3S-HF4W"
@@ -620,18 +628,20 @@
    "id": "john-connelly",
    "name": "John Connelly",
    "relation": "Great-grandfather",
-   "tag": "Scottish-born, Irish roots",
+   "tag": "Riveter from Glasgow",
    "dates": "1889–1953",
    "line": "connelly",
    "x": 492,
    "gen": -3,
    "status": "confirmed",
    "living": false,
-   "note": "Came from Scotland in 1919 or 1920 with Margaret and three sons. He was a printing worker in the 1921 census and a stationary engineer, running steam boilers or engines, at a saw mill in 1931. Both he and Margaret were recorded as Irish by ancestry. They were Catholic and rented in downtown Toronto. Larry was born ten weeks after that June 1931 census.",
+   "note": "Born in Glasgow and worked as a riveter. He sailed to Quebec on the Saturnia in August 1920 with Margaret and three sons, on a passage paid by the government, and was headed to his brother-in-law in Toronto. The 1921 census has him as a printing worker and the 1931 census as a stationary engineer at a saw mill. The censuses record both him and Margaret as Irish by ancestry. Larry was born ten weeks after the 1931 census.",
    "sources": [
     "john",
     "a_john",
     "tree",
+    "fs_form",
+    "fs_ship",
     "fs_c31",
     "fs_c21",
     "family"
@@ -650,11 +660,12 @@
    "gen": -3,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Glasgow. The 1931 census lists her ancestry as Irish. She came to Canada in 1920 and outlived John by 22 years. Her grave gives 1888 as her birth year, and Ancestry gives September 28, 1889.",
+   "note": "Born in Glasgow. The 1931 census lists her ancestry as Irish. She came to Canada with John and three sons in August 1920, and outlived him by 22 years. John’s arrival form names Edward Malone as their closest relative back in Scotland. Her grave gives 1888 as her birth year, and Ancestry gives September 28, 1889.",
    "sources": [
     "margaret",
     "a_marg",
     "tree",
+    "fs_form",
     "fs_c31m",
     "fs_c21",
     "family"
@@ -733,7 +744,7 @@
    "gen": -2,
    "status": "confirmed",
    "living": false,
-   "note": "His full first name was Lawrence, but he went by Larry. He was the second youngest of a big family. He was President of EM Plastics & Electric Products in Downsview, Toronto. The company began in 1967 and still operates across Canada. One former employee called him “a boss, a mentor, a friend.” He later lived in Bolton, Ontario.",
+   "note": "His full first name was Lawrence, but he went by Larry. He was the youngest of eight. He was President of EM Plastics & Electric Products in Downsview, Toronto. The company began in 1967 and still operates across Canada. One former employee called him “a boss, a mentor, a friend.” He later lived in Bolton, Ontario.",
    "sources": [
     "egan",
     "card",

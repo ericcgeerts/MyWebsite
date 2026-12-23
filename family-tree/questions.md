@@ -6,7 +6,7 @@ Written December 23, 2026. Eric is asking his mom these. Add each answer here wi
 
 - 1: August 15, 1931.
 - 2: Lenny, Hughy, John, Edward and Francis. Not sure of the rest.
-- 3: No, second youngest.
+- 3: She remembers Leonard as the youngest and Larry next, plus an older brother, Frank. The 1931 census shows Leonard was older, so Larry was the youngest.
 - 4: Yes, there was a Len. Not sure about Mary. She also remembers a Sharon who was born a Connelly and later married, but isn't sure where she fits.
 - 5: No first names given.
 - 7: Ontario, about 1936, a Pisces, so between about February 19 and March 20. She died in June.
@@ -14,7 +14,7 @@ Written December 23, 2026. Eric is asking his mom these. Add each answer here wi
 - 9: Not sure.
 - 11: Answered. Eric wants him left off the tree.
 - Geerts side: Paul's brothers are Al and Jake, and their mother was Johanna Copp.
-- Still open: 10, 12, 13, the youngest child's name, and whether she remembers Ron.
+- Still open: 10, 12, 13 and whether she remembers Ron.
 
 ## Larry's family
 
