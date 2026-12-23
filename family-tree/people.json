@@ -49,8 +49,8 @@
    "url": "https://www.findagrave.com/memorial/273323653/ila-marie-lemee"
   },
   "ron": {
-   "title": "Ronald LeMee obituary, Humphrey Funeral Home (2017)",
-   "url": "https://www.humphreymiles.com/obituaries/Ronald-LeMee?obId=27110741"
+   "title": "Ronald LeMee grave, Prospect Cemetery, Toronto",
+   "url": "https://www.findagrave.com/memorial/273323654/ronald-a-lemee"
   },
   "ronobit": {
    "title": "Ronald LeMee obituary, Humphrey Funeral Home (2017)",
@@ -199,10 +199,6 @@
   "fs_eliza": {
    "title": "Eliza Brown and John Fountain, 1866 marriage, Victoria County (FamilySearch, free sign-in)",
    "url": "https://www.familysearch.org/ark:/61903/1:1:Q2YM-J176"
-  },
-  "ron_g": {
-   "title": "Ronald LeMee, Prospect Cemetery, Toronto (Find a Grave)",
-   "url": "https://www.findagrave.com/memorial/273323654/ronald-a-lemee"
   },
   "card": {
    "title": "Larry's business card, kept by the family",
@@ -759,15 +755,13 @@
    "gen": -2,
    "status": "confirmed",
    "living": false,
-   "note": "Eleanor Deloris LeMee, Larry’s second wife and mother of Kelly and Tracey. Her father’s family was French Canadian and her mother’s was English. Two Ancestry trees list her as Alphonse and Ila’s daughter, and Eric recognized the LeMee name. Her brother Ronald was a Toronto police officer for 34 years.",
+   "note": "Eleanor Deloris LeMee, Larry’s second wife and mother of Kelly and Tracey. Her father’s family was French Canadian and her mother’s was English. Two Ancestry trees list her as Alphonse and Ila’s daughter, and Eric recognized the LeMee name.",
    "sources": [
     "others",
     "tree",
     "egan",
     "family",
-    "french",
-    "ron",
-    "ron_g"
+    "french"
    ],
    "born": "",
    "died": "June 7, 1988"
@@ -1591,8 +1585,7 @@
    ],
    "line": "lemee",
    "others": [
-    "a baby girl (1934)",
-    "Ronald (1936–2017)"
+    "a baby girl (1934)"
    ]
   },
   {
