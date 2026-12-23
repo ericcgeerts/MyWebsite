@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Family tree | Eric Connelly</title>
+<style>
+:root{color-scheme:light dark;--bg:#fbfaf7;--ink:#191919;--sub:#5f5f5f;--line:#dedede;--accent:#21745a;--card:#fff;--connelly:#21745a;--lemee:#8a5a12;--violet:#75497f;--geerts:#2e5c8a}
+@media(prefers-color-scheme:dark){:root{--bg:#141414;--ink:#ececec;--sub:#a6a6a6;--line:#303030;--accent:#93cdb4;--card:#1c1c1c;--connelly:#93cdb4;--lemee:#dcb36c;--violet:#cba3d4;--geerts:#94bce4}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+.head{max-width:576px;margin:auto;padding:clamp(36px,8vw,84px) 24px 20px}
+a{font-size:12px;color:var(--sub);text-decoration:none}a:hover,a:focus-visible{color:var(--ink);text-decoration:underline}
+h1{font-size:20px;font-weight:500;letter-spacing:-.2px;margin:28px 0 4px}
+p{margin:0;color:var(--sub)}
+.key{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;margin-top:18px;font-size:12px;color:var(--sub)}
+.key span::before{content:"";display:inline-block;width:10px;height:10px;margin-right:6px;border:2px solid var(--c);border-radius:3px}
+.key .dash::before{border-style:dashed}
+button{font:inherit;color:inherit;cursor:pointer}
+#fit{margin-left:auto;padding:4px 10px;border:1px solid var(--line);border-radius:6px;background:none}
+.scroll{overflow:auto;border-block:1px solid var(--line);overscroll-behavior-x:contain}
+.scroll:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#size{position:relative;margin:auto}
+#tree{position:absolute;top:0;left:0;transform-origin:0 0}
+#tree i{position:absolute;background:var(--c)}
+.person{position:absolute;width:168px;height:76px;padding:4px 6px;border:1.5px solid var(--c);border-radius:8px;background:var(--card);text-align:center;line-height:1.35}
+.person:hover{background:var(--bg)}
+.person b{display:block;font-size:15px;font-weight:600}.person small{display:block;font-size:12px;color:var(--sub)}
+.person .tag{color:var(--c)}.person.me small{color:inherit}
+.person.unverified{border-style:dashed}
+.person.me{background:var(--accent);color:var(--bg);border-color:var(--accent)}
+.person[aria-expanded=true]{outline:2px solid var(--c);outline-offset:2px}
+.foot{max-width:576px;margin:auto;padding:20px 24px 84px}
+#info{position:fixed;z-index:2;left:50%;bottom:16px;transform:translateX(-50%);width:min(520px,calc(100% - 32px));max-height:60vh;overflow:auto;padding:16px 20px;border:1px solid var(--line);border-radius:12px;background:var(--card);box-shadow:0 8px 32px #0003}
+#info h2{margin:0;font-size:16px;font-weight:600;padding-right:52px}
+#info p{margin-top:6px;font-size:14px}#info ul{margin:10px 0 0;padding:0;list-style:none}#info li{padding:2px 0;font-size:12px;color:var(--sub)}
+#info li a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+#info button{position:absolute;top:10px;right:10px;padding:4px 10px;border:0;background:none;color:var(--sub);font-size:12px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header class="head">
+<a href="/">← Eric Connelly</a>
+<h1>Family tree</h1>
+<p>Scottish and probably Irish on the Connelly side. French Canadian and English on the LeMee and Rowntree side. Select anyone for their story and sources.</p>
+<div class="key" id="key"></div>
+</header>
+<main>
+<div class="scroll" id="scroll" tabindex="0" role="region" aria-label="Family tree, scrolls sideways"><div id="size"><div id="tree"></div></div></div>
+</main>
+<footer class="foot"><a href="/family-tree/sources.md">Research notes</a> &nbsp; <a href="/family-tree/people.json">Data</a></footer>
+<section id="info" aria-live="polite" hidden><button type="button" id="close">Close</button><h2></h2><p class="rel"></p><p class="note"></p><ul></ul></section>
+<noscript><p class="head">The tree needs JavaScript. The research notes above have the same information.</p></noscript>
+<script>
+const CW=168,CH=76,ROW=142,PAD=28,$=s=>document.querySelector(s);
+const STATUS={likely:'Likely, but not proven by a direct record.',unverified:'Unverified suggestion.'};
+const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e};
+fetch('/family-tree/people.json').then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
+  const tree=$('#tree'),by=Object.fromEntries(d.people.map(p=>[p.id,p]));
+  const top=Math.min(...d.people.map(p=>p.gen)),rows=Math.max(...d.people.map(p=>p.gen))-top;
+  const left=Math.min(...d.people.map(p=>p.x))-CW/2-PAD,W=Math.max(...d.people.map(p=>p.x))+CW/2+PAD-left,H=PAD*2+rows*ROW+CH;
+  const X=p=>p.x-left,Y=p=>PAD+(p.gen-top)*ROW;
+  const seg=(x1,y1,x2,y2,c)=>{const i=el('i');i.style.cssText=`left:${Math.min(x1,x2)-1}px;top:${Math.min(y1,y2)-1}px;width:${Math.abs(x2-x1)+2}px;height:${Math.abs(y2-y1)+2}px;--c:var(--${c})`;tree.append(i)};
+  for(const u of d.unions){
+    const a=u.partners.map(i=>by[i]),k=u.children.map(i=>by[i]),y=Y(a[0]);
+    if(a[1])seg(X(a[0]),y+CH/2,X(a[1]),y+CH/2,u.line);
+    if(!k.length)continue;
+    const mid=u.drop!=null?u.drop-left:a[1]?(X(a[0])+X(a[1]))/2:X(a[0]),bus=Y(k[0])-(ROW-CH)/2,xs=[mid,...k.map(X)];
+    seg(mid,y+(a[1]?CH/2:CH),mid,bus,u.line);seg(Math.min(...xs),bus,Math.max(...xs),bus,u.line);
+    k.forEach(c=>seg(X(c),bus,X(c),Y(c),u.line));
+  }
+  let open=null;
+  const shut=()=>{if(!open)return;open.setAttribute('aria-expanded','false');open=null;$('#info').hidden=true};
+  for(const p of [...d.people].sort((a,b)=>b.gen-a.gen||a.x-b.x)){
+    const b=el('button','person'+(p.status==='unverified'?' unverified':'')+(p.line==='eric'?' me':''));
+    b.type='button';b.setAttribute('aria-expanded','false');
+    b.style.cssText=`left:${X(p)-CW/2}px;top:${Y(p)}px;--c:var(--${p.line==='eric'?'accent':p.line})`;
+    b.append(el('b','',p.name));if(p.relation)b.append(el('small','',p.relation));if(p.tag)b.append(el('small','tag',p.tag));
+    b.onclick=()=>{
+      if(open===b)return shut();shut();open=b;b.setAttribute('aria-expanded','true');
+      $('#info h2').textContent=p.name;$('#info .rel').textContent=[p.relation,p.dates].filter(Boolean).join(' · ');
+      $('#info .note').textContent=[p.note||(p.living?'Living relatives are shown by first name only.':''),STATUS[p.status]].filter(Boolean).join(' ');
+      const ul=$('#info ul');ul.replaceChildren(...p.sources.map(id=>{const s=d.sources[id],li=el('li');if(s.url){const a=el('a','',s.title+' ↗');a.href=s.url;li.append(a)}else li.textContent=s.title;return li}));
+      $('#info').hidden=false;
+    };
+    tree.append(b);
+  }
+  $('#close').onclick=()=>{const b=open;shut();b&&b.focus()};
+  addEventListener('keydown',e=>{if(e.key==='Escape'&&open){const b=open;shut();b.focus()}});
+  for(const [id,t] of Object.entries(d.lines)){const s=el('span','',t);s.style.setProperty('--c',`var(--${id})`);$('#key').append(s)}
+  const s=el('span','dash','Unverified');s.style.setProperty('--c','var(--sub)');$('#key').append(s);
+  const fit=el('button','','Fit to screen');fit.type='button';fit.id='fit';$('#key').append(fit);
+  const box=$('#scroll');let fitted=false;
+  const draw=()=>{const z=fitted?Math.min(1,box.clientWidth/W):1;tree.style.cssText=`width:${W}px;height:${H}px;transform:scale(${z})`;$('#size').style.cssText=`width:${W*z}px;height:${H*z}px`};
+  const centre=()=>{box.scrollLeft=X(by[box.clientWidth>900?'emma-bates':'david-rowntree'])-box.clientWidth/2};
+  fit.onclick=()=>{fitted=!fitted;fit.textContent=fitted?'Full size':'Fit to screen';draw();if(!fitted)centre()};
+  addEventListener('resize',draw);draw();centre();
+}).catch(()=>{$('#scroll').replaceChildren(el('p','head','The tree didn’t load. Refresh the page to try again.'))});
+</script>
+</body>
+</html>

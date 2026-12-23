@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /family-tree/
 
 Sitemap: https://ericconnelly.me/sitemap.xml

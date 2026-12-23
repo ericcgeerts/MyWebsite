@@ -1,0 +1,1081 @@
+{
+ "updated": "2026-12-23",
+ "about": "Data for /family-tree.html. The page draws itself from this file. x is the card centre in px and gen is the row (0 is Eric, negative is older). Read sources.md before editing.",
+ "lines": {
+  "connelly": "Connelly and Malone",
+  "lemee": "LeMee and Rowntree",
+  "violet": "Violet’s line",
+  "geerts": "Geerts"
+ },
+ "sources": {
+  "egan": {
+   "title": "Larry Connelly obituary, Egan Funeral Home (2012)",
+   "url": "https://www.eganfuneralhome.com/larry-connelly/"
+  },
+  "violet": {
+   "title": "Violet Connelly grave, Holy Cross Cemetery, Thornhill",
+   "url": "https://www.findagrave.com/memorial/215872766/violet-connelly"
+  },
+  "john": {
+   "title": "John Connelly grave, Mount Hope Cemetery, Toronto",
+   "url": "https://www.findagrave.com/memorial/285249748/john-connelly"
+  },
+  "margaret": {
+   "title": "Margaret Connelly grave, Mount Hope Cemetery, Toronto",
+   "url": "https://www.findagrave.com/memorial/285249763/margaret-connelly"
+  },
+  "a_marg": {
+   "title": "Margaret Malone, Ancestry compiled record",
+   "url": "https://www.ancestry.com/genealogy/records/margaret-malone-24-23bglsh"
+  },
+  "a_john": {
+   "title": "John Connelly, Ancestry compiled record",
+   "url": "https://www.ancestry.com/genealogy/records/john-connelly-24-475gq3"
+  },
+  "a_francis": {
+   "title": "Francis Connelly, Ancestry compiled record",
+   "url": "https://www.ancestry.com/genealogy/records/francis-connelly-24-419m6f1"
+  },
+  "alph": {
+   "title": "Alphonse LeMee grave, Prospect Cemetery, Toronto",
+   "url": "https://www.findagrave.com/memorial/276495213/alphonse-lemee"
+  },
+  "a_alph": {
+   "title": "Alphonse Lemee, Ancestry compiled record",
+   "url": "https://www.ancestry.com/genealogy/records/alphonse-lemee-24-2rwdm4r"
+  },
+  "ila": {
+   "title": "Ila Marie Rowntree LeMee grave, Prospect Cemetery, Toronto",
+   "url": "https://www.findagrave.com/memorial/273323653/ila-marie-lemee"
+  },
+  "ron": {
+   "title": "Ronald LeMee grave, Prospect Cemetery, Toronto",
+   "url": "https://www.findagrave.com/memorial/273323654/ronald-a-lemee"
+  },
+  "ronobit": {
+   "title": "Ronald LeMee obituary, Humphrey Funeral Home (2017)",
+   "url": "https://www.humphreymiles.com/obituaries/Ronald-LeMee?obId=27110741"
+  },
+  "johne": {
+   "title": "John E. LeMee grave, Mount Hope Cemetery, Toronto",
+   "url": "https://www.findagrave.com/memorial/285960048/john_e-lemee"
+  },
+  "wjohne": {
+   "title": "John Edward Lemée, WikiTree",
+   "url": "https://www.wikitree.com/wiki/Lem%C3%A9e-14"
+  },
+  "margf": {
+   "title": "Margaret Fisher LeMee grave, Mount Hope Cemetery, Toronto",
+   "url": "https://www.findagrave.com/memorial/285960057/margaret-lemee"
+  },
+  "will": {
+   "title": "William Lemée, WikiTree",
+   "url": "https://www.wikitree.com/wiki/Lem%C3%A9e-15"
+  },
+  "sarahg": {
+   "title": "Sarah Greene Fisher grave, Mount Olivet Cemetery",
+   "url": "https://www.findagrave.com/memorial/288430154/sarah-fisher"
+  },
+  "elijah": {
+   "title": "Elijah Rowntree grave, Prospect Cemetery, Toronto",
+   "url": "https://www.findagrave.com/memorial/66364228/elijah-rowntree"
+  },
+  "lulu": {
+   "title": "Lulu C. Davis Rowntree grave, Prospect Cemetery, Toronto",
+   "url": "https://www.findagrave.com/memorial/66364223/lulu_c-rowntree"
+  },
+  "david": {
+   "title": "David Rowntree Sr. grave, Prospect Cemetery, Toronto",
+   "url": "https://www.findagrave.com/memorial/66363516/david-rowntree"
+  },
+  "sarahm": {
+   "title": "Sarah Maria Rossiter Rowntree grave, Prospect Cemetery, Toronto",
+   "url": "https://www.findagrave.com/memorial/66363528/sarah_maria-rowntree"
+  },
+  "joseph": {
+   "title": "Joseph Rowntree grave, Pine Ridge Cemetery, Toronto",
+   "url": "https://www.findagrave.com/memorial/66938731/joseph-rowntree"
+  },
+  "emery": {
+   "title": "The Rowntree family, Emery Village Voice",
+   "url": "https://emeryvillagevoice.ca/Yesterday-and-Today--Rowntree-Family"
+  },
+  "mills": {
+   "title": "Rowntree Mills, Hiking the GTA",
+   "url": "https://hikingthegta.com/2014/11/10/rowntree-mills/"
+  },
+  "park": {
+   "title": "Rowntree Mills Park, Emery Village Voice",
+   "url": "https://www.emeryvillagevoice.ca/Yesterday-and-Today--River-Bend---Rowntree-Mills-Park"
+  },
+  "johnr": {
+   "title": "John Rowntree grave, Lanercost Priory",
+   "url": "https://www.findagrave.com/memorial/164208636/john-rowntree"
+  },
+  "maryb": {
+   "title": "Mary Bell Rowntree grave, John Rowntree Burial Grounds",
+   "url": "https://www.findagrave.com/memorial/97335263/mary-rowntree"
+  },
+  "book": {
+   "title": "William LeMee, Halifax Explosion Remembrance Book, Nova Scotia Archives data",
+   "url": "https://data.novascotia.ca/resource/5rdj-x7jn.json?$q=lemee"
+  },
+  "mpg": {
+   "title": "David Rowntree, Mount Pleasant Group cemetery stories",
+   "url": "https://www.mountpleasantgroup.com/story-archives/rowntree-david"
+  },
+  "ehs": {
+   "title": "The Rowntree Family, Etobicoke Historical Society",
+   "url": "https://www.etobicokehistorical.com/rowntree-family.html"
+  },
+  "wgeorge": {
+   "title": "George Albert Lemée, WikiTree, with census records",
+   "url": "https://www.wikitree.com/wiki/Lem%C3%A9e-13"
+  },
+  "card": {
+   "title": "Larry's business card, kept by the family",
+   "url": null
+  },
+  "em": {
+   "title": "EM Plastic & Electric Products, company profile",
+   "url": "https://ca.linkedin.com/company/em_plastic_electric"
+  },
+  "emco": {
+   "title": "EM Plastic & Electric Products, 1967 incorporation",
+   "url": "https://www.can1business.com/en/company/Inactive-Amalgamated/Em-Plastic-Electric-Products-Limited"
+  },
+  "irish": {
+   "title": "Connolly surname origins, SelectSurnames",
+   "url": "https://selectsurnames.com/connolly"
+  },
+  "muldoon": {
+   "title": "Muldoon surname, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Muldoon"
+  },
+  "french": {
+   "title": "Lemée surname origins, La Revue française de Généalogie",
+   "url": "https://www.rfgenealogie.com/noms/lemee"
+  },
+  "family": {
+   "title": "Told by Eric, December 2026",
+   "url": null
+  },
+  "tree": {
+   "title": "Eric's Ancestry tree (sign-in needed)",
+   "url": null
+  },
+  "others": {
+   "title": "Two other members' Ancestry trees (sign-in needed)",
+   "url": null
+  }
+ },
+ "people": [
+  {
+   "id": "william-fisher",
+   "name": "William Fisher",
+   "relation": "3x great-grandfather",
+   "tag": "",
+   "dates": "",
+   "line": "lemee",
+   "x": 1532,
+   "gen": -5,
+   "status": "likely",
+   "living": false,
+   "note": "Named as Margaret’s father in her 1887 marriage record. Nothing else is known yet.",
+   "sources": [
+    "wjohne"
+   ]
+  },
+  {
+   "id": "john-rowntree",
+   "name": "John Rowntree",
+   "relation": "4x great-grandfather",
+   "tag": "English settler, 1832",
+   "dates": "1790–1868",
+   "line": "lemee",
+   "x": 1836,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "note": "Sailed to Canada in 1832 with his wife and seven children. An eighth, Rachel, was born and died on the voyage. They farmed in what is now downtown Toronto, then bought land by the Humber River. After Mary died he went back to England and remarried.",
+   "sources": [
+    "johnr",
+    "ehs"
+   ]
+  },
+  {
+   "id": "mary-bell",
+   "name": "Mary Bell",
+   "relation": "4x great-grandmother",
+   "tag": "English settler, 1832",
+   "dates": "1791–1850",
+   "line": "lemee",
+   "x": 2044,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "note": "Made the 1832 crossing with seven children and lost a newborn at sea. The family burial ground where she was laid to rest in Etobicoke no longer has any markers.",
+   "sources": [
+    "maryb"
+   ]
+  },
+  {
+   "id": "john-connelly-sr",
+   "name": "John Connelly",
+   "relation": "3x great-grandfather",
+   "tag": "Irish surname",
+   "dates": "",
+   "line": "connelly",
+   "x": 284,
+   "gen": -5,
+   "status": "unverified",
+   "living": false,
+   "note": "Suggested by Ancestry as Francis’s father. No record checked yet.",
+   "sources": [
+    "a_francis",
+    "tree",
+    "irish"
+   ]
+  },
+  {
+   "id": "rose-marne",
+   "name": "Rose Ann Marne",
+   "relation": "3x great-grandmother",
+   "tag": "From Glasgow",
+   "dates": "",
+   "line": "connelly",
+   "x": 492,
+   "gen": -5,
+   "status": "unverified",
+   "living": false,
+   "note": "Suggested by Ancestry as Francis’s mother. No record checked yet.",
+   "sources": [
+    "a_francis",
+    "tree"
+   ]
+  },
+  {
+   "id": "william-lemee",
+   "name": "William LeMee",
+   "relation": "3x great-grandfather",
+   "tag": "Halifax Explosion victim",
+   "dates": "c. 1844–1917",
+   "line": "lemee",
+   "x": 1116,
+   "gen": -5,
+   "status": "confirmed",
+   "living": false,
+   "note": "American-born shoemaker of French descent. He died at home on December 29, 1917, aged 73. Nova Scotia’s official Remembrance Book counts him among the dead, “from effects of the Explosion” 23 days earlier.",
+   "sources": [
+    "book",
+    "will",
+    "french"
+   ]
+  },
+  {
+   "id": "emma-bates",
+   "name": "Emma S. Bates",
+   "relation": "3x great-grandmother",
+   "tag": "",
+   "dates": "1842–1910",
+   "line": "lemee",
+   "x": 1324,
+   "gen": -5,
+   "status": "confirmed",
+   "living": false,
+   "note": "Married William in Halifax in 1863. They are named together on a headstone at Camp Hill Cemetery.",
+   "sources": [
+    "will"
+   ]
+  },
+  {
+   "id": "sarah-greene",
+   "name": "Sarah Greene",
+   "relation": "3x great-grandmother",
+   "tag": "Newfoundlander",
+   "dates": "1842–1927",
+   "line": "lemee",
+   "x": 1740,
+   "gen": -5,
+   "status": "confirmed",
+   "living": false,
+   "note": "Moved from St. John’s to Halifax, where she lived to 85.",
+   "sources": [
+    "sarahg"
+   ]
+  },
+  {
+   "id": "david-rowntree",
+   "name": "David Rowntree",
+   "relation": "3x great-grandfather",
+   "tag": "Clydesdale horse breeder",
+   "dates": "1819–1904",
+   "line": "lemee",
+   "x": 1940,
+   "gen": -5,
+   "status": "confirmed",
+   "living": false,
+   "note": "Came to Canada at 12. He farmed near Old Weston Road in Toronto, ran a brickyard, and bred prize-winning Clydesdales. He also judged horses and cattle at Toronto shows. Rowntree Avenue runs through the old farm, and his 1887 brick house was still standing there when the cemetery wrote his story.",
+   "sources": [
+    "david",
+    "mpg"
+   ]
+  },
+  {
+   "id": "sarah-rossiter",
+   "name": "Sarah M. Rossiter",
+   "relation": "3x great-grandmother",
+   "tag": "Mother of ten",
+   "dates": "1840–1918",
+   "line": "lemee",
+   "x": 2148,
+   "gen": -5,
+   "status": "confirmed",
+   "living": false,
+   "note": "She was the niece of David’s first wife, Sarah Lee. She married him in 1866, two years after her aunt died.",
+   "sources": [
+    "sarahm",
+    "mpg"
+   ]
+  },
+  {
+   "id": "joseph-rowntree",
+   "name": "Joseph Rowntree",
+   "relation": "David’s brother",
+   "tag": "Rowntree Mills founder",
+   "dates": "1816–1881",
+   "line": "lemee",
+   "x": 2356,
+   "gen": -5,
+   "status": "confirmed",
+   "living": false,
+   "note": "English-born miller who built a sawmill and a grist mill on Toronto’s Humber River in the 1840s. Rowntree Mills Park is named after him. He is an uncle several generations back, not a direct ancestor.",
+   "sources": [
+    "joseph",
+    "emery",
+    "mills",
+    "park",
+    "ehs"
+   ]
+  },
+  {
+   "id": "francis-connelly",
+   "name": "Francis Connelly",
+   "relation": "2x great-grandfather",
+   "tag": "Scottish, Irish surname",
+   "dates": "",
+   "line": "connelly",
+   "x": 388,
+   "gen": -4,
+   "status": "likely",
+   "living": false,
+   "note": "Raised a family in Glasgow. Connelly is an Irish name, and many Irish families moved to Glasgow for work in the 1800s, so his roots are probably Irish.",
+   "sources": [
+    "a_john",
+    "a_francis",
+    "tree",
+    "irish"
+   ]
+  },
+  {
+   "id": "alice-logan",
+   "name": "Alice Logan",
+   "relation": "2x great-grandmother",
+   "tag": "",
+   "dates": "",
+   "line": "connelly",
+   "x": 596,
+   "gen": -4,
+   "status": "likely",
+   "living": false,
+   "note": "Named as John’s mother. A locked Ontario death record for a Connelly born in Scotland also names his wife as Alice.",
+   "sources": [
+    "a_john"
+   ]
+  },
+  {
+   "id": "edward-malone",
+   "name": "Edward Malone",
+   "relation": "2x great-grandfather",
+   "tag": "Irish surname",
+   "dates": "",
+   "line": "connelly",
+   "x": 804,
+   "gen": -4,
+   "status": "likely",
+   "living": false,
+   "note": "Named as Margaret’s father. Malone is an Irish name, so the family probably came to Glasgow from Ireland.",
+   "sources": [
+    "a_marg"
+   ]
+  },
+  {
+   "id": "margaret-muldoon",
+   "name": "Margaret Muldoon",
+   "relation": "2x great-grandmother",
+   "tag": "Irish surname",
+   "dates": "",
+   "line": "connelly",
+   "x": 1012,
+   "gen": -4,
+   "status": "likely",
+   "living": false,
+   "note": "Named as Margaret’s mother. Muldoon is an Irish name too.",
+   "sources": [
+    "a_marg",
+    "muldoon"
+   ]
+  },
+  {
+   "id": "john-e-lemee",
+   "name": "John E. LeMee",
+   "relation": "2x great-grandfather",
+   "tag": "Halifax sailmaker",
+   "dates": "1865–1942",
+   "line": "lemee",
+   "x": 1220,
+   "gen": -4,
+   "status": "confirmed",
+   "living": false,
+   "note": "Listed as a sailmaker in the 1881 and 1901 censuses, with French ancestry. He later moved to Toronto, where he’s buried.",
+   "sources": [
+    "johne",
+    "wjohne"
+   ]
+  },
+  {
+   "id": "margaret-fisher",
+   "name": "Margaret Fisher",
+   "relation": "2x great-grandmother",
+   "tag": "Nova Scotian",
+   "dates": "1869–1945",
+   "line": "lemee",
+   "x": 1428,
+   "gen": -4,
+   "status": "confirmed",
+   "living": false,
+   "note": "Married at 18 and raised a large family in Halifax before the move to Toronto.",
+   "sources": [
+    "margf",
+    "wjohne"
+   ]
+  },
+  {
+   "id": "elijah-rowntree",
+   "name": "Elijah Rowntree",
+   "relation": "2x great-grandfather",
+   "tag": "Torontonian",
+   "dates": "1878–1957",
+   "line": "lemee",
+   "x": 2044,
+   "gen": -4,
+   "status": "confirmed",
+   "living": false,
+   "note": "One of David’s youngest children. He and his brother Elisha share a birth year, so they may have been twins.",
+   "sources": [
+    "elijah"
+   ]
+  },
+  {
+   "id": "lulu-davis",
+   "name": "Lulu C. Davis",
+   "relation": "2x great-grandmother",
+   "tag": "",
+   "dates": "1888–1920",
+   "line": "lemee",
+   "x": 2252,
+   "gen": -4,
+   "status": "confirmed",
+   "living": false,
+   "note": "Died in her early thirties, when Ila was about ten. Her son Kenneth died as a baby. Her own parents haven’t been traced.",
+   "sources": [
+    "lulu"
+   ]
+  },
+  {
+   "id": "john-connelly",
+   "name": "John Connelly",
+   "relation": "Great-grandfather",
+   "tag": "Scottish immigrant",
+   "dates": "1889–1953",
+   "line": "connelly",
+   "x": 492,
+   "gen": -3,
+   "status": "likely",
+   "living": false,
+   "note": "Left Glasgow for Ontario by 1921, when the Canadian census lists him with Margaret. Larry as their son comes from Ancestry trees, not a birth record.",
+   "sources": [
+    "john",
+    "a_john",
+    "tree"
+   ]
+  },
+  {
+   "id": "margaret-malone",
+   "name": "Margaret Malone",
+   "relation": "Great-grandmother",
+   "tag": "Scottish, mother of seven",
+   "dates": "1889–1975",
+   "line": "connelly",
+   "x": 908,
+   "gen": -3,
+   "status": "likely",
+   "living": false,
+   "note": "Left Glasgow for Ontario with John. She outlived him by 22 years. Ancestry lists seven children.",
+   "sources": [
+    "margaret",
+    "a_marg",
+    "tree"
+   ]
+  },
+  {
+   "id": "alphonse-lemee",
+   "name": "Alphonse LeMee",
+   "relation": "Great-grandfather",
+   "tag": "Nova Scotian, French roots",
+   "dates": "1906–1969",
+   "line": "lemee",
+   "x": 1324,
+   "gen": -3,
+   "status": "confirmed",
+   "living": false,
+   "note": "Moved from Halifax to Toronto with much of his family. The LeMee surname is French and is common in Brittany.",
+   "sources": [
+    "alph",
+    "a_alph",
+    "others",
+    "french"
+   ]
+  },
+  {
+   "id": "ila-rowntree",
+   "name": "Ila Marie Rowntree",
+   "relation": "Great-grandmother",
+   "tag": "Lived to 95",
+   "dates": "1910–2005",
+   "line": "lemee",
+   "x": 2148,
+   "gen": -3,
+   "status": "confirmed",
+   "living": false,
+   "note": "A Torontonian whose grandfather’s farm gave Rowntree Avenue its name. She outlived her husband by 35 years.",
+   "sources": [
+    "ila",
+    "others"
+   ]
+  },
+  {
+   "id": "violet",
+   "name": "Violet Connelly",
+   "relation": "Larry’s first wife",
+   "tag": "Mother of Nancy and Mary",
+   "dates": "1932–1958",
+   "line": "violet",
+   "x": 308,
+   "gen": -2,
+   "status": "likely",
+   "living": false,
+   "note": "Died in her mid-twenties. The dates come from a Violet Connelly buried in the cemetery where Larry was buried. The name, place and timing fit, but no record links the two.",
+   "sources": [
+    "violet",
+    "egan",
+    "family"
+   ]
+  },
+  {
+   "id": "larry",
+   "name": "Larry Connelly",
+   "relation": "Grandfather",
+   "tag": "Ran a plastics company",
+   "dates": "1931–2012",
+   "line": "connelly",
+   "x": 700,
+   "gen": -2,
+   "status": "confirmed",
+   "living": false,
+   "note": "President of EM Plastics & Electric Products in Downsview, Toronto. The company began in 1967 and still operates across Canada. One former employee called him “a boss, a mentor, a friend.” He later lived in Bolton, Ontario.",
+   "sources": [
+    "egan",
+    "card",
+    "em",
+    "emco"
+   ]
+  },
+  {
+   "id": "eleanor",
+   "name": "Eleanor LeMee",
+   "relation": "Grandmother",
+   "tag": "French and English roots",
+   "dates": "Died 1988",
+   "line": "lemee",
+   "x": 1736,
+   "gen": -2,
+   "status": "confirmed",
+   "living": false,
+   "note": "Eleanor Deloris LeMee, Larry’s second wife and mother of Kelly and Tracey. Her father’s family was French Canadian and her mother’s was English. Two Ancestry trees list her as Alphonse and Ila’s daughter, and Eric recognized the LeMee name.",
+   "sources": [
+    "others",
+    "tree",
+    "egan",
+    "family",
+    "french"
+   ]
+  },
+  {
+   "id": "ronald",
+   "name": "Ronald LeMee",
+   "relation": "Great-uncle",
+   "tag": "Toronto police, 34 years",
+   "dates": "1936–2017",
+   "line": "lemee",
+   "x": 1944,
+   "gen": -2,
+   "status": "confirmed",
+   "living": false,
+   "note": "Eleanor’s brother. He retired after 34 years as a Toronto police officer and played tennis in Toronto and Naples, Florida. He shares a burial plot with his mother, Ila.",
+   "sources": [
+    "ron",
+    "ronobit"
+   ]
+  },
+  {
+   "id": "johanna",
+   "name": "Johanna",
+   "relation": "Grandmother",
+   "tag": "",
+   "dates": "",
+   "line": "geerts",
+   "x": 2152,
+   "gen": -2,
+   "status": "likely",
+   "living": true,
+   "note": "",
+   "sources": [
+    "tree"
+   ]
+  },
+  {
+   "id": "nancy",
+   "name": "Nancy",
+   "relation": "Half-aunt",
+   "tag": "",
+   "dates": "",
+   "line": "violet",
+   "x": 268,
+   "gen": -1,
+   "status": "confirmed",
+   "living": true,
+   "note": "",
+   "sources": [
+    "egan",
+    "family"
+   ]
+  },
+  {
+   "id": "hank",
+   "name": "Hank",
+   "relation": "Mary’s husband",
+   "tag": "",
+   "dates": "",
+   "line": "violet",
+   "x": 772,
+   "gen": -1,
+   "status": "confirmed",
+   "living": true,
+   "note": "",
+   "sources": [
+    "family"
+   ]
+  },
+  {
+   "id": "vern",
+   "name": "Vern",
+   "relation": "Kelly’s husband",
+   "tag": "",
+   "dates": "",
+   "line": "connelly",
+   "x": 984,
+   "gen": -1,
+   "status": "confirmed",
+   "living": true,
+   "note": "",
+   "sources": [
+    "egan",
+    "family"
+   ]
+  },
+  {
+   "id": "kelly",
+   "name": "Kelly",
+   "relation": "Aunt",
+   "tag": "",
+   "dates": "",
+   "line": "connelly",
+   "x": 1192,
+   "gen": -1,
+   "status": "confirmed",
+   "living": true,
+   "note": "",
+   "sources": [
+    "egan",
+    "family"
+   ]
+  },
+  {
+   "id": "tracey",
+   "name": "Tracey",
+   "relation": "Mother",
+   "tag": "",
+   "dates": "",
+   "line": "connelly",
+   "x": 1384,
+   "gen": -1,
+   "status": "confirmed",
+   "living": true,
+   "note": "",
+   "sources": [
+    "egan",
+    "family"
+   ]
+  },
+  {
+   "id": "paul",
+   "name": "Paul",
+   "relation": "Father",
+   "tag": "",
+   "dates": "",
+   "line": "geerts",
+   "x": 1624,
+   "gen": -1,
+   "status": "confirmed",
+   "living": true,
+   "note": "",
+   "sources": [
+    "family"
+   ]
+  },
+  {
+   "id": "mary",
+   "name": "Mary",
+   "relation": "Half-aunt",
+   "tag": "",
+   "dates": "Died by 2012",
+   "line": "violet",
+   "x": 564,
+   "gen": -1,
+   "status": "confirmed",
+   "living": false,
+   "note": "Listed as deceased in Larry’s 2012 obituary.",
+   "sources": [
+    "egan",
+    "family"
+   ]
+  },
+  {
+   "id": "lissa",
+   "name": "Lissa",
+   "relation": "Half-cousin",
+   "tag": "",
+   "dates": "",
+   "line": "violet",
+   "x": 172,
+   "gen": 0,
+   "status": "confirmed",
+   "living": true,
+   "note": "",
+   "sources": [
+    "egan",
+    "family"
+   ]
+  },
+  {
+   "id": "erica",
+   "name": "Erica",
+   "relation": "Half-cousin",
+   "tag": "",
+   "dates": "",
+   "line": "violet",
+   "x": 364,
+   "gen": 0,
+   "status": "confirmed",
+   "living": true,
+   "note": "",
+   "sources": [
+    "egan",
+    "family"
+   ]
+  },
+  {
+   "id": "jessica",
+   "name": "Jessica",
+   "relation": "Half-cousin",
+   "tag": "",
+   "dates": "",
+   "line": "violet",
+   "x": 572,
+   "gen": 0,
+   "status": "confirmed",
+   "living": true,
+   "note": "",
+   "sources": [
+    "egan",
+    "family"
+   ]
+  },
+  {
+   "id": "allison",
+   "name": "Allison",
+   "relation": "Half-cousin",
+   "tag": "",
+   "dates": "",
+   "line": "violet",
+   "x": 764,
+   "gen": 0,
+   "status": "confirmed",
+   "living": true,
+   "note": "",
+   "sources": [
+    "egan",
+    "family"
+   ]
+  },
+  {
+   "id": "spencer",
+   "name": "Spencer",
+   "relation": "Brother",
+   "tag": "",
+   "dates": "",
+   "line": "connelly",
+   "x": 1312,
+   "gen": 0,
+   "status": "confirmed",
+   "living": true,
+   "note": "",
+   "sources": [
+    "egan",
+    "family"
+   ]
+  },
+  {
+   "id": "eric",
+   "name": "Eric",
+   "relation": "",
+   "tag": "Cloud security at Google",
+   "dates": "",
+   "line": "eric",
+   "x": 1504,
+   "gen": 0,
+   "status": "confirmed",
+   "living": true,
+   "note": "",
+   "sources": [
+    "egan",
+    "family"
+   ]
+  },
+  {
+   "id": "katie",
+   "name": "Katie",
+   "relation": "Sister",
+   "tag": "",
+   "dates": "",
+   "line": "connelly",
+   "x": 1696,
+   "gen": 0,
+   "status": "confirmed",
+   "living": true,
+   "note": "",
+   "sources": [
+    "egan",
+    "family"
+   ]
+  }
+ ],
+ "unions": [
+  {
+   "partners": [
+    "john-rowntree",
+    "mary-bell"
+   ],
+   "children": [
+    "david-rowntree",
+    "joseph-rowntree"
+   ],
+   "line": "lemee"
+  },
+  {
+   "partners": [
+    "john-connelly-sr",
+    "rose-marne"
+   ],
+   "children": [
+    "francis-connelly"
+   ],
+   "line": "connelly"
+  },
+  {
+   "partners": [
+    "william-lemee",
+    "emma-bates"
+   ],
+   "children": [
+    "john-e-lemee"
+   ],
+   "line": "lemee"
+  },
+  {
+   "partners": [
+    "william-fisher",
+    "sarah-greene"
+   ],
+   "children": [
+    "margaret-fisher"
+   ],
+   "line": "lemee"
+  },
+  {
+   "partners": [
+    "david-rowntree",
+    "sarah-rossiter"
+   ],
+   "children": [
+    "elijah-rowntree"
+   ],
+   "line": "lemee"
+  },
+  {
+   "partners": [
+    "francis-connelly",
+    "alice-logan"
+   ],
+   "children": [
+    "john-connelly"
+   ],
+   "line": "connelly"
+  },
+  {
+   "partners": [
+    "edward-malone",
+    "margaret-muldoon"
+   ],
+   "children": [
+    "margaret-malone"
+   ],
+   "line": "connelly"
+  },
+  {
+   "partners": [
+    "john-e-lemee",
+    "margaret-fisher"
+   ],
+   "children": [
+    "alphonse-lemee"
+   ],
+   "line": "lemee"
+  },
+  {
+   "partners": [
+    "elijah-rowntree",
+    "lulu-davis"
+   ],
+   "children": [
+    "ila-rowntree"
+   ],
+   "line": "lemee"
+  },
+  {
+   "partners": [
+    "john-connelly",
+    "margaret-malone"
+   ],
+   "children": [
+    "larry"
+   ],
+   "line": "connelly"
+  },
+  {
+   "partners": [
+    "alphonse-lemee",
+    "ila-rowntree"
+   ],
+   "children": [
+    "eleanor",
+    "ronald"
+   ],
+   "line": "lemee"
+  },
+  {
+   "partners": [
+    "violet",
+    "larry"
+   ],
+   "children": [
+    "nancy",
+    "mary"
+   ],
+   "line": "violet"
+  },
+  {
+   "partners": [
+    "larry",
+    "eleanor"
+   ],
+   "children": [
+    "kelly",
+    "tracey"
+   ],
+   "line": "connelly",
+   "drop": 1288
+  },
+  {
+   "partners": [
+    "johanna"
+   ],
+   "children": [
+    "paul"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "nancy"
+   ],
+   "children": [
+    "lissa",
+    "erica"
+   ],
+   "line": "violet"
+  },
+  {
+   "partners": [
+    "mary",
+    "hank"
+   ],
+   "children": [
+    "jessica",
+    "allison"
+   ],
+   "line": "violet"
+  },
+  {
+   "partners": [
+    "vern",
+    "kelly"
+   ],
+   "children": [],
+   "line": "connelly"
+  },
+  {
+   "partners": [
+    "tracey",
+    "paul"
+   ],
+   "children": [
+    "spencer",
+    "eric",
+    "katie"
+   ],
+   "line": "connelly"
+  }
+ ]
+}
