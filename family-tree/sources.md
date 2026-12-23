@@ -54,6 +54,15 @@ Eric has a free FamilySearch account. These come from its record indexes, so the
 - Lead: a [Leonard B. Connelly, 1929–2006](https://www.myheritage.com/names/leonard_connelly), husband of Mary A., is buried at Innisvale Cemetery in Innisfil, Ontario. His age matches the Leonard in the census. His obituary may name a brother Larry. It wasn't found online, and the Our Stories Innisfil archive doesn't have it.
 - Leonard B.'s [grave](https://www.findagrave.com/memorial/252748244/leonard-b-connelly) shows a shared plaque with Mary A. (1929–2009). It names no parents or children, so he is still only a candidate.
 - Larry's own obituary and its condolence messages name no brothers or sisters.
+- **Fourth search for the seven, December 23, 2026. Still nothing, but these roads are now closed. Don't send another agent down them.**
+  - *Find a Grave can't reach this family.* Larry himself has no memorial there, though his obituary puts him at Holy Cross. Every Connelly memorial in Ontario born 1909 give or take ten years was checked, 134 of them, with no fit. The entries for John (1889–1953) and Margaret (1888–1975) at Mount Hope were bulk-added in July 2025 by an account since deleted, with no plot, photo or family links.
+  - *Ontario marriages:* the free index stops at 1927, so Kathleen's and Lillian's married names can't be had that way.
+  - *Ontario deaths:* the collection covers 1869–1937 and overseas deaths 1939–1947. Domestic deaths from 1938 to 1948 are simply missing. Nothing for this family before 1938, which means none of them died young in Ontario.
+  - *Toronto directories:* by 1942 there is no Connelly at Murray Printing, so John senior had left both the job and 49 Cameron. The 1950 text is column-scrambled and unreliable.
+  - *FamilySearch full-text search* works but returns nothing for "Connelly" with "49 Cameron".
+  - New candidate, too weak for the tree: a [Hugh Connelly, 1920–2010](https://www.findagrave.com/memorial/search?firstname=Hugh&lastname=Connelly&location=Ontario%2C+Canada&locationId=state_830), veteran, buried at Pine Hills in Scarborough beside a Gloria Connelly. The 1931 census puts our Hugh at about 1927, seven years out, and Pine Hills is not a Catholic cemetery.
+  - Ruled out: Leonard Connolly of West Hill, 1926–2018 (parents Henry and Bertha), and Leonard Joseph Connelly of Portobello, Edinburgh, died 2024.
+- **The one thing left worth doing:** write to Catholic Cemeteries and Funeral Services, Archdiocese of Toronto, and ask for the full interment list of the plot holding John Connelly (died 1953) and Margaret Connelly (died 1975) at Mount Hope, and for Larry's grave at Holy Cross. Catholic family plots usually hold several burials, so that single enquiry could give names and death dates for any of the seven buried with their parents. Nothing free and online will do it.
 - Larry's formal name was Lawrence (from Eric, December 23, 2026). Search official records under Lawrence, and try the spellings Connolly and Conlley.
 - Searching FamilySearch for Lawrence Connelly, born 1930 to 1932 in Ontario, found no birth record or other match for him. Find a Grave has no Ontario match for a 2012 death.
 - Ruled out: [Lawrence Connolly](https://www.familysearch.org/ark:/61903/1:1:6R3M-FP6T), son of Philip and Margaret, in the 1931 census at 124 Hinchey, Carleton. He was already 10.
@@ -191,6 +200,7 @@ Eric has a free FamilySearch account. These come from its record indexes, so the
 - Which Connelly or Malone came over from Ireland, and from where? For the Marrons, try Monaghan.
 - Where did the Fountain, Brown, Davis and Weigle families come from?
 - When did Mary die?
+- When did Larry's seven brothers and sisters die? Four rounds of searching have found nothing online.
 
 ## Where to look next
 
