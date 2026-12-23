@@ -24,7 +24,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 #size{position:relative;margin:auto}
 #tree{position:absolute;top:0;left:0;transform-origin:0 0}
 #tree i{position:absolute;background:var(--c)}
-.person{position:absolute;width:168px;height:76px;padding:4px 6px;border:1.5px solid var(--c);border-radius:8px;background:var(--card);text-align:center;line-height:1.35}
+.person{position:absolute;width:168px;height:92px;padding:4px 6px;border:1.5px solid var(--c);border-radius:8px;background:var(--card);text-align:center;line-height:1.35}
 .person:hover{background:var(--bg)}
 .person b{display:block;font-size:15px;font-weight:600}.person small{display:block;font-size:12px;color:var(--sub)}
 .person .tag{color:var(--c)}.person.me small{color:inherit}
@@ -54,7 +54,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 <section id="info" aria-live="polite" hidden><button type="button" id="close">Close</button><h2></h2><p class="rel"></p><p class="note"></p><ul></ul></section>
 <noscript><p class="head">The tree needs JavaScript. The research notes above have the same information.</p></noscript>
 <script>
-const CW=168,CH=76,ROW=142,PAD=28,$=s=>document.querySelector(s);
+const CW=168,CH=92,ROW=158,PAD=28,$=s=>document.querySelector(s);
 const STATUS={likely:'Likely, but not proven by a direct record.',unverified:'Unverified suggestion.'};
 const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e};
 fetch('/family-tree/people.json').then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
@@ -77,11 +77,11 @@ fetch('/family-tree/people.json').then(r=>{if(!r.ok)throw r.status;return r.json
     const b=el('button','person'+(p.status==='unverified'?' unverified':'')+(p.line==='eric'?' me':''));
     b.type='button';b.setAttribute('aria-expanded','false');
     b.style.cssText=`left:${X(p)-CW/2}px;top:${Y(p)}px;--c:var(--${p.line==='eric'?'accent':p.line})`;
-    b.append(el('b','',p.name));if(p.relation)b.append(el('small','',p.relation));if(p.tag)b.append(el('small','tag',p.tag));
+    b.append(el('b','',p.name));if(p.relation)b.append(el('small','',p.relation));if(p.tag)b.append(el('small','tag',p.tag));if(p.dates)b.append(el('small','',p.dates));
     b.onclick=()=>{
       if(open===b)return shut();shut();open=b;b.setAttribute('aria-expanded','true');
-      $('#info h2').textContent=p.name;$('#info .rel').textContent=[p.relation,p.dates].filter(Boolean).join(' · ');
-      $('#info .note').textContent=[p.note||(p.living?'Living relatives are shown by first name only.':''),STATUS[p.status]].filter(Boolean).join(' ');
+      $('#info h2').textContent=p.name;$('#info .rel').textContent=[p.relation,p.born&&'Born '+p.born.replace('About','about'),p.died&&'Died '+p.died].filter(Boolean).join(' · ');
+      $('#info .note').textContent=[p.note||(p.living?'Living relatives are shown by first name only, without dates.':''),STATUS[p.status]].filter(Boolean).join(' ');
       const ul=$('#info ul');ul.replaceChildren(...p.sources.map(id=>{const s=d.sources[id],li=el('li');if(s.url){const a=el('a','',s.title+' ↗');a.href=s.url;li.append(a)}else li.textContent=s.title;return li}));
       $('#info').hidden=false;
     };

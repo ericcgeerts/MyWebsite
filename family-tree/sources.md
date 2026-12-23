@@ -13,7 +13,7 @@ This folder keeps the research behind [/family-tree.html](https://ericconnelly.m
 2. Don't add children who may be minors.
 3. Don't add anything taken from private email or messages. Larry's business card is the one exception.
 4. Every new person needs at least one source in `people.json`.
-5. Cards show a short `tag` with nationality or something notable. Don't put birth details in it.
+5. Cards show a short `tag` with nationality or something notable, then the years in `dates`. Full dates go in `born` and `died`. Leave all three date fields empty for living people.
 6. Use `status` honestly:
    - `confirmed`: an obituary, a grave page with family links, or first-hand family knowledge
    - `likely`: several clues agree, but no direct record has been seen
@@ -72,6 +72,7 @@ This folder keeps the research behind [/family-tree.html](https://ericconnelly.m
 
 ## Open questions
 
+- When were Eleanor and Mary born? No public source found.
 - Which of Larry's children is Jennifer's parent? She is listed as a grandchild in the obituary.
 - What was Violet's maiden name, and does her marriage record name Larry?
 - Does a 1931 census page list Larry, or an older sibling, with John and Margaret?

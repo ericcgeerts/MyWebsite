@@ -184,7 +184,9 @@
    "note": "Named as Margaret’s father in her 1887 marriage record. Nothing else is known yet.",
    "sources": [
     "wjohne"
-   ]
+   ],
+   "born": "",
+   "died": ""
   },
   {
    "id": "john-rowntree",
@@ -201,7 +203,9 @@
    "sources": [
     "johnr",
     "ehs"
-   ]
+   ],
+   "born": "February 1790",
+   "died": "December 12, 1868"
   },
   {
    "id": "mary-bell",
@@ -217,7 +221,9 @@
    "note": "Made the 1832 crossing with seven children and lost a newborn at sea. The family burial ground where she was laid to rest in Etobicoke no longer has any markers.",
    "sources": [
     "maryb"
-   ]
+   ],
+   "born": "July 28, 1791",
+   "died": "January 5, 1850"
   },
   {
    "id": "john-connelly-sr",
@@ -235,14 +241,16 @@
     "a_francis",
     "tree",
     "irish"
-   ]
+   ],
+   "born": "",
+   "died": ""
   },
   {
    "id": "rose-marne",
    "name": "Rose Ann Marne",
    "relation": "3x great-grandmother",
    "tag": "From Glasgow",
-   "dates": "",
+   "dates": "Born c. 1842",
    "line": "connelly",
    "x": 492,
    "gen": -5,
@@ -252,7 +260,9 @@
    "sources": [
     "a_francis",
     "tree"
-   ]
+   ],
+   "born": "About 1842",
+   "died": ""
   },
   {
    "id": "william-lemee",
@@ -270,7 +280,9 @@
     "book",
     "will",
     "french"
-   ]
+   ],
+   "born": "About September 1844",
+   "died": "December 29, 1917"
   },
   {
    "id": "emma-bates",
@@ -286,7 +298,9 @@
    "note": "Married William in Halifax in 1863. They are named together on a headstone at Camp Hill Cemetery.",
    "sources": [
     "will"
-   ]
+   ],
+   "born": "1842",
+   "died": "1910"
   },
   {
    "id": "sarah-greene",
@@ -302,7 +316,9 @@
    "note": "Moved from St. John’s to Halifax, where she lived to 85.",
    "sources": [
     "sarahg"
-   ]
+   ],
+   "born": "March 1842",
+   "died": "September 9, 1927"
   },
   {
    "id": "david-rowntree",
@@ -319,7 +335,9 @@
    "sources": [
     "david",
     "mpg"
-   ]
+   ],
+   "born": "December 4, 1819",
+   "died": "March 30, 1904"
   },
   {
    "id": "sarah-rossiter",
@@ -336,7 +354,9 @@
    "sources": [
     "sarahm",
     "mpg"
-   ]
+   ],
+   "born": "1840",
+   "died": "1918"
   },
   {
    "id": "joseph-rowntree",
@@ -356,14 +376,16 @@
     "mills",
     "park",
     "ehs"
-   ]
+   ],
+   "born": "1816",
+   "died": "June 2, 1881"
   },
   {
    "id": "francis-connelly",
    "name": "Francis Connelly",
    "relation": "2x great-grandfather",
    "tag": "Scottish, Irish surname",
-   "dates": "",
+   "dates": "Born 1865",
    "line": "connelly",
    "x": 388,
    "gen": -4,
@@ -375,7 +397,9 @@
     "a_francis",
     "tree",
     "irish"
-   ]
+   ],
+   "born": "July 20, 1865",
+   "died": ""
   },
   {
    "id": "alice-logan",
@@ -391,7 +415,9 @@
    "note": "Named as John’s mother. A locked Ontario death record for a Connelly born in Scotland also names his wife as Alice.",
    "sources": [
     "a_john"
-   ]
+   ],
+   "born": "",
+   "died": ""
   },
   {
    "id": "edward-malone",
@@ -407,7 +433,9 @@
    "note": "Named as Margaret’s father. Malone is an Irish name, so the family probably came to Glasgow from Ireland.",
    "sources": [
     "a_marg"
-   ]
+   ],
+   "born": "",
+   "died": ""
   },
   {
    "id": "margaret-muldoon",
@@ -424,7 +452,9 @@
    "sources": [
     "a_marg",
     "muldoon"
-   ]
+   ],
+   "born": "",
+   "died": ""
   },
   {
    "id": "john-e-lemee",
@@ -441,7 +471,9 @@
    "sources": [
     "johne",
     "wjohne"
-   ]
+   ],
+   "born": "October 12, 1865",
+   "died": "August 2, 1942"
   },
   {
    "id": "margaret-fisher",
@@ -458,7 +490,9 @@
    "sources": [
     "margf",
     "wjohne"
-   ]
+   ],
+   "born": "March 12, 1869",
+   "died": "August 9, 1945"
   },
   {
    "id": "elijah-rowntree",
@@ -474,7 +508,9 @@
    "note": "One of David’s youngest children. He and his brother Elisha share a birth year, so they may have been twins.",
    "sources": [
     "elijah"
-   ]
+   ],
+   "born": "1878",
+   "died": "1957"
   },
   {
    "id": "lulu-davis",
@@ -490,7 +526,9 @@
    "note": "Died in her early thirties, when Ila was about ten. Her son Kenneth died as a baby. Her own parents haven’t been traced.",
    "sources": [
     "lulu"
-   ]
+   ],
+   "born": "1888",
+   "died": "1920"
   },
   {
    "id": "john-connelly",
@@ -508,7 +546,9 @@
     "john",
     "a_john",
     "tree"
-   ]
+   ],
+   "born": "About 1889",
+   "died": "1953"
   },
   {
    "id": "margaret-malone",
@@ -526,7 +566,9 @@
     "margaret",
     "a_marg",
     "tree"
-   ]
+   ],
+   "born": "September 28, 1889",
+   "died": "1975"
   },
   {
    "id": "alphonse-lemee",
@@ -545,7 +587,9 @@
     "a_alph",
     "others",
     "french"
-   ]
+   ],
+   "born": "February 28, 1906",
+   "died": "October 1969"
   },
   {
    "id": "ila-rowntree",
@@ -562,7 +606,9 @@
    "sources": [
     "ila",
     "others"
-   ]
+   ],
+   "born": "February 7, 1910",
+   "died": "April 13, 2005"
   },
   {
    "id": "violet",
@@ -580,7 +626,9 @@
     "violet",
     "egan",
     "family"
-   ]
+   ],
+   "born": "1932",
+   "died": "1958"
   },
   {
    "id": "larry",
@@ -599,7 +647,9 @@
     "card",
     "em",
     "emco"
-   ]
+   ],
+   "born": "1931",
+   "died": "September 20, 2012"
   },
   {
    "id": "eleanor",
@@ -619,7 +669,9 @@
     "egan",
     "family",
     "french"
-   ]
+   ],
+   "born": "",
+   "died": "June 7, 1988"
   },
   {
    "id": "ronald",
@@ -636,7 +688,9 @@
    "sources": [
     "ron",
     "ronobit"
-   ]
+   ],
+   "born": "April 30, 1936",
+   "died": "June 6, 2017"
   },
   {
    "id": "johanna",
@@ -652,7 +706,9 @@
    "note": "",
    "sources": [
     "tree"
-   ]
+   ],
+   "born": "",
+   "died": ""
   },
   {
    "id": "nancy",
@@ -669,7 +725,9 @@
    "sources": [
     "egan",
     "family"
-   ]
+   ],
+   "born": "",
+   "died": ""
   },
   {
    "id": "hank",
@@ -685,7 +743,9 @@
    "note": "",
    "sources": [
     "family"
-   ]
+   ],
+   "born": "",
+   "died": ""
   },
   {
    "id": "vern",
@@ -702,7 +762,9 @@
    "sources": [
     "egan",
     "family"
-   ]
+   ],
+   "born": "",
+   "died": ""
   },
   {
    "id": "kelly",
@@ -719,7 +781,9 @@
    "sources": [
     "egan",
     "family"
-   ]
+   ],
+   "born": "",
+   "died": ""
   },
   {
    "id": "tracey",
@@ -736,7 +800,9 @@
    "sources": [
     "egan",
     "family"
-   ]
+   ],
+   "born": "",
+   "died": ""
   },
   {
    "id": "paul",
@@ -752,7 +818,9 @@
    "note": "",
    "sources": [
     "family"
-   ]
+   ],
+   "born": "",
+   "died": ""
   },
   {
    "id": "mary",
@@ -769,7 +837,9 @@
    "sources": [
     "egan",
     "family"
-   ]
+   ],
+   "born": "",
+   "died": "2012 or earlier"
   },
   {
    "id": "lissa",
@@ -786,7 +856,9 @@
    "sources": [
     "egan",
     "family"
-   ]
+   ],
+   "born": "",
+   "died": ""
   },
   {
    "id": "erica",
@@ -803,7 +875,9 @@
    "sources": [
     "egan",
     "family"
-   ]
+   ],
+   "born": "",
+   "died": ""
   },
   {
    "id": "jessica",
@@ -820,7 +894,9 @@
    "sources": [
     "egan",
     "family"
-   ]
+   ],
+   "born": "",
+   "died": ""
   },
   {
    "id": "allison",
@@ -837,7 +913,9 @@
    "sources": [
     "egan",
     "family"
-   ]
+   ],
+   "born": "",
+   "died": ""
   },
   {
    "id": "spencer",
@@ -854,7 +932,9 @@
    "sources": [
     "egan",
     "family"
-   ]
+   ],
+   "born": "",
+   "died": ""
   },
   {
    "id": "eric",
@@ -871,7 +951,9 @@
    "sources": [
     "egan",
     "family"
-   ]
+   ],
+   "born": "",
+   "died": ""
   },
   {
    "id": "katie",
@@ -888,7 +970,9 @@
    "sources": [
     "egan",
     "family"
-   ]
+   ],
+   "born": "",
+   "died": ""
   }
  ],
  "unions": [
