@@ -47,6 +47,17 @@ Eric has a free FamilySearch account. These come from its record indexes, so the
 - No matching graves were found on Find a Grave or FamilySearch for Hugh, Edward, Francis or John.
 - Lead: a [Leonard B. Connelly, 1929–2006](https://www.myheritage.com/names/leonard_connelly), husband of Mary A., is buried at Innisvale Cemetery in Innisfil, Ontario. His age matches the Leonard in the census. His obituary may name a brother Larry. It wasn't found online, and the Our Stories Innisfil archive doesn't have it.
 - Larry's own obituary and its condolence messages name no brothers or sisters.
+- Larry's formal name was Lawrence (from Eric, December 23, 2026). Search official records under Lawrence, and try the spellings Connolly and Conlley.
+- Searching FamilySearch for Lawrence Connelly, born 1930 to 1932 in Ontario, found no birth record or other match for him. Find a Grave has no Ontario match for a 2012 death.
+- Ruled out: [Lawrence Connolly](https://www.familysearch.org/ark:/61903/1:1:6R3M-FP6T), son of Philip and Margaret, in the 1931 census at 124 Hinchey, Carleton. He was already 10.
+
+#### Family story: submarines in Russia (unproven)
+
+- Eric has heard that Larry's father or a brother built submarines in Russia, but isn't sure of the details. Don't put it on the tree as fact.
+- It is plausible for a Glasgow engineer. In November 1910 the [Times reported](https://www.russianbattleships.com/home/newsclips-1/newspaper-clips-1909---1910/1910-11-14) that Russia proposed a 15-year contract with John Brown and Co., the Clydebank shipbuilder, to equip the naval port workshops at Nicolaieff (now Mykolaiv, Ukraine).
+- The other route is Canada. [Submarines for Russia](https://ojs.library.ubc.ca/index.php/bcstudies/article/download/1247/1290/) were built near Vancouver and in Montreal in 1915 to 1917, then shipped for assembly. John only came to Canada in 1920, so this fits him less well.
+- The census shows sons born in Scotland about 1911 and 1919 with nobody between them. That leaves room for years away, but proves nothing.
+- No record found names a Connelly in Russia. To check: which firm John worked for in Glasgow, and whether the story is about him or a brother.
 - [Francis Connolly](https://www.familysearch.org/ark:/61903/1:1:FQNR-X58) was born July 20, 1865 in Glasgow to John Connolly and Rose Ann Marran. Brothers and sisters are indexed under Marron, Maran, Marne and Murne. This proves Francis's parents. That he is the Francis who married Alice Logan still rests on Ancestry.
 
 **LeMee, Fisher and Greene**
