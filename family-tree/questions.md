@@ -8,8 +8,7 @@ Written December 23, 2026. Eric is asking his mom these. Add each answer here wi
 - 2: Lenny, Hughy, John, Edward and Francis. Not sure of the rest.
 - 3: No, second youngest.
 - 4: Yes, there was a Len. Not sure about Mary. She also remembers a Sharon who was born a Connelly and later married, but isn't sure where she fits.
-- 5: No first names given. Larry never talked about his father, and his mother raised him.
-- 6: His father.
+- 5: No first names given.
 - 7: Ontario, about 1936, a Pisces, so between about February 19 and March 20. She died in June.
 - 8: A half-sister, a daughter of Alphonse, called Colleen or something close.
 - 9: Not sure.
@@ -24,10 +23,6 @@ Written December 23, 2026. Eric is asking his mom these. Add each answer here wi
 3. Was Larry the youngest?
 4. Did he have a brother Len, with a wife named Mary, near Innisfil or Barrie?
 5. What were Larry's parents' first names, and what did his father do for work?
-
-## Submarines in Russia
-
-6. Who built them: Larry's father, a brother or an uncle? Was it before the move to Canada, and which shipyard was it?
 
 ## Eleanor and Violet
 

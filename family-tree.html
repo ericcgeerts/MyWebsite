@@ -63,7 +63,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 const CW=168,CH=92,ROW=158,PAD=28,$=s=>document.querySelector(s);
 const STATUS={likely:'Likely, but not fully proven.',unverified:'Unverified suggestion.'};
 const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e};
-fetch('/family-tree/people.json?v=11',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
+fetch('/family-tree/people.json?v=12',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
   const tree=$('#tree'),by=Object.fromEntries(d.people.map(p=>[p.id,p]));
   const top=Math.min(...d.people.map(p=>p.gen)),rows=Math.max(...d.people.map(p=>p.gen))-top;
   const left=Math.min(...d.people.map(p=>p.x))-CW/2-PAD,W=Math.max(...d.people.map(p=>p.x))+CW/2+PAD-left,H=PAD*2+rows*ROW+CH;

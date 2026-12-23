@@ -54,18 +54,10 @@ Eric has a free FamilySearch account. These come from its record indexes, so the
 - Ruled out: [Stoker John Connelly](https://www.veterans.gc.ca/en/remembrance/memorials/canadian-virtual-war-memorial/650217), died June 4, 1943 and buried at Mount Hope. His mother lived in Glasgow and his wife was Ann.
 - Find a Grave's Connelly lists for Mount Hope and Holy Cross show no grave that fits Larry or his brothers and sisters. Both lists are incomplete.
 
-- Francis's brothers, all born in Glasgow to John Connelly and Rose Ann Marron, were Thomas (1864), John (June 2, 1867), James (May 23, 1869) and Peter (April 2, 1874). They are Larry's great-uncles, and old enough to be considered for the Russia story.
+- Francis's brothers, all born in Glasgow to John Connelly and Rose Ann Marron, were Thomas (1864), John (June 2, 1867), James (May 23, 1869) and Peter (April 2, 1874). They are Larry's great-uncles.
 - A possible [Alice Logan](https://www.familysearch.org/en/search/record/results?q.givenName=Alice&q.surname=Logan&q.surname.exact=on&q.birthLikePlace=Scotland&q.birthLikeDate.from=1860&q.birthLikeDate.to=1872) was born September 12, 1871 in High Church, Glasgow, to Charles Logan and Rose Ann Quigley. She would have been about 17 when John was born. Not proven, so not on the tree.
 - FamilySearch has no indexed record of the marriages of Francis and Alice, or of Edward Malone and Margaret Muldoon.
 
-#### Family story: submarines in Russia (unproven)
-
-- Larry's daughter says it was his father, John, who went to Russia to build submarines, and that his mother raised him. Larry never talked about it. The date isn't known. It could be about 1911 to 1918, before Canada, or the 1930s, after Larry was born.
-- John himself fits less well than it first seemed. In 1921 he was a printing worker. His engineer job in 1931 was running steam plant at a Toronto saw mill, not shipbuilding. A brother or uncle may be the one in the story.
-- Glasgow did have a link to Russian shipyards. In November 1910 the [Times reported](https://www.russianbattleships.com/home/newsclips-1/newspaper-clips-1909---1910/1910-11-14) that Russia proposed a 15-year contract with John Brown and Co., the Clydebank shipbuilder, to equip the naval port workshops at Nicolaieff (now Mykolaiv, Ukraine).
-- The other route is Canada. [Submarines for Russia](https://ojs.library.ubc.ca/index.php/bcstudies/article/download/1247/1290/) were built near Vancouver and in Montreal in 1915 to 1917, then shipped for assembly. John only came to Canada in 1920, so this fits him less well.
-- The census shows sons born in Scotland about 1911 and 1918 with nobody between them. That leaves room for years away, but proves nothing.
-- No record found names a Connelly in Russia. To check: which firm John worked for in Glasgow, and whether the story is about him or a brother.
 - [Francis Connolly](https://www.familysearch.org/ark:/61903/1:1:FQNR-X58) was born July 20, 1865 in Glasgow to John Connolly and Rose Ann Marran. Brothers and sisters are indexed under Marron, Maran, Marne and Murne. This proves Francis's parents. That he is the Francis who married Alice Logan still rests on Ancestry.
 
 **LeMee, Fisher and Greene**
