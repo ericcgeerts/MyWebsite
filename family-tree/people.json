@@ -236,6 +236,10 @@
    "title": "Cameron Street, Toronto (Architectural Conservancy)",
    "url": "https://acotoronto.ca/building.php?ID=13024"
   },
+  "dir40": {
+   "title": "Toronto city directory, 1940 (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1940"
+  },
   "fs_form": {
    "title": "John Connelly’s signed arrival form, August 1920 (FamilySearch, free sign-in)",
    "url": "https://www.familysearch.org/ark:/61903/1:1:68DL-54BQ"
@@ -717,7 +721,7 @@
    "gen": -3,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Glasgow and worked as a riveter. He sailed to Quebec on the Saturnia in August 1920 with Margaret and three sons, on a passage paid by the government, and was headed to his brother-in-law in Toronto. He worked at a printing works in 1921 and as a stationary engineer at a saw mill in 1931, and the family lived at 49 Cameron Street both times. Riveters worked in squads and were paid by the rivet. The Saturnia was also built on the Clyde, in 1910. The censuses record both him and Margaret as Irish by ancestry. Larry was born ten weeks after the 1931 census.",
+   "note": "Born in Glasgow and worked as a riveter. He sailed to Quebec on the Saturnia in August 1920 with Margaret and three sons, on a passage paid by the government, and was headed to his brother-in-law in Toronto. The family lived at 49 Cameron Street from at least 1921 to 1940. He worked at a printing works in 1921, the 1931 census has him as a stationary engineer at a saw mill, and the 1940 directory lists him as a fireman, tending the boilers, at Murray Printing. Riveters worked in squads and were paid by the rivet. The Saturnia was also built on the Clyde, in 1910. The censuses record both him and Margaret as Irish by ancestry. Larry was born ten weeks after the 1931 census.",
    "sources": [
     "john",
     "a_john",
@@ -726,6 +730,7 @@
     "fs_ship",
     "fs_c31",
     "fs_c21",
+    "dir40",
     "rivet",
     "saturnia",
     "family"
@@ -887,7 +892,7 @@
    "id": "johanna",
    "name": "Johanna",
    "relation": "Grandmother",
-   "tag": "",
+   "tag": "Dutch",
    "dates": "",
    "line": "geerts",
    "x": 2152,
@@ -1907,7 +1912,7 @@
    ],
    "line": "geerts",
    "others": [
-    "Al",
+    "Alphonse",
     "Jake"
    ]
   },

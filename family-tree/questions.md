@@ -13,8 +13,9 @@ Written December 23, 2026. Eric is asking his mom these. Add each answer here wi
 - 8: A half-sister, a daughter of Alphonse, called Colleen or something close.
 - 9: Not sure.
 - 11: Answered. Eric wants him left off the tree.
-- Geerts side: Paul's brothers are Al and Jake, and their mother was Johanna Copp.
-- Still open: 10, 12, 13 and whether she remembers Ron.
+- Geerts side: Paul's brothers are Alphonse, the eldest, and Jake. Their mother, Johanna, was Dutch.
+- 12: Answered. Shawn and Duane are Jake's sons. Jake also has a daughter, name not remembered.
+- Still open: 10, 13 and whether she remembers Ron.
 
 ## Larry's family
 
