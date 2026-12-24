@@ -1563,16 +1563,16 @@ const NEAR=.82,FAR=.58,FEATURED=[
   ['john-connelly','Raised by grandmother · SS Saturnia · D-Day minesweepers'],
   ['larry','EM Plastic board with Plexiglas® heirs · 300-year Red Oak'],
   ['jacobus-geerts','Liberated in Breda on his exact 26th birthday (Oct 29, 1944)'],
+  ['david-rowntree','1857 Upper Canada horse champion · 1,000-person funeral'],
   ['nikolaus-batz','Hessian at Fort Washington · 25-day HMS Delaware storm'],
   ['alphonsus-geerts','WWI 2,000-volt “Wire of Death” border · Roosendaal & Breda'],
   ['bridget-connelly','Widowed grandmother raising 12-year-old John in Blackfriars'],
   ['pieter-bijl','Schiedam windmills · died the exact same day as his wife (1941)'],
-  ['elijah-rowntree','Age 66 at York Arsenals WWII munitions plant · 4 brickworks'],
+  ['elijah-rowntree','Brickmaker · 1887 homestead · age 66 at WWII York Arsenals'],
   ['john-e-lemee','Sewed sails for Canada’s biggest ship · 1904 midnight fire'],
   ['sophia-malone','War of 1812 regimental wedding · double sibling marriage'],
   ['joseph-rowntree','Humber River mills · Hurricane Hazel · Rowntree Mills Park'],
   ['emma-bates','Same North End doctor tended her (1910) & William (1917)'],
-  ['david-rowntree','Famed Clydesdale “Cumberland” · Dundas St landmarks'],
   ['hendrik-kop','Royal Netherlands Marine · died on Dutch Liberation Day']
 ];
 const GEN=['Eric’s generation','Parents, aunts and uncles','Grandparents','Great-grandparents'];
@@ -1700,7 +1700,7 @@ const sourceBadge=s=>{
 const calm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
 const small=()=>innerWidth<=820;
 
-fetch('/family-tree/people.json?v=44',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
+fetch('/family-tree/people.json?v=45',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
   const by=Object.fromEntries(d.people.map(p=>[p.id,p]));
   const box=$('#scroll'),tree=$('#tree'),panel=$('#panel'),map=$('#map'),mapWrap=$('#mapWrap'),scrim=$('#scrim');
   const gens=d.people.map(p=>p.gen);
