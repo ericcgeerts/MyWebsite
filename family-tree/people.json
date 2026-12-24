@@ -188,6 +188,58 @@
    "title": "The Little Dutch Church, Halifax",
    "url": "https://en.wikipedia.org/wiki/Little_Dutch_(Deutsch)_Church"
   },
+  "g1918": {
+   "title": "Jacobus Cornelis Geerts, 1918 birth, Breda (Open Archives)",
+   "url": "https://www.openarchieven.nl/seek-set.php?record_archive=brd&identifier=f5b1a565-43ba-eb64-7204-2d4ee4951c5f&six=15&name=Alphonsus+Geerts+%26+Petronella+van+Oers&start=10"
+  },
+  "g1917": {
+   "title": "Alphonsus Geerts and Petronella van Oers, 1917 marriage, Baarle-Nassau (Open Archives)",
+   "url": "https://www.openarchieven.nl/bhi:1397657c-5881-d070-9009-e008c902b855/en"
+  },
+  "g1891": {
+   "title": "Adriaan Cornelis Geerts and Adriana Cornelia Jansen, 1891 marriage (Open Archives)",
+   "url": "https://www.openarchieven.nl/seek-set.php?record_archive=bhi&identifier=8a5beddd-0165-1807-ec7a-7c606c4a8a9a&six=8&name=Adriaan+Cornelis+Geerts"
+  },
+  "g1893": {
+   "title": "Alphonsus Geerts, 1893 birth, Baarle-Nassau (Open Archives)",
+   "url": "https://www.openarchieven.nl/seek-set.php?record_archive=bhi&identifier=b9204409-46df-24b8-6110-58da348abaf8&six=5&name=Adriaan+Cornelis+Geerts+%26+Adriana+Cornelia+Jansen"
+  },
+  "g1946": {
+   "title": "Adriaan Cornelis Geerts, 1946 death, Baarle-Nassau (Open Archives)",
+   "url": "https://www.openarchieven.nl/seek-set.php?record_archive=rat&identifier=f6f455ca-3861-11e0-bcd1-8edf61960649&six=10&name=Adriaan+Cornelis+Geerts+%26+Adriana+Cornelia+Jansen"
+  },
+  "g1927": {
+   "title": "Adriana Cornelia Jansen, 1927 death (Open Archives)",
+   "url": "https://www.openarchieven.nl/seek-set.php?record_archive=rat&identifier=f3525ee4-3861-11e0-bcd1-8edf61960649&six=7&name=Adriaan+Cornelis+Geerts+%26+Adriana+Cornelia+Jansen"
+  },
+  "g1835": {
+   "title": "Henricus Geerts, 1835 birth, Alphen en Riel (Open Archives)",
+   "url": "https://www.openarchieven.nl/seek-set.php?record_archive=rat&identifier=4565a2fc-385f-11e0-bcd1-8edf61960649&six=39&name=Henricus+Geerts&start=30&eventplace=Alphen+en+Riel"
+  },
+  "g1865": {
+   "title": "Henricus Geerts, 1865 marriage, Alphen en Riel (Open Archives)",
+   "url": "https://www.openarchieven.nl/seek-set.php?record_archive=bhi&identifier=22bb5219-fcbd-db48-d793-84a9cef884f2&six=1&name=Henricus+Geerts+%26+Elisabeth+Geerts&eventplace=Alphen+en+Riel"
+  },
+  "g1898": {
+   "title": "Elisabeth Geerts, 1898 death, Alphen en Riel (Open Archives)",
+   "url": "https://www.openarchieven.nl/seek-set.php?record_archive=rat&identifier=b92f332e-385f-11e0-bcd1-8edf61960649&six=2&name=Petrus+Geerts+%26+Elisabeth+Lamijn"
+  },
+  "g1781": {
+   "title": "Peeter Geerts, 1781 baptism, Alphen (Open Archives)",
+   "url": "https://www.openarchieven.nl/seek-set.php?record_archive=rat&identifier=471e00ce-5e13-1b71-6614-f53916bc4540&six=40&name=Petrus+Geerts&start=30&eventplace=Alphen+en+Riel"
+  },
+  "g1803": {
+   "title": "Peeter Geerts and Elisabeth Lamijn, 1803 marriage, Alphen (Open Archives)",
+   "url": "https://www.openarchieven.nl/seek-set.php?record_archive=rat&identifier=5d1deaf9-2c58-8cfc-2bf6-0b393e96dcdc&six=6&name=Elisabeth+Lamijn"
+  },
+  "g1826": {
+   "title": "The Geerts household, Alphen en Riel population register 1826-30 (Open Archives)",
+   "url": "https://www.openarchieven.nl/seek-set.php?record_archive=rat&identifier=ab672be2-3865-11e0-bcd1-8edf61960649&six=12&name=Peeter+Geerts&start=10&eventplace=Alphen+en+Riel"
+  },
+  "g1769": {
+   "title": "Antonius Geerts and Eva van Riel, 1769 marriage, Alphen (Open Archives)",
+   "url": "https://www.openarchieven.nl/seek-set.php?record_archive=rat&identifier=2a8c033b-ad03-1964-6bdb-ba3758ce6552&six=10&name=Antonius+Geerts+%26+Eva+van+Riel"
+  },
   "c1891": {
    "title": "Edward Malone household, 1891 census, Calton, Glasgow (FamilySearch, free sign-in)",
    "url": "https://www.familysearch.org/ark:/61903/1:1:KS66-F64"
@@ -1758,6 +1810,233 @@
    ],
    "born": "",
    "died": ""
+  },
+  {
+   "id": "jacobus-geerts",
+   "name": "Jacobus Cornelis Geerts",
+   "relation": "Grandfather",
+   "tag": "",
+   "dates": "Born 1918",
+   "line": "geerts",
+   "x": 3450,
+   "gen": -2,
+   "status": "likely",
+   "living": false,
+   "note": "Born in Breda on October 29, 1918, the second of at least four children. He married Johanna at Baarle-Nassau on May 20, 1944, while the Netherlands was still occupied; the town was not liberated until that October. No Canadian record of him has been found, so his place here rests on the marriage and on the family naming a son Alphonse after his father.",
+   "sources": [
+    "g1918",
+    "g1917"
+   ],
+   "born": "October 29, 1918",
+   "died": ""
+  },
+  {
+   "id": "alphonsus-geerts",
+   "name": "Alphonsus Geerts",
+   "relation": "Great-grandfather",
+   "tag": "",
+   "dates": "Born 1893",
+   "line": "geerts",
+   "x": 3700,
+   "gen": -3,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born at Baarle-Nassau on August 28, 1893. He married at 23, in February 1917, and his first child was born six months later at Oudenbosch. The family then moved to Breda, where Jacobus was born. His grandson in Canada was named after him.",
+   "sources": [
+    "g1893",
+    "g1917"
+   ],
+   "born": "August 28, 1893",
+   "died": ""
+  },
+  {
+   "id": "petronella-van-oers",
+   "name": "Petronella van Oers",
+   "relation": "Great-grandmother",
+   "tag": "",
+   "dates": "",
+   "line": "geerts",
+   "x": 3908,
+   "gen": -3,
+   "status": "confirmed",
+   "living": false,
+   "note": "From Rucphen, daughter of Jacobus van Oers and Dimphina Vergouwen. She married Alphonsus at Baarle-Nassau in February 1917.",
+   "sources": [
+    "g1917"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "adriaan-geerts",
+   "name": "Adriaan Cornelis Geerts",
+   "relation": "2x great-grandfather",
+   "tag": "",
+   "dates": "1866–1946",
+   "line": "geerts",
+   "x": 3804,
+   "gen": -4,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born at Alphen en Riel on April 25, 1866 and died at Baarle-Nassau on December 6, 1946, aged 80, by then a widower. He was about 24 when he married, and his wife about 40.",
+   "sources": [
+    "g1891",
+    "g1946"
+   ],
+   "born": "April 25, 1866",
+   "died": "December 6, 1946"
+  },
+  {
+   "id": "adriana-jansen",
+   "name": "Adriana Cornelia Jansen",
+   "relation": "2x great-grandmother",
+   "tag": "",
+   "dates": "c. 1850–1927",
+   "line": "geerts",
+   "x": 4012,
+   "gen": -4,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born at Baarle-Nassau about 1850, daughter of Johannes Baptist Jansen and Petronella Stoops. She married Adriaan in 1891 at about 40, sixteen years older than her husband, and had Alphonsus at 42. She died on August 3, 1927, aged 76.",
+   "sources": [
+    "g1891",
+    "g1927"
+   ],
+   "born": "About 1850",
+   "died": "August 3, 1927"
+  },
+  {
+   "id": "henricus-geerts",
+   "name": "Henricus Geerts",
+   "relation": "3x great-grandfather",
+   "tag": "",
+   "dates": "1835–1878",
+   "line": "geerts",
+   "x": 3908,
+   "gen": -5,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born at Alphen en Riel on July 28, 1835 and registered as an onwettig kind, an illegitimate child, with no father named. When he married in 1865 the register entered his father as “N.N.”, nobody. He died on June 17, 1878, aged 42. The Geerts name reaches Eric through him, and so through his mother rather than any Geerts father.",
+   "sources": [
+    "g1835",
+    "g1865"
+   ],
+   "born": "July 28, 1835",
+   "died": "June 17, 1878"
+  },
+  {
+   "id": "petronella-verheijen",
+   "name": "Petronella Verheijen",
+   "relation": "3x great-grandmother",
+   "tag": "",
+   "dates": "",
+   "line": "geerts",
+   "x": 4116,
+   "gen": -5,
+   "status": "confirmed",
+   "living": false,
+   "note": "Married Henricus at Alphen en Riel on June 28, 1865. Dutch clerks spell her Petronella and Pitronella in different records.",
+   "sources": [
+    "g1865",
+    "g1891"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "elisabeth-geerts",
+   "name": "Elisabeth Geerts",
+   "relation": "4x great-grandmother",
+   "tag": "",
+   "dates": "c. 1813–1898",
+   "line": "geerts",
+   "x": 4012,
+   "gen": -6,
+   "status": "likely",
+   "living": false,
+   "note": "Born at Alphen en Riel about 1813, daughter of Petrus Geerts and Elisabeth Lamijn. She had Henricus at twenty-one or twenty-two and raised him under her own surname, which is how the name carried on. She later married Christiaan Bierens and had more children between 1839 and 1849, and died on February 9, 1898, aged 84. That she is the same Elisabeth who bore Henricus is almost certain but not stated in any single record.",
+   "sources": [
+    "g1898",
+    "g1835",
+    "g1826"
+   ],
+   "born": "About 1813",
+   "died": "February 9, 1898"
+  },
+  {
+   "id": "petrus-geerts",
+   "name": "Peeter Geerts",
+   "relation": "5x great-grandfather",
+   "tag": "",
+   "dates": "Born 1781",
+   "line": "geerts",
+   "x": 3916,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Baptised in the Catholic parish of Alphen on April 4, 1781, son of Antonius Geerts and Eva van Riel. He married in January 1803 and had eight children. The village register of 1826 lists the whole household.",
+   "sources": [
+    "g1781",
+    "g1803",
+    "g1826"
+   ],
+   "born": "April 4, 1781",
+   "died": ""
+  },
+  {
+   "id": "elisabeth-lamijn",
+   "name": "Elisabeth Lamijn",
+   "relation": "5x great-grandmother",
+   "tag": "",
+   "dates": "",
+   "line": "geerts",
+   "x": 4124,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "From Hulsel. She married Peeter at Alphen on January 30, 1803, before the local court rather than in church, which was the ordinary way for Catholics in this region then. Her surname is rare: only seven records of it exist in the Dutch indexes.",
+   "sources": [
+    "g1803",
+    "g1826"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "antonius-geerts",
+   "name": "Antonius Geerts",
+   "relation": "6x great-grandfather",
+   "tag": "",
+   "dates": "",
+   "line": "geerts",
+   "x": 4020,
+   "gen": -8,
+   "status": "confirmed",
+   "living": false,
+   "note": "Married Eva van Riel in the Catholic parish of Alphen on November 10, 1769, and had at least eight children baptised there between 1771 and 1784. The line stops with him: the marriage names no parents, as these registers rarely did. Geerts baptisms at Alphen run back to 1651, so the family had been in that village for a century already, but nothing on paper joins the two stretches.",
+   "sources": [
+    "g1769"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "eva-van-riel",
+   "name": "Eva van Riel",
+   "relation": "6x great-grandmother",
+   "tag": "",
+   "dates": "",
+   "line": "geerts",
+   "x": 4228,
+   "gen": -8,
+   "status": "confirmed",
+   "living": false,
+   "note": "Married Antonius at Alphen on November 10, 1769.",
+   "sources": [
+    "g1769"
+   ],
+   "born": "",
+   "died": ""
   }
  ],
  "unions": [
@@ -2167,16 +2446,83 @@
   },
   {
    "partners": [
+    "jacobus-geerts",
     "johanna"
    ],
    "children": [
     "paul"
    ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "alphonsus-geerts",
+    "petronella-van-oers"
+   ],
+   "children": [
+    "jacobus-geerts"
+   ],
    "line": "geerts",
    "others": [
-    "Alphonse",
-    "Jake"
+    "Cornelis Jacobus Johannes (born 1917)",
+    "Cornelia Dijmphna Louisa (1919–1946)",
+    "Dijmphna Antonetta Maria (born 1921)"
    ]
+  },
+  {
+   "partners": [
+    "adriaan-geerts",
+    "adriana-jansen"
+   ],
+   "children": [
+    "alphonsus-geerts"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "henricus-geerts",
+    "petronella-verheijen"
+   ],
+   "children": [
+    "adriaan-geerts"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "elisabeth-geerts"
+   ],
+   "children": [
+    "henricus-geerts"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "petrus-geerts",
+    "elisabeth-lamijn"
+   ],
+   "children": [
+    "elisabeth-geerts"
+   ],
+   "line": "geerts",
+   "others": [
+    "Peeter (born 1805)",
+    "Jan Baptist (born 1815)",
+    "Wilhelmus (born 1817)",
+    "Antonia M. (born 1820)"
+   ]
+  },
+  {
+   "partners": [
+    "antonius-geerts",
+    "eva-van-riel"
+   ],
+   "children": [
+    "petrus-geerts"
+   ],
+   "line": "geerts"
   },
   {
    "partners": [

@@ -144,7 +144,7 @@ const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className
 const btn=(cls,text,fn)=>{const b=el('button',cls,text);b.type='button';b.onclick=fn;return b};
 const sv=(tag,at)=>{const e=document.createElementNS(NS,tag);for(const k in at)e.setAttribute(k,at[k]);return e};
 const calm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',small=()=>innerWidth<=820;
-fetch('/family-tree/people.json?v=26',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
+fetch('/family-tree/people.json?v=27',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
   const by=Object.fromEntries(d.people.map(p=>[p.id,p])),box=$('#scroll'),tree=$('#tree'),panel=$('#panel'),map=$('#map');
   const gens=d.people.map(p=>p.gen),xs=(d.people.forEach(p=>p.x*=SQ),d.people.map(p=>p.x)),top=Math.min(...gens),rows=Math.max(...gens)-top+1;
   const left=Math.min(...xs)-CW/2-PX,W=Math.max(...xs)+CW/2+PX-left,H=TOP+rows*ROW+END;
