@@ -967,6 +967,42 @@
   "dir17r": {
    "title": "Might’s Toronto City Directory, 1917, p. 456, Elijah Rowntree at 681 Old Weston Rd (Internet Archive)",
    "url": "https://archive.org/details/torontodirec191700midiuoft"
+  },
+  "bel_1873m": {
+   "title": "Edward Malone and Margaret Malone, June 23, 1873 civil marriage, Belfast Registrar’s Office, No. 101, p. 457 (IrishGenealogy.ie)",
+   "url": "https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1873/11269/8132950.pdf"
+  },
+  "proni_jb70": {
+   "title": "John Brannigan Senr. (14 Milford St, Belfast, died Dec 6, 1872), original will executed July 9, 1870, Will Book B-0015 p. 407 (PRONI)",
+   "url": "https://apps.proni.gov.uk/DCAL_PRONI_WillsCalendar/B-0015-0407-0.png"
+  },
+  "bel_1861d": {
+   "title": "Belfast Street Directory, 1861, 108 Milford St (Patrick Malone, shoemaker) & 16 Milford St (John Brannigan, coal factor) (Lennon Wylie)",
+   "url": "https://www.lennonwylie.co.uk/mcomplete1861.htm"
+  },
+  "fc_liv61": {
+   "title": "1861 England Census, 21 Blackstone St, Liverpool, RG9/2658/119/23, Hugh (“Ruth”, Male) & Mary Malone, Margaret age 9 (FreeCEN)",
+   "url": "https://www.freecen.org.uk/search_records/59ef95b9f4040b559682b855/margaret-malone-1861-lancashire-st-martin-1852-"
+  },
+  "lan_1851m": {
+   "title": "Hugh Maloney (hairdresser, son of Edward Maloney, stonemason) and Mary Jane Muldoon (daughter of Patrick Muldoon, porter), Jan 20, 1851 marriage, St. Peter’s, Liverpool, LDS Film 1656510 (LanOPC)",
+   "url": "https://www.lan-opc.org.uk/"
+  },
+  "lan_1852b": {
+   "title": "Margaret Malone (born March 1, 1852, Cavendish St, godfather Michael Muldoon, godmother Sarah Gardner), March 14, 1852 baptism, St. Anthony’s RC, Liverpool, LDS Film 1545921 (LanOPC)",
+   "url": "https://www.lan-opc.org.uk/"
+  },
+  "lan_1851s": {
+   "title": "Sarah Muldoon (born Dec 14, 1851, parents Patrick Muldoon & Bridget, godfather Hugh Mullaney), Dec 28, 1851 baptism, St. Anthony’s RC, Liverpool, LDS Film 1545921 (LanOPC)",
+   "url": "https://www.lan-opc.org.uk/"
+  },
+  "proni_bc18": {
+   "title": "Bernard Connolly (Corleanamaddy, Co. Monaghan & 116 Crown St, Glasgow, died Mar 23, 1918), original will (PRONI)",
+   "url": "https://apps.proni.gov.uk/DCAL_PRONI_WillsCalendar/A-0048-0605-0.png"
+  },
+  "si_rq76": {
+   "title": "Rose Ann Quigley or Logan (sewer, Portland St, Glasgow, age 23), 1876 Duke St Prison register, NRS HH21/32/31 p. 20 (Scottish Indexes)",
+   "url": "https://www.scottishindexes.com/prisontranscript.aspx?prisonid=323102026"
   }
  },
  "people": [
@@ -977,7 +1013,7 @@
    "tag": "Halifax blacksmith",
    "dates": "1843–1926",
    "line": "lemee",
-   "x": 1532,
+   "x": 2612,
    "gen": -5,
    "status": "confirmed",
    "living": false,
@@ -1007,7 +1043,7 @@
    "tag": "English settler, 1832",
    "dates": "1790–1868",
    "line": "lemee",
-   "x": 2052,
+   "x": 3132,
    "gen": -6,
    "status": "confirmed",
    "living": false,
@@ -1040,7 +1076,7 @@
    "tag": "English settler, 1832",
    "dates": "1791–1850",
    "line": "lemee",
-   "x": 2260,
+   "x": 3340,
    "gen": -6,
    "status": "confirmed",
    "living": false,
@@ -1066,7 +1102,7 @@
    "gen": -5,
    "status": "unverified",
    "living": false,
-   "note": "Confirmed by civil birth records as the father of Francis (1865) and six siblings in Central and High Church districts of Glasgow from 1862 to 1874 — the exact decade when the old High Street and Old Wynd tenements reached crisis point. Glasgow’s first Medical Officer of Health, Dr. William Tennant Gairdner, took office in 1863 “in the midst of a rising epidemic of typhus fever” (the year their 16-month-old daughter Elisabeth died), and clearances under the 1866 City Improvements Act (photographed by Thomas Annan in 1868–71) only began in earnest in 1872, a year before baby Mary died at five months. Marked unverified as Eric’s ancestor only because the link below him (whether Francis or his brother John was the father of Eric’s great-grandfather John Connelly) still rests on an unsourced Ancestry tree.",
+   "note": "Confirmed by civil birth records as the father of Francis (1865) and six siblings in Central and High Church districts of Glasgow from 1862 to 1874 — the exact decade when the old High Street and Old Wynd tenements reached crisis point. Glasgow’s first Medical Officer of Health, Dr. William Tennant Gairdner, took office in 1863 “in the midst of a rising epidemic of typhus fever” (the year their 16-month-old daughter Elisabeth died), and clearances under the 1866 City Improvements Act (photographed by Thomas Annan in 1868–71) only began in earnest in 1872, a year before baby Mary died at five months. Marked unverified as Eric’s ancestor only because the link below him (whether Francis or his brother John was the father of Eric’s great-grandfather John Connelly) still rests on an unsourced Ancestry tree. A 1918 PRONI will for Bernard Connolly links Corleanamaddy in County Monaghan directly to 116 Crown Street in Glasgow, forty doors from a Francis Connelly at number 76.",
    "sources": [
     "fs_francis",
     "fs_thomas",
@@ -1074,7 +1110,8 @@
     "irish",
     "gla_mig",
     "russell_1905",
-    "annan_gla"
+    "annan_gla",
+    "proni_bc18"
    ],
    "born": "",
    "died": "",
@@ -1093,7 +1130,7 @@
    "gen": -5,
    "status": "unverified",
    "living": false,
-   "note": "Confirmed by Glasgow civil birth records as the mother of Francis (1865) and six siblings. Her surname is spelled Marron, Marran, Maran and Marne — an Irish sept overwhelmingly concentrated in County Monaghan’s Barony of Farney (63% of all Marrons in Griffith’s Valuation and 100% of Monaghan Marrons in the 1796 Flax Growers list), where post-Famine clearances under land agent William Steuart Trench (documenting £30,000 in unpaid rent arrears on Lord Bath’s estate alone in 1851) drove displaced families across the short-sea steamer corridor to Glasgow. Marked unverified as Eric’s ancestor until her grandson’s parentage is proved.",
+   "note": "Confirmed by Glasgow civil birth records as the mother of Francis (1865) and six siblings. Her surname is spelled Marron, Marran, Maran and Marne — an Irish sept overwhelmingly concentrated in County Monaghan’s Barony of Farney (63% of all Marrons in Griffith’s Valuation and 100% of Monaghan Marrons in the 1796 Flax Growers list), where post-Famine clearances under land agent William Steuart Trench (documenting £30,000 in unpaid rent arrears on Lord Bath’s estate alone in 1851) drove displaced families across the short-sea steamer corridor to Glasgow. Marked unverified as Eric’s ancestor until her grandson’s parentage is proved. An 1851 Glasgow High Street census entry for Simon and Elizabeth Marion with Irish-born daughter Rose (age 14) is an active candidate lead.",
    "sources": [
     "fs_francis",
     "a_francis",
@@ -1113,7 +1150,7 @@
    "tag": "Halifax Explosion victim",
    "dates": "c. 1844–1917",
    "line": "lemee",
-   "x": 892,
+   "x": 1972,
    "gen": -5,
    "status": "confirmed",
    "living": false,
@@ -1157,7 +1194,7 @@
    "tag": "Hessian’s granddaughter",
    "dates": "1839–1910",
    "line": "lemee",
-   "x": 1100,
+   "x": 2180,
    "gen": -5,
    "status": "confirmed",
    "living": false,
@@ -1182,7 +1219,7 @@
    "tag": "Newfoundlander",
    "dates": "1842–1927",
    "line": "lemee",
-   "x": 1740,
+   "x": 2820,
    "gen": -5,
    "status": "confirmed",
    "living": false,
@@ -1207,7 +1244,7 @@
    "tag": "Clydesdale breeder",
    "dates": "1819–1904",
    "line": "lemee",
-   "x": 2156,
+   "x": 3236,
    "gen": -5,
    "status": "confirmed",
    "living": false,
@@ -1240,7 +1277,7 @@
    "tag": "Mother of ten",
    "dates": "1840–1918",
    "line": "lemee",
-   "x": 2364,
+   "x": 3444,
    "gen": -5,
    "status": "confirmed",
    "living": false,
@@ -1265,7 +1302,7 @@
    "tag": "Rowntree Mills founder",
    "dates": "1816–1881",
    "line": "lemee",
-   "x": 1948,
+   "x": 3028,
    "gen": -5,
    "status": "confirmed",
    "living": false,
@@ -1303,11 +1340,13 @@
    "gen": -4,
    "status": "unverified",
    "living": false,
-   "note": "Born in central Glasgow. His birth record names John Connolly and Rose Ann Marran as his parents. Connelly is an Irish name, and many Irish families moved to Glasgow for work in the 1800s.",
+   "note": "Born in central Glasgow. His birth record names John Connolly and Rose Ann Marran as his parents. Connelly is an Irish name, and many Irish families moved to Glasgow for work in the 1800s. Active Glasgow research leads include a 1889 record of a Francis Connelly at 76 Crown Street — just 40 doors from Bernard Connolly of Corleanamaddy, Co. Monaghan (116 Crown Street) — and an 1876 register naming Rose Ann Quigley or Logan on Portland Street (mother of a Glasgow-born 1871 Alice Logan).",
    "sources": [
     "fs_francis",
     "a_john",
-    "irish"
+    "irish",
+    "proni_bc18",
+    "si_rq76"
    ],
    "born": "July 20, 1865",
    "died": "",
@@ -1360,7 +1399,10 @@
     "gla_fordneuk",
     "russell_1888",
     "brookfield_gg",
-    "stpeter_hist"
+    "stpeter_hist",
+    "bel_1873m",
+    "proni_jb70",
+    "bel_1861d"
    ],
    "born": "About 1852",
    "died": "",
@@ -1371,26 +1413,30 @@
   },
   {
    "id": "margaret-muldoon",
-   "name": "Margaret Muldoon",
+   "name": "Margaret Malone",
    "relation": "2x great-grandmother",
-   "tag": "Maiden name unproven",
-   "dates": "",
+   "tag": "Born in Liverpool",
+   "dates": "1852–?",
    "line": "connelly",
-   "x": 1012,
+   "x": 1220,
    "gen": -4,
-   "status": "unverified",
+   "status": "likely",
    "living": false,
-   "note": "Edward’s wife Margaret appears in both censuses, the same age as him and born in England. Her maiden name is the guess here, not her existence: Ancestry calls her Muldoon, a shared FamilySearch tree calls her Maloney, and neither cites a record. England is a puzzle too, because both her daughters later told the Canadian census that their mother was born in Scotland. Her own death entry would settle the maiden name and name her parents.",
+   "note": "Born on March 1, 1852 on Cavendish Street in Vauxhall, Liverpool, and baptised March 14, 1852 at St. Anthony’s Roman Catholic Church (godfather Michael Muldoon, godmother Sarah Gardner), daughter of Irish-born hairdresser Hugh Malone and Mary Jane Muldoon — resolving why Ancestry trees called her “Muldoon” (her mother’s maiden name and godfather’s surname) and FamilySearch trees called her “Maloney” (her father’s 1851 marriage spelling), and why the 1881 and 1891 Glasgow censuses both record her birthplace as England.\n\nAge 9 at 21 Blackstone Street, Liverpool in the 1861 census, she moved with her father’s family to 57 Pound Street in Belfast, where she married Edward Malone at the Belfast Registrar’s Office on June 23, 1873 (witnessed by James Branigan and Sarah Mulholland), before settling in Camlachie and Calton, Glasgow by 1881. Marked likely until a 1873 Belfast birth for daughter Catherine or Edward’s 1917 Scottish death record seals the Belfast-to-Glasgow bridge directly.",
    "sources": [
     "c1891",
     "c1881",
     "a_marg",
-    "muldoon"
+    "muldoon",
+    "lan_1852b",
+    "fc_liv61",
+    "bel_1873m"
    ],
-   "born": "",
+   "born": "March 1, 1852",
    "died": "",
    "countries": [
     "EN",
+    "IE",
     "SC"
    ]
   },
@@ -1401,7 +1447,7 @@
    "tag": "Sailmaker turned shipper",
    "dates": "1865–1942",
    "line": "lemee",
-   "x": 1220,
+   "x": 2300,
    "gen": -4,
    "status": "confirmed",
    "living": false,
@@ -1431,7 +1477,7 @@
    "tag": "Halifax to Toronto",
    "dates": "1869–1945",
    "line": "lemee",
-   "x": 1428,
+   "x": 2508,
    "gen": -4,
    "status": "confirmed",
    "living": false,
@@ -1458,7 +1504,7 @@
    "tag": "Inherited the homestead",
    "dates": "1878–1957",
    "line": "lemee",
-   "x": 2260,
+   "x": 3340,
    "gen": -4,
    "status": "confirmed",
    "living": false,
@@ -1484,7 +1530,7 @@
    "tag": "From Fenelon Township",
    "dates": "1887–1920",
    "line": "lemee",
-   "x": 2676,
+   "x": 3756,
    "gen": -4,
    "status": "confirmed",
    "living": false,
@@ -1554,7 +1600,7 @@
    "tag": "Glaswegian, Irish roots",
    "dates": "1888–1975",
    "line": "connelly",
-   "x": 908,
+   "x": 1012,
    "gen": -3,
    "status": "confirmed",
    "living": false,
@@ -1593,7 +1639,7 @@
    "tag": "French Nova Scotian",
    "dates": "1906–1969",
    "line": "lemee",
-   "x": 1324,
+   "x": 2204,
    "gen": -3,
    "status": "confirmed",
    "living": false,
@@ -1623,7 +1669,7 @@
    "tag": "Lived to 95",
    "dates": "1910–2005",
    "line": "lemee",
-   "x": 2468,
+   "x": 3348,
    "gen": -3,
    "status": "confirmed",
    "living": false,
@@ -1718,7 +1764,7 @@
    "tag": "French and English roots",
    "dates": "Died 1988",
    "line": "lemee",
-   "x": 1736,
+   "x": 2672,
    "gen": -2,
    "status": "confirmed",
    "living": false,
@@ -1745,7 +1791,7 @@
    "tag": "Toronto police, 34 years",
    "dates": "1936–2017",
    "line": "lemee",
-   "x": 1944,
+   "x": 2880,
    "gen": -2,
    "status": "confirmed",
    "living": false,
@@ -1776,7 +1822,7 @@
    "tag": "",
    "dates": "",
    "line": "geerts",
-   "x": 3572,
+   "x": 4652,
    "gen": -2,
    "status": "confirmed",
    "living": true,
@@ -2061,7 +2107,7 @@
    "tag": "Halifax shoemaker",
    "dates": "",
    "line": "lemee",
-   "x": 1228,
+   "x": 2308,
    "gen": -6,
    "status": "confirmed",
    "living": false,
@@ -2085,7 +2131,7 @@
    "tag": "Probably married twice",
    "dates": "",
    "line": "lemee",
-   "x": 1436,
+   "x": 2516,
    "gen": -6,
    "status": "confirmed",
    "living": false,
@@ -2109,7 +2155,7 @@
    "tag": "Newfoundland fisherman",
    "dates": "",
    "line": "lemee",
-   "x": 1636,
+   "x": 2716,
    "gen": -6,
    "status": "confirmed",
    "living": false,
@@ -2135,7 +2181,7 @@
    "tag": "Placentia, Newfoundland",
    "dates": "",
    "line": "lemee",
-   "x": 1844,
+   "x": 2924,
    "gen": -6,
    "status": "confirmed",
    "living": false,
@@ -2159,7 +2205,7 @@
    "tag": "Fenelon farmer",
    "dates": "",
    "line": "lemee",
-   "x": 2780,
+   "x": 3860,
    "gen": -7,
    "status": "confirmed",
    "living": false,
@@ -2181,7 +2227,7 @@
    "tag": "",
    "dates": "",
    "line": "lemee",
-   "x": 2988,
+   "x": 4068,
    "gen": -7,
    "status": "confirmed",
    "living": false,
@@ -2202,7 +2248,7 @@
    "tag": "Born in Ireland",
    "dates": "",
    "line": "lemee",
-   "x": 3196,
+   "x": 4276,
    "gen": -7,
    "status": "confirmed",
    "living": false,
@@ -2227,7 +2273,7 @@
    "tag": "",
    "dates": "",
    "line": "lemee",
-   "x": 3404,
+   "x": 4484,
    "gen": -7,
    "status": "confirmed",
    "living": false,
@@ -2249,7 +2295,7 @@
    "tag": "",
    "dates": "",
    "line": "lemee",
-   "x": 2468,
+   "x": 3548,
    "gen": -6,
    "status": "confirmed",
    "living": false,
@@ -2270,7 +2316,7 @@
    "tag": "German surname",
    "dates": "",
    "line": "lemee",
-   "x": 2676,
+   "x": 3756,
    "gen": -6,
    "status": "confirmed",
    "living": false,
@@ -2291,7 +2337,7 @@
    "tag": "Methodist farmer",
    "dates": "Born c. 1840",
    "line": "lemee",
-   "x": 2884,
+   "x": 3964,
    "gen": -6,
    "status": "confirmed",
    "living": false,
@@ -2314,7 +2360,7 @@
    "tag": "From Cartwright, Ontario",
    "dates": "Born c. 1848",
    "line": "lemee",
-   "x": 3092,
+   "x": 4172,
    "gen": -6,
    "status": "confirmed",
    "living": false,
@@ -2337,7 +2383,7 @@
    "tag": "Kawartha Lakes",
    "dates": "Born c. 1864",
    "line": "lemee",
-   "x": 2572,
+   "x": 3652,
    "gen": -5,
    "status": "confirmed",
    "living": false,
@@ -2361,7 +2407,7 @@
    "tag": "Kawartha Lakes",
    "dates": "Born c. 1867",
    "line": "lemee",
-   "x": 2780,
+   "x": 3860,
    "gen": -5,
    "status": "confirmed",
    "living": false,
@@ -2383,7 +2429,7 @@
    "tag": "",
    "dates": "",
    "line": "lemee",
-   "x": 1436,
+   "x": 2516,
    "gen": -7,
    "status": "unverified",
    "living": false,
@@ -2404,7 +2450,7 @@
    "tag": "Halifax carpenter",
    "dates": "1797–1864",
    "line": "lemee",
-   "x": 372,
+   "x": 1452,
    "gen": -6,
    "status": "likely",
    "living": false,
@@ -2431,7 +2477,7 @@
    "tag": "Another Malone",
    "dates": "1810–1891",
    "line": "lemee",
-   "x": 580,
+   "x": 1660,
    "gen": -6,
    "status": "likely",
    "living": false,
@@ -2456,7 +2502,7 @@
    "tag": "Hessian soldier from Niederaula",
    "dates": "1754–1811",
    "line": "lemee",
-   "x": 268,
+   "x": 1348,
    "gen": -7,
    "status": "likely",
    "living": false,
@@ -2497,7 +2543,7 @@
    "tag": "Married in Halifax, 1787",
    "dates": "c. 1770–1858",
    "line": "lemee",
-   "x": 476,
+   "x": 1556,
    "gen": -7,
    "status": "likely",
    "living": false,
@@ -2520,7 +2566,7 @@
    "tag": "Lanercost, Cumberland",
    "dates": "1751–1838",
    "line": "lemee",
-   "x": 1948,
+   "x": 3028,
    "gen": -7,
    "status": "likely",
    "living": false,
@@ -2544,7 +2590,7 @@
    "tag": "Lanercost, Cumberland",
    "dates": "c. 1760–1826",
    "line": "lemee",
-   "x": 2156,
+   "x": 3236,
    "gen": -7,
    "status": "likely",
    "living": false,
@@ -2566,7 +2612,7 @@
    "tag": "Royal Netherlands Marine",
    "dates": "1887–1953",
    "line": "geerts",
-   "x": 3102,
+   "x": 4182,
    "gen": -3,
    "status": "confirmed",
    "living": false,
@@ -2599,7 +2645,7 @@
    "tag": "Mending seamstress",
    "dates": "Born 1887",
    "line": "geerts",
-   "x": 3510,
+   "x": 4590,
    "gen": -3,
    "status": "confirmed",
    "living": false,
@@ -2621,7 +2667,7 @@
    "tag": "Cigar maker",
    "dates": "1852–1922",
    "line": "geerts",
-   "x": 3000,
+   "x": 4080,
    "gen": -4,
    "status": "confirmed",
    "living": false,
@@ -2647,7 +2693,7 @@
    "tag": "Dutch",
    "dates": "1848–1917",
    "line": "geerts",
-   "x": 3204,
+   "x": 4284,
    "gen": -4,
    "status": "confirmed",
    "living": false,
@@ -2672,7 +2718,7 @@
    "tag": "Dock worker",
    "dates": "1859–1941",
    "line": "geerts",
-   "x": 3408,
+   "x": 4488,
    "gen": -4,
    "status": "confirmed",
    "living": false,
@@ -2696,7 +2742,7 @@
    "tag": "Dutch",
    "dates": "1862–1941",
    "line": "geerts",
-   "x": 3612,
+   "x": 4692,
    "gen": -4,
    "status": "confirmed",
    "living": false,
@@ -2720,7 +2766,7 @@
    "tag": "",
    "dates": "Born 1918",
    "line": "geerts",
-   "x": 3780,
+   "x": 4860,
    "gen": -2,
    "status": "confirmed",
    "living": false,
@@ -2743,7 +2789,7 @@
    "tag": "Customs officer, then policeman",
    "dates": "Born 1893",
    "line": "geerts",
-   "x": 3942,
+   "x": 5022,
    "gen": -3,
    "status": "confirmed",
    "living": false,
@@ -2775,7 +2821,7 @@
    "tag": "",
    "dates": "Born 1890",
    "line": "geerts",
-   "x": 4150,
+   "x": 5230,
    "gen": -3,
    "status": "confirmed",
    "living": false,
@@ -2797,7 +2843,7 @@
    "tag": "Labourer, Baarle-Nassau",
    "dates": "1866–1946",
    "line": "geerts",
-   "x": 3840,
+   "x": 4920,
    "gen": -4,
    "status": "confirmed",
    "living": false,
@@ -2827,7 +2873,7 @@
    "tag": "",
    "dates": "c. 1850–1927",
    "line": "geerts",
-   "x": 4044,
+   "x": 5124,
    "gen": -4,
    "status": "confirmed",
    "living": false,
@@ -2849,7 +2895,7 @@
    "tag": "",
    "dates": "1835–1878",
    "line": "geerts",
-   "x": 3736,
+   "x": 4816,
    "gen": -5,
    "status": "confirmed",
    "living": false,
@@ -2871,7 +2917,7 @@
    "tag": "",
    "dates": "1832–1901",
    "line": "geerts",
-   "x": 3944,
+   "x": 5024,
    "gen": -5,
    "status": "confirmed",
    "living": false,
@@ -2895,7 +2941,7 @@
    "tag": "",
    "dates": "1813–1898",
    "line": "geerts",
-   "x": 3736,
+   "x": 4816,
    "gen": -6,
    "status": "confirmed",
    "living": false,
@@ -2920,7 +2966,7 @@
    "tag": "Village tailor",
    "dates": "1781–1839",
    "line": "geerts",
-   "x": 3632,
+   "x": 4712,
    "gen": -7,
    "status": "confirmed",
    "living": false,
@@ -2951,7 +2997,7 @@
    "tag": "",
    "dates": "1781–1864",
    "line": "geerts",
-   "x": 3840,
+   "x": 4920,
    "gen": -7,
    "status": "confirmed",
    "living": false,
@@ -2979,7 +3025,7 @@
    "tag": "Tailor from Wortel, Belgium",
    "dates": "1740–1828",
    "line": "geerts",
-   "x": 3528,
+   "x": 4608,
    "gen": -8,
    "status": "confirmed",
    "living": false,
@@ -3015,7 +3061,7 @@
    "tag": "",
    "dates": "1745–1789",
    "line": "geerts",
-   "x": 3736,
+   "x": 4816,
    "gen": -8,
    "status": "confirmed",
    "living": false,
@@ -3038,7 +3084,7 @@
    "tag": "NYC hatpresser",
    "dates": "fl. 1848–1861",
    "line": "lemee",
-   "x": 788,
+   "x": 1868,
    "gen": -6,
    "status": "likely",
    "living": false,
@@ -3063,7 +3109,7 @@
    "tag": "NYC milliner",
    "dates": "fl. 1835–1875",
    "line": "lemee",
-   "x": 996,
+   "x": 2076,
    "gen": -6,
    "status": "likely",
    "living": false,
@@ -3080,6 +3126,189 @@
     "US",
     "CA"
    ]
+  },
+  {
+   "id": "patrick-malone",
+   "name": "Patrick Malone",
+   "relation": "3x great-grandfather",
+   "tag": "Belfast labourer",
+   "dates": "fl. 1861–1873",
+   "line": "connelly",
+   "x": 700,
+   "gen": -5,
+   "status": "likely",
+   "living": false,
+   "countries": [
+    "IE"
+   ],
+   "note": "Named as labourer and father of groom Edward Malone (of 5 Mary Street) on the June 23, 1873 Belfast civil marriage record, witnessed by James Branigan and Sarah Mulholland. Matches the Patrick Malone listed as a shoemaker at 108 Milford Street in the 1861 Belfast directory, right down the street from coal factor John Brannigan at number 16. Marked likely pending direct proof bridging Belfast 1873 to Glasgow 1881.",
+   "sources": [
+    "bel_1873m",
+    "bel_1861d",
+    "proni_jb70"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "catherine-brannigan",
+   "name": "Catherine Brannigan",
+   "relation": "3x great-grandmother",
+   "tag": "Milford St, Belfast",
+   "dates": "fl. 1870",
+   "line": "connelly",
+   "x": 908,
+   "gen": -5,
+   "status": "likely",
+   "living": false,
+   "countries": [
+    "IE"
+   ],
+   "note": "Daughter of Belfast coal merchant John Brannigan Senr. of 14 Milford Street, who named her “Catherine Malone” as an equal heir in his July 9, 1870 will (proved January 22, 1873, leaving £3 to the priests of St. Peter’s R.C. Chapel). Five months later, her brother James Branigan and a member of co-executor John Mulholland’s family witnessed Edward Malone’s June 23, 1873 Belfast marriage. Marked likely pending the Belfast-to-Glasgow bridge.",
+   "sources": [
+    "proni_jb70",
+    "bel_1873m"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "hugh-malone",
+   "name": "Hugh Malone",
+   "relation": "3x great-grandfather",
+   "tag": "Liverpool & Belfast hairdresser",
+   "dates": "Born c. 1833",
+   "line": "connelly",
+   "x": 1116,
+   "gen": -5,
+   "status": "likely",
+   "living": false,
+   "countries": [
+    "IE",
+    "EN",
+    "IE"
+   ],
+   "note": "Born in Ireland about 1833, son of stonemason Edward Maloney. As a minor hairdresser on Gay Street in Liverpool, he married Mary Jane Muldoon at St. Peter’s, Liverpool on January 20, 1851 (recorded as Hugh Maloney; standardized to Hugh Malone at daughter Margaret’s 1852 baptism and in the 1861 census at 21 Blackstone Street, where the enumerator’s copperplate “Hugh” was later indexed as male “Ruth”, age 28, hairdresser). By June 23, 1873 he had moved back across the Irish Sea to 57 Pound Street in Belfast, still recorded as a hairdresser on Margaret’s marriage certificate.",
+   "sources": [
+    "lan_1851m",
+    "lan_1852b",
+    "fc_liv61",
+    "bel_1873m"
+   ],
+   "born": "About 1833",
+   "died": ""
+  },
+  {
+   "id": "mary-jane-muldoon",
+   "name": "Mary Jane Muldoon",
+   "relation": "3x great-grandmother",
+   "tag": "Liverpool & Belfast",
+   "dates": "Born c. 1834",
+   "line": "connelly",
+   "x": 1324,
+   "gen": -5,
+   "status": "likely",
+   "living": false,
+   "countries": [
+    "IE",
+    "EN"
+   ],
+   "note": "Born in Ireland about 1834, daughter of Liverpool porter Patrick Muldoon and Bridget of Cavendish Street. She married hairdresser Hugh Maloney (Malone) at St. Peter’s, Liverpool on January 20, 1851 (witnessed by Thomas and Sarah Gardiner), baptised daughter Margaret at St. Anthony’s R.C. in March 1852, and appears as “Mary, 27, hair dresser’s wife” at 21 Blackstone Street in 1861. Her maiden name explains why later Ancestry trees remembered Margaret as a Muldoon.",
+   "sources": [
+    "lan_1851m",
+    "lan_1852b",
+    "fc_liv61"
+   ],
+   "born": "About 1834",
+   "died": ""
+  },
+  {
+   "id": "john-brannigan",
+   "name": "John Brannigan Senr.",
+   "relation": "4x great-grandfather",
+   "tag": "Belfast coal merchant",
+   "dates": "Died 1872",
+   "line": "connelly",
+   "x": 620,
+   "gen": -6,
+   "status": "likely",
+   "living": false,
+   "countries": [
+    "IE"
+   ],
+   "note": "Coal factor and merchant on Milford Street in Belfast (16 Milford Street in the 1861 directory, 14 Milford Street by 1870). His original PRONI will — executed July 9, 1870, died December 6, 1872, proved January 22, 1873 — left equal shares of his estate to sons John and James and daughters Bridget Corrigan, Catherine Malone, Rose Rogan, and Anne Droughalt, plus £3 to St. Peter’s R.C. Chapel, with Milford Street publican John Mulholland as co-executor.",
+   "sources": [
+    "proni_jb70",
+    "bel_1861d"
+   ],
+   "born": "",
+   "died": "December 6, 1872"
+  },
+  {
+   "id": "edward-maloney",
+   "name": "Edward Maloney",
+   "relation": "4x great-grandfather",
+   "tag": "Stonemason",
+   "dates": "fl. 1851",
+   "line": "connelly",
+   "x": 828,
+   "gen": -6,
+   "status": "likely",
+   "living": false,
+   "countries": [
+    "IE"
+   ],
+   "note": "Named as stonemason and father of groom Hugh Maloney (hairdresser) on Hugh’s January 20, 1851 marriage to Mary Jane Muldoon at St. Peter’s, Liverpool.",
+   "sources": [
+    "lan_1851m"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "patrick-muldoon",
+   "name": "Patrick Muldoon",
+   "relation": "4x great-grandfather",
+   "tag": "Liverpool porter",
+   "dates": "fl. 1851",
+   "line": "connelly",
+   "x": 1036,
+   "gen": -6,
+   "status": "likely",
+   "living": false,
+   "countries": [
+    "IE",
+    "EN"
+   ],
+   "note": "Porter on Cavendish Street in Vauxhall, Liverpool; named as Mary Jane Muldoon’s father on her January 20, 1851 marriage at St. Peter’s and with wife Bridget at the December 28, 1851 St. Anthony’s R.C. baptism of daughter Sarah (where son-in-law Hugh stood godfather).",
+   "sources": [
+    "lan_1851m",
+    "lan_1851s"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "bridget-muldoon",
+   "name": "Bridget Muldoon",
+   "relation": "4x great-grandmother",
+   "tag": "Cavendish St, Liverpool",
+   "dates": "fl. 1851",
+   "line": "connelly",
+   "x": 1244,
+   "gen": -6,
+   "status": "likely",
+   "living": false,
+   "countries": [
+    "IE",
+    "EN"
+   ],
+   "note": "Wife of porter Patrick Muldoon of Cavendish Street, Liverpool, named on the December 28, 1851 St. Anthony’s R.C. baptism of daughter Sarah Muldoon (with son-in-law Hugh Mullaney/Malone as godfather).",
+   "sources": [
+    "lan_1851s"
+   ],
+   "born": "",
+   "died": ""
   }
  ],
  "unions": [
@@ -3625,6 +3854,68 @@
     "william-lemee"
    ],
    "line": "lemee"
+  },
+  {
+   "partners": [
+    "patrick-malone",
+    "catherine-brannigan"
+   ],
+   "children": [
+    "edward-malone"
+   ],
+   "line": "connelly"
+  },
+  {
+   "partners": [
+    "hugh-malone",
+    "mary-jane-muldoon"
+   ],
+   "children": [
+    "margaret-muldoon"
+   ],
+   "line": "connelly",
+   "others": [
+    "Mary Ann (born c. 1857)",
+    "Ellen (born c. 1860)"
+   ]
+  },
+  {
+   "partners": [
+    "john-brannigan"
+   ],
+   "children": [
+    "catherine-brannigan"
+   ],
+   "line": "connelly",
+   "others": [
+    "John",
+    "James",
+    "Bridget Corrigan",
+    "Rose Rogan",
+    "Anne Droughalt"
+   ]
+  },
+  {
+   "partners": [
+    "edward-maloney"
+   ],
+   "children": [
+    "hugh-malone"
+   ],
+   "line": "connelly"
+  },
+  {
+   "partners": [
+    "patrick-muldoon",
+    "bridget-muldoon"
+   ],
+   "children": [
+    "mary-jane-muldoon"
+   ],
+   "line": "connelly",
+   "others": [
+    "Sarah (born December 14, 1851)"
+   ]
   }
  ]
 }
