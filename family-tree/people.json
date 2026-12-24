@@ -346,15 +346,15 @@
   },
   "laird": {
    "title": "EM Plastic sold to Laird Plastics, Canadian Plastics, 2013",
-   "url": "https://www.canplastics.com/construction/ontarios-em-plastic-electric-products-acquired-by-laird-plastics/1002612423/"
+   "url": "https://www.canplastics.com/news/ontarios-em-plastic-electric-products-acquired-by-laird-plastics/1002612423/"
   },
   "saturnia": {
    "title": "The Saturnia, 1910 to 1929 (GG Archives)",
-   "url": "https://www.ggarchives.com/OceanTravel/ImmigrantShips/Saturnia.html"
+   "url": "https://www.ggarchives.com/OT/Ships/Saturnia.html"
   },
   "rivet": {
-   "title": "Riveting squads and their pay (Inverclyde Shipbuilding)",
-   "url": "https://inverclydeshipbuilding.com/wages-in-1900"
+   "title": "Life in the Clyde shipyards and the Black Squad (Glasgow History)",
+   "url": "https://glasgowhistory.co.uk/life-in-the-shipyards"
   },
   "cameron": {
    "title": "Cameron Street, Toronto (Architectural Conservancy)",
@@ -659,6 +659,562 @@
   "dir70": {
    "title": "Might’s Greater Toronto City Directory, 1970 (Internet Archive)",
    "url": "https://archive.org/details/torontocitydir1970"
+  },
+  "corp_em": {
+   "title": "EM Plastic & Electric Products Limited, federal incorporation Aug 15, 1967 (Corporations Canada)",
+   "url": "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDtls.html?corpId=422738"
+  },
+  "oak_to": {
+   "title": "Historic Red Oak Tree Parkette at 76 Coral Gable Drive (City of Toronto)",
+   "url": "https://www.toronto.ca/city-government/planning-development/construction-new-facilities/park-facility-projects/historic-red-oak-tree-parkette-at-76-coral-gable-drive/"
+  },
+  "dir59": {
+   "title": "Might’s Greater Toronto City Directory, 1959 (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1959/page/n377/mode/2up"
+  },
+  "dir78": {
+   "title": "Might’s Greater Toronto City Directory, 1978–79 (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydir197879/page/n487/mode/2up"
+  },
+  "dir83": {
+   "title": "Might’s Greater Toronto City Directory, 1983 (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydir1983/page/n593/mode/2up"
+  },
+  "dir29": {
+   "title": "Might’s Toronto City Directory, 1929 (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1929/page/n317/mode/2up"
+  },
+  "dir30": {
+   "title": "Might’s Toronto City Directory, 1930 (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1930/page/n334/mode/2up"
+  },
+  "dir38": {
+   "title": "Might’s Toronto City Directory, 1938 (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1938/page/n542/mode/2up"
+  },
+  "dir28m": {
+   "title": "Might’s Toronto City Directory, 1928, Edward Malone boarding at 49 Cameron St (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1928/page/n742/mode/2up"
+  },
+  "dir57": {
+   "title": "Might’s Greater Toronto City Directory, 1957, Eleanor LeMee at 37 Hanson Rd (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1957"
+  },
+  "dir45": {
+   "title": "Might’s Toronto City Directory, 1945, Alphonse LeMee on active service (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1945"
+  },
+  "dir23": {
+   "title": "Might’s Toronto City Directory, 1923, John E. LeMee at Grand Trunk Railway (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1923"
+  },
+  "hansard22": {
+   "title": "UK Oversea Settlement Committee Free Passage Scheme, House of Commons, April 26, 1922 (Historic Hansard)",
+   "url": "https://api.parliament.uk/historic-hansard/commons/1922/apr/26/empire-settlement-bill"
+  },
+  "murray_b": {
+   "title": "192 Spadina Avenue — The Murray Building, built 1920 (Centre for Social Innovation)",
+   "url": "https://socialinnovation.org/news/2014/10/14/were-at-it-again-csi-is-buying-a-new-building-in-downtown-toronto/"
+  },
+  "alex_pk": {
+   "title": "Alexandra Park urban-renewal history (Spacing Toronto)",
+   "url": "https://spacing.ca/toronto/2010/06/22/cities-for-people-alexandra-park/"
+  },
+  "hc_wiki": {
+   "title": "Holy Cross Catholic Cemetery, Thornhill, opened 1954 (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Holy_Cross_Cemetery,_Thornhill"
+  },
+  "gla_mig": {
+   "title": "Irish migrants in Glasgow (TheGlasgowStory)",
+   "url": "https://www.theglasgowstory.com/story/?id=TGSCB11"
+  },
+  "gla_dal": {
+   "title": "St. Peter’s Cemetery, Dalbeth, opened 1851 (TheGlasgowStory)",
+   "url": "https://www.theglasgowstory.com/story/?id=TGSDF04"
+  },
+  "gla_dir90": {
+   "title": "Post-Office Annual Glasgow Directory, 1890–91, East Rose St & Fordneuk St rag merchants (Internet Archive)",
+   "url": "https://archive.org/details/postofficeannual189091gla"
+  },
+  "cef_198": {
+   "title": "198th Battalion (Canadian Buffs), CEF (Queen’s Own Rifles of Canada Regimental Museum)",
+   "url": "https://qormuseum.org/history/timeline-1900-1924/the-first-world-war/perpetuated-battalions/198th-battalion-cef/"
+  },
+  "hfx69": {
+   "title": "McAlpine’s Halifax City Directory, 1869–70, William N. LeMee at 67 Cornwallis St (Canadiana)",
+   "url": "https://www.canadiana.ca/view/oocihm.8_00225_1/222"
+  },
+  "hfx69b": {
+   "title": "McAlpine’s Halifax City Directory, 1869–70, Sophia E. Bates, widow of George, 25 Bayers (Canadiana)",
+   "url": "https://www.canadiana.ca/view/oocihm.8_00225_1/93"
+  },
+  "bates_76": {
+   "title": "Emma Sophia Bates (daughter of John Albert Bates), Oct 17, 1876 birth, Halifax (Nova Scotia Archives)",
+   "url": "https://archives.novascotia.ca/vital-statistics/birth/?ID=51975"
+  },
+  "hfx71": {
+   "title": "McAlpine’s Halifax City Directory, 1871–72, Wm N. LeMee, music teacher (Canadiana)",
+   "url": "https://www.canadiana.ca/view/oocihm.8_00225_2/192"
+  },
+  "hfx73": {
+   "title": "McAlpine’s Halifax City Directory, 1873–74, Lavinia Lemee wid William & William Lemee at 182 Gottingen (Canadiana)",
+   "url": "https://www.canadiana.ca/view/oocihm.8_00225_4/225"
+  },
+  "hfx74": {
+   "title": "McAlpine’s Halifax City Directory, 1874–75, Lavinia wid William at 182 Gottingen & William at 180 Gottingen (Canadiana)",
+   "url": "https://www.canadiana.ca/view/oocihm.8_00225_5/216"
+  },
+  "hfx99": {
+   "title": "McAlpine’s Halifax City Directory, 1899–1900, John E. LeMee, sailmaker T. Forhan & Co. (Canadiana)",
+   "url": "https://www.canadiana.ca/view/oocihm.8_00225_29/324"
+  },
+  "nyc35": {
+   "title": "Longworth’s New York City Directory, 1835–36, Lavinia Lemee, milliner, 399 Grand (Internet Archive)",
+   "url": "https://archive.org/details/longworthsameric6018long"
+  },
+  "nyc53": {
+   "title": "New York City Directory, 1853–54, William Lemee, hatpresser, 307 Madison (Internet Archive)",
+   "url": "https://archive.org/details/1853-city-directory-new-york-city"
+  },
+  "ghci": {
+   "title": "George Harvey Collegiate Institute, Toronto, opened 1952 (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/George_Harvey_Collegiate_Institute"
+  },
+  "lan_hm": {
+   "title": "Lanercost St. Mary Magdalene marriages 1754–1837 (England & Wales Hardwicke Marriage Index)",
+   "url": "http://www.tinstaafl.co.uk/eandwhmi/cumberland/church%20pages/lanercost.html"
+  },
+  "kop_nimh": {
+   "title": "H. Kop (born Nov 15, 1887), Royal Netherlands Marine Corps service file, Stamboeknr. 1929 (NIMH / Open Archives)",
+   "url": "https://www.openarchieven.nl/nim:b8bf29fc-882f-8672-ef7f-da442e54a7d6/en"
+  },
+  "kop_dh": {
+   "title": "Hendrik Kop (Marinier 2e klasse), Den Helder population register 1880–1917 (Open Archives)",
+   "url": "https://www.openarchieven.nl/raa:14fb1b69-be11-4f52-bed7-0849ecfdb7f5/en"
+  },
+  "kop_arb1": {
+   "title": "Hendrik Kop Jr. (born Nov 7, 1920), Netherlands Red Cross Arbeidsinzet register, Essen (Nationaal Archief)",
+   "url": "https://www.nationaalarchief.nl/onderzoeken/index/nt00475/AE582948"
+  },
+  "kop_arb2": {
+   "title": "Jan Kop (born Nov 29, 1921), Netherlands Red Cross Arbeidsinzet register, Ravensburg (Nationaal Archief)",
+   "url": "https://www.nationaalarchief.nl/onderzoeken/index/nt00475/AE1069199"
+  },
+  "g1886m": {
+   "title": "Adriaan Cornelis Geerts, 1886 Alphen en Riel militia lottery register (Open Archives)",
+   "url": "https://www.openarchieven.nl/rat:1d95842c-0960-0276-be49-4c1a8d006571/en"
+  },
+  "g1918b": {
+   "title": "Alphonsus Geerts, Breda population register 1918, Ceresstraat 20, police officer (Open Archives)",
+   "url": "https://www.openarchieven.nl/brd:a20defe2-d8f3-ad39-1e22-eca6c17f00b8/en"
+  },
+  "l1803c": {
+   "title": "Petrus Geerts and Elizabeth la Min, 1803 Catholic marriage, Alphen (Open Archives)",
+   "url": "https://www.openarchieven.nl/rat:914ae9b9-2cc4-451a-11d7-088422c09659/en"
+  },
+  "l1803b": {
+   "title": "Eva Geerts, 1803 baptism, Alphen, godmother Elizabeth van der Aa (Open Archives)",
+   "url": "https://www.openarchieven.nl/rat:92dabd7f-fb4f-c546-a46b-bbed46be038a/en"
+  },
+  "l1805b": {
+   "title": "Petrus Geerts, 1805 baptism, Alphen, godmother Wilhelmina Lamming (Open Archives)",
+   "url": "https://www.openarchieven.nl/rat:efdbab5f-902d-d1dc-1a25-10c18dea2409/en"
+  },
+  "l1787m": {
+   "title": "Hendrik Meusen and Elisabeth van der Aa (widow of Peter Lamien), 1787 marriage, Hooge en Lage Mierde (Open Archives)",
+   "url": "https://www.openarchieven.nl/rhe:867E5BC6-95FC-457E-A832-2ACF82B42C97/en"
+  },
+  "l1812d": {
+   "title": "Elizabeth van der Aa, 1812 death, Alphen, naming parents Dirk van der Aa and Helene de Kort (Open Archives)",
+   "url": "https://www.openarchieven.nl/rat:1e998a24-3861-11e0-bcd1-8edf61960649/en"
+  },
+  "l1822r": {
+   "title": "Thomas Lamming, 1822 marriage, Alphen, citing father’s July 28, 1783 Hulsel death (Open Archives)",
+   "url": "https://www.openarchieven.nl/rat:30df0526-385f-11e0-bcd1-8edf61960649/en"
+  },
+  "r1789d": {
+   "title": "Eva van Riel (wife of Anthoni Geerts), Sept 10, 1789 burial, Alphen (Open Archives)",
+   "url": "https://www.openarchieven.nl/rat:d115e17c-096f-de79-c016-ee253826f397/en"
+  },
+  "r1738m": {
+   "title": "Petrus van Riel and Adriana Peijnenborgh, Feb 2, 1738 marriage, Alphen (Open Archives)",
+   "url": "https://www.openarchieven.nl/rat:0f32cc91-2380-8bad-a73b-26004597a48c/en"
+  },
+  "r1778d": {
+   "title": "Petrus van Riel, Dec 7, 1778 burial, Alphen (Open Archives)",
+   "url": "https://www.openarchieven.nl/rat:7aafd316-7f92-4339-290b-de375dee734e/en"
+  },
+  "p1708m": {
+   "title": "Paulus Gisberti Pijnenborgh and Anna Cornelis Stoops, June 12, 1708 marriage, Alphen (Open Archives)",
+   "url": "https://www.openarchieven.nl/rat:3abe9294-ba3e-4fb6-87f4-49aef44c5494/en"
+  },
+  "p1756d": {
+   "title": "Paulus Pijnenborgh, Jan 2, 1756 burial, Alphen (Open Archives)",
+   "url": "https://www.openarchieven.nl/rat:ceab8d46-6e0b-1655-d2b2-f68ac70546bf/en"
+  },
+  "p1740b": {
+   "title": "Joannes van Riel, 1740 baptism, Alphen, godfather Paulus Pijnenborgh (Open Archives)",
+   "url": "https://www.openarchieven.nl/rat:8bc68090-55df-b63d-2f27-9523ff4f5862/en"
+  },
+  "o1897d": {
+   "title": "Dimphna Vergouwen, Feb 1, 1897 death, Rucphen (Open Archives)",
+   "url": "https://www.openarchieven.nl/bhi:d0893719-03e0-c3d8-2eee-dabd9eef4c90/en"
+  },
+  "o1845m": {
+   "title": "Adrianus van Oers and Antonia van Beek, Apr 12, 1845 marriage, Rucphen (Open Archives)",
+   "url": "https://www.openarchieven.nl/wba:aa353536-6646-e57c-4e13-5eb762d39a0a/en"
+  },
+  "o1870d": {
+   "title": "Adrianus van Oers, Jan 8, 1870 death, Rucphen (Open Archives)",
+   "url": "https://www.openarchieven.nl/wba:20d0aee5-18ff-4ece-3140-9249364a5a33/en"
+  },
+  "o1804b": {
+   "title": "Antonia van Beek, Mar 14, 1804 baptism, Rijsbergen (Open Archives)",
+   "url": "https://www.openarchieven.nl/wba:70734d42-f8da-11df-a690-cd95c1e286e2/en"
+  },
+  "o1876d": {
+   "title": "Antonia van Beek, Nov 22, 1876 death, Rucphen (Open Archives)",
+   "url": "https://www.openarchieven.nl/wba:29ac3e97-5592-8ff4-e899-5d0ca3f6eca5/en"
+  },
+  "o1848m": {
+   "title": "Marinus Vergouwen and Maria Oonincx, Nov 18, 1848 marriage, Rucphen (Open Archives)",
+   "url": "https://www.openarchieven.nl/wba:d75fe161-57c0-0d06-06fc-5d513eb7b4d2/en"
+  },
+  "o1820b": {
+   "title": "Marinus Vergouwen, May 26, 1820 birth, Rucphen (Open Archives)",
+   "url": "https://www.openarchieven.nl/wba:5b6ecc62-1559-c3ee-b25c-360a81435dc9/en"
+  },
+  "o1907dm": {
+   "title": "Marinus Vergouwen, Feb 3, 1907 death, Rucphen (Open Archives)",
+   "url": "https://www.openarchieven.nl/wba:cb12158a-307c-7361-9d56-ac97583e4612/en"
+  },
+  "o1819b": {
+   "title": "Maria Oonincx, May 19, 1819 birth, Etten-Leur (Open Archives)",
+   "url": "https://www.openarchieven.nl/wba:976cb2ea-f8d9-11df-a690-cd95c1e286e2/en"
+  },
+  "o1907do": {
+   "title": "Maria Oonincx, Feb 25, 1907 death, Rucphen (Open Archives)",
+   "url": "https://www.openarchieven.nl/wba:04d8d4bf-7301-391f-0dfc-65ab7539648a/en"
+  },
+  "o1794m": {
+   "title": "Paulus van Oers and Maria Vergouwen, May 18, 1794 marriage, Rucphen (Open Archives)",
+   "url": "https://www.openarchieven.nl/wba:0ea5f654-ab57-676e-c390-ef9b472dcab0/en"
+  },
+  "o1806d": {
+   "title": "Paulus van Oers, Aug 2, 1806 burial, Rucphen (Open Archives)",
+   "url": "https://www.openarchieven.nl/bhi:7071d6cd-2edb-62fe-99b4-62f30da6eea1/en"
+  },
+  "o1854d": {
+   "title": "Maria Vergouwen, Jan 8, 1854 death, Rucphen (Open Archives)",
+   "url": "https://www.openarchieven.nl/wba:2fb720aa-b631-4c92-1785-ac291e5f6a66/en"
+  },
+  "o1845d": {
+   "title": "Pieter Vergouwen, July 11, 1845 death, Rucphen (Open Archives)",
+   "url": "https://www.openarchieven.nl/wba:1b762e02-10e2-a573-b132-047d13423edf/en"
+  },
+  "o1859dc": {
+   "title": "Cornelia Claassen, Feb 24, 1859 death, Rucphen (Open Archives)",
+   "url": "https://www.openarchieven.nl/wba:bc65e1ec-ab32-dc6a-6739-972f22d72b6d/en"
+  },
+  "o1859do": {
+   "title": "Dingeman Oonincx, May 4, 1859 death, Etten-Leur (Open Archives)",
+   "url": "https://www.openarchieven.nl/wba:9e839580-f8d9-11df-a690-cd95c1e286e2/en"
+  },
+  "o1838d": {
+   "title": "Catharina Verschuren, Oct 11, 1838 death, Etten-Leur (Open Archives)",
+   "url": "https://www.openarchieven.nl/wba:a9b0da6c-f8d9-11df-a690-cd95c1e286e2/en"
+  },
+  "o1819d": {
+   "title": "Maria Takx, Jan 24, 1819 death, Etten-Leur (Open Archives)",
+   "url": "https://www.openarchieven.nl/bhi:9f25b270-73e9-f1dc-32da-3bd9cc81f887/en"
+  },
+  "j1813b": {
+   "title": "Jean Baptiste Jansen, July 23, 1813 civil birth, Baarle-Nassau (Open Archives)",
+   "url": "https://www.openarchieven.nl/rat:33c9a598-385f-11e0-bcd1-8edf61960649/en"
+  },
+  "j1814p": {
+   "title": "Cornelia Verharen, Baarle-Nassau population register 1814 (Open Archives)",
+   "url": "https://www.openarchieven.nl/rat:dc7c7430-f839-2311-7578-c96fd4a32c02/en"
+  },
+  "j1778b": {
+   "title": "Johannes Stoops, Feb 19, 1778 baptism, Alphen en Riel (Open Archives)",
+   "url": "https://www.openarchieven.nl/rat:f98fc075-f0b0-576d-95b2-5c51f8b22278/en"
+  },
+  "j1839d": {
+   "title": "Johannes Stoops, Sept 27, 1839 death, Alphen en Riel (Open Archives)",
+   "url": "https://www.openarchieven.nl/rat:f5b0476a-3860-11e0-bcd1-8edf61960649/en"
+  },
+  "j1846d": {
+   "title": "Cornelia Verhulst, Dec 11, 1846 death, Alphen en Riel (Open Archives)",
+   "url": "https://www.openarchieven.nl/rat:f476306c-3860-11e0-bcd1-8edf61960649/en"
+  },
+  "j1742b": {
+   "title": "Cornelius Stoops, Nov 16, 1742 baptism, Alphen en Riel (Open Archives)",
+   "url": "https://www.openarchieven.nl/rat:f7fcb267-928b-a68e-a446-c6587448ad18/en"
+  },
+  "j1800d": {
+   "title": "Elisabeth Roelen (wife of Cornelis Stoops), Dec 24, 1800 burial, Alphen (Open Archives)",
+   "url": "https://www.openarchieven.nl/rat:bd24060e-b71f-99c6-ce6a-1522eb93888d/en"
+  },
+  "j1738m": {
+   "title": "Joannes Stoops and Dimphna van Beeck, Apr 14, 1738 marriage, Alphen (Open Archives)",
+   "url": "https://www.openarchieven.nl/rat:8aee7e5d-8c46-67e9-bd35-c972d1a44fc6/en"
+  },
+  "v1792b": {
+   "title": "Adrianus Verheijen, July 21, 1792 baptism, Alphen en Riel (Open Archives)",
+   "url": "https://www.openarchieven.nl/rat:6c92c70f-421f-97ee-cbbb-8d916b30b77e/en"
+  },
+  "v1865d": {
+   "title": "Adriana Maria Verhoeven (born Baarle-Hertog, Belgium), Feb 14, 1865 death, Alphen en Riel (Open Archives)",
+   "url": "https://www.openarchieven.nl/rat:770c72da-3860-11e0-bcd1-8edf61960649/en"
+  },
+  "v1830m": {
+   "title": "Cornelus Verhoeven and Anna Cornelia Verheijen, Jan 8, 1830 marriage, Alphen en Riel (Open Archives)",
+   "url": "https://www.openarchieven.nl/bhi:147cf04a-1675-93d8-e3b2-4fe4023d41c9/en"
+  },
+  "v1791m": {
+   "title": "Matthias Verheijen and Joanna van Tilborg, July 24, 1791 marriage, Alphen (Open Archives)",
+   "url": "https://www.openarchieven.nl/rat:06acc5b5-b46c-7ab7-1d09-c451e39f9288/en"
+  },
+  "v1833d": {
+   "title": "Mathijs Verheijen, July 7, 1833 death, Alphen en Riel (Open Archives)",
+   "url": "https://www.openarchieven.nl/rat:f83adffe-3860-11e0-bcd1-8edf61960649/en"
+  },
+  "v1846d": {
+   "title": "Johanna van Tilborg, July 15, 1846 death, Alphen en Riel (Open Archives)",
+   "url": "https://www.openarchieven.nl/rat:f387a816-3860-11e0-bcd1-8edf61960649/en"
+  },
+  "v1790d": {
+   "title": "Adriaan Verheijen (widower of Anna Martina van Reuth), Jan 9, 1790 burial, Alphen (Open Archives)",
+   "url": "https://www.openarchieven.nl/rat:c5fda0ed-db1a-da33-06b1-59ec6cb2c4bd/en"
+  },
+  "v1748m": {
+   "title": "Cornelius van Tilborg and Joanna Stoops, Nov 10, 1748 marriage, Alphen (Open Archives)",
+   "url": "https://www.openarchieven.nl/rat:6f10c38f-4e75-b044-ac8b-df37b4bfb12c/en"
+  },
+  "k1852b": {
+   "title": "Johannes Kop (born Bouwman), July 19, 1852 birth, Leiden (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:eec261c3-1fb7-c424-c5a6-ffae74d626a5/en"
+  },
+  "k1876d": {
+   "title": "Klaas Kop, May 10, 1876 death, Leiden (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:853daf75-4edc-fa13-4767-0bb713d5feab/en"
+  },
+  "k1832b": {
+   "title": "Elisabeth Bouwman, Jan 5, 1832 birth, Leiden (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:9afd9375-f399-fe34-7bbe-140cd1f285b7/en"
+  },
+  "k1904d": {
+   "title": "Elisabeth Bouwman, Dec 28, 1904 death, Leiden (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:8f347c60-0b26-8f08-99be-5c1cb30aaf3e/en"
+  },
+  "k1816m": {
+   "title": "Claas Kop and Cornelia van Tol, Jan 5, 1816 marriage, Leiden (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:0e7d2f20-b09b-3354-3526-0aa1cb01cc13/en"
+  },
+  "k1791b": {
+   "title": "Claas Kop, Sept 25, 1791 baptism, Leiderdorp (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:123bcd1c-b869-9188-7b31-10a57b8f6466/en"
+  },
+  "k1840d": {
+   "title": "Claas Kop, Feb 24, 1840 death, Leiden (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:4c40dde5-1b78-527d-78d5-39be63faedb5/en"
+  },
+  "k1869d": {
+   "title": "Cornelia van Tol, Dec 27, 1869 death, Leiden (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:d4eb9ed2-7b6d-4433-ff17-96d169c6549b/en"
+  },
+  "k1780m": {
+   "title": "Paulus Kop and Catharina van der Heijden, May 19, 1780 marriage, Leiderdorp (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:2f230717-645a-ef50-165f-09a3164555c5/en"
+  },
+  "k1798d": {
+   "title": "Paulus Kop, Aug 15, 1798 burial, Leiderdorp (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:7ed0433a-68c8-8329-8e01-20a87fa648c4/en"
+  },
+  "k1834d": {
+   "title": "Catharina van der Heijden, Nov 15, 1834 death, Leiderdorp (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:a11ca535-0336-7d79-2cab-7cb86bafdf8c/en"
+  },
+  "t1780m": {
+   "title": "Jan van Tol and Lena van Ratingen, May 6, 1780 marriage, Leiden (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:bcd1d83e-ddc7-f98b-414e-9a2a64de05c8/en"
+  },
+  "bm1828m": {
+   "title": "Joannes Bouwman and Catharina van Zijp, Aug 28, 1828 marriage, Leiden (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:7074c894-d5c5-2ea5-3278-a2a7e65ef643/en"
+  },
+  "bm1851d": {
+   "title": "Joannes Bouwman (born Deventer), Mar 6, 1851 death, Leiden (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:ecb7b2c9-e4fa-6a3d-2003-c99f905a7fe5/en"
+  },
+  "z1789b": {
+   "title": "Catharina van Zijp, May 1, 1789 baptism, Leiden (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:ab86a6f1-fdd4-c695-6f21-927b0df8b7e7/en"
+  },
+  "z1867d": {
+   "title": "Catharina van Zijp, Mar 11, 1867 death, Leiden (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:27afa9b0-dd76-aa55-9cd2-c9aaafcae080/en"
+  },
+  "z1785m": {
+   "title": "Pieter van Zijp and Sara Filis, Sept 10, 1785 marriage, Leiden (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:82d49eaa-8992-3239-1a5b-520c6f8acb50/en"
+  },
+  "z1827d": {
+   "title": "Pieter van Zijp, Feb 17, 1827 death, Leiden (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:305e8a0a-81e2-c269-1754-45e990abb804/en"
+  },
+  "z1835d": {
+   "title": "Sara Filis, Dec 2, 1835 death, Leiden (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:17ca0fbe-a818-88ea-b308-bc17797ab409/en"
+  },
+  "z1763m": {
+   "title": "Cornelis van Zijp and Grietje Uijen, Dec 31, 1763 marriage, Leiden (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:9baf7c25-5740-38d1-dfc8-6830c33c85e3/en"
+  },
+  "z1814d": {
+   "title": "Grietje Uijen, June 28, 1814 death, Leiden (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:f0e9f509-947a-ac27-ac59-ee060ad54e98/en"
+  },
+  "e1859d": {
+   "title": "Abraham Jacobus Eeldert, Oct 9, 1859 death, Leiden (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:f18ff8c5-a8dd-2d83-83c9-c5dd80a89748/en"
+  },
+  "e1906d": {
+   "title": "Willemina de Haan, Sept 30, 1906 death, Leiden (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:7b1f40ea-b885-bd62-b1f9-90fae46b93d2/en"
+  },
+  "e1816m": {
+   "title": "Johannes Pieter Eeldert and Petronella du Cler, May 2, 1816 marriage, Leiden (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:d0371609-4baf-2e22-80f8-09696823de31/en"
+  },
+  "e1790b": {
+   "title": "Johannes Pieter Eeldert, Sept 29, 1790 baptism, Leiden (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:4be3d7a1-b012-143a-0914-69e66189dfc0/en"
+  },
+  "e1859dj": {
+   "title": "Johannes Pieter Eeldert, Dec 18, 1859 death, Leiden (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:cc7dcc94-f342-345f-13fa-0210d65fe911/en"
+  },
+  "e1787b": {
+   "title": "Petronella du Cler, May 20, 1787 baptism, Leiden (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:2a8cd0f9-d47b-25a5-2113-8e25ec8b1c4f/en"
+  },
+  "e1860d": {
+   "title": "Petronella du Cler, Oct 15, 1860 death, Leiden (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:3497330a-443b-9e47-2072-dc54da980c53/en"
+  },
+  "h1815m": {
+   "title": "Hendrik de Haan and Maria den Hoed, Dec 8, 1815 marriage, Leiden (Open Archives)",
+   "url": "https://www.openarchieven.nl/rzh:465b63cf-0464-4a64-a400-32597dcf56c3/en"
+  },
+  "h1796m": {
+   "title": "Hendrik de Haan and Catharina Contersie, July 2, 1796 marriage, Leiden (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:7dc0de49-cbf0-205d-e608-731e60a5d29b/en"
+  },
+  "h1768b": {
+   "title": "Catharina Contersie, Nov 26, 1768 baptism, Leiden (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:e47511d0-4994-bef1-8e10-ffe6737339fc/en"
+  },
+  "h1832d": {
+   "title": "Catharina Contersie, Aug 18, 1832 death, Leiden (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:7dbc91dc-c375-c2a3-5816-2ed816e2548e/en"
+  },
+  "h1773m": {
+   "title": "Jan den Hoed and Willemijntje de Ros, May 14, 1773 marriage, Leiden (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:a6be2110-b5ee-8a6d-3e63-e0259f127095/en"
+  },
+  "b1900d": {
+   "title": "Wijntje Prins, Apr 24, 1900 death, Schiedam (Open Archives)",
+   "url": "https://www.openarchieven.nl/sch:00045882-097f-ebdb-ddf5-5c401ab105b7/en"
+  },
+  "b1843d": {
+   "title": "Willem Bijl, Feb 1, 1843 death, Pernis (Open Archives)",
+   "url": "https://www.openarchieven.nl/srt:53A6ADB4-0801-4240-A2F9-D5EF18127387/en"
+  },
+  "b1852d": {
+   "title": "Pietertje den Ouden, Apr 19, 1852 death, Schiedam (Open Archives)",
+   "url": "https://www.openarchieven.nl/sch:019d5d77-8d95-e81f-2a85-22501edc17fb/en"
+  },
+  "pr1825m": {
+   "title": "Jan Janse Prins and Hendrikje de Bruijn, Nov 6, 1825 marriage, Gouderak (Open Archives)",
+   "url": "https://www.openarchieven.nl/smh:4f7d22da-56ae-536a-981c-d97d19bdd8aa/en"
+  },
+  "pr1804b": {
+   "title": "Jan Prins, Jan 5, 1804 birth, IJsselmonde (Open Archives)",
+   "url": "https://www.openarchieven.nl/srt:FD271D09-D9DC-4920-993D-8655E606100F/en"
+  },
+  "pr1883d": {
+   "title": "Jan Janse Prins, Mar 11, 1883 death, Schiedam (Open Archives)",
+   "url": "https://www.openarchieven.nl/sch:458f8daa-fd95-b87f-8227-a6bff7d48767/en"
+  },
+  "pr1802m": {
+   "title": "Jan Prins and Neeltje Kalkman, Feb 5, 1802 marriage, IJsselmonde (Open Archives)",
+   "url": "https://www.openarchieven.nl/srt:71D6C485-5378-4F87-93A3-2D268868850D/en"
+  },
+  "pr1843d": {
+   "title": "Jan Prins, Jan 12, 1843 death, Krimpen aan den IJssel (Open Archives)",
+   "url": "https://www.openarchieven.nl/smh:161db26a-0770-6a08-c633-ce6afe42ca77/en"
+  },
+  "pr1856d": {
+   "title": "Neeltje Kalkman, Feb 3, 1856 death, Krimpen aan den IJssel (Open Archives)",
+   "url": "https://www.openarchieven.nl/smh:28ac8296-427b-f459-da80-630a7dbe52b5/en"
+  },
+  "pr1818d": {
+   "title": "Teuntje Janse van der Wouden, Dec 29, 1818 death, IJsselmonde (Open Archives)",
+   "url": "https://www.openarchieven.nl/srt:CDEA167B-2607-4A07-B632-30D99ADAB805/en"
+  },
+  "br1835d": {
+   "title": "Willem de Bruijn, Nov 21, 1835 death, Gouderak (Open Archives)",
+   "url": "https://www.openarchieven.nl/smh:dd821af8-89dc-7e3a-d903-21cc70da56cc/en"
+  },
+  "gi1819b": {
+   "title": "Hermanus Gijsen, May 1, 1819 birth, Rotterdam (Open Archives)",
+   "url": "https://www.openarchieven.nl/srt:7B96FE7F-66DC-4D54-96BD-B9CB08BA344C/en"
+  },
+  "gi1874d": {
+   "title": "Hermanus Gijsen, Oct 4, 1874 death, Schiedam (Open Archives)",
+   "url": "https://www.openarchieven.nl/sch:22bac5a6-dddf-56f6-e783-84b9a1858823/en"
+  },
+  "gi1824b": {
+   "title": "Pieternella Cornelia Schipper, June 27, 1824 birth, Rotterdam (Open Archives)",
+   "url": "https://www.openarchieven.nl/srt:228B74BF-5206-4D77-9F85-57D6408511FC/en"
+  },
+  "gi1818m": {
+   "title": "Arij Gijze and Anna Catharina Beekmeijer, Nov 25, 1818 marriage, Rotterdam (Open Archives)",
+   "url": "https://www.openarchieven.nl/srt:F085BF57-CCBD-4FE1-82A5-79156C2C81C3/en"
+  },
+  "gi1859d": {
+   "title": "Arij Gijze, Feb 6, 1859 death, Rotterdam (Open Archives)",
+   "url": "https://www.openarchieven.nl/srt:CBE785A1-D871-4D50-9747-F6F88D8D488B/en"
+  },
+  "gi1794b": {
+   "title": "Anna Catharina Beekmeijer, Nov 16, 1794 baptism, Rotterdam (Open Archives)",
+   "url": "https://www.openarchieven.nl/srt:D86A42AB-2041-4F3B-8C0C-2C0AEA1388A8/en"
+  },
+  "gi1864d": {
+   "title": "Anna Catharina Beekmeijer, Nov 2, 1864 death, Rotterdam (Open Archives)",
+   "url": "https://www.openarchieven.nl/srt:D366DF67-481A-42CB-833C-5FFA6AA00A15/en"
+  },
+  "gi1771b": {
+   "title": "Hermanus Gijsbers, Oct 13, 1771 baptism, Hillegersberg (Open Archives)",
+   "url": "https://www.openarchieven.nl/srt:C3540390-F6F9-45E7-A3FF-097A6A88EC5E/en"
+  },
+  "gi1823d": {
+   "title": "Hermanus Gijsbers, Jan 8, 1823 death, Rotterdam (Open Archives)",
+   "url": "https://www.openarchieven.nl/srt:0A277214-E190-481A-8B2A-743B6A452359/en"
+  },
+  "gi1802d": {
+   "title": "Hendrik Beekmeijer, Mar 2, 1802 death, Rotterdam (Open Archives)",
+   "url": "https://www.openarchieven.nl/srt:73134650-9DC6-4225-9B2D-72E2B4E14485/en"
+  },
+  "gi1845d": {
+   "title": "Jacomijntje Ivens, July 26, 1845 death, Rotterdam (Open Archives)",
+   "url": "https://www.openarchieven.nl/srt:A55F991D-303F-46CD-9CA8-19E96386E894/en"
+  },
+  "gi1850p": {
+   "title": "Leentje van Tiggelen, Rotterdam population register 1850–62 (Open Archives)",
+   "url": "https://www.openarchieven.nl/srt:4152E6A0-D095-4D84-974C-049BFEDE6A4A/en"
   }
  },
  "people": [
@@ -705,7 +1261,14 @@
     "mpg"
    ],
    "born": "February 1790",
-   "died": "December 12, 1868"
+   "died": "December 12, 1868",
+   "images": [
+    {
+     "url": "/family-tree/media/lanercost-priory.jpg",
+     "caption": "Lanercost Priory in Cumberland, where John Rowntree was born in 1790 and returned to be buried in 1868.",
+     "credit": "Wikimedia Commons (Public Domain)"
+    }
+   ]
   },
   {
    "id": "mary-bell",
@@ -734,14 +1297,15 @@
    "line": "connelly",
    "x": 284,
    "gen": -5,
-   "status": "likely",
+   "status": "unverified",
    "living": false,
-   "note": "Named as Francis’s father in his 1865 Glasgow birth record. He and Rose Ann had children in Glasgow from 1862 to 1874, first in the Central district and then in High Church, so they married about 1861 or 1862.",
+   "note": "Confirmed by civil birth records as the father of Francis (1865) and six siblings in Central and High Church districts of Glasgow from 1862 to 1874 — classic entry neighborhoods for post-Famine Ulster migrants. Marked unverified as Eric’s ancestor only because the link below him (whether Francis or his brother John was the father of Eric’s great-grandfather John Connelly) still rests on an unsourced Ancestry tree.",
    "sources": [
     "fs_francis",
     "fs_thomas",
     "a_francis",
-    "irish"
+    "irish",
+    "gla_mig"
    ],
    "born": "",
    "died": ""
@@ -755,9 +1319,9 @@
    "line": "connelly",
    "x": 492,
    "gen": -5,
-   "status": "likely",
+   "status": "unverified",
    "living": false,
-   "note": "Francis’s mother. Glasgow records spell her surname Marron, Marran, Maran and Marne. Marron is an Irish name from County Monaghan, and other Marron families in Glasgow at the time married into Monaghan families, so that is the best guess at where this line came from.",
+   "note": "Confirmed by Glasgow civil birth records as the mother of Francis (1865) and six siblings. Her surname is spelled Marron, Marran, Maran and Marne — an Irish sept overwhelmingly concentrated in County Monaghan’s Barony of Farney (63% of all Marrons in Griffith’s Valuation and 100% of Monaghan Marrons in the 1796 Flax Growers list). Marked unverified as Eric’s ancestor until her grandson’s parentage is proved.",
    "sources": [
     "fs_francis",
     "a_francis",
@@ -768,7 +1332,7 @@
   },
   {
    "id": "william-lemee",
-   "name": "William LeMee",
+   "name": "William N. LeMee",
    "relation": "3x great-grandfather",
    "tag": "Halifax Explosion victim",
    "dates": "c. 1844–1917",
@@ -777,7 +1341,7 @@
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "Born in New York City, and a musician before he was a shoemaker: at his marriage in Halifax in January 1863, aged about nineteen, the record calls him a musician, and he signed his name “William Lemée”. His bondsman was Thomas Forhan, a Halifax sailmaker, which may be how his son John E. came to the trade. The couple then went back to New York, where their son William was born about 1864; by December 1871 they were in Halifax again. In 1874 he was a porter on Gottingen Street. In the late 1880s his shop was at 446 Upper Water Street, on the Halifax waterfront, and the family lived next door. His death registration gives his age as 73, his religion as Church of England, his address as 59 Maynard Street, and the cause as injuries from the explosion of December 6, 1917, which he survived for 23 days. Nova Scotia’s official Remembrance Book counts him among the dead. One son’s 1926 marriage gives his name as William N. Lemee, born in New York, N.Y.; no other record has the initial. His parents are not named on the registration, because the form asked for them only when the dead person was unmarried.",
+   "note": "Born in New York City about September 1844, probable son of New York hatpresser William Lemee Sr. and milliner Lavinia Lemee. At his January 1863 Halifax marriage he was a musician; three independent records confirm his middle initial “N.”, including McAlpine’s 1869–70 Halifax directory (67 Cornwallis Street — the same street where grandson Alphonse was born in 1906) and 1871–72 (“Wm N. LeMee, music teacher”). His bondsman was master sailmaker Thomas Forhan. He and Emma returned briefly to New York, where their son William was born about 1864, before returning to Halifax by 1869 and living beside his widowed mother Lavinia on Gottingen Street in 1873–75.\n\nFrom the 1880s he worked as a painter and shoemaker at 402 and 446 Upper Water Street, 81 Gerrish Street, and 59 Maynard Street. On December 6, 1917 his Maynard Street home sat roughly a mile from Pier 6 inside the Halifax Explosion’s heavy blast zone — where fourteen neighbours died, including a stevedore at number 51 — followed by a 16-inch blizzard the next morning. He died at home twenty-three days later, is recorded in Nova Scotia’s official Remembrance Book (Halifax Relief Commission Claim #744), and lies in Camp Hill Cemetery.",
    "sources": [
     "nsa_wd",
     "nsa_wm",
@@ -787,10 +1351,21 @@
     "nsa_gwm",
     "nsa_wnd",
     "nsa_flb",
-    "nyc48"
+    "nyc48",
+    "hfx69",
+    "hfx71",
+    "hfx73",
+    "hfx74"
    ],
    "born": "About September 1844",
-   "died": "December 29, 1917"
+   "died": "December 29, 1917",
+   "images": [
+    {
+     "url": "/family-tree/media/halifax-explosion-remembrance.jpg",
+     "caption": "Halifax Explosion Remembrance Book entry recording William LeMee, aged 73, cobbler, died December 29, 1917 from effects of the Explosion.",
+     "credit": "Nova Scotia Archives"
+    }
+   ]
   },
   {
    "id": "emma-bates",
@@ -942,20 +1517,24 @@
    "name": "Edward Malone",
    "relation": "2x great-grandfather",
    "tag": "Irish rag merchant in Glasgow",
-   "dates": "",
+   "dates": "c. 1852–1917?",
    "line": "connelly",
    "x": 804,
    "gen": -4,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
-   "note": "Born in Ireland about 1852. By 1881 he was a paper store labourer at 38 Fordneuk Street in Camlachie, Glasgow, with his wife Margaret and three children; by 1891 a rag storeman in two rooms on East Rose Street in Calton, with six. Both censuses give his birthplace as Ireland, which matches what his daughter Mary Ellen later told the Canadian census. The 1891 household holds a Mary aged 6 and a Margaret aged 2, the right ages for the two sisters who later went to Toronto, and a son Edward, the brother-in-law John Connelly named on his arrival form. A shared tree has him dying on October 6, 1917 and buried at Dalbeth, the Catholic cemetery in Glasgow’s east end, though that has not been checked against a record.",
+   "note": "Born in Ireland about 1852. Six independent records tie him to Margaret and Mary Ellen: the 1881 Camlachie census (paper store labourer at 38 Fordneuk Street, down the block from Wm. Tait & Co.’s Mile-End paper-stock mills, which also operated on Belfast’s Falls Road), the 1891 Calton census (rag storeman in two rooms on East Rose Street, home to three rag warehouses, with children Edward 8, Mary 6 and Margaret 2), John Connelly’s 1920 arrival form naming brother-in-law Edward Malone near Graham Square (400 metres away), Mary Ellen’s 1931 census stating her father was born in Ireland, and an Edward Malone boarding at 49 Cameron Street in Toronto in 1928.\n\nA shared tree places his death on October 6, 1917 with burial at St. Peter’s Cemetery, Dalbeth (opened 1851), and an uninspected 1873 Belfast civil marriage index is a candidate lead for his wedding — both await primary certificates.",
    "sources": [
     "c1891",
     "c1881",
     "lac31h",
-    "a_marg"
+    "a_marg",
+    "gla_mig",
+    "gla_dal",
+    "gla_dir90",
+    "dir28m"
    ],
-   "born": "",
+   "born": "About 1852",
    "died": ""
   },
   {
@@ -990,7 +1569,7 @@
    "gen": -4,
    "status": "confirmed",
    "living": false,
-   "note": "Halifax directories list him as a sailmaker from 1887 to 1901, just as steam was replacing sail. He later moved to Toronto, where he worked as a trucker and then a shipper. In 1931, at 65, he was renting three rooms on McFarland Avenue with Margaret and their son Leo.",
+   "note": "Halifax directories trace his sailmaking career from 1886 to 1920 — including working in 1899–1900 for T. Forhan & Co., the sail loft of his father’s 1863 wedding bondsman Thomas Forhan, later Mitchell, Shaffer & Co., and H.M.C. Dockyard after the Halifax Explosion. He moved to Toronto between 1920 and June 1921, working as a porter and shipper for the Grand Trunk Railway and Canadian National Railways while living at 536 Front Street West, 130 Benson Avenue, 47 McFarland Avenue, 181 Earlsdale Avenue, and 24 O’Leary Avenue.",
    "sources": [
     "johne",
     "wjohne",
@@ -998,7 +1577,9 @@
     "dir00",
     "fs_je21",
     "fs_je31",
-    "nsa_jem"
+    "nsa_jem",
+    "hfx99",
+    "dir23"
    ],
    "born": "October 12, 1865",
    "died": "August 2, 1942"
@@ -1078,7 +1659,7 @@
    "gen": -3,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Glasgow and worked as a riveter. He sailed to Quebec on the Saturnia in August 1920 with Margaret and three sons, on a passage paid by the government, and was headed to his brother-in-law in Toronto. The family lived at 49 Cameron Street from at least 1921 to 1940. He worked at a printing works in 1921, the 1931 census has him as a stationary engineer at a saw mill, and the 1940 directory lists him as a fireman, tending the boilers, at Murray Printing. Riveters worked in squads and were paid by the rivet. The Saturnia was also built on the Clyde, in 1910. The censuses record both him and Margaret as Irish by ancestry. Larry was born ten weeks after the 1931 census.",
+   "note": "Born in Glasgow and worked as a riveter — part of the Clyde shipyards’ “Black Squad” hammering hot rivets in four-man squads. He sailed to Quebec on the Donaldson Line’s SS Saturnia (built at Scotstoun on the Clyde in 1910, and a First World War troopship) in August 1920 with Margaret and three sons, bound for his brother-in-law Hugh Hegarty in Toronto. His declaration notes “passage paid by Government”, matching Britain’s 1919–1922 Oversea Settlement Committee Free Passage Scheme restricted to British ex-service personnel and their families.\n\nFrom at least 1921 to 1940 the family lived at 49 Cameron Street, company housing directly behind the purpose-built six-story Murray Printing Co. building at 192 Spadina Avenue (occupied by three consecutive Murray Printing engineers until 1955). Directories list him as engineer and boiler fireman at Murray Printing, with sons John Jr. (embroiderer, and at Murray Printing in 1938) and Edward (cutter at Doherty Mfg Co.) at home through 1938–40. Most of Cameron Street was cleared in the 1960s for Alexandra Park. He is buried at Mount Hope Cemetery.",
    "sources": [
     "john",
     "a_john",
@@ -1090,7 +1671,13 @@
     "dir40",
     "rivet",
     "saturnia",
-    "family"
+    "family",
+    "hansard22",
+    "murray_b",
+    "alex_pk",
+    "dir29",
+    "dir30",
+    "dir38"
    ],
    "born": "About 1889",
    "died": "1953"
@@ -1106,7 +1693,7 @@
    "gen": -3,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Glasgow. The 1931 census lists her ancestry as Irish. She came to Canada with John and three sons in August 1920, and outlived him by 22 years. On John’s arrival form the nearest relative back home is Edward Malone, described as John’s brother-in-law, so Edward was almost certainly Margaret’s brother. A Mary Ellen Malone, born in Scotland in 1884, married Hugh Hegarty, the brother-in-law John was heading to in Toronto, so she was probably Margaret’s sister too. Her parents were Edward Malone, an Irish-born rag storeman of Camlachie and Calton, and his wife Margaret. She was 2 years old in the 1891 census of Calton, which agrees with her grave and with a birth on September 28, 1888; Ancestry gives the same day and month but 1889.",
+   "note": "Born in Glasgow to Irish-born rag storeman Edward Malone and his wife Margaret, and recorded as Irish by ancestry in 1931. She was 2 in the 1891 Calton census, matching her grave’s 1888 year (Ancestry gives September 28, 1889). She sailed to Canada with John and three sons in August 1920 and outlived him by 22 years.\n\nOn John’s arrival form the nearest relative back home was her brother Edward Malone near Graham Square — and the 1928 Toronto directory even lists an Edward Malone boarding at 49 Cameron Street. Her sister Mary Ellen Malone (1884–1963) married County Tyrone-born Hugh Hegarty (1884–1968), who served in Toronto’s 198th Battalion (“Canadian Buffs”), CEF, before working for Gunns and Canada Packers.",
    "sources": [
     "margaret",
     "a_marg",
@@ -1116,10 +1703,23 @@
     "fs_c21",
     "heg_g",
     "heg21",
-    "family"
+    "family",
+    "dir28m",
+    "cef_198"
    ],
    "born": "1888",
-   "died": "1975"
+   "died": "1975",
+   "countries": [
+    "SC",
+    "CA"
+   ],
+   "images": [
+    {
+     "url": "/family-tree/media/198th-battalion-cef-1917.jpg",
+     "caption": "198th Overseas Battalion (“Canadian Buffs”), CEF at Exhibition Camp, Toronto, February 20, 1917 — the battalion in which Margaret’s brother-in-law Hugh Hegarty (Reg. No. 916673) enlisted.",
+     "credit": "Queen’s Own Rifles of Canada Regimental Museum (Public Domain)"
+    }
+   ]
   },
   {
    "id": "alphonse-lemee",
@@ -1132,7 +1732,7 @@
    "gen": -3,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Halifax on February 28, 1906, at home on Cornwallis Street, and baptized on March 5; his birth was only registered in 1929, by which time the family was in Toronto. He worked for the Toronto Transit Commission for most of his life, first as a clerk and later as an office supervisor. The 1945 directory lists him as on active service. From the 1950s he owned 37 Hanson Road, and Ila was listed there as his widow in 1970. Lemée is a Breton-area surname, most common in Côtes-d’Armor and Ille-et-Vilaine, and comes from an old word for a country house.",
+   "note": "Born in Halifax on February 28, 1906, at home on Cornwallis Street, and baptized on March 5; his birth was registered in 1929 after the family settled in Toronto. Directories track his 42-year career with the Toronto Transit Commission from clerk (1927) to office supervisor (1958–69). From 1942 to 1945 he is listed on WWII active service while living with his father-in-law Elijah Rowntree at 681 Old Weston Road; from 1949 he owned 37 Hanson Road, where Elijah lived with them until 1957 and daughter Eleanor lived in 1957. He shares Prospect Cemetery Section 8, Lot 391 with Ila, Ronald, and Ila’s grandfather David Rowntree.",
    "sources": [
     "alph",
     "a_alph",
@@ -1140,7 +1740,9 @@
     "french",
     "lemeen",
     "nsa_ab",
-    "dir70"
+    "dir70",
+    "dir45",
+    "dir57"
    ],
    "born": "February 28, 1906",
    "died": "October 1969"
@@ -1175,11 +1777,12 @@
    "gen": -2,
    "status": "confirmed",
    "living": false,
-   "note": "Died in her mid-twenties. She is buried at Holy Cross Cemetery in Thornhill, the cemetery where Larry was later buried.",
+   "note": "Died in her mid-twenties. She is buried in Section 6 of Holy Cross Catholic Cemetery in Thornhill, the cemetery where Larry was later buried. Holy Cross had only opened in 1954 as the Archdiocese of Toronto’s new northern burial ground, making her 1958 interment one of its earliest burials.",
    "sources": [
     "violet",
     "egan",
-    "family"
+    "family",
+    "hc_wiki"
    ],
    "born": "1932",
    "died": "1958"
@@ -1195,7 +1798,7 @@
    "gen": -2,
    "status": "confirmed",
    "living": false,
-   "note": "His full first name was Lawrence, but he went by Larry. He was the youngest of eight, raised at 49 Cameron Street, near Queen and Spadina in Toronto. Most of that street was later cleared for the Alexandra Park housing project. He was President of EM Plastics & Electric Products in Downsview, Toronto. The company dates from 1967 or earlier, and Laird Plastics bought it in 2013. One former employee called him “a boss, a mentor, a friend.” He later lived in Bolton, Ontario. The Toronto directories follow him. In 1954, aged 22, he was driving a taxi. In 1955 he rented apartment 2 at 3851 Bathurst Street, in the new Bathurst Manor district of North York. From 1956 to 1960 he lived at 64 Waringstown Drive in Scarborough, first driving a truck and selecting stock for Canadian Westinghouse and then working in the office of Acme Electric Supply. By 1966 he was general manager of Acme Electric and owned 78 Coral Gable Drive, off Weston Road near Sheppard, where he stayed into the late 1970s. From 1971 the directories list him as vice-president of EM Plastic & Electric Products, then at 34 Millwick Drive, so the president’s title on his business card came later.",
+   "note": "His full first name was Lawrence, but he went by Larry. He was the youngest of eight, raised at 49 Cameron Street near Queen and Spadina in Toronto. The Toronto directories trace his postwar career across the city’s electrical and sign trades: driving a Diamond Taxi in 1954 and renting apartment 2 at 3851 Bathurst Street in new Bathurst Manor in 1955; working for Canadian Westinghouse Supply while living at 64 Waringstown Drive in Scarborough from 1956 to 1958; and joining Acme Electric Supply by 1959, rising to general manager of Acme Electric Corp. Ltd. (maker of neon-sign transformers and fluorescent ballasts) by 1966.\n\nBy 1966 he owned 78 Coral Gable Drive off Weston Road near Sheppard — literally next door to Toronto’s famous 250-plus-year-old heritage red oak at number 76. EM Plastic & Electric Products Limited was federally incorporated on August 15, 1967, his 36th birthday; after serving as vice-president of Eugene Meth & Associates in 1970, he appears as vice-president, director, and general manager of EM Plastic at 34 Millwick Drive and (from 1983) 430 Norfinch Drive in Downsview, and later as president on his family-kept business card. One former employee called him “a boss, a mentor, a friend.” He later lived in Bolton, Ontario.",
    "sources": [
     "egan",
     "card",
@@ -1210,7 +1813,13 @@
     "dir56",
     "dir60",
     "dir66",
-    "dir71"
+    "dir71",
+    "corp_em",
+    "oak_to",
+    "dir59",
+    "dir70",
+    "dir78",
+    "dir83"
    ],
    "born": "August 15, 1931",
    "died": "September 20, 2012"
@@ -1226,13 +1835,15 @@
    "gen": -2,
    "status": "confirmed",
    "living": false,
-   "note": "Eleanor Deloris LeMee, Larry’s second wife and mother of Kelly and Tracey. Her father’s family was French Canadian and her mother’s was English. Two Ancestry trees list her as Alphonse and Ila’s daughter, and Eric recognized the LeMee name.",
+   "note": "Eleanor Deloris LeMee, Larry’s second wife and mother of Kelly and Tracey. Her father’s family was French Nova Scotian and her mother’s was English Canadian. She attended nearby George Harvey Collegiate Institute (opened 1952) and in the 1957 Toronto directory appears as a Bank of Commerce stenographer living in Alphonse and Ila LeMee’s home at 37 Hanson Road — the first contemporary public record directly linking her to her parents’ household.",
    "sources": [
     "others",
     "tree",
     "egan",
     "family",
-    "french"
+    "french",
+    "dir57",
+    "ghci"
    ],
    "born": "",
    "died": "June 7, 1988"
@@ -1263,9 +1874,9 @@
    "tag": "Dutch",
    "dates": "",
    "line": "geerts",
-   "x": 4300,
+   "x": 9539,
    "gen": -2,
-   "status": "likely",
+   "status": "confirmed",
    "living": true,
    "note": "Born in the Netherlands. Her sons are Alphonse, Jake and Paul.",
    "sources": [
@@ -1725,9 +2336,9 @@
    "line": "lemee",
    "x": 2676,
    "gen": -6,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
-   "note": "Named as Frank’s mother when he married in 1885. Weigle is a German surname, but her own origins haven’t been traced.",
+   "note": "Named alongside James Davis as the groom’s parents on Frank Davis’s October 21, 1885 Fenelon Falls civil marriage record (the same primary record confirming James). Weigle is a rare German surname in Ontario, with no matches in Victoria County censuses, so the exact spelling awaits a check of the original marriage register scan.",
    "sources": [
     "fs_mjf"
    ],
@@ -1837,16 +2448,18 @@
    "tag": "Halifax carpenter",
    "dates": "1797–1864",
    "line": "lemee",
-   "x": 788,
+   "x": 372,
    "gen": -6,
    "status": "likely",
    "living": false,
-   "note": "Full name George William Bates. Son of a German soldier who settled in Nova Scotia. He married Sophia Malone in Halifax on October 14, 1832; the marriage bond calls him a carpenter, and its bondsman, the grocer Richard Marshall, also stood for his brother Henry and married his sister Elizabeth. Emma’s 1839 baptism calls him a carpenter too.",
+   "note": "Halifax carpenter who married Sophia Malone on October 14, 1832. An exhaustive Nova Scotia Archives marriage sweep (1800–1895) confirms Emma Bates’s 1863 marriage to William LeMee is the only pre-1898 Emma Bates marriage in Halifax County, and George’s son John Albert Bates named an 1876 daughter Emma Sophia and lived in the same North-End Ward 5 blocks (his widow Abigail at 80 Gerrish Street across from the LeMees’ 81 Gerrish). Marked likely until a primary record directly names both Emma’s parents and husband and resolves the 1839 vs. 1842 birth-year gap.",
    "sources": [
     "emma_g",
     "bates_a",
     "fs_bates",
-    "nsa_gbm"
+    "nsa_gbm",
+    "hfx69b",
+    "bates_76"
    ],
    "born": "January 3, 1797",
    "died": "July 14, 1864"
@@ -1858,15 +2471,17 @@
    "tag": "Another Malone",
    "dates": "1810–1891",
    "line": "lemee",
-   "x": 996,
+   "x": 580,
    "gen": -6,
    "status": "likely",
    "living": false,
-   "note": "Named as Emma’s mother in the 1839 baptism. She and George had eleven children, and at least four died young. She has the same surname as Larry’s mother, Margaret Malone, but no family link is known.",
+   "note": "Married George William Bates in Halifax in 1832; listed in the 1869–70 Halifax directory as “Bates Sophia E., wid George” at 25 Bauer Street alongside son-in-law Nelson Ott, a shoemaker like William LeMee. A Halifax couple, William Malone of the 98th Foot and Hannah Dorothy Marlow (married 1806), are candidate parents not yet proved. Marked likely on the same footing as George.",
    "sources": [
     "emma_g",
     "fs_bates",
-    "nsa_gbm"
+    "nsa_gbm",
+    "hfx69b",
+    "bates_76"
    ],
    "born": "1810",
    "died": "1891"
@@ -1878,7 +2493,7 @@
    "tag": "Hessian soldier from Niederaula",
    "dates": "1754–1811",
    "line": "lemee",
-   "x": 684,
+   "x": 268,
    "gen": -7,
    "status": "likely",
    "living": false,
@@ -1893,7 +2508,19 @@
     "nsa_jvb"
    ],
    "born": "September 20, 1754",
-   "died": "March 7, 1811"
+   "died": "March 7, 1811",
+   "images": [
+    {
+     "url": "/family-tree/media/niederaula-kirche.jpg",
+     "caption": "Evangelische Kirche in Niederaula, Hesse — the German home village recorded for Private Nikolaus Baetz in the Hessian muster rolls.",
+     "credit": "Wikiwal, CC BY-SA 4.0"
+    },
+    {
+     "url": "/family-tree/media/little-dutch-church.jpg",
+     "caption": "The Little Dutch Church (1756) in Halifax, where Nicholas Bates married in 1787 and is said to lie in an unmarked grave.",
+     "credit": "Wikimedia Commons, CC BY-SA 2.0"
+    }
+   ]
   },
   {
    "id": "sophia-katzenbauer",
@@ -1902,7 +2529,7 @@
    "tag": "Married in Halifax, 1787",
    "dates": "c. 1770–1858",
    "line": "lemee",
-   "x": 892,
+   "x": 476,
    "gen": -7,
    "status": "likely",
    "living": false,
@@ -1930,7 +2557,8 @@
    "sources": [
     "fs_jrow",
     "fs_jrowt",
-    "fs_j51"
+    "fs_j51",
+    "lan_hm"
    ],
    "born": "Baptized March 10, 1751",
    "died": "December 31, 1838"
@@ -1958,20 +2586,34 @@
    "id": "hendrik-kop",
    "name": "Hendrik Kop",
    "relation": "Great-grandfather",
-   "tag": "Hague messenger",
+   "tag": "Royal Netherlands Marine",
    "dates": "1887–1953",
    "line": "geerts",
-   "x": 3312,
+   "x": 5235,
    "gen": -3,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
-   "note": "Born in Leiden on November 15, 1887. He was working as a messenger when he married Maria in The Hague on November 23, 1910. He died in Baarle-Nassau, a town woven through with pieces of Belgium. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "note": "Born in Leiden on November 15, 1887. He worked as a messenger when he married Maria Bijl in The Hague on November 23, 1910. Military and municipal records show he served in the Royal Netherlands Marine Corps (Korps Mariniers) as a Marinier 2e klasse stationed at the Den Helder naval base from March 1914 through the early 1920s (NIMH Stamboeknr. 1929). He later settled in Baarle-Nassau, where he died on May 5, 1953.\n\nDuring the Second World War, two of his deceased older sons born in Den Helder — Hendrik Jr. (born November 7, 1920) and Jan (born November 29, 1921) — appear in the Netherlands Red Cross Arbeidsinzet wartime civilian labor registers in Germany (Essen, Cologne, and Ravensburg; civilian labor, not military or SS service).",
    "sources": [
     "kopm",
-    "kopd"
+    "kopd",
+    "kop_nimh",
+    "kop_dh",
+    "kop_arb1",
+    "kop_arb2"
    ],
    "born": "November 15, 1887",
-   "died": "May 5, 1953"
+   "died": "May 5, 1953",
+   "countries": [
+    "NL"
+   ],
+   "images": [
+    {
+     "url": "/family-tree/media/den-helder-kim-1889.jpg",
+     "caption": "Den Helder naval base (Royal Netherlands Naval College, 1889) — where Hendrik Kop served in the Royal Netherlands Marine Corps from 1914.",
+     "credit": "Jules David, Wikimedia Commons (Public Domain)"
+    }
+   ]
   },
   {
    "id": "maria-bijl",
@@ -1980,11 +2622,11 @@
    "tag": "Mending seamstress",
    "dates": "Born 1887",
    "line": "geerts",
-   "x": 4144,
+   "x": 8791,
    "gen": -3,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
-   "note": "Full name Maria Magdalena Bijl, born in Schiedam on August 2, 1887. She earned her living mending clothes when she married Hendrik in 1910. Both were 23. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "note": "Full name Maria Magdalena Bijl, born in Schiedam on August 2, 1887. She earned her living as a mending seamstress when she married Hendrik Kop in The Hague on November 23, 1910. Both were 23. They raised their family in Den Helder, Rotterdam, and Baarle-Nassau.",
    "sources": [
     "kopm",
     "kopd"
@@ -1999,17 +2641,18 @@
    "tag": "Cigar maker",
    "dates": "1852–1922",
    "line": "geerts",
-   "x": 3104,
+   "x": 4329,
    "gen": -4,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
-   "note": "Born in Leiden on July 19, 1852, son of Klaas Kop and Elisabeth Bouwman, and made legitimate when they married in 1856. He was first a boatman and later a cigar maker. He married Maria Wilhelmina Eeldert in Leiden on March 28, 1877, and died in The Hague on February 21, 1922. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "note": "Born in Leiden on July 19, 1852 as Johannes Bouwman, son of Klaas Kop and Elisabeth Bouwman, and made legitimate when they married on July 2, 1856. He worked first as a boatman (schipper) and later as a cigar maker (sigarenmaker). He married Maria Wilhelmina Eeldert in Leiden on March 28, 1877, and died in The Hague on February 21, 1922, aged 69.",
    "sources": [
     "kopm",
     "kopd",
     "k1877",
     "k1922",
-    "k1856"
+    "k1856",
+    "k1852b"
    ],
    "born": "July 19, 1852",
    "died": "February 21, 1922"
@@ -2021,11 +2664,11 @@
    "tag": "Dutch",
    "dates": "1848–1917",
    "line": "geerts",
-   "x": 3520,
+   "x": 6141,
    "gen": -4,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
-   "note": "Born in Leiden on July 22, 1848, daughter of Abraham Jacobus Eeldert, a coachman, and Willemina de Haan. Leiden’s records spell the name Eeldert. She married Johannes in 1877 and died in The Hague on August 18, 1917. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "note": "Born in Leiden on July 22, 1848 on the Geeregracht, daughter of coachman Abraham Jacobus Eeldert and Willemina de Haan. Leiden’s records spell the surname Eeldert. She worked as a factory worker before marrying Johannes Kop in 1877, and died in The Hague on August 18, 1917, aged 69.",
    "sources": [
     "kopm",
     "kopd",
@@ -2043,11 +2686,11 @@
    "tag": "Dock worker",
    "dates": "1859–1941",
    "line": "geerts",
-   "x": 3936,
+   "x": 7929,
    "gen": -4,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
-   "note": "Born in Schiedam on August 9, 1859, son of Simon Bijl and Wijntje Prins. He married Pieternella Gijsen in Schiedam on February 21, 1883, and worked as a labourer and dock worker. He and Pieternella died in Rotterdam on the same day, May 15, 1941, and their deaths were registered one after the other. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "note": "Born in Schiedam on August 9, 1859, son of Simon Bijl and Wijntje Prins. He married Pieternella Cornelia Gijsen in Schiedam on February 21, 1883, and worked as a labourer and Rotterdam dock worker (bootwerker). He and Pieternella died in Rotterdam on the exact same day, May 15, 1941, with consecutive death entries.",
    "sources": [
     "kopm",
     "b1883",
@@ -2064,11 +2707,11 @@
    "tag": "Dutch",
    "dates": "1862–1941",
    "line": "geerts",
-   "x": 4352,
+   "x": 9654,
    "gen": -4,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
-   "note": "Born in Rotterdam on August 17, 1862, daughter of Hermanus Gijsen and Pieternella Cornelia Schipper. She married Pieter in 1883, and died in Rotterdam on the same day he did, May 15, 1941. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "note": "Born in Rotterdam on August 17, 1862, daughter of Hermanus Gijsen and Pieternella Cornelia Schipper. She married Pieter Johannes Bijl in Schiedam in 1883, and died in Rotterdam on the same day he did, May 15, 1941, aged 78.",
    "sources": [
     "kopm",
     "b1883",
@@ -2085,7 +2728,7 @@
    "tag": "",
    "dates": "Born 1918",
    "line": "geerts",
-   "x": 4508,
+   "x": 9747,
    "gen": -2,
    "status": "confirmed",
    "living": false,
@@ -2095,7 +2738,11 @@
     "g1917"
    ],
    "born": "October 29, 1918",
-   "died": ""
+   "died": "",
+   "countries": [
+    "NL",
+    "CA"
+   ]
   },
   {
    "id": "alphonsus-geerts",
@@ -2104,19 +2751,27 @@
    "tag": "Customs officer, then policeman",
    "dates": "Born 1893",
    "line": "geerts",
-   "x": 4976,
+   "x": 11391,
    "gen": -3,
    "status": "confirmed",
    "living": false,
-   "note": "Born at Baarle-Nassau on August 28, 1893. He was a workman when he married at 23, in February 1917. That August his first child was born at Oudenbosch, where the family card lists him as a customs officer. By October 1918, when Jacobus was born in Breda, he was a police officer there. His grandson in Canada was named after him.",
+   "note": "Born at Baarle-Nassau on August 28, 1893. He was a workman when he married Petronella van Oers at 23 in February 1917. That August his first child was born at Oudenbosch, where the family card lists him as a customs officer (kommies). By May 1918 he had moved to Ceresstraat 20 in Breda as a police officer (agent van politie), where Jacobus was born that October, and remained on Breda’s 1918–1937 family registers. His grandson in Canada was named after him.",
    "sources": [
     "g1893",
     "g1917",
     "o1917c",
-    "g1918"
+    "g1918",
+    "g1918b"
    ],
    "born": "August 28, 1893",
-   "died": ""
+   "died": "",
+   "images": [
+    {
+     "url": "/family-tree/media/baarle-nassau-1910.jpg",
+     "caption": "Baarle-Nassau and Baarle-Hertog along the Alphenseweg, c. 1910 — Alphonsus Geerts’s birthplace and childhood village.",
+     "credit": "Regionaal Archief Tilburg (065455)"
+    }
+   ]
   },
   {
    "id": "petronella-van-oers",
@@ -2125,7 +2780,7 @@
    "tag": "",
    "dates": "Born 1890",
    "line": "geerts",
-   "x": 5496,
+   "x": 13154,
    "gen": -3,
    "status": "confirmed",
    "living": false,
@@ -2144,17 +2799,25 @@
    "tag": "Labourer, Baarle-Nassau",
    "dates": "1866–1946",
    "line": "geerts",
-   "x": 4768,
+   "x": 10829,
    "gen": -4,
    "status": "confirmed",
    "living": false,
-   "note": "Born at Alphen en Riel on April 25, 1866 and died at Baarle-Nassau on December 6, 1946, aged 80, by then a widower. He was about 24 when he married, and his wife about 40. He was then a soldier, and needed written permission to marry from the commander of the 3rd Infantry Regiment at Bergen op Zoom. Afterwards he worked as a labourer. He was the first of this line known to sign his own name.",
+   "note": "Born at Alphen en Riel on April 25, 1866 and died at Baarle-Nassau on December 6, 1946, aged 80, by then a widower. The 1886 Alphen militia register describes him at age 20: 1.649 metres tall, oval face, brown hair, and grey-blue eyes. He served in the 3rd Infantry Regiment at Bergen op Zoom (1886–1893) and needed his commanding officer’s written permission to marry Adriana Cornelia Jansen in 1891. Afterwards he worked as a labourer in Baarle-Nassau and was the first of this line known to sign his own name.",
    "sources": [
     "g1891",
-    "g1946"
+    "g1946",
+    "g1886m"
    ],
    "born": "April 25, 1866",
-   "died": "December 6, 1946"
+   "died": "December 6, 1946",
+   "images": [
+    {
+     "url": "/family-tree/media/bergen-op-zoom-markiezenhof.jpg",
+     "caption": "The Markiezenhof barracks in Bergen op Zoom (late 19th century), garrison of Adriaan Cornelis Geerts’s 3rd Infantry Regiment (1886–1893).",
+     "credit": "Wikimedia Commons (Public Domain)"
+    }
+   ]
   },
   {
    "id": "adriana-jansen",
@@ -2163,7 +2826,7 @@
    "tag": "",
    "dates": "c. 1850–1927",
    "line": "geerts",
-   "x": 5184,
+   "x": 11954,
    "gen": -4,
    "status": "confirmed",
    "living": false,
@@ -2182,7 +2845,7 @@
    "tag": "",
    "dates": "1835–1878",
    "line": "geerts",
-   "x": 4664,
+   "x": 10304,
    "gen": -5,
    "status": "confirmed",
    "living": false,
@@ -2201,7 +2864,7 @@
    "tag": "",
    "dates": "1832–1901",
    "line": "geerts",
-   "x": 4872,
+   "x": 11354,
    "gen": -5,
    "status": "confirmed",
    "living": false,
@@ -2222,7 +2885,7 @@
    "tag": "",
    "dates": "1813–1898",
    "line": "geerts",
-   "x": 4664,
+   "x": 10304,
    "gen": -6,
    "status": "confirmed",
    "living": false,
@@ -2244,7 +2907,7 @@
    "tag": "Village tailor",
    "dates": "1781–1839",
    "line": "geerts",
-   "x": 4560,
+   "x": 10104,
    "gen": -7,
    "status": "confirmed",
    "living": false,
@@ -2256,28 +2919,38 @@
     "g1839"
    ],
    "born": "April 4, 1781",
-   "died": "March 28, 1839"
+   "died": "March 28, 1839",
+   "images": [
+    {
+     "url": "/family-tree/media/alphen-willibrorduskerk-1910.jpg",
+     "caption": "Sint-Willibrorduskerk in Alphen, c. 1910 — both Peeter Geerts and his father Antonius lived as tailors “aan de Kerk” (by the church).",
+     "credit": "Regionaal Archief Tilburg (065223)"
+    }
+   ]
   },
   {
    "id": "elisabeth-lamijn",
    "name": "Elisabeth Lamijn",
    "relation": "5x great-grandmother",
    "tag": "",
-   "dates": "c. 1781–1864",
+   "dates": "1781–1864",
    "line": "geerts",
-   "x": 4768,
+   "x": 10504,
    "gen": -7,
    "status": "confirmed",
    "living": false,
-   "note": "From Hulsel. She married Peeter at Alphen on January 30, 1803, before the local court rather than in church, which was the ordinary way for Catholics in this region then. Alphen’s clerks usually spelled her Lamming, and only seven records of any spelling exist in the Dutch indexes. She is very probably the Maria Elisabeth Laming baptised at Hulsel on January 2, 1781: her brother Thomas Lamming, also from that parish, named their parents when he married at Alphen in 1822. She died at Alphen on January 21, 1864, aged 81.",
+   "note": "Baptised Maria Elisabeth Laming at Hulsel on January 2, 1781, daughter of Petrus Laming and Elisabeth van der Aa. She married Peeter Geerts at Alphen on January 30, 1803 — both before the local court and in the Alphen Catholic Church the same day. Her mother Elisabeth van der Aa and sister Wilhelmina both stood as godmothers to her children in Alphen. She died at Alphen on January 21, 1864, aged 81.",
    "sources": [
     "g1803",
     "g1826",
     "l1864",
     "l1781",
-    "l1822"
+    "l1822",
+    "l1803c",
+    "l1803b",
+    "l1805b"
    ],
-   "born": "Probably baptized January 2, 1781",
+   "born": "Baptized January 2, 1781",
    "died": "January 21, 1864"
   },
   {
@@ -2287,7 +2960,7 @@
    "tag": "Tailor from Wortel, Belgium",
    "dates": "1740–1828",
    "line": "geerts",
-   "x": 4352,
+   "x": 10004,
    "gen": -8,
    "status": "confirmed",
    "living": false,
@@ -2298,26 +2971,39 @@
     "g1828"
    ],
    "born": "February 10, 1740",
-   "died": "August 8, 1828"
+   "died": "August 8, 1828",
+   "images": [
+    {
+     "url": "/family-tree/media/wortel-sint-jan-baptist.jpg",
+     "caption": "Parochiekerk Sint-Jan-Baptist in Wortel, Belgium — the border village where Antonius Geerts was born on February 10, 1740.",
+     "credit": "Agentschap Onroerend Erfgoed, CC BY 4.0"
+    },
+    {
+     "url": "/family-tree/media/alphen-willibrorduskerk-1910.jpg",
+     "caption": "Sint-Willibrorduskerk in Alphen, c. 1910, where Antonius married in 1769 and lived by the church until his death in 1828.",
+     "credit": "Regionaal Archief Tilburg (065223)"
+    }
+   ]
   },
   {
    "id": "eva-van-riel",
    "name": "Eva van Riel",
    "relation": "6x great-grandmother",
    "tag": "",
-   "dates": "",
+   "dates": "1745–1789",
    "line": "geerts",
-   "x": 4560,
+   "x": 10204,
    "gen": -8,
    "status": "confirmed",
    "living": false,
-   "note": "Baptised at Alphen on December 16, 1745, daughter of Petrus van Riel and Adriana Pijnenborg; the first two of her own children had a Petrus van Riel and an Adriana Pijnenburg as godparents, which ties that baptism to her. She married Antonius at Alphen on November 10, 1769. She died before him, sometime before 1828.",
+   "note": "Baptised at Alphen on December 16, 1745, daughter of Petrus van Riel and Adriana Pijnenborg; her parents stood as godparents to her first two children in 1771 and 1773. She married Antonius Geerts at Alphen on November 10, 1769, and was buried there on September 10, 1789.",
    "sources": [
     "g1769",
-    "r1745"
+    "r1745",
+    "r1789d"
    ],
    "born": "Baptized December 16, 1745",
-   "died": ""
+   "died": "Buried September 10, 1789"
   },
   {
    "id": "jacobus-van-oers",
@@ -2326,7 +3012,7 @@
    "tag": "Rucphen",
    "dates": "1846–1915",
    "line": "geerts",
-   "x": 5392,
+   "x": 12704,
    "gen": -4,
    "status": "confirmed",
    "living": false,
@@ -2343,19 +3029,20 @@
    "name": "Dimphina Vergouwen",
    "relation": "2x great-grandmother",
    "tag": "Rucphen",
-   "dates": "Born 1851",
+   "dates": "1851–1897",
    "line": "geerts",
-   "x": 5600,
+   "x": 13604,
    "gen": -4,
    "status": "confirmed",
    "living": false,
-   "note": "Born on August 26, 1851, daughter of Marijnus Vergouwen and Maria Oonincx. She married Jacobus at Rucphen in 1872. Clerks wrote her name Dimphina, Dimphna and Dijmphna, and her granddaughters were named after her.",
+   "note": "Born at Rucphen on August 26, 1851, daughter of Marinus Vergouwen and Maria Oonincx. She married her second cousin Jacobus van Oers at Rucphen on April 22, 1872 (both were great-grandchildren of Cornelis Vergouwen and Johanna van Overveld) and died there on February 1, 1897.",
    "sources": [
     "o1872",
-    "g1917"
+    "g1917",
+    "o1897d"
    ],
    "born": "August 26, 1851",
-   "died": ""
+   "died": "February 1, 1897"
   },
   {
    "id": "jan-baptist-jansen",
@@ -2364,17 +3051,18 @@
    "tag": "Baarle-Nassau",
    "dates": "1813–1891",
    "line": "geerts",
-   "x": 5080,
+   "x": 11804,
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "Born at Baarle-Nassau on July 29, 1813. His mother was Cornelia Verharen, and his father is not named. He married Pitronella Stoops at Alphen en Riel on April 2, 1842, and died at Baarle-Nassau on July 14, 1891. His daughter’s 1891 marriage and 1927 death both name him.",
+   "note": "Born at Baarle-Nassau on July 23, 1813 (under Napoleonic civil registration, overriding the population register’s July 29), illegitimate son of Cornelia Verharen with no father named. He married Pitronella Stoops at Alphen en Riel on April 2, 1842, and died at Baarle-Nassau on July 14, 1891.",
    "sources": [
     "j1842",
     "g1891",
-    "g1927"
+    "g1927",
+    "j1813b"
    ],
-   "born": "July 29, 1813",
+   "born": "July 23, 1813",
    "died": "July 14, 1891"
   },
   {
@@ -2384,7 +3072,7 @@
    "tag": "Alphen en Riel",
    "dates": "1817–1856",
    "line": "geerts",
-   "x": 5288,
+   "x": 12104,
    "gen": -5,
    "status": "confirmed",
    "living": false,
@@ -2402,95 +3090,110 @@
    "name": "Adriaan Verheijen",
    "relation": "4x great-grandfather",
    "tag": "Alphen en Riel",
-   "dates": "Died 1863",
+   "dates": "1792–1863",
    "line": "geerts",
-   "x": 4872,
+   "x": 11104,
    "gen": -6,
    "status": "confirmed",
    "living": false,
-   "note": "Petronella’s father, named in her 1865 marriage. He was the son of Mathijs Verheijen and Johanna van Tilborg, and died on September 11, 1863.",
+   "note": "Baptised at Alphen en Riel on July 21, 1792, son of Mathijs Verheijen and Johanna van Tilborg. After a first marriage in 1816, he married Adriana Maria Verhoeven of Baarle-Hertog; his sister Anna Cornelia married Adriana’s brother Cornelus in a double sibling intermarriage. He died at Alphen en Riel on September 11, 1863.",
    "sources": [
     "g1865",
-    "v1832"
+    "v1832",
+    "v1792b"
    ],
-   "born": "",
+   "born": "Baptized July 21, 1792",
    "died": "September 11, 1863"
   },
   {
    "id": "adriana-verhoeven",
    "name": "Adriana Maria Verhoeven",
    "relation": "4x great-grandmother",
-   "tag": "Alphen en Riel",
-   "dates": "Died 1865",
+   "tag": "From Baarle-Hertog, Belgium",
+   "dates": "c. 1800–1865",
    "line": "geerts",
-   "x": 5080,
+   "x": 11604,
    "gen": -6,
    "status": "confirmed",
    "living": false,
-   "note": "Petronella’s mother, daughter of Peter Verhoeven and Petronella Segers. She died on February 14, 1865, four months before her daughter married.",
+   "note": "Born about 1800 in Baarle-Hertog, Belgium — Eric’s second Belgian-born ancestor — daughter of Peter Verhoeven and Petronella Segers. She married Adriaan Verheijen and died at Alphen en Riel on February 14, 1865, aged 64, four months before her daughter Petronella married.",
    "sources": [
     "g1865",
-    "v1832"
+    "v1832",
+    "v1865d",
+    "v1830m"
    ],
-   "born": "",
-   "died": "February 14, 1865"
+   "born": "About 1800",
+   "died": "February 14, 1865",
+   "countries": [
+    "BE",
+    "NL"
+   ]
   },
   {
    "id": "petrus-laming",
    "name": "Petrus Laming",
    "relation": "6x great-grandfather",
    "tag": "Hulsel",
-   "dates": "",
+   "dates": "Died 1783",
    "line": "geerts",
-   "x": 4768,
+   "x": 10404,
    "gen": -8,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
-   "note": "Named as the father in the 1781 Hulsel baptism of Maria Elisabeth Laming and in the 1822 Alphen marriage of his son Thomas Lamming. That Elisabeth Lamijn of Alphen is this baptised daughter is very probable but not stated in one record.",
+   "note": "Of Hulsel, father of Maria Elisabeth Laming (baptised 1781) and at least five other children. Proved by four reciprocal Alphen godparent records linking Elisabeth to her mother Elisabeth van der Aa and siblings Thomas, Wilhelmina, and Hendrica. Thomas’s 1822 marriage extract records that Petrus died at Hulsel on July 28, 1783.",
    "sources": [
     "l1781",
-    "l1822"
+    "l1822",
+    "l1803b",
+    "l1805b",
+    "l1822r"
    ],
    "born": "",
-   "died": ""
+   "died": "July 28, 1783"
   },
   {
    "id": "elisabeth-van-der-aa",
    "name": "Elisabeth van der Aa",
    "relation": "6x great-grandmother",
    "tag": "Hulsel",
-   "dates": "",
+   "dates": "c. 1742–1812",
    "line": "geerts",
-   "x": 4976,
+   "x": 10604,
    "gen": -8,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
-   "note": "Named as the mother in the same 1781 baptism and 1822 marriage. She and Petrus had children baptised at Hulsel from 1771 to 1781.",
+   "note": "Born about 1742, daughter of Dirk van der Aa and Helena de Kort. After Petrus Laming died in Hulsel in 1783, she remarried Hendrik Meusen at Hooge en Lage Mierde on May 20, 1787. She stood as godmother to her granddaughter Eva Geerts in Alphen in July 1803 and died at Alphen on June 13, 1812, aged 70.",
    "sources": [
     "l1781",
-    "l1822"
+    "l1822",
+    "l1803b",
+    "l1787m",
+    "l1812d"
    ],
-   "born": "",
-   "died": ""
+   "born": "About 1742",
+   "died": "June 13, 1812"
   },
   {
    "id": "petrus-van-riel",
    "name": "Petrus van Riel",
    "relation": "7x great-grandfather",
    "tag": "Alphen",
-   "dates": "",
+   "dates": "Buried 1778",
    "line": "geerts",
-   "x": 4456,
+   "x": 10104,
    "gen": -9,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
-   "note": "Named as Eva’s father in her 1745 baptism at Alphen, and godfather to her first child in 1771.",
+   "note": "Married Adriana Pijnenborg at Alphen on February 2, 1738 and had seven children baptised there between 1738 and 1752. He stood as godfather to his granddaughter Maria Catharina Geerts in 1771 and was buried at Alphen on December 7, 1778.",
    "sources": [
     "r1745",
-    "g1769"
+    "g1769",
+    "r1738m",
+    "r1778d"
    ],
    "born": "",
-   "died": ""
+   "died": "Buried December 7, 1778"
   },
   {
    "id": "adriana-pijnenborg",
@@ -2499,14 +3202,16 @@
    "tag": "Alphen",
    "dates": "",
    "line": "geerts",
-   "x": 4664,
+   "x": 10304,
    "gen": -9,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
-   "note": "Named as Eva’s mother in her 1745 baptism, and godmother to Eva’s second child in 1773.",
+   "note": "Daughter of Paulus Gisberti Pijnenborgh and Anna Cornelis Stoops of Alphen — proved by four original baptism scans showing her parents and brothers Michael and Petrus standing as godparents to her children between 1738 and 1745. She married Petrus van Riel at Alphen on February 2, 1738 and stood as godmother to Eva’s daughter Adriana in 1773.",
    "sources": [
     "r1745",
-    "g1769"
+    "g1769",
+    "r1738m",
+    "p1740b"
    ],
    "born": "",
    "died": ""
@@ -2516,76 +3221,81 @@
    "name": "Klaas Kop",
    "relation": "3x great-grandfather",
    "tag": "Leiden porter",
-   "dates": "Born 1823",
+   "dates": "1823–1876",
    "line": "geerts",
-   "x": 3000,
+   "x": 3904,
    "gen": -5,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
-   "note": "Born in Leiden on November 5, 1823, son of Klaas Kop and Cornelia van Tol. He worked as a porter. He married Elisabeth Bouwman in Leiden in 1856, which made their son Johannes legitimate. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "note": "Born in Leiden on November 5, 1823, son of Claas Kop and Cornelia van Tol. He worked as a porter (sjouwer) and factory worker on the Uiterstegracht. He married Elisabeth Bouwman in Leiden on July 2, 1856, legitimating their son Johannes, and died there on May 10, 1876, aged 52.",
    "sources": [
     "k1856",
-    "k1877"
+    "k1877",
+    "k1876d"
    ],
    "born": "November 5, 1823",
-   "died": ""
+   "died": "May 10, 1876"
   },
   {
    "id": "elisabeth-bouwman",
    "name": "Elisabeth Bouwman",
    "relation": "3x great-grandmother",
    "tag": "Leiden cloth worker",
-   "dates": "Born 1832",
+   "dates": "1832–1904",
    "line": "geerts",
-   "x": 3208,
+   "x": 4754,
    "gen": -5,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
-   "note": "Born in Leiden on January 11, 1832, daughter of Johannes Bouwman and Catharina van Zyp. She worked in Leiden’s cloth trade, picking knots from woollen cloth. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "note": "Born in Leiden on January 5, 1832 (her 1856 marriage gives January 11; the birth register governs), daughter of Deventer-born basketmaker Joannes Bouwman and Catharina van Zijp. She worked as a cloth burler (lakennopster) in Leiden’s woollen trade and died in Leiden on December 28, 1904, aged 72.",
    "sources": [
     "k1856",
-    "k1877"
+    "k1877",
+    "k1832b",
+    "k1904d"
    ],
-   "born": "January 11, 1832",
-   "died": ""
+   "born": "January 5, 1832",
+   "died": "December 28, 1904"
   },
   {
    "id": "abraham-eeldert",
    "name": "Abraham Jacobus Eeldert",
    "relation": "3x great-grandfather",
    "tag": "Leiden coachman",
-   "dates": "Born 1820",
+   "dates": "1820–1859",
    "line": "geerts",
-   "x": 3416,
+   "x": 5704,
    "gen": -5,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
-   "note": "Born on July 23, 1820, son of Johannes Pieter Eeldert and Pieternella de Kler. A coachman, he married Willemina de Haan in Leiden on August 6, 1846. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "note": "Born in Leiden on July 23, 1820 (elder of twins), son of wool comber Johannes Pieter Eeldert and Petronella du Cler. A coachman living on the Geeregracht, he married Willemina de Haan in Leiden on August 6, 1846, and died young on October 9, 1859, aged 39.",
    "sources": [
     "e1846",
-    "e1848"
+    "e1848",
+    "e1859d"
    ],
    "born": "July 23, 1820",
-   "died": ""
+   "died": "October 9, 1859"
   },
   {
    "id": "willemina-de-haan",
    "name": "Willemina de Haan",
    "relation": "3x great-grandmother",
    "tag": "Domestic servant",
-   "dates": "Born 1824",
+   "dates": "1824–1906",
    "line": "geerts",
-   "x": 3624,
+   "x": 6579,
    "gen": -5,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
-   "note": "Born on December 31, 1824, daughter of Hendrik de Haan and Maria van den Hoed. She was a domestic servant when she married Abraham in 1846. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "note": "Born in Leiden on December 31, 1824, daughter of Hendrik de Haan and Maria den Hoed. A domestic servant when she married Abraham in 1846; after his 1859 death she remarried his brother Johannes Pieter Adolf Eeldert in 1865 and lived to 81, dying in Leiden on September 30, 1906.",
    "sources": [
     "e1846",
-    "e1848"
+    "e1848",
+    "e1906d"
    ],
    "born": "December 31, 1824",
-   "died": ""
+   "died": "September 30, 1906"
   },
   {
    "id": "simon-bijl",
@@ -2594,11 +3304,11 @@
    "tag": "",
    "dates": "Born 1826",
    "line": "geerts",
-   "x": 3832,
+   "x": 7404,
    "gen": -5,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
-   "note": "Born at ’s-Gravenambacht, near Rotterdam, on June 29, 1826, son of Willem Bijl and Pietertje den Ouden. He married Wijntje Prins in Schiedam on September 27, 1849. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "note": "Born at ’s-Gravenambacht, near Rotterdam, on June 29, 1826, son of Willem Bijl and Pietertje den Ouden. He married Wijntje Prins in Schiedam on September 27, 1849.",
    "sources": [
     "b1849",
     "b1859"
@@ -2611,37 +3321,40 @@
    "name": "Wijntje Prins",
    "relation": "3x great-grandmother",
    "tag": "",
-   "dates": "Born 1827",
+   "dates": "1827–1900",
    "line": "geerts",
-   "x": 4040,
+   "x": 8454,
    "gen": -5,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
-   "note": "Born at Gouderak on December 27, 1827, daughter of Jan Janse Prins and Hendrikje de Bruin. She married Simon in Schiedam in 1849. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "note": "Born at Gouderak on December 27, 1827, daughter of boatman Jan Janse Prins and Hendrikje de Bruijn. She married Simon Bijl in Schiedam in 1849 and died there on April 24, 1900.",
    "sources": [
     "b1849",
-    "b1859"
+    "b1859",
+    "b1900d"
    ],
    "born": "December 27, 1827",
-   "died": ""
+   "died": "April 24, 1900"
   },
   {
    "id": "hermanus-gijsen",
    "name": "Hermanus Gijsen",
    "relation": "3x great-grandfather",
    "tag": "",
-   "dates": "c. 1819–1874",
+   "dates": "1819–1874",
    "line": "geerts",
-   "x": 4248,
+   "x": 9404,
    "gen": -5,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
-   "note": "Born in Rotterdam about 1819, son of Ary Gijsen and Johanna Catharina Beekmeijer. He married Pieternella Cornelia Schipper in Rotterdam on December 23, 1846, and died in Schiedam on October 4, 1874. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "note": "Born in Rotterdam on May 1, 1819, son of Arij Gijze and Anna Catharina Beekmeijer. He married Pieternella Cornelia Schipper in Rotterdam on December 23, 1846 (his second marriage) and died in Schiedam on October 4, 1874.",
    "sources": [
     "gi1846",
-    "gi1862"
+    "gi1862",
+    "gi1819b",
+    "gi1874d"
    ],
-   "born": "About 1819",
+   "born": "May 1, 1819",
    "died": "October 4, 1874"
   },
   {
@@ -2649,18 +3362,2080 @@
    "name": "Pieternella Cornelia Schipper",
    "relation": "3x great-grandmother",
    "tag": "",
-   "dates": "Born c. 1824",
+   "dates": "Born 1824",
    "line": "geerts",
-   "x": 4456,
+   "x": 9904,
    "gen": -5,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
-   "note": "Born in Rotterdam about 1824, daughter of Jan Schipper and Leentje van Tiggelen. She married Hermanus in 1846. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "note": "Born in Rotterdam on June 27, 1824, daughter of Jan Schipper and Leentje van Tiggelen. She married Hermanus Gijsen in Rotterdam in 1846.",
    "sources": [
     "gi1846",
-    "gi1862"
+    "gi1862",
+    "gi1824b"
    ],
-   "born": "About 1824",
+   "born": "June 27, 1824",
+   "died": ""
+  },
+  {
+   "id": "william-lemee-sr",
+   "name": "William Lemee Sr.",
+   "relation": "4x great-grandfather",
+   "tag": "NYC hatpresser",
+   "dates": "fl. 1848–1861",
+   "line": "lemee",
+   "x": 788,
+   "gen": -6,
+   "status": "likely",
+   "living": false,
+   "note": "Listed continuously in New York City directories from 1848 to 1855 as a presser and hatpresser in Manhattan’s Seventh Ward (9 and 16 Monroe Street, 68 Hester Street, and 307 Madison Street — blocks from fellow French craftspeople including ship rigger Peter Leme on Cherry Street). He vanishes from New York directories after 1855, matching the William Lemee heading a household in Halifax’s Ward 5 in the 1861 census when his son William N. was only about sixteen. He died between 1861 and 1873, when Lavinia appears as his widow in Halifax.",
+   "sources": [
+    "nyc48",
+    "nyc53",
+    "hfx73"
+   ],
+   "born": "",
+   "died": "Between 1861 and 1873",
+   "countries": [
+    "US",
+    "CA"
+   ]
+  },
+  {
+   "id": "lavinia-lemee",
+   "name": "Lavinia Lemee",
+   "relation": "4x great-grandmother",
+   "tag": "NYC milliner",
+   "dates": "fl. 1835–1875",
+   "line": "lemee",
+   "x": 996,
+   "gen": -6,
+   "status": "likely",
+   "living": false,
+   "note": "Listed in Longworth’s New York City directories from 1835 to 1843 as a milliner at 399 and 375 Grand Street in Lower Manhattan — the same hat-making trade as hatpresser William Lemee Sr. blocks away. Thirty years later, the 1873–74 and 1874–75 Halifax directories list “Lemee Lavinia, wid William” at 182 Gottingen Street, sharing the house and next door with William N. LeMee, who named his December 1871 daughter Florence Lavinia after her. Marked likely until a census or vital record states the parentage directly.",
+   "sources": [
+    "nyc35",
+    "hfx73",
+    "hfx74"
+   ],
+   "born": "",
+   "died": "After 1875",
+   "countries": [
+    "US",
+    "CA"
+   ]
+  },
+  {
+   "id": "dirk-van-der-aa",
+   "name": "Dirk van der Aa",
+   "relation": "7x great-grandfather",
+   "tag": "Hulsel",
+   "dates": "",
+   "line": "geerts",
+   "x": 10504,
+   "gen": -9,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as Elisabeth van der Aa’s father on her June 13, 1812 Alphen civil death record; a Theodorus van der A also stood as godfather to her son Thomas at Hulsel in 1773.",
+   "sources": [
+    "l1812d"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "helena-de-kort",
+   "name": "Helena de Kort",
+   "relation": "7x great-grandmother",
+   "tag": "Hulsel",
+   "dates": "",
+   "line": "geerts",
+   "x": 10704,
+   "gen": -9,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as Elisabeth van der Aa’s mother on her June 13, 1812 Alphen civil death record.",
+   "sources": [
+    "l1812d"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "paulus-pijnenborgh",
+   "name": "Paulus Pijnenborgh",
+   "relation": "8x great-grandfather",
+   "tag": "Alphen, m. 1708",
+   "dates": "Buried 1756",
+   "line": "geerts",
+   "x": 10204,
+   "gen": -10,
+   "status": "confirmed",
+   "living": false,
+   "note": "Full name Paulus Gisberti Pijnenborgh (son of a Gisbertus). He married Anna Cornelis Stoops at Alphen on June 12, 1708 — the earliest documented marriage on Eric’s tree — stood as godfather to his grandson Joannes van Riel in 1740, and was buried at Alphen on January 2, 1756.",
+   "sources": [
+    "p1708m",
+    "p1756d",
+    "p1740b"
+   ],
+   "born": "",
+   "died": "Buried January 2, 1756"
+  },
+  {
+   "id": "anna-cornelis-stoops",
+   "name": "Anna Cornelis Stoops",
+   "relation": "8x great-grandmother",
+   "tag": "Alphen, m. 1708",
+   "dates": "",
+   "line": "geerts",
+   "x": 10404,
+   "gen": -10,
+   "status": "confirmed",
+   "living": false,
+   "note": "Daughter of a Cornelis Stoops. She married Paulus Gisberti Pijnenborgh at Alphen on June 12, 1708, and stood by proxy as godmother to her grandson Guilielmus van Riel in 1738.",
+   "sources": [
+    "p1708m"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "adrianus-van-oers",
+   "name": "Adrianus van Oers",
+   "relation": "3x great-grandfather",
+   "tag": "Rucphen labourer",
+   "dates": "c. 1799–1870",
+   "line": "geerts",
+   "x": 12904,
+   "gen": -5,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born at Rucphen about 1799, son of Paulus van Oers and Maria Vergouwen. A labourer, he married Antonia van Beek at Rucphen on April 12, 1845, and died there on January 8, 1870, aged 70.",
+   "sources": [
+    "o1845m",
+    "o1870d"
+   ],
+   "born": "About 1799",
+   "died": "January 8, 1870"
+  },
+  {
+   "id": "antonia-van-beek",
+   "name": "Antonia van Beek",
+   "relation": "3x great-grandmother",
+   "tag": "Rijsbergen",
+   "dates": "1804–1876",
+   "line": "geerts",
+   "x": 12504,
+   "gen": -5,
+   "status": "confirmed",
+   "living": false,
+   "note": "Baptised at Rijsbergen on March 14, 1804, daughter of Adriaan Johannes van Beek and Adriana Antonisse van Loenhout. A labourer, she married Adrianus van Oers at Rucphen in 1845 and died there on November 22, 1876, aged 72.",
+   "sources": [
+    "o1804b",
+    "o1845m",
+    "o1876d"
+   ],
+   "born": "Baptized March 14, 1804",
+   "died": "November 22, 1876"
+  },
+  {
+   "id": "marinus-vergouwen",
+   "name": "Marinus Vergouwen",
+   "relation": "3x great-grandfather",
+   "tag": "Rucphen",
+   "dates": "1820–1907",
+   "line": "geerts",
+   "x": 13304,
+   "gen": -5,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born at Rucphen on May 26, 1820, son of farmer Pieter Vergouwen and Cornelia Claassen. He married Maria Oonincx at Rucphen on November 18, 1848, and died there on February 3, 1907, aged 86.",
+   "sources": [
+    "o1820b",
+    "o1848m",
+    "o1907dm"
+   ],
+   "born": "May 26, 1820",
+   "died": "February 3, 1907"
+  },
+  {
+   "id": "maria-oonincx",
+   "name": "Maria Oonincx",
+   "relation": "3x great-grandmother",
+   "tag": "Etten-Leur",
+   "dates": "1819–1907",
+   "line": "geerts",
+   "x": 13904,
+   "gen": -5,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born at Etten-Leur on May 19, 1819, daughter of Dingeman Oonincx and Catharina Verschuren. She married Marinus Vergouwen at Rucphen in 1848 and died there on February 25, 1907, aged 87 — just 22 days after her husband.",
+   "sources": [
+    "o1819b",
+    "o1848m",
+    "o1907do"
+   ],
+   "born": "May 19, 1819",
+   "died": "February 25, 1907"
+  },
+  {
+   "id": "paulus-van-oers",
+   "name": "Paulus van Oers",
+   "relation": "4x great-grandfather",
+   "tag": "Rucphen",
+   "dates": "Buried 1806",
+   "line": "geerts",
+   "x": 12804,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "note": "Married Maria Vergouwen at Rucphen on May 18, 1794, and was buried there on August 2, 1806.",
+   "sources": [
+    "o1794m",
+    "o1806d"
+   ],
+   "born": "",
+   "died": "Buried August 2, 1806"
+  },
+  {
+   "id": "maria-vergouwen",
+   "name": "Maria Vergouwen",
+   "relation": "4x great-grandmother",
+   "tag": "Rucphen",
+   "dates": "c. 1767–1854",
+   "line": "geerts",
+   "x": 13004,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born at Rucphen about 1767, daughter of Cornelis Vergouwen and Johanna van Overveld, and full sister of Pieter Vergouwen — making her grandson Jacobus van Oers and Pieter’s granddaughter Dimphna Vergouwen second cousins. She died at Rucphen on January 8, 1854, aged 86.",
+   "sources": [
+    "o1794m",
+    "o1854d"
+   ],
+   "born": "About 1767",
+   "died": "January 8, 1854"
+  },
+  {
+   "id": "adriaan-van-beek",
+   "name": "Adriaan van Beek",
+   "relation": "4x great-grandfather",
+   "tag": "Rijsbergen",
+   "dates": "",
+   "line": "geerts",
+   "x": 12404,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "note": "Full name Adriaan Johannes van Beek, of Rijsbergen. Named with Adriana Antonisse van Loenhout on daughter Antonia’s 1804 baptism, 1845 marriage, and 1876 death.",
+   "sources": [
+    "o1804b",
+    "o1845m"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "adriana-van-loenhout",
+   "name": "Adriana van Loenhout",
+   "relation": "4x great-grandmother",
+   "tag": "Rijsbergen",
+   "dates": "",
+   "line": "geerts",
+   "x": 12604,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "note": "Full name Adriana Antonisse van Loenhout, of Rijsbergen. Named on daughter Antonia’s 1804 baptism and later civil records.",
+   "sources": [
+    "o1804b",
+    "o1845m"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "pieter-vergouwen",
+   "name": "Pieter Vergouwen",
+   "relation": "4x great-grandfather",
+   "tag": "Rucphen farmer",
+   "dates": "c. 1768–1845",
+   "line": "geerts",
+   "x": 13204,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born at Rucphen about 1768, son of Cornelis Vergouwen and Johanna van Overveld, and full brother of Maria Vergouwen. A farmer (bouwman), he died at Rucphen on July 11, 1845, aged 76.",
+   "sources": [
+    "o1845d",
+    "o1820b"
+   ],
+   "born": "About 1768",
+   "died": "July 11, 1845"
+  },
+  {
+   "id": "cornelia-claassen",
+   "name": "Cornelia Claassen",
+   "relation": "4x great-grandmother",
+   "tag": "Etten farmer",
+   "dates": "c. 1782–1859",
+   "line": "geerts",
+   "x": 13404,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born at Etten about 1782, daughter of Marijn Claassen. A farmer (landbouwster), she died at Rucphen on February 24, 1859, aged 76.",
+   "sources": [
+    "o1859dc",
+    "o1820b"
+   ],
+   "born": "About 1782",
+   "died": "February 24, 1859"
+  },
+  {
+   "id": "dingeman-oonincx",
+   "name": "Dingeman Oonincx",
+   "relation": "4x great-grandfather",
+   "tag": "Etten-Leur",
+   "dates": "Died 1859",
+   "line": "geerts",
+   "x": 13704,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "note": "Husband of Catharina Verschuren and father of Maria Oonincx (born 1819 at Etten-Leur). A Dingeman Oonincx, son of Adriaan Oonincx and Joanna Geerts, died at Etten-Leur on May 4, 1859.",
+   "sources": [
+    "o1819b",
+    "o1838d",
+    "o1859do"
+   ],
+   "born": "",
+   "died": "May 4, 1859"
+  },
+  {
+   "id": "catharina-verschuren",
+   "name": "Catharina Verschuren",
+   "relation": "4x great-grandmother",
+   "tag": "Etten-Leur",
+   "dates": "Died 1838",
+   "line": "geerts",
+   "x": 14104,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "note": "Daughter of Cornelis Verschuren and Maria Takx. Wife of Dingeman Oonincx; she died at Etten-Leur on October 11, 1838.",
+   "sources": [
+    "o1819b",
+    "o1838d"
+   ],
+   "born": "",
+   "died": "October 11, 1838"
+  },
+  {
+   "id": "cornelis-vergouwen",
+   "name": "Cornelis Vergouwen",
+   "relation": "5x great-grandfather",
+   "tag": "Rucphen (2 lines)",
+   "dates": "",
+   "line": "geerts",
+   "x": 13004,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as father on the Rucphen death records of both Maria Vergouwen (1854) and Pieter Vergouwen (1845), making him Eric’s ancestor through two separate paths that rejoined when Jacobus van Oers married Dimphna Vergouwen in 1872.",
+   "sources": [
+    "o1854d",
+    "o1845d"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "johanna-van-overveld",
+   "name": "Johanna van Overveld",
+   "relation": "5x great-grandmother",
+   "tag": "Rucphen (2 lines)",
+   "dates": "",
+   "line": "geerts",
+   "x": 13204,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as mother on the Rucphen death records of both Maria Vergouwen (1854) and Pieter Vergouwen (1845).",
+   "sources": [
+    "o1854d",
+    "o1845d"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "marijn-claassen",
+   "name": "Marijn Claassen",
+   "relation": "5x great-grandfather",
+   "tag": "Etten",
+   "dates": "",
+   "line": "geerts",
+   "x": 13404,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as Cornelia Claassen’s father on her February 24, 1859 Rucphen death record.",
+   "sources": [
+    "o1859dc"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "adriaan-oonincx",
+   "name": "Adriaan Oonincx",
+   "relation": "5x great-grandfather",
+   "tag": "Etten-Leur",
+   "dates": "",
+   "line": "geerts",
+   "x": 13604,
+   "gen": -7,
+   "status": "likely",
+   "living": false,
+   "note": "Named as father on the May 4, 1859 Etten-Leur death index of Dingeman Oonincx. Marked likely until the original scan confirms spouse Catharina Verschuren.",
+   "sources": [
+    "o1859do"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "joanna-geerts",
+   "name": "Joanna Geerts",
+   "relation": "5x great-grandmother",
+   "tag": "Etten-Leur",
+   "dates": "",
+   "line": "geerts",
+   "x": 13804,
+   "gen": -7,
+   "status": "likely",
+   "living": false,
+   "note": "Named as mother on the May 4, 1859 Etten-Leur death index of Dingeman Oonincx.",
+   "sources": [
+    "o1859do"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "cornelis-verschuren",
+   "name": "Cornelis Verschuren",
+   "relation": "5x great-grandfather",
+   "tag": "Etten-Leur",
+   "dates": "",
+   "line": "geerts",
+   "x": 14004,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as Catharina Verschuren’s father on her 1838 death record and as late husband on Maria Takx’s 1819 death record.",
+   "sources": [
+    "o1838d",
+    "o1819d"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "maria-takx",
+   "name": "Maria Takx",
+   "relation": "5x great-grandmother",
+   "tag": "Etten-Leur",
+   "dates": "Died 1819",
+   "line": "geerts",
+   "x": 14204,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Daughter of Cornelis Takx and Cornelia Takcx, widow of Cornelis Verschuren. She died at Etten-Leur on January 24, 1819.",
+   "sources": [
+    "o1838d",
+    "o1819d"
+   ],
+   "born": "",
+   "died": "January 24, 1819"
+  },
+  {
+   "id": "cornelis-takx",
+   "name": "Cornelis Takx",
+   "relation": "6x great-grandfather",
+   "tag": "Etten-Leur",
+   "dates": "",
+   "line": "geerts",
+   "x": 14104,
+   "gen": -8,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as Maria Takx’s father on her January 24, 1819 Etten-Leur death record.",
+   "sources": [
+    "o1819d"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "cornelia-takcx",
+   "name": "Cornelia Takcx",
+   "relation": "6x great-grandmother",
+   "tag": "Etten-Leur",
+   "dates": "",
+   "line": "geerts",
+   "x": 14304,
+   "gen": -8,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as Maria Takx’s mother on her January 24, 1819 Etten-Leur death record.",
+   "sources": [
+    "o1819d"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "cornelia-verharen",
+   "name": "Cornelia Verharen",
+   "relation": "4x great-grandmother",
+   "tag": "Baarle-Nassau",
+   "dates": "Born c. 1785",
+   "line": "geerts",
+   "x": 11804,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born about 1782–1787 and recorded in Baarle-Nassau population registers from 1814 to 1829. Unmarried mother of Jan Baptist Jansen (born July 23, 1813, with no father named).",
+   "sources": [
+    "j1813b",
+    "j1814p"
+   ],
+   "born": "About 1785",
+   "died": ""
+  },
+  {
+   "id": "johannes-stoops",
+   "name": "Johannes Stoops",
+   "relation": "4x great-grandfather",
+   "tag": "Alphen en Riel",
+   "dates": "1778–1839",
+   "line": "geerts",
+   "x": 12004,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "note": "Baptised at Alphen on February 19, 1778, son of Cornelis Stoops and Elisabeth Roelen. He died at Alphen en Riel on September 27, 1839, aged 61.",
+   "sources": [
+    "j1778b",
+    "j1839d",
+    "j1842"
+   ],
+   "born": "Baptized February 19, 1778",
+   "died": "September 27, 1839"
+  },
+  {
+   "id": "cornelia-verhulst",
+   "name": "Cornelia Verhulst",
+   "relation": "4x great-grandmother",
+   "tag": "Zwaluwe to Alphen",
+   "dates": "1782–1846",
+   "line": "geerts",
+   "x": 12204,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born in June 1782 at Hooge en Lage Zwaluwe. Widow of Johannes Stoops; she died at Alphen en Riel on December 11, 1846, aged 64.",
+   "sources": [
+    "j1846d",
+    "j1842"
+   ],
+   "born": "June 1782",
+   "died": "December 11, 1846"
+  },
+  {
+   "id": "cornelis-stoops",
+   "name": "Cornelis Stoops",
+   "relation": "5x great-grandfather",
+   "tag": "Alphen",
+   "dates": "Born 1742",
+   "line": "geerts",
+   "x": 11904,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Baptised at Alphen on November 16, 1742, likely son of Joannes Stoops and Dimphna van Beeck. He and Elisabeth Roelen baptised at least six children at Alphen between 1768 and 1781.",
+   "sources": [
+    "j1742b",
+    "j1778b",
+    "j1839d"
+   ],
+   "born": "Baptized November 16, 1742",
+   "died": ""
+  },
+  {
+   "id": "elisabeth-roelen",
+   "name": "Elisabeth Roelen",
+   "relation": "5x great-grandmother",
+   "tag": "Alphen",
+   "dates": "Buried 1800",
+   "line": "geerts",
+   "x": 12104,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Recorded with patronymic Elizabetha Cornelius Roelen (daughter of a Cornelius Roelen). Wife of Cornelis Stoops; she was buried at Alphen on December 24, 1800.",
+   "sources": [
+    "j1800d",
+    "j1778b"
+   ],
+   "born": "",
+   "died": "Buried December 24, 1800"
+  },
+  {
+   "id": "joannes-stoops",
+   "name": "Joannes Stoops",
+   "relation": "6x great-grandfather",
+   "tag": "Alphen, m. 1738",
+   "dates": "",
+   "line": "geerts",
+   "x": 11804,
+   "gen": -8,
+   "status": "likely",
+   "living": false,
+   "note": "Married Dimphna van Beeck at Alphen on April 14, 1738 — on the exact same register page as Petrus van Riel and Adriana Pijnenborg. Their son Cornelius (1742) is the only Cornelius Stoops baptised at Alphen in 1715–1760, and Cornelius named his eldest children Joannes and Dijmpna. Marked likely pending godparent scan check.",
+   "sources": [
+    "j1738m",
+    "j1742b"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "dimphna-van-beeck",
+   "name": "Dimphna van Beeck",
+   "relation": "6x great-grandmother",
+   "tag": "Alphen, m. 1738",
+   "dates": "",
+   "line": "geerts",
+   "x": 12004,
+   "gen": -8,
+   "status": "likely",
+   "living": false,
+   "note": "Married Joannes Stoops at Alphen on April 14, 1738. Her rare given name reappears in Cornelius Stoops’s eldest daughter Dijmpna (1769).",
+   "sources": [
+    "j1738m",
+    "j1742b"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "mathijs-verheijen",
+   "name": "Mathijs Verheijen",
+   "relation": "5x great-grandfather",
+   "tag": "Baarle-Nassau to Alphen",
+   "dates": "c. 1760–1833",
+   "line": "geerts",
+   "x": 10904,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born at Baarle-Nassau about 1760, son of Adriaan Verheijen and Anna Martina van Reuth. He married Johanna van Tilborg at Alphen on July 24, 1791, and died at Alphen en Riel on July 7, 1833, aged 73.",
+   "sources": [
+    "v1791m",
+    "v1833d",
+    "v1792b"
+   ],
+   "born": "About 1760",
+   "died": "July 7, 1833"
+  },
+  {
+   "id": "johanna-van-tilborg",
+   "name": "Johanna van Tilborg",
+   "relation": "5x great-grandmother",
+   "tag": "Alphen en Riel",
+   "dates": "c. 1762–1846",
+   "line": "geerts",
+   "x": 11304,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born at Alphen en Riel about 1762, daughter of Cornelis van Tilborg and Johanna Stoops. She married Mathijs Verheijen in 1791 and died at Alphen en Riel on July 15, 1846, aged 84.",
+   "sources": [
+    "v1791m",
+    "v1846d",
+    "v1792b"
+   ],
+   "born": "About 1762",
+   "died": "July 15, 1846"
+  },
+  {
+   "id": "peter-verhoeven",
+   "name": "Peter Verhoeven",
+   "relation": "5x great-grandfather",
+   "tag": "Baarle-Hertog, Belgium",
+   "dates": "",
+   "line": "geerts",
+   "x": 11504,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Of Baarle-Hertog, Belgium. Named with Petronella Segers on the records of both daughter Adriana Maria (1865 death) and son Cornelus (1830 marriage).",
+   "sources": [
+    "v1865d",
+    "v1830m"
+   ],
+   "born": "",
+   "died": "",
+   "countries": [
+    "BE"
+   ]
+  },
+  {
+   "id": "petronella-segers",
+   "name": "Petronella Segers",
+   "relation": "5x great-grandmother",
+   "tag": "Baarle-Hertog, Belgium",
+   "dates": "",
+   "line": "geerts",
+   "x": 11704,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Of Baarle-Hertog, Belgium. Named on the records of Adriana Maria and Cornelus Verhoeven.",
+   "sources": [
+    "v1865d",
+    "v1830m"
+   ],
+   "born": "",
+   "died": "",
+   "countries": [
+    "BE"
+   ]
+  },
+  {
+   "id": "adriaan-verheijen-sr",
+   "name": "Adriaan Verheijen",
+   "relation": "6x great-grandfather",
+   "tag": "Alphen",
+   "dates": "Buried 1790",
+   "line": "geerts",
+   "x": 10804,
+   "gen": -8,
+   "status": "confirmed",
+   "living": false,
+   "note": "Father of Mathijs Verheijen and widower of Anna Martina van Reuth. Buried at Alphen on January 9, 1790.",
+   "sources": [
+    "v1790d",
+    "v1833d"
+   ],
+   "born": "",
+   "died": "Buried January 9, 1790"
+  },
+  {
+   "id": "anna-van-reuth",
+   "name": "Anna Martina van Reuth",
+   "relation": "6x great-grandmother",
+   "tag": "Alphen",
+   "dates": "Died by 1790",
+   "line": "geerts",
+   "x": 11004,
+   "gen": -8,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named on husband Adriaan Verheijen’s January 1790 Alphen burial and son Mathijs’s 1833 death.",
+   "sources": [
+    "v1790d",
+    "v1833d"
+   ],
+   "born": "",
+   "died": "Before January 1790"
+  },
+  {
+   "id": "cornelis-van-tilborg",
+   "name": "Cornelis van Tilborg",
+   "relation": "6x great-grandfather",
+   "tag": "Alphen, m. 1748",
+   "dates": "",
+   "line": "geerts",
+   "x": 11204,
+   "gen": -8,
+   "status": "confirmed",
+   "living": false,
+   "note": "Married Johanna Stoops at Alphen on November 10, 1748, and named on daughter Johanna’s 1846 death record.",
+   "sources": [
+    "v1748m",
+    "v1846d"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "johanna-stoops",
+   "name": "Johanna Stoops",
+   "relation": "6x great-grandmother",
+   "tag": "Alphen, m. 1748",
+   "dates": "",
+   "line": "geerts",
+   "x": 11404,
+   "gen": -8,
+   "status": "confirmed",
+   "living": false,
+   "note": "Married Cornelis van Tilborg at Alphen on November 10, 1748, and named on daughter Johanna’s 1846 death record.",
+   "sources": [
+    "v1748m",
+    "v1846d"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "claas-kop-sr",
+   "name": "Claas Kop",
+   "relation": "4x great-grandfather",
+   "tag": "Leiden boatman’s hand",
+   "dates": "1791–1840",
+   "line": "geerts",
+   "x": 3704,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "note": "Baptised at Leiderdorp on September 25, 1791, son of Paulus Kop and Catharina van der Heijden. Worked as a boatman’s hand (schippersknecht) and later potato measurer (aardappelenmeter) on the Bakkersteeg in Leiden. He married Cornelia van Tol in 1816 and died in Leiden on February 24, 1840, aged 48.",
+   "sources": [
+    "k1791b",
+    "k1816m",
+    "k1840d"
+   ],
+   "born": "Baptized September 25, 1791",
+   "died": "February 24, 1840"
+  },
+  {
+   "id": "cornelia-van-tol",
+   "name": "Cornelia van Tol",
+   "relation": "4x great-grandmother",
+   "tag": "Hazerswoude to Leiden",
+   "dates": "c. 1787–1869",
+   "line": "geerts",
+   "x": 4104,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born at Hazerswoude about 1787, daughter of Jan van Tol and Lena van Ratingen. A domestic servant when she married Claas Kop in Leiden in 1816; she died there on December 27, 1869, aged 82.",
+   "sources": [
+    "k1816m",
+    "k1869d"
+   ],
+   "born": "About 1787",
+   "died": "December 27, 1869"
+  },
+  {
+   "id": "paulus-kop",
+   "name": "Paulus Kop",
+   "relation": "5x great-grandfather",
+   "tag": "Koudekerk to Leiderdorp",
+   "dates": "Buried 1798",
+   "line": "geerts",
+   "x": 3604,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born at Koudekerk aan den Rijn; married Catharina van der Heijden at Leiderdorp in May 1780 and was buried there on August 15, 1798.",
+   "sources": [
+    "k1780m",
+    "k1798d",
+    "k1791b"
+   ],
+   "born": "",
+   "died": "Buried August 15, 1798"
+  },
+  {
+   "id": "catharina-van-der-heijden",
+   "name": "Catharina van der Heijden",
+   "relation": "5x great-grandmother",
+   "tag": "Leiderdorp",
+   "dates": "c. 1753–1834",
+   "line": "geerts",
+   "x": 3804,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born at Leiderdorp about 1753; married Paulus Kop in May 1780 and died at Leiderdorp on November 15, 1834, aged 81.",
+   "sources": [
+    "k1780m",
+    "k1834d"
+   ],
+   "born": "About 1753",
+   "died": "November 15, 1834"
+  },
+  {
+   "id": "jan-van-tol",
+   "name": "Jan van Tol",
+   "relation": "5x great-grandfather",
+   "tag": "Mason’s hand, Aarlanderveen",
+   "dates": "",
+   "line": "geerts",
+   "x": 4004,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born at Aarlanderveen, son of Cornelia van Heyningen. A mason’s hand (metselaarsknecht), he married Lena van Ratingen in Leiden on May 6, 1780.",
+   "sources": [
+    "t1780m",
+    "k1816m"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "lena-van-ratingen",
+   "name": "Lena van Ratingen",
+   "relation": "5x great-grandmother",
+   "tag": "Leiden",
+   "dates": "",
+   "line": "geerts",
+   "x": 4204,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born in Leiden, daughter of Willemina Verstraaten. Married Jan van Tol in Leiden on May 6, 1780.",
+   "sources": [
+    "t1780m",
+    "k1816m"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "cornelia-van-heyningen",
+   "name": "Cornelia van Heyningen",
+   "relation": "6x great-grandmother",
+   "tag": "Aarlanderveen",
+   "dates": "",
+   "line": "geerts",
+   "x": 4004,
+   "gen": -8,
+   "status": "confirmed",
+   "living": false,
+   "note": "Of Aarlanderveen; named as Jan van Tol’s mother and witness at his May 1780 Leiden marriage.",
+   "sources": [
+    "t1780m"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "willemina-verstraaten",
+   "name": "Willemina Verstraaten",
+   "relation": "6x great-grandmother",
+   "tag": "Leiden",
+   "dates": "",
+   "line": "geerts",
+   "x": 4204,
+   "gen": -8,
+   "status": "confirmed",
+   "living": false,
+   "note": "Of Leiden; named as Lena van Ratingen’s mother and witness at her May 1780 Leiden marriage.",
+   "sources": [
+    "t1780m"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "joannes-bouwman",
+   "name": "Joannes Bouwman",
+   "relation": "4x great-grandfather",
+   "tag": "Deventer basketmaker",
+   "dates": "c. 1771–1851",
+   "line": "geerts",
+   "x": 4504,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born at Deventer in Overijssel about 1771, son of Hendrik Bouwman and Anna Margaretha Dams. A basketmaker (mandenmaker), he married Catharina van Zijp in Leiden on August 28, 1828, and died there on March 6, 1851, aged 80.",
+   "sources": [
+    "bm1828m",
+    "bm1851d"
+   ],
+   "born": "About 1771",
+   "died": "March 6, 1851"
+  },
+  {
+   "id": "catharina-van-zijp",
+   "name": "Catharina van Zijp",
+   "relation": "4x great-grandmother",
+   "tag": "Leiden",
+   "dates": "1789–1867",
+   "line": "geerts",
+   "x": 5004,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "note": "Baptised at Leiden’s Appelmarkt Catholic church on May 1, 1789, daughter of Pieter van Zijp and Sara Filis. She married Joannes Bouwman in 1828 and died in Leiden on March 11, 1867, aged 77.",
+   "sources": [
+    "z1789b",
+    "bm1828m",
+    "z1867d"
+   ],
+   "born": "Baptized May 1, 1789",
+   "died": "March 11, 1867"
+  },
+  {
+   "id": "hendrik-bouwman",
+   "name": "Hendrik Bouwman",
+   "relation": "5x great-grandfather",
+   "tag": "Deventer",
+   "dates": "",
+   "line": "geerts",
+   "x": 4404,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Of Deventer; named as Joannes Bouwman’s father on his 1828 Leiden marriage and 1851 death.",
+   "sources": [
+    "bm1828m",
+    "bm1851d"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "anna-dams",
+   "name": "Anna Margaretha Dams",
+   "relation": "5x great-grandmother",
+   "tag": "Deventer",
+   "dates": "",
+   "line": "geerts",
+   "x": 4604,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Of Deventer; named as Joannes Bouwman’s mother on his 1828 Leiden marriage and 1851 death.",
+   "sources": [
+    "bm1828m",
+    "bm1851d"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "pieter-van-zijp",
+   "name": "Pieter van Zijp",
+   "relation": "5x great-grandfather",
+   "tag": "Leiden wool sorter",
+   "dates": "c. 1764–1827",
+   "line": "geerts",
+   "x": 4804,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born in Leiden about 1764, son of Cornelis van Zijp and Grietje Uijen. A wool sorter (wolscheider), he married Sara Filis in Leiden on September 10, 1785, and died there on February 17, 1827, aged 62.",
+   "sources": [
+    "z1785m",
+    "z1827d"
+   ],
+   "born": "About 1764",
+   "died": "February 17, 1827"
+  },
+  {
+   "id": "sara-filis",
+   "name": "Sara Filis",
+   "relation": "5x great-grandmother",
+   "tag": "Leiden",
+   "dates": "c. 1762–1835",
+   "line": "geerts",
+   "x": 5204,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born in Leiden about 1762, daughter of Jacobus Filis and Kaatje van den Berg. She married Pieter van Zijp in 1785 and died in Leiden on December 2, 1835, aged 73.",
+   "sources": [
+    "z1785m",
+    "z1835d"
+   ],
+   "born": "About 1762",
+   "died": "December 2, 1835"
+  },
+  {
+   "id": "cornelis-van-zijp",
+   "name": "Cornelis van Zijp",
+   "relation": "6x great-grandfather",
+   "tag": "Leiden",
+   "dates": "",
+   "line": "geerts",
+   "x": 4704,
+   "gen": -8,
+   "status": "confirmed",
+   "living": false,
+   "note": "A foot-warmer maker’s hand (stoofmakersknecht) who married Grietje Uijen in Leiden on December 31, 1763.",
+   "sources": [
+    "z1763m",
+    "z1827d"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "grietje-uijen",
+   "name": "Grietje Uijen",
+   "relation": "6x great-grandmother",
+   "tag": "Leiden spinner",
+   "dates": "c. 1735–1814",
+   "line": "geerts",
+   "x": 4904,
+   "gen": -8,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born in Leiden about 1735, daughter of Pieter Uijen and Grietje Limbeek. A wool spinner, she married Cornelis van Zijp in 1763 and died in Leiden on June 28, 1814, aged 79.",
+   "sources": [
+    "z1763m",
+    "z1814d"
+   ],
+   "born": "About 1735",
+   "died": "June 28, 1814"
+  },
+  {
+   "id": "pieter-uijen",
+   "name": "Pieter Uijen",
+   "relation": "7x great-grandfather",
+   "tag": "Leiden",
+   "dates": "",
+   "line": "geerts",
+   "x": 4804,
+   "gen": -9,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as Grietje Uijen’s father in her 1763 Leiden marriage and 1814 death record.",
+   "sources": [
+    "z1763m",
+    "z1814d"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "grietje-limbeek",
+   "name": "Grietje Limbeek",
+   "relation": "7x great-grandmother",
+   "tag": "Leiden",
+   "dates": "",
+   "line": "geerts",
+   "x": 5004,
+   "gen": -9,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as Grietje Uijen’s mother in her 1763 Leiden marriage and 1814 death record.",
+   "sources": [
+    "z1763m",
+    "z1814d"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "jacobus-filis",
+   "name": "Jacobus Filis",
+   "relation": "6x great-grandfather",
+   "tag": "Leiden",
+   "dates": "",
+   "line": "geerts",
+   "x": 5104,
+   "gen": -8,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as Sara Filis’s father on her December 2, 1835 Leiden death record.",
+   "sources": [
+    "z1835d"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "kaatje-van-den-berg",
+   "name": "Kaatje van den Berg",
+   "relation": "6x great-grandmother",
+   "tag": "Leiden",
+   "dates": "",
+   "line": "geerts",
+   "x": 5304,
+   "gen": -8,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as Sara Filis’s mother on her December 2, 1835 Leiden death record.",
+   "sources": [
+    "z1835d"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "johannes-eeldert",
+   "name": "Johannes Pieter Eeldert",
+   "relation": "4x great-grandfather",
+   "tag": "Leiden wool comber",
+   "dates": "1790–1859",
+   "line": "geerts",
+   "x": 5504,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "note": "Baptised at Leiden’s Pieterskerk on September 29, 1790, son of Adolf Eeldert and Anna Bouman. A wool comber (wolkammer) on the Geeregracht, he married Petronella du Cler in 1816 and died in Leiden on December 18, 1859, aged 69.",
+   "sources": [
+    "e1790b",
+    "e1816m",
+    "e1859dj"
+   ],
+   "born": "Baptized September 29, 1790",
+   "died": "December 18, 1859"
+  },
+  {
+   "id": "petronella-du-cler",
+   "name": "Petronella du Cler",
+   "relation": "4x great-grandmother",
+   "tag": "Leiden Walloon roots",
+   "dates": "1787–1860",
+   "line": "geerts",
+   "x": 5904,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "note": "Baptised in Leiden on May 20, 1787, daughter of Abram du Cler and Jannetje Secreve (both Walloon-Huguenot surnames long rooted in Leiden’s cloth trade). She married Johannes Pieter Eeldert in 1816 and died in Leiden on October 15, 1860, aged 73.",
+   "sources": [
+    "e1787b",
+    "e1816m",
+    "e1860d"
+   ],
+   "born": "Baptized May 20, 1787",
+   "died": "October 15, 1860"
+  },
+  {
+   "id": "adolf-eeldert",
+   "name": "Adolf Eeldert",
+   "relation": "5x great-grandfather",
+   "tag": "Leiden",
+   "dates": "",
+   "line": "geerts",
+   "x": 5404,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as father on Johannes Pieter Eeldert’s 1790 Pieterskerk baptism, 1816 marriage, and 1859 death.",
+   "sources": [
+    "e1790b",
+    "e1816m"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "anna-bouman",
+   "name": "Anna Bouman",
+   "relation": "5x great-grandmother",
+   "tag": "Leiden",
+   "dates": "",
+   "line": "geerts",
+   "x": 5604,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as mother on Johannes Pieter Eeldert’s 1790 baptism and 1816 marriage.",
+   "sources": [
+    "e1790b",
+    "e1816m"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "abram-du-cler",
+   "name": "Abram du Cler",
+   "relation": "5x great-grandfather",
+   "tag": "Leiden",
+   "dates": "",
+   "line": "geerts",
+   "x": 5804,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as father on Petronella du Cler’s 1787 baptism and 1816 marriage.",
+   "sources": [
+    "e1787b",
+    "e1816m"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "jannetje-secreve",
+   "name": "Jannetje Secreve",
+   "relation": "5x great-grandmother",
+   "tag": "Leiden",
+   "dates": "",
+   "line": "geerts",
+   "x": 6004,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as mother on Petronella du Cler’s 1787 baptism and 1816 marriage. The Walloon surname Secreve is attested in Leiden back to 1654.",
+   "sources": [
+    "e1787b",
+    "e1816m"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "hendrik-de-haan",
+   "name": "Hendrik de Haan",
+   "relation": "4x great-grandfather",
+   "tag": "Leiden",
+   "dates": "",
+   "line": "geerts",
+   "x": 6354,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "note": "Son of clothworker Hendrik de Haan and Catharina Contersie. He married Maria den Hoed in Leiden on December 8, 1815.",
+   "sources": [
+    "h1815m",
+    "e1846"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "maria-den-hoed",
+   "name": "Maria den Hoed",
+   "relation": "4x great-grandmother",
+   "tag": "Leiden",
+   "dates": "",
+   "line": "geerts",
+   "x": 6804,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "note": "Daughter of Jan den Hoed and Willemijntje de Ros. She married Hendrik de Haan in Leiden on December 8, 1815.",
+   "sources": [
+    "h1815m",
+    "e1846"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "hendrik-de-haan-sr",
+   "name": "Hendrik de Haan Sr.",
+   "relation": "5x great-grandfather",
+   "tag": "Leiden cloth worker",
+   "dates": "",
+   "line": "geerts",
+   "x": 6204,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Son of Casper de Haan; a cloth worker (lakenwerker) on the Langegracht who married Catharina Contersie in Leiden on July 2, 1796.",
+   "sources": [
+    "h1796m",
+    "h1815m"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "catharina-contersie",
+   "name": "Catharina Contersie",
+   "relation": "5x great-grandmother",
+   "tag": "Leiden",
+   "dates": "1768–1832",
+   "line": "geerts",
+   "x": 6504,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Baptised at Leiden’s Kuipersteeg Catholic church on November 26, 1768, daughter of Jan Contersie and Maria Poortman. She married Hendrik de Haan in 1796 and died in Leiden on August 18, 1832, aged 64.",
+   "sources": [
+    "h1768b",
+    "h1796m",
+    "h1832d"
+   ],
+   "born": "Baptized November 26, 1768",
+   "died": "August 18, 1832"
+  },
+  {
+   "id": "casper-de-haan",
+   "name": "Casper de Haan",
+   "relation": "6x great-grandfather",
+   "tag": "Leiden",
+   "dates": "",
+   "line": "geerts",
+   "x": 6204,
+   "gen": -8,
+   "status": "confirmed",
+   "living": false,
+   "note": "Of the Uiterstegracht in Leiden; stood as father and witness at Hendrik de Haan’s July 1796 marriage.",
+   "sources": [
+    "h1796m"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "jan-contersie",
+   "name": "Jan Contersie",
+   "relation": "6x great-grandfather",
+   "tag": "Leiden",
+   "dates": "",
+   "line": "geerts",
+   "x": 6404,
+   "gen": -8,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as Catharina Contersie’s father on her 1768 baptism and 1832 death.",
+   "sources": [
+    "h1768b",
+    "h1832d"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "maria-poortman",
+   "name": "Maria Poortman",
+   "relation": "6x great-grandmother",
+   "tag": "Leiden",
+   "dates": "",
+   "line": "geerts",
+   "x": 6604,
+   "gen": -8,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as Catharina Contersie’s mother on her 1768 baptism and 1832 death.",
+   "sources": [
+    "h1768b",
+    "h1832d"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "jan-den-hoed",
+   "name": "Jan den Hoed",
+   "relation": "5x great-grandfather",
+   "tag": "Leiden market gardener",
+   "dates": "",
+   "line": "geerts",
+   "x": 6704,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "A market gardener’s hand (warmoesiersknecht) who registered his marriage to Willemijntje de Ros in Leiden on May 14, 1773.",
+   "sources": [
+    "h1773m",
+    "h1815m"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "willemijntje-de-ros",
+   "name": "Willemijntje de Ros",
+   "relation": "5x great-grandmother",
+   "tag": "Leiden",
+   "dates": "",
+   "line": "geerts",
+   "x": 6904,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Daughter of Catharina van Yseldoorn; married Jan den Hoed in Leiden in May 1773.",
+   "sources": [
+    "h1773m",
+    "h1815m"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "catharina-van-yseldoorn",
+   "name": "Catharina van Yseldoorn",
+   "relation": "6x great-grandmother",
+   "tag": "Leiden",
+   "dates": "",
+   "line": "geerts",
+   "x": 6904,
+   "gen": -8,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as Willemijntje de Ros’s mother and witness at her May 1773 Leiden marriage.",
+   "sources": [
+    "h1773m"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "willem-bijl",
+   "name": "Willem Bijl",
+   "relation": "4x great-grandfather",
+   "tag": "Schiedam to Pernis",
+   "dates": "c. 1777–1843",
+   "line": "geerts",
+   "x": 7204,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born at Schiedam about 1777, son of Arie Bijl and Annetje ’t Hart. He died at Pernis on February 1, 1843, aged 65.",
+   "sources": [
+    "b1843d",
+    "b1849"
+   ],
+   "born": "About 1777",
+   "died": "February 1, 1843"
+  },
+  {
+   "id": "pietertje-den-ouden",
+   "name": "Pietertje den Ouden",
+   "relation": "4x great-grandmother",
+   "tag": "Barendrecht to Schiedam",
+   "dates": "c. 1783–1852",
+   "line": "geerts",
+   "x": 7604,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born at Barendrecht about October 1783, daughter of Arij den Ouden and Elisabeth Molenaar. She died at Schiedam on April 19, 1852, aged 68.",
+   "sources": [
+    "b1852d",
+    "b1849"
+   ],
+   "born": "About October 1783",
+   "died": "April 19, 1852"
+  },
+  {
+   "id": "arie-bijl",
+   "name": "Arie Bijl",
+   "relation": "5x great-grandfather",
+   "tag": "Schiedam",
+   "dates": "",
+   "line": "geerts",
+   "x": 7104,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as Willem Bijl’s father on his February 1, 1843 Pernis death record.",
+   "sources": [
+    "b1843d"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "annetje-t-hart",
+   "name": "Annetje ’t Hart",
+   "relation": "5x great-grandmother",
+   "tag": "Schiedam",
+   "dates": "",
+   "line": "geerts",
+   "x": 7304,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as Willem Bijl’s mother on his February 1, 1843 Pernis death record.",
+   "sources": [
+    "b1843d"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "arij-den-ouden",
+   "name": "Arij den Ouden",
+   "relation": "5x great-grandfather",
+   "tag": "Barendrecht",
+   "dates": "",
+   "line": "geerts",
+   "x": 7504,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as Pietertje den Ouden’s father on her April 19, 1852 death record.",
+   "sources": [
+    "b1852d"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "elisabeth-molenaar",
+   "name": "Elisabeth Molenaar",
+   "relation": "5x great-grandmother",
+   "tag": "Barendrecht",
+   "dates": "",
+   "line": "geerts",
+   "x": 7704,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as Pietertje den Ouden’s mother on her April 19, 1852 death record.",
+   "sources": [
+    "b1852d"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "jan-janse-prins",
+   "name": "Jan Janse Prins",
+   "relation": "4x great-grandfather",
+   "tag": "Boatman, IJsselmonde",
+   "dates": "1804–1883",
+   "line": "geerts",
+   "x": 8104,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born at IJsselmonde on January 5, 1804, son of Jan Prins and Neeltje Kalkman. A boatman (schipper), he married Hendrikje de Bruijn at Gouderak on November 6, 1825, and died in Schiedam on March 11, 1883, aged 79.",
+   "sources": [
+    "pr1804b",
+    "pr1825m",
+    "pr1883d"
+   ],
+   "born": "January 5, 1804",
+   "died": "March 11, 1883"
+  },
+  {
+   "id": "hendrikje-de-bruijn",
+   "name": "Hendrikje de Bruijn",
+   "relation": "4x great-grandmother",
+   "tag": "Gouderak",
+   "dates": "Born 1806",
+   "line": "geerts",
+   "x": 8804,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born at Gouderak on April 23, 1806, daughter of Willem de Bruijn and Wijntje Schipper. She married Jan Janse Prins at Gouderak in 1825.",
+   "sources": [
+    "pr1825m",
+    "b1849"
+   ],
+   "born": "April 23, 1806",
+   "died": ""
+  },
+  {
+   "id": "jan-prins",
+   "name": "Jan Prins",
+   "relation": "5x great-grandfather",
+   "tag": "Lekkerkerk to Krimpen",
+   "dates": "c. 1770–1843",
+   "line": "geerts",
+   "x": 7904,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born at Lekkerkerk about 1770, son of Willem Bouwense Prins and Teuntje Janse van der Wouden. He married Neeltje Kalkman at IJsselmonde on February 5, 1802, and died at Krimpen aan den IJssel on January 12, 1843, aged 72.",
+   "sources": [
+    "pr1802m",
+    "pr1843d"
+   ],
+   "born": "About 1770",
+   "died": "January 12, 1843"
+  },
+  {
+   "id": "neeltje-kalkman",
+   "name": "Neeltje Kalkman",
+   "relation": "5x great-grandmother",
+   "tag": "IJsselmonde",
+   "dates": "Died 1856",
+   "line": "geerts",
+   "x": 8304,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born at IJsselmonde, daughter of Jan Kalkman and Johanna van der Handel. She married Jan Prins in 1802 and died at Krimpen aan den IJssel on February 3, 1856.",
+   "sources": [
+    "pr1802m",
+    "pr1856d"
+   ],
+   "born": "",
+   "died": "February 3, 1856"
+  },
+  {
+   "id": "willem-prins",
+   "name": "Willem Bouwense Prins",
+   "relation": "6x great-grandfather",
+   "tag": "Lekkerkerk",
+   "dates": "",
+   "line": "geerts",
+   "x": 7804,
+   "gen": -8,
+   "status": "confirmed",
+   "living": false,
+   "note": "Patronymic son of a Bouwen Prins; named as father on Jan Prins’s 1843 death and husband on Teuntje van der Wouden’s 1818 death.",
+   "sources": [
+    "pr1843d",
+    "pr1818d"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "teuntje-van-der-wouden",
+   "name": "Teuntje van der Wouden",
+   "relation": "6x great-grandmother",
+   "tag": "Lekkerkerk",
+   "dates": "c. 1730–1818",
+   "line": "geerts",
+   "x": 8004,
+   "gen": -8,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born at Lekkerkerk about 1730; died at IJsselmonde on December 29, 1818, aged over 88.",
+   "sources": [
+    "pr1818d",
+    "pr1843d"
+   ],
+   "born": "About 1730",
+   "died": "December 29, 1818"
+  },
+  {
+   "id": "jan-kalkman",
+   "name": "Jan Kalkman",
+   "relation": "6x great-grandfather",
+   "tag": "IJsselmonde",
+   "dates": "",
+   "line": "geerts",
+   "x": 8204,
+   "gen": -8,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as Neeltje Kalkman’s father on her February 3, 1856 Krimpen aan den IJssel death record.",
+   "sources": [
+    "pr1856d"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "johanna-van-der-handel",
+   "name": "Johanna van der Handel",
+   "relation": "6x great-grandmother",
+   "tag": "IJsselmonde",
+   "dates": "",
+   "line": "geerts",
+   "x": 8404,
+   "gen": -8,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as Neeltje Kalkman’s mother on her February 3, 1856 death record.",
+   "sources": [
+    "pr1856d"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "willem-de-bruijn",
+   "name": "Willem de Bruijn",
+   "relation": "5x great-grandfather",
+   "tag": "Gouderak",
+   "dates": "c. 1771–1835",
+   "line": "geerts",
+   "x": 8704,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born about 1771, son of Abraham de Bruijn and Hendrikje de Gier. He died at Gouderak on November 21, 1835, aged 64.",
+   "sources": [
+    "br1835d",
+    "pr1825m"
+   ],
+   "born": "About 1771",
+   "died": "November 21, 1835"
+  },
+  {
+   "id": "wijntje-schipper",
+   "name": "Wijntje Schipper",
+   "relation": "5x great-grandmother",
+   "tag": "Gouderak",
+   "dates": "",
+   "line": "geerts",
+   "x": 8904,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Of Gouderak; named as Hendrikje de Bruijn’s mother on her 1825 marriage record.",
+   "sources": [
+    "pr1825m"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "abraham-de-bruijn",
+   "name": "Abraham de Bruijn",
+   "relation": "6x great-grandfather",
+   "tag": "Gouderak",
+   "dates": "",
+   "line": "geerts",
+   "x": 8604,
+   "gen": -8,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as Willem de Bruijn’s father on his November 21, 1835 Gouderak death record.",
+   "sources": [
+    "br1835d"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "hendrikje-de-gier",
+   "name": "Hendrikje de Gier",
+   "relation": "6x great-grandmother",
+   "tag": "Gouderak",
+   "dates": "",
+   "line": "geerts",
+   "x": 8804,
+   "gen": -8,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as Willem de Bruijn’s mother on his November 21, 1835 Gouderak death record.",
+   "sources": [
+    "br1835d"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "arij-gijze",
+   "name": "Arij Gijze",
+   "relation": "4x great-grandfather",
+   "tag": "Schiedam to Rotterdam",
+   "dates": "c. 1795–1859",
+   "line": "geerts",
+   "x": 9204,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born at Schiedam about April 1795, son of Hermanus Gijze and Adriana Verdoes; his family surname shifted from Gijze/Gijsbers to Gijsen in Rotterdam. He married Anna Catharina Beekmeijer in Rotterdam on November 25, 1818, and died there on February 6, 1859, aged 63.",
+   "sources": [
+    "gi1818m",
+    "gi1859d"
+   ],
+   "born": "About April 1795",
+   "died": "February 6, 1859"
+  },
+  {
+   "id": "anna-beekmeijer",
+   "name": "Anna Catharina Beekmeijer",
+   "relation": "4x great-grandmother",
+   "tag": "Rotterdam",
+   "dates": "1794–1864",
+   "line": "geerts",
+   "x": 9604,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "note": "Baptised in Rotterdam on November 16, 1794, daughter of Hendrik Beekmeijer and Jacomijntje Ivens. She married Arij Gijze in 1818 and died in Rotterdam on November 2, 1864, aged 70.",
+   "sources": [
+    "gi1794b",
+    "gi1818m",
+    "gi1864d"
+   ],
+   "born": "Baptized November 16, 1794",
+   "died": "November 2, 1864"
+  },
+  {
+   "id": "hermanus-gijze",
+   "name": "Hermanus Gijze",
+   "relation": "5x great-grandfather",
+   "tag": "Hillegersberg to Rotterdam",
+   "dates": "1771–1823",
+   "line": "geerts",
+   "x": 9104,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Baptised Hermanus Gijsbers at Hillegersberg on October 13, 1771, son of Cornelis Gijsbers and Aagje Tilburg. Husband of Adriana Verdoes; he died in Rotterdam on January 8, 1823.",
+   "sources": [
+    "gi1771b",
+    "gi1823d",
+    "gi1818m"
+   ],
+   "born": "Baptized October 13, 1771",
+   "died": "January 8, 1823"
+  },
+  {
+   "id": "adriana-verdoes",
+   "name": "Adriana Verdoes",
+   "relation": "5x great-grandmother",
+   "tag": "Rotterdam",
+   "dates": "",
+   "line": "geerts",
+   "x": 9304,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Wife of Hermanus Gijze and mother of Arij Gijze, named in Arij’s 1818 marriage and Hermanus’s 1823 death.",
+   "sources": [
+    "gi1818m",
+    "gi1823d"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "cornelis-gijze",
+   "name": "Cornelis Gijsbers",
+   "relation": "6x great-grandfather",
+   "tag": "Hillegersberg",
+   "dates": "",
+   "line": "geerts",
+   "x": 9004,
+   "gen": -8,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as Hermanus Gijsbers’s father on his 1771 Hillegersberg baptism and 1823 Rotterdam death.",
+   "sources": [
+    "gi1771b",
+    "gi1823d"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "aagje-tilburg",
+   "name": "Aagje Tilburg",
+   "relation": "6x great-grandmother",
+   "tag": "Hillegersberg",
+   "dates": "",
+   "line": "geerts",
+   "x": 9204,
+   "gen": -8,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as Hermanus Gijsbers’s mother on his 1771 Hillegersberg baptism.",
+   "sources": [
+    "gi1771b"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "hendrik-beekmeijer",
+   "name": "Hendrik Beekmeijer",
+   "relation": "5x great-grandfather",
+   "tag": "Rotterdam",
+   "dates": "c. 1762–1802",
+   "line": "geerts",
+   "x": 9504,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born about 1762; father of Anna Catharina Beekmeijer. He died in Rotterdam on March 2, 1802, aged 40.",
+   "sources": [
+    "gi1794b",
+    "gi1802d"
+   ],
+   "born": "About 1762",
+   "died": "March 2, 1802"
+  },
+  {
+   "id": "jacomijntje-ivens",
+   "name": "Jacomijntje Ivens",
+   "relation": "5x great-grandmother",
+   "tag": "Rotterdam",
+   "dates": "1766–1845",
+   "line": "geerts",
+   "x": 9704,
+   "gen": -7,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born in Rotterdam on June 15, 1766, daughter of Jacobus Ivens and Maria de Keizer. Widow of Hendrik Beekmeijer; she died in Rotterdam on July 26, 1845, aged 79.",
+   "sources": [
+    "gi1794b",
+    "gi1845d"
+   ],
+   "born": "June 15, 1766",
+   "died": "July 26, 1845"
+  },
+  {
+   "id": "jacobus-ivens",
+   "name": "Jacobus Ivens",
+   "relation": "6x great-grandfather",
+   "tag": "Rotterdam",
+   "dates": "",
+   "line": "geerts",
+   "x": 9604,
+   "gen": -8,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as Jacomijntje Ivens’s father on her July 26, 1845 Rotterdam death record.",
+   "sources": [
+    "gi1845d"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "maria-de-keizer",
+   "name": "Maria de Keizer",
+   "relation": "6x great-grandmother",
+   "tag": "Rotterdam",
+   "dates": "",
+   "line": "geerts",
+   "x": 9804,
+   "gen": -8,
+   "status": "confirmed",
+   "living": false,
+   "note": "Named as Jacomijntje Ivens’s mother on her July 26, 1845 Rotterdam death record.",
+   "sources": [
+    "gi1845d"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "jan-schipper",
+   "name": "Jan Schipper",
+   "relation": "4x great-grandfather",
+   "tag": "Rotterdam",
+   "dates": "",
+   "line": "geerts",
+   "x": 9804,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "note": "Husband of Leentje van Tiggelen and father of Pieternella Cornelia Schipper (born 1824 in Rotterdam).",
+   "sources": [
+    "gi1824b",
+    "gi1846"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "leentje-van-tiggelen",
+   "name": "Leentje van Tiggelen",
+   "relation": "4x great-grandmother",
+   "tag": "Schiedam to Rotterdam",
+   "dates": "Born 1789",
+   "line": "geerts",
+   "x": 10004,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born at Schiedam on December 27, 1789; recorded in Rotterdam’s 1850–1862 population register and on her daughter Pieternella’s 1824 birth and 1846 marriage.",
+   "sources": [
+    "gi1850p",
+    "gi1824b",
+    "gi1846"
+   ],
+   "born": "December 27, 1789",
    "died": ""
   }
  ],
@@ -3299,6 +6074,576 @@
    ],
    "children": [
     "pieternella-gijsen"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "william-lemee-sr",
+    "lavinia-lemee"
+   ],
+   "children": [
+    "william-lemee"
+   ],
+   "line": "lemee"
+  },
+  {
+   "partners": [
+    "dirk-van-der-aa",
+    "helena-de-kort"
+   ],
+   "children": [
+    "elisabeth-van-der-aa"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "paulus-pijnenborgh",
+    "anna-cornelis-stoops"
+   ],
+   "children": [
+    "adriana-pijnenborg"
+   ],
+   "line": "geerts",
+   "others": [
+    "Michael (born 1717)",
+    "Wilhelmus (1726–1731)",
+    "Petrus (buried 1748)"
+   ]
+  },
+  {
+   "partners": [
+    "antonia-van-beek",
+    "adrianus-van-oers"
+   ],
+   "children": [
+    "jacobus-van-oers"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "marinus-vergouwen",
+    "maria-oonincx"
+   ],
+   "children": [
+    "dimphina-vergouwen"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "paulus-van-oers",
+    "maria-vergouwen"
+   ],
+   "children": [
+    "adrianus-van-oers"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "adriaan-van-beek",
+    "adriana-van-loenhout"
+   ],
+   "children": [
+    "antonia-van-beek"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "pieter-vergouwen",
+    "cornelia-claassen"
+   ],
+   "children": [
+    "marinus-vergouwen"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "dingeman-oonincx",
+    "catharina-verschuren"
+   ],
+   "children": [
+    "maria-oonincx"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "cornelis-vergouwen",
+    "johanna-van-overveld"
+   ],
+   "children": [
+    "maria-vergouwen",
+    "pieter-vergouwen"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "marijn-claassen"
+   ],
+   "children": [
+    "cornelia-claassen"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "adriaan-oonincx",
+    "joanna-geerts"
+   ],
+   "children": [
+    "dingeman-oonincx"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "cornelis-verschuren",
+    "maria-takx"
+   ],
+   "children": [
+    "catharina-verschuren"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "cornelis-takx",
+    "cornelia-takcx"
+   ],
+   "children": [
+    "maria-takx"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "cornelia-verharen"
+   ],
+   "children": [
+    "jan-baptist-jansen"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "johannes-stoops",
+    "cornelia-verhulst"
+   ],
+   "children": [
+    "pitronella-stoops"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "cornelis-stoops",
+    "elisabeth-roelen"
+   ],
+   "children": [
+    "johannes-stoops"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "joannes-stoops",
+    "dimphna-van-beeck"
+   ],
+   "children": [
+    "cornelis-stoops"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "mathijs-verheijen",
+    "johanna-van-tilborg"
+   ],
+   "children": [
+    "adriaan-verheijen"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "peter-verhoeven",
+    "petronella-segers"
+   ],
+   "children": [
+    "adriana-verhoeven"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "adriaan-verheijen-sr",
+    "anna-van-reuth"
+   ],
+   "children": [
+    "mathijs-verheijen"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "cornelis-van-tilborg",
+    "johanna-stoops"
+   ],
+   "children": [
+    "johanna-van-tilborg"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "claas-kop-sr",
+    "cornelia-van-tol"
+   ],
+   "children": [
+    "klaas-kop"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "paulus-kop",
+    "catharina-van-der-heijden"
+   ],
+   "children": [
+    "claas-kop-sr"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "jan-van-tol",
+    "lena-van-ratingen"
+   ],
+   "children": [
+    "cornelia-van-tol"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "cornelia-van-heyningen"
+   ],
+   "children": [
+    "jan-van-tol"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "willemina-verstraaten"
+   ],
+   "children": [
+    "lena-van-ratingen"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "joannes-bouwman",
+    "catharina-van-zijp"
+   ],
+   "children": [
+    "elisabeth-bouwman"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "hendrik-bouwman",
+    "anna-dams"
+   ],
+   "children": [
+    "joannes-bouwman"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "pieter-van-zijp",
+    "sara-filis"
+   ],
+   "children": [
+    "catharina-van-zijp"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "cornelis-van-zijp",
+    "grietje-uijen"
+   ],
+   "children": [
+    "pieter-van-zijp"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "pieter-uijen",
+    "grietje-limbeek"
+   ],
+   "children": [
+    "grietje-uijen"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "jacobus-filis",
+    "kaatje-van-den-berg"
+   ],
+   "children": [
+    "sara-filis"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "johannes-eeldert",
+    "petronella-du-cler"
+   ],
+   "children": [
+    "abraham-eeldert"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "adolf-eeldert",
+    "anna-bouman"
+   ],
+   "children": [
+    "johannes-eeldert"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "abram-du-cler",
+    "jannetje-secreve"
+   ],
+   "children": [
+    "petronella-du-cler"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "hendrik-de-haan",
+    "maria-den-hoed"
+   ],
+   "children": [
+    "willemina-de-haan"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "hendrik-de-haan-sr",
+    "catharina-contersie"
+   ],
+   "children": [
+    "hendrik-de-haan"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "casper-de-haan"
+   ],
+   "children": [
+    "hendrik-de-haan-sr"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "jan-contersie",
+    "maria-poortman"
+   ],
+   "children": [
+    "catharina-contersie"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "jan-den-hoed",
+    "willemijntje-de-ros"
+   ],
+   "children": [
+    "maria-den-hoed"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "catharina-van-yseldoorn"
+   ],
+   "children": [
+    "willemijntje-de-ros"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "willem-bijl",
+    "pietertje-den-ouden"
+   ],
+   "children": [
+    "simon-bijl"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "arie-bijl",
+    "annetje-t-hart"
+   ],
+   "children": [
+    "willem-bijl"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "arij-den-ouden",
+    "elisabeth-molenaar"
+   ],
+   "children": [
+    "pietertje-den-ouden"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "jan-janse-prins",
+    "hendrikje-de-bruijn"
+   ],
+   "children": [
+    "wijntje-prins"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "jan-prins",
+    "neeltje-kalkman"
+   ],
+   "children": [
+    "jan-janse-prins"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "willem-prins",
+    "teuntje-van-der-wouden"
+   ],
+   "children": [
+    "jan-prins"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "jan-kalkman",
+    "johanna-van-der-handel"
+   ],
+   "children": [
+    "neeltje-kalkman"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "willem-de-bruijn",
+    "wijntje-schipper"
+   ],
+   "children": [
+    "hendrikje-de-bruijn"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "abraham-de-bruijn",
+    "hendrikje-de-gier"
+   ],
+   "children": [
+    "willem-de-bruijn"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "arij-gijze",
+    "anna-beekmeijer"
+   ],
+   "children": [
+    "hermanus-gijsen"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "hermanus-gijze",
+    "adriana-verdoes"
+   ],
+   "children": [
+    "arij-gijze"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "cornelis-gijze",
+    "aagje-tilburg"
+   ],
+   "children": [
+    "hermanus-gijze"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "hendrik-beekmeijer",
+    "jacomijntje-ivens"
+   ],
+   "children": [
+    "anna-beekmeijer"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "jacobus-ivens",
+    "maria-de-keizer"
+   ],
+   "children": [
+    "jacomijntje-ivens"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "jan-schipper",
+    "leentje-van-tiggelen"
+   ],
+   "children": [
+    "pieternella-schipper"
    ],
    "line": "geerts"
   }
