@@ -324,7 +324,7 @@
       "url": "https://www.familysearch.org/en/tree/person/details/MG2V-N61"
     },
     "laird": {
-      "title": "EM Plastic sold to Laird Plastics, Canadian Plastics, 2013",
+      "title": "EM Plastic (nine Canadian warehouses) acquired by Laird Plastics, Canadian Plastics (2013)",
       "url": "https://www.canplastics.com/news/ontarios-em-plastic-electric-products-acquired-by-laird-plastics/1002612423/"
     },
     "saturnia": {
@@ -1930,6 +1930,94 @@
     "cwm_ya3in": {
       "title": "Canadian War Museum Artifact 2145068 — Three-inch artillery shell cap manufactured by York Arsenals Ltd., Toronto",
       "url": "https://www.warmuseum.ca/collections/artifact/2145068"
+    },
+    "dir70_milvan": {
+      "title": "Might’s Greater Toronto City Directory (1970), p. 387 — Eugen Meth & Associates, 190 Milvan Dr (Internet Archive)",
+      "url": "https://archive.org/details/torontocitydir1970/page/387/mode/2up"
+    },
+    "dir71_emp": {
+      "title": "Might’s Greater Toronto City Directory (1971), p. 366 — First year under EM Plastic banner at 34 Millwick Dr (Internet Archive)",
+      "url": "https://archive.org/details/torontocitydir1971/page/366/mode/2up"
+    },
+    "dir83_pres": {
+      "title": "Might’s Greater Toronto City Directory (1983), pp. 319 & 456 — Larry Connelly first listed as President & move to 430 Norfinch Dr (Internet Archive)",
+      "url": "https://archive.org/details/torontocitydir1983/page/319/mode/2up"
+    },
+    "dir86_pres": {
+      "title": "Might’s Greater Toronto City Directory (1985/86), p. 286 — Larry Connelly last listed as President of EM Plastic (Internet Archive)",
+      "url": "https://archive.org/details/torontocitydir198586/page/286/mode/2up"
+    },
+    "dir89_lc": {
+      "title": "Might’s Toronto West Directory (1989), p. 199 — Larry Connelly retired at 78 Coral Gable Dr (Internet Archive)",
+      "url": "https://archive.org/details/torontocitydir1989west/page/199/mode/2up"
+    },
+    "dir91_lc": {
+      "title": "Might’s Toronto West Directory (1991), p. 73 — Larry Connelly final confirmed year at 78 Coral Gable Dr (Internet Archive)",
+      "url": "https://archive.org/details/torontocitydir1991west/page/73/mode/2up"
+    },
+    "dir93_lc": {
+      "title": "Might’s Toronto West Directory (1993), p. 111 — 78 Coral Gable Dr vacated (Internet Archive)",
+      "url": "https://archive.org/details/torontocitydir1993west/page/111/mode/2up"
+    },
+    "corp_meth67": {
+      "title": "Eugen Meth & Associates (inc. Jan 27, 1967; renamed EM Plastic Montreal Jul 2, 1970), Corp. 422746 (Corporations Canada)",
+      "url": "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDtls.html?corpId=422746"
+    },
+    "dir44_hn": {
+      "title": "Might’s Toronto City Directory (1944), p. 646 — Holland & Neil Ltd., displays, 474–476 Bathurst St (Internet Archive)",
+      "url": "https://archive.org/details/torontocitydirectory1944/page/n825/mode/2up"
+    },
+    "dir43_maur": {
+      "title": "Might’s Toronto City Directory (1943), p. 868 — Maurice Advertising Ltd. predecessor to Holland & Neil (Internet Archive)",
+      "url": "https://archive.org/details/torontocitydirectory1943/page/n1051/mode/2up"
+    },
+    "clydeships_sat": {
+      "title": "SS Saturnia (1910, Charles Connell & Co., Scotstoun; engined in Govan), Caledonian Maritime Research Trust",
+      "url": "https://www.clydeships.co.uk/view.php?ref=4829"
+    },
+    "pritchard_ts": {
+      "title": "James Pritchard, “Fifty-Six Minesweepers and the Toronto Shipbuilding Company during the Second World War,” The Northern Mariner XVI No. 4 (2006)",
+      "url": "https://www.cnrs-scrn.org/northern_mariner/vol16/tnm_16_4_29-48.pdf"
+    },
+    "dir22_murray": {
+      "title": "Might’s Toronto City Directory (1922), p. 541 — 192–194 Spadina Ave Murray Building co-tenants (Internet Archive)",
+      "url": "https://archive.org/details/torontodirec192200midiuoft/page/n516/mode/2up"
+    },
+    "sp_bc_11c": {
+      "title": "Bridget Connelly (66) & Rose Ann Connelly (17), 1911 Census, Blythswood, Glasgow (ScotlandsPeople)",
+      "url": "https://www.scotlandspeople.gov.uk/record-results/5219960886b2d7f705526e"
+    },
+    "vr13_bell79": {
+      "title": "1913–14 Glasgow Valuation Roll, Ward 9 p. 11 — Bridget Connelly (79 Bell St, £7 5s) & John Whitelaw (79 Bell St, £5) (TheGlasgowStory)",
+      "url": "https://www.theglasgowstory.com/images/TGSV09011.jpg"
+    },
+    "vr13_bazaar": {
+      "title": "1913–14 Glasgow Valuation Roll, Ward 9 p. 10 — City of Glasgow Fruit Bazaar at 73–86 Bell St (TheGlasgowStory)",
+      "url": "https://www.theglasgowstory.com/images/TGSV09010.jpg"
+    },
+    "nrs_1881g": {
+      "title": "1881 Glasgow Census Street Index — Hutchesontown South Wellington St & Urie’s Row (National Records of Scotland)",
+      "url": "https://www.nrscotland.gov.uk/media/hbahyep4/1881-glasgow.pdf"
+    },
+    "nrs_1891g": {
+      "title": "1891 Glasgow Census Street Index — Blackfriars Gallowgate, Graeme St & McFarlane St (National Records of Scotland)",
+      "url": "https://www.nrscotland.gov.uk/media/fvyh0pmr/1891-glasgow.pdf"
+    },
+    "nrs_1901g": {
+      "title": "1901 Glasgow Census Street Index — Blackfriars Moir St & London St (National Records of Scotland)",
+      "url": "https://www.nrscotland.gov.uk/media/mzrhnhga/1901-glasgow.pdf"
+    },
+    "nrs_1911g": {
+      "title": "1911 Glasgow Census Street Index — Blythswood Trongate/Saltmarket & Bell St (National Records of Scotland)",
+      "url": "https://www.nrscotland.gov.uk/media/gs4g0fsn/1911-glasgow.pdf"
+    },
+    "gla_college": {
+      "title": "College Goods Station, High Street, Glasgow (TheGlasgowStory)",
+      "url": "https://www.theglasgowstory.com/image/?inum=TGSE01037"
+    },
+    "gla_dir91": {
+      "title": "Post-Office Annual Glasgow Directory, 1891–92 — St. Alphonsus’ Catholic Church, College Station & Blackfriars Registrar (Internet Archive)",
+      "url": "https://archive.org/details/postofficeannual189192gla"
     }
   },
   "people": [
@@ -2054,14 +2142,18 @@
       "gen": -5,
       "status": "confirmed",
       "living": false,
-      "note": "Born around 1847, John settled in Glasgow with his wife Bridget by 1880 — living first in Hutchesontown, where they raised teenage son Francis and baby daughter Ellen, before moving across the river to Glasgow’s ancient Blackfriars neighbourhood along the High Street.\n\nIn 1891, John and Bridget’s Blackfriars home was lively and full: at forty-four, they shared their flat with eleven-year-old Ellen, twenty-four-year-old Francis, Francis’s nineteen-year-old bride Alice Logan, and their two-year-old grandson, John. John senior had likely passed away before 1901, when widowed Bridget was heading the Blackfriars household on her own and helping raise twelve-year-old John.",
+      "note": "Born around 1847, John settled in Glasgow with his wife Bridget by 1880 — living first on South Wellington Street and Urie’s Row in South Side Hutchesontown in 1881, where they raised teenage son Francis and baby daughter Ellen, before moving across the Clyde to a compact Blackfriars block along Gallowgate, Graeme Street, and McFarlane Street, one block south of the busy College Goods Station (built in the mid-1870s atop the demolished medieval University of Glasgow site).\n\nIn 1891, John and Bridget’s Blackfriars home was lively and full: at forty-four, they shared their flat with eleven-year-old Ellen, twenty-four-year-old Francis, Francis’s nineteen-year-old bride Alice Logan, and their two-year-old grandson, John. John senior had passed away before 1901, when widowed Bridget carried the family forward — first around the corner on Moir Street and London Street raising twelve-year-old John, and later at 79 Bell Street beside Glasgow’s Fruit Bazaar.",
       "sources": [
         "sp_jcsr_81h",
         "sp_ec_80b",
         "sp_fc_91c",
         "sp_bc_01c",
         "irish",
-        "gla_mig"
+        "gla_mig",
+        "nrs_1881g",
+        "nrs_1891g",
+        "gla_college",
+        "gla_dir91"
       ],
       "born": "c. 1847",
       "died": "",
@@ -2087,13 +2179,22 @@
       "gen": -5,
       "status": "confirmed",
       "living": false,
-      "note": "Born around 1845 to 1847, Bridget raised her children Francis and Ellen alongside her husband John across Glasgow’s Hutchesontown and Blackfriars wards — sharing their High Street home with young Francis, his bride Alice Logan, and two-year-old grandson John in 1891.\n\nWhen tragedy struck again and again — losing Francis at twenty-six in 1893, losing her husband John, and seeing young widow Alice remarry in 1897 — Bridget stepped forward with quiet devotion. In 1901, at fifty-six, she and her twenty-one-year-old daughter Ellen were raising twelve-year-old grandson John right in Blackfriars, giving the future Clyde riveter and Toronto grandfather a steady, loving home through the hardest years of his childhood.",
+      "note": "Born around 1845 to 1847, Bridget raised her children Francis and Ellen alongside her husband John in Glasgow — living first on South Wellington Street and Urie’s Row in South Side Hutchesontown in 1881 before moving north of the Clyde to a compact Blackfriars block along Gallowgate, Graeme Street, and McFarlane Street, one block south of the busy College Goods Station. There, in 1891, she and John shared their home with eleven-year-old Ellen, twenty-four-year-old Francis, Francis’s nineteen-year-old bride Alice Logan, and their two-year-old grandson John.\n\nWhen tragedy struck again and again — losing Francis at twenty-six in 1893, losing her husband John, and seeing young widow Alice remarry in 1897 — Bridget stepped forward with quiet devotion. In 1901, at fifty-six, she headed a household on the Moir Street and London Street block just around the corner from St. Alphonsus’ Catholic Church and School, living with her twenty-one-year-old daughter Ellen while raising twelve-year-old grandson John and eight-year-old Rose Ann Connelly through the hardest years of John’s childhood.\n\nRemarkably, Glasgow’s 1911 census and 1913–14 Valuation Roll trace Bridget into her late sixties still anchored at the heart of the old city: renting a £7 5s flat at 79 Bell Street right beside the bustling Glasgow Fruit Bazaar, surrounded by bazaar hawkers, carters, and porters — and literally a two-minute walk across Trongate from newly married grandson John, Margaret, and baby John. In 1913, young Rose Ann — who had grown up beside John under Bridget’s roof — married John Quin Whitelaw, a hawker living two doors away on the very same 79 Bell Street stair.",
       "sources": [
         "sp_jcsr_81h",
         "sp_ec_80b",
         "sp_fc_91c",
         "sp_bc_01c",
-        "annan_gla"
+        "annan_gla",
+        "sp_bc_11c",
+        "vr13_bell79",
+        "vr13_bazaar",
+        "nrs_1881g",
+        "nrs_1891g",
+        "nrs_1901g",
+        "nrs_1911g",
+        "gla_college",
+        "gla_dir91"
       ],
       "born": "c. 1845–1847",
       "died": "",
@@ -2379,7 +2480,7 @@
       "gen": -4,
       "status": "confirmed",
       "living": false,
-      "note": "Born around 1866 or 1867 to John and Bridget Connelly, Francis grew up in Glasgow alongside his much younger sister Ellen, living in Hutchesontown as a teenager before the family settled in Blackfriars off the High Street. In 1888 he married seventeen-year-old Alice Logan in Calton, and the next year they welcomed their son John in Blackfriars — where, in 1891, young Francis, Alice, and two-year-old John all lived right under his parents’ roof with John, Bridget, and eleven-year-old Ellen.\n\nThe very year Francis and Alice wed, Glasgow’s chief medical officer delivered a famous lecture titled Life in One Room, warning that overcrowding in the city’s oldest tenements was cutting working lives terribly short. Blackfriars was one of the hardest-hit wards in Glasgow: many flats were “ticketed houses,” with small tin plates nailed to their doors fixing the legal number of sleepers and letting inspectors knock at any hour of the night. City health figures from the era show Blackfriars carried more than triple the death rate of wealthy Kelvinside, with lung illnesses claiming nearly a third of all lives, infectious fevers running seven times higher, and fewer than one in five residents living past sixty. Francis paid that steep price himself, dying in Blackfriars in 1893 at just twenty-six — leaving twenty-one-year-old Alice widowed and four-year-old John to grow up without his father.",
+      "note": "Born around 1866 or 1867 to John and Bridget Connelly, Francis grew up in Glasgow alongside his much younger sister Ellen, living on South Wellington Street and Urie’s Row in South Side Hutchesontown as a teenager in 1881 before the family settled north of the Clyde on the Gallowgate, Graeme Street, and McFarlane Street block in Blackfriars — one block south of College Goods Station and just around the corner from St. Alphonsus’ Catholic Church. In 1888 he married seventeen-year-old Alice Logan in Calton, and the next year they welcomed their son John in Blackfriars — where, in 1891, young Francis, Alice, and two-year-old John all lived right under his parents’ roof with John, Bridget, and eleven-year-old Ellen.\n\nThe very year Francis and Alice wed, Glasgow’s chief medical officer delivered a famous lecture titled Life in One Room, warning that overcrowding in the city’s oldest tenements was cutting working lives terribly short. Blackfriars was one of the hardest-hit wards in Glasgow: many flats were “ticketed houses,” with small tin plates nailed to their doors fixing the legal number of sleepers and letting inspectors knock at any hour of the night. City health figures from the era show Blackfriars carried more than triple the death rate of wealthy Kelvinside, with lung illnesses claiming nearly a third of all lives, infectious fevers running seven times higher, and fewer than one in five residents living past sixty. Francis paid that steep price himself, dying in Blackfriars in 1893 at just twenty-six — leaving twenty-one-year-old Alice widowed and four-year-old John to grow up without his father.",
       "sources": [
         "sp_jcsr_81h",
         "sp_fc_al_m",
@@ -2389,7 +2490,11 @@
         "a_john",
         "irish",
         "russell_1888",
-        "gla_chal11"
+        "gla_chal11",
+        "nrs_1881g",
+        "nrs_1891g",
+        "gla_college",
+        "gla_dir91"
       ],
       "born": "c. 1866–1867",
       "died": "1893, Blackfriars, Glasgow, Scotland",
@@ -2724,7 +2829,7 @@
       "gen": -3,
       "status": "confirmed",
       "living": false,
-      "note": "Born in Glasgow’s Blackfriars district in 1889 to Francis Connelly and Alice Logan, John knew heartbreak early — losing his father at just four years old in 1893. After his mother remarried James Clegg in 1897, twelve-year-old John stayed right in Blackfriars, raised in a warm household headed by his widowed grandmother Bridget Connelly (fifty-six) and his twenty-one-year-old aunt Ellen. Growing up in Glasgow’s Irish Catholic working-class East End, he married Margaret Malone in Dennistoun in 1908 and built a young family in Blythswood by 1911. Their Scottish-born children arrived across Glasgow and Clydebank: John in Calton in 1909, Edward in Blythswood in 1911, baby daughter Margaret in Old Kilpatrick in 1917 (likely lost in infancy in 1918), and Francis Anthony in 1919.\n\nThose wartime Clydebank years put John and Margaret at the fever pitch of the First World War. Yards from the river, John Brown & Company was hammering together the 860-foot armoured hull of the battlecruiser HMS Hood (whose keel had been laid on September 1, 1916), while neighbouring Dalmuir turned out warships around the clock. Towering over the town stood the 200-foot four-faced clock tower of the Singer Sewing Machine factory — then the largest factory in the world, with five-ton clock faces that took four men fifteen minutes twice a week to wind — whose 14,000 workers (roughly seven in ten women by war’s end) turned out 303 million artillery shells, fuses, grenades, aeroplane parts, and even 361,000 horseshoes. Tens of thousands of war workers flooded Clydebank and Old Kilpatrick, squeezing housing so tightly that Clydeside tenants forced Parliament to freeze rents at 1914 levels.\n\nJohn came of age in the Clyde shipyards’ famed “Black Squad,” where piecework riveting teams hammered red-hot rivets inside deafening steel hulls — and where Glasgow erupted during the 1919 Forty Hours Strike and “Bloody Friday” in George Square. A brown-haired, brown-eyed tradesman with a fresh complexion, he sailed from Glasgow aboard the SS Saturnia on August 6, 1920 under Britain’s postwar Free Passage Scheme for ex-service families, landing at Quebec on August 15 — eleven years to the day before his son Larry was born. With him came Margaret and their three young sons, John (10), Edward (9), and one-year-old Francis. Carrying £30 in cash just three months before Canada raised the landing-money requirement for tradesmen tenfold to $250, he gave his brother-in-law Edward Malone at 38 Graham Square in Glasgow as his closest tie back home and headed for Margaret’s brother-in-law Hugh Hegarty at 15 Fisken Avenue in Toronto.\n\nIn Toronto, the family moved into company housing at 49 Cameron Street in St. Mary’s Parish — whose Bathurst Street church was built over unmarked 1832–34 cholera graves — right behind Murray Printing’s brand-new six-storey, 60,000-square-foot plant at 192–194 Spadina Avenue. Built in 1920–21 for $250,000, the plant printed huge runs of Eaton’s mail-order catalogues even as owner Douglas Murray helped lead Toronto’s printing employers through the fierce 1921–24 44-Hour Workweek Printers’ Strike. Qualified as a British subject to fire industrial boilers above 50 horsepower under Ontario’s stationary-engineer rules, John lived at 49 Cameron through 1940 as his older boys went to work nearby: John Jr. at Artistic Embroidery, Sunshine Co., and Murray Printing; Edward as a garment cutter at Doherty Manufacturing at 310–316 Spadina right through the 1930 and 70-day 1931 Spadina Dressmakers’ Strikes; and Frank still at home in 1939.\n\nAfter leaving Cameron Street around 1940–41, John moved two blocks south to 10 Brant Place and returned to shipbuilding during the Second World War, working at the federally run Toronto Shipbuilding yards at Fleet Street and Spadina Quay in 1943. That exact year those waterfront slipways turned out 225-foot Royal Navy Algerine-class fleet minesweepers — among them HMS Friendship (completed September 15, 1943), which swept Gold Beach for D-Day before striking a German mine off Normandy in July 1944, and HMS Regulus (laid down in April and launched in September 1943), which sank in 46 minutes after hitting a mine in the Corfu Channel in January 1945. In 1944, John stayed on at 10 Brant Place working as a silk-screen printer for Holland & Neil while sharing the house with his son-in-law William Menton, who was serving on Second World War active duty before returning to drive trucks across Toronto from John, Stewart, and Cameron Streets. The next generation kept their own West End anchors close by: eldest son John Connelly Jr. settled for twenty-one years at 83 Hook Avenue in the Junction — moving from Tip Top Tailors to a postal clerk’s counter — while younger son Leonard drove for Motorways and Overland Express from 42 Cameron Street. Number 49 Cameron vanished behind 192 Spadina by 1967, and the west side of the street was cleared the following year for Alexandra Park. John died in 1953 and is buried at Mount Hope Cemetery.",
+      "note": "Born in Glasgow’s Blackfriars district in 1889 to Francis Connelly and Alice Logan, John knew heartbreak early — losing his father at just four years old in 1893. After his mother remarried James Clegg in 1897, twelve-year-old John stayed right in Blackfriars, raised on the Moir Street and London Street block around the corner from St. Alphonsus’ Catholic Church and its newly expanded Charlotte Street school in a warm household headed by his widowed grandmother Bridget Connelly (fifty-six) alongside his twenty-one-year-old aunt Ellen and eight-year-old Rose Ann. Growing up in Glasgow’s Irish Catholic working-class East End, he married Margaret Malone in Dennistoun in 1908 and built a young family by 1911 in the municipal model tenements along Trongate, Saltmarket, King Street, and Chisholm Street — literally a two-minute walk across Trongate from grandmother Bridget’s flat at 79 Bell Street. Their Scottish-born children arrived across Glasgow and Clydebank: John in Calton in 1909, Edward in Blythswood in 1911, baby daughter Margaret in Old Kilpatrick in 1917 (likely lost in infancy in 1918), and Francis Anthony in 1919.\n\nThose wartime Clydebank years put John and Margaret at the fever pitch of the First World War. Yards from the river, John Brown & Company was hammering together the 860-foot armoured hull of the battlecruiser HMS Hood (whose keel had been laid on September 1, 1916), while neighbouring Dalmuir turned out warships around the clock. Towering over the town stood the 200-foot four-faced clock tower of the Singer Sewing Machine factory — then the largest factory in the world, with five-ton clock faces that took four men fifteen minutes twice a week to wind — whose 14,000 workers (roughly seven in ten women by war’s end) turned out 303 million artillery shells, fuses, grenades, aeroplane parts, and even 361,000 horseshoes. Tens of thousands of war workers flooded Clydebank and Old Kilpatrick, squeezing housing so tightly that Clydeside tenants forced Parliament to freeze rents at 1914 levels.\n\nJohn came of age in the Clyde shipyards’ famed “Black Squad,” where piecework riveting teams hammered red-hot rivets inside deafening steel hulls — and where Glasgow erupted during the 1919 Forty Hours Strike and “Bloody Friday” in George Square. A brown-haired, brown-eyed tradesman with a fresh complexion, he sailed from Glasgow aboard the SS Saturnia on August 6, 1920 under Britain’s postwar Free Passage Scheme for ex-service families — a Clyde-built liner launched at Scotstoun and engined in Govan in 1910 that had carried British troops across the Channel to Boulogne and to Gallipoli during the First World War — landing at Quebec on August 15, eleven years to the day before his son Larry was born. With him came Margaret and their three young sons, John (10), Edward (9), and one-year-old Francis. Carrying £30 in cash just three months before Canada raised the landing-money requirement for tradesmen tenfold to $250, he gave his brother-in-law Edward Malone at 38 Graham Square in Glasgow as his closest tie back home and headed for Margaret’s brother-in-law Hugh Hegarty at 15 Fisken Avenue in Toronto.\n\nIn Toronto, the family moved into company housing at 49 Cameron Street in St. Mary’s Parish — whose Bathurst Street church was built over unmarked 1832–34 cholera graves — directly behind Murray Printing’s brand-new six-storey, 60,000-square-foot plant at 192–194 Spadina Avenue. Built in 1920–21 for $250,000 on a 60-by-210-foot lot running straight back from Spadina to Cameron Street (sharing its upper two floors with wholesale tailors Wm. H. Leishman & Co.), the pressroom sat right behind the family’s doorstep and printed huge runs of Eaton’s mail-order catalogues even as owner Douglas Murray helped lead Toronto’s printing employers through the fierce 1921–24 44-Hour Workweek Printers’ Strike. Qualified as a British subject to fire industrial boilers above 50 horsepower under Ontario’s stationary-engineer rules, John lived at 49 Cameron through 1940 as his older boys went to work nearby: John Jr. at Artistic Embroidery, Sunshine Co., and Murray Printing; Edward as a garment cutter at Doherty Manufacturing at 310–316 Spadina right through the 1930 and 70-day 1931 Spadina Dressmakers’ Strikes; and Frank still at home in 1939.\n\nAfter leaving Cameron Street around 1940–41, John moved two blocks south to 10 Brant Place and returned to shipbuilding during the Second World War, walking south to the federally run Toronto Shipbuilding yards at 435 Fleet Street at the foot of Spadina in 1943. Reaching a wartime peak of roughly 4,500 to 5,000 workers in July 1943 — the largest shipyard on the Canadian Great Lakes, launching a minesweeper roughly every three weeks (56 in total, including 40 Algerine-class vessels) before Redfern Construction assumed management that August — those slipways turned out 225-foot Royal Navy fleet minesweepers including HMS Persian (launched in February and completed in November 1943), HMS Friendship (completed September 15, 1943), which swept Gold Beach for D-Day before striking a German mine off Normandy in July 1944, and HMS Regulus (launched September 1943), later lost in the Corfu Channel in January 1945. In 1944 — his final appearance in Toronto city directories — John stayed at 10 Brant Place working as a silk-screen printer for Holland & Neil Ltd. at 474–476 Bathurst Street, a retail display and sign-printing firm (ancestor of today’s Holland & Crosby), fifteen years before his youngest son Larry launched his own national career in Toronto’s sign-supply and plastics display industry. That same year he shared the Brant Place house with his son-in-law William Menton, who was serving on active duty before returning to drive trucks across Toronto from John, Stewart, and Cameron Streets. The next generation kept their own West End anchors close by: eldest son John Connelly Jr. settled for twenty-one years at 83 Hook Avenue in the Junction — moving from Tip Top Tailors to a postal clerk’s counter — while younger son Leonard drove for Motorways and Overland Express from 42 Cameron Street. Number 49 Cameron vanished behind 192 Spadina by 1967, and the west side of the street was cleared the following year for Alexandra Park. John died in 1953 and is buried at Mount Hope Cemetery.",
       "sources": [
         "john",
         "a_john",
@@ -2778,7 +2883,15 @@
         "dir54_wm",
         "dir55_jcjr",
         "dir68_jcjr",
-        "dir61_lc"
+        "dir61_lc",
+        "dir44_hn",
+        "dir43_maur",
+        "clydeships_sat",
+        "pritchard_ts",
+        "dir22_murray",
+        "nrs_1901g",
+        "nrs_1911g",
+        "vr13_bell79"
       ],
       "born": "1889, Blackfriars, Glasgow, Scotland",
       "died": "1953",
@@ -2796,6 +2909,16 @@
           "url": "/family-tree/media/singer-clydebank-1918.jpg",
           "caption": "Inside the vast Singer Manufacturing Company works in Clydebank in 1918, converted from sewing machines to machining fifteen-inch artillery shells — painted at the exact height of the First World War while riveter John Connelly and Margaret Malone lived right beside the Clydebank yards.",
           "credit": "Anna Airy (1918), Imperial War Museums / Wikimedia Commons (Public Domain)"
+        },
+        {
+          "url": "/family-tree/media/hms-persian-toronto-1943.jpg",
+          "caption": "The Algerine-class fleet minesweeper HMS Persian — launched in February 1943 and completed that November at the Toronto Shipbuilding yards where Clyde-born riveter John Connelly worked that very year — photographed in wartime camouflage after crossing the Atlantic right back to Greenock on the River Clyde.",
+          "credit": "Lt. S. J. Beadell, Royal Navy official photographer (c. 1943–44), Imperial War Museums / Wikimedia Commons (Public Domain)"
+        },
+        {
+          "url": "/family-tree/media/spadina-fleet-streetcar-1943.jpg",
+          "caption": "A southbound streetcar marked Fleet–Spadina passing Shopsowitz’s Delicatessen on Spadina Avenue in 1943 — the exact corridor connecting Murray Printing and Cameron Street straight down to the Fleet Street shipyards where John Connelly worked that year.",
+          "credit": "Unknown photographer (1943), Wikimedia Commons (Public Domain)"
         }
       ]
     },
@@ -2995,7 +3118,7 @@
       "gen": -2,
       "status": "confirmed",
       "living": false,
-      "note": "His full first name was Lawrence, though everyone knew him as Larry. The youngest of the eight surviving Connelly children, he grew up at 49 Cameron Street in downtown Toronto’s St. Mary’s Parish — where the church at Bathurst and Adelaide stood above unmarked 1832–34 cholera graves, with St. Mary’s Separate School on McDonnell Square and Ogden Public School a block away. As a young man, his addresses traced postwar Toronto’s rapid outward boom: driving for Diamond Taxi from an Annex rooming house at 65 Walmer Road in 1954 — the same year Canada’s first subway opened on Yonge Street and Hurricane Hazel devastated the Humber Valley — before moving into a new Bathurst Manor walk-up at 3851 Bathurst Street in 1955, and then a brand-new Scarborough bungalow at 64 Waringstown Drive in Wexford-Maryvale from 1956 to 1960 while working for Canadian Westinghouse Supply. After losing his first wife Violet in 1958, he married Eleanor LeMee between late 1958 and 1964.\n\nFrom there, Larry built a remarkable career in Canada’s plastics and sign-supply industry. He joined Acme Electric Supply in 1959 — a company that had earlier shared 387 Dundas Street East with manufacturers’ agent Eugen Meth and moved west to Industry Street in York Township in 1962 — rising to general manager of Acme Electric at 12 LePage Court in Downsview by 1966 and vice-president of Eugene Meth & Associates by 1969–70. On August 15, 1967 — his 36th birthday — EM Plastic & Electric Products was incorporated, putting Larry on a five-member national board alongside Otto Röhm (son and successor of the German chemist who invented Plexiglas®) and Dr. Gerhard Ziener, chief executive of Röhm GmbH in Darmstadt.\n\nFrom at least 1965 onward, Larry made his home at 78 Coral Gable Drive in Weston, tucked right between a fellow EM Plastic director at number 80 and Toronto’s 250-to-350-year-old Heritage Red Oak next door at number 76 (whose neighbouring bungalow was cleared in 2026 to turn the lot into a permanent public parkette around the tree). Working out of 34 Millwick Drive and 430 Norfinch Drive, he served as vice-president, general manager, and president, guiding EM Plastic through its 1981 coast-to-coast amalgamation across Toronto, Montreal, and Vancouver and its 1989 merger with Rotomatic. One former employee summed him up simply as “a boss, a mentor, a friend.” He spent his later years in Bolton, in Caledon.",
+      "note": "His full first name was Lawrence, though everyone knew him as Larry. The youngest of the eight surviving Connelly children, he grew up at 49 Cameron Street in downtown Toronto’s St. Mary’s Parish — where the church at Bathurst and Adelaide stood above unmarked 1832–34 cholera graves, with St. Mary’s Separate School on McDonnell Square and Ogden Public School a block away. As a young man, his addresses traced postwar Toronto’s rapid outward boom: driving for Diamond Taxi from an Annex rooming house at 65 Walmer Road in 1954 — the same year Canada’s first subway opened on Yonge Street and Hurricane Hazel devastated the Humber Valley — before moving into a new Bathurst Manor walk-up at 3851 Bathurst Street in 1955, and then a brand-new Scarborough bungalow at 64 Waringstown Drive in Wexford-Maryvale from 1956 to 1960 while working for Canadian Westinghouse Supply. After losing his first wife Violet in 1958, he married Eleanor LeMee between late 1958 and 1964.\n\nFrom there, Larry built a remarkable career in Canada’s plastics and sign-supply industry — echoing the silk-screen display shop where his father John had worked in 1944. He joined Acme Electric Supply in 1959 — a firm that had earlier shared 387 Dundas Street East with manufacturers’ agent Eugen Meth and moved west to Industry Street in York Township in 1962 — rising to general manager of Acme Electric at 12 LePage Court in Downsview by 1966 and vice-president of Eugen Meth & Associates at 190 Milvan Drive in Weston by 1970. On August 15, 1967 — his 36th birthday — EM Plastic & Electric Products was incorporated in Toronto alongside its sister Montreal venture (named for Eugen Meth), putting Larry on a five-member national board with next-door neighbour George Lonsway, Otto Röhm (son and successor of the German chemist who invented Plexiglas®), and Dr. Gerhard Ziener, chief executive of Röhm GmbH in Darmstadt.\n\nFor twenty-seven years from at least 1965 through 1991, Larry made his home at 78 Coral Gable Drive in Weston, tucked right between fellow EM Plastic executive George Lonsway at number 80 and Toronto’s 250-to-350-year-old Heritage Red Oak next door at number 76 (whose neighbouring bungalow was cleared in 2026 to create a permanent public parkette around the tree). Leading the Toronto operation as it moved under the EM Plastic banner to 34 Millwick Drive in 1971, he guided the firm through its June 1981 coast-to-coast amalgamation across Toronto, Montreal, and Vancouver, rising to president as the company expanded to 430 Norfinch Drive in 1983. After serving as president into the mid-1980s, he stepped back between 1986 and 1988 — shortly before EM Plastic merged with Rotomatic in 1989 and grew into a nine-warehouse national distributor. One former employee summed him up simply as “a boss, a mentor, a friend.” Between 1991 and 1993, he left Coral Gable Drive and spent his later years in Bolton, in Caledon.",
       "sources": [
         "egan",
         "card",
@@ -3026,7 +3149,15 @@
         "corp_em89",
         "ziener_hb",
         "stmary_chol",
-        "dir65_lc"
+        "dir65_lc",
+        "dir70_milvan",
+        "dir71_emp",
+        "dir83_pres",
+        "dir86_pres",
+        "dir89_lc",
+        "dir91_lc",
+        "dir93_lc",
+        "corp_meth67"
       ],
       "born": "August 15, 1931",
       "died": "September 20, 2012",
@@ -3038,6 +3169,11 @@
           "url": "/family-tree/media/queen-street-west-1958.jpg",
           "caption": "Queen Street West just a block from Cameron Street in April 1958, lined with classic 1950s cars and neighbourhood storefronts along the downtown Toronto streets where Larry grew up.",
           "credit": "City of Toronto Department of Public Works (1958), Wikimedia Commons (Public Domain)"
+        },
+        {
+          "url": "/family-tree/media/yonge-dundas-signs-1959.jpg",
+          "caption": "Yonge Street looking south from Dundas in 1959, lined with illuminated plastic and neon storefronts just blocks west of 387 Dundas Street East — photographed the exact year Larry Connelly joined Acme Electric Supply and began his decades-long career in Canada’s sign-supply and plastics industry.",
+          "credit": "Archives of Ontario (1959), Open Government Licence – Ontario / Wikimedia Commons"
         }
       ]
     },

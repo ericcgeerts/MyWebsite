@@ -1560,13 +1560,13 @@ a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
 const CW=168,CH=96,ROW=196,SQ=1.0,PX=80,TOP=84,END=140,NS='http://www.w3.org/2000/svg',$=s=>document.querySelector(s);
 const NEAR=.82,FAR=.58,FEATURED=[
   ['william-lemee','Killed on Maynard St in the 1917 Halifax Explosion'],
-  ['john-connelly','Raised by grandmother · SS Saturnia · D-Day minesweepers'],
-  ['larry','EM Plastic board with Plexiglas® heirs · 300-year Red Oak'],
+  ['john-connelly','SS Saturnia · D-Day minesweepers · 1944 silk-screen displays'],
+  ['larry','EM Plastic president with Plexiglas® heirs · 300-year Red Oak'],
   ['jacobus-geerts','Liberated in Breda on his exact 26th birthday (Oct 29, 1944)'],
   ['david-rowntree','1857 Upper Canada horse champion · 1,000-person funeral'],
   ['nikolaus-batz','Hessian at Fort Washington · 25-day HMS Delaware storm'],
   ['alphonsus-geerts','WWI 2,000-volt “Wire of Death” border · Roosendaal & Breda'],
-  ['bridget-connelly','Widowed grandmother raising 12-year-old John in Blackfriars'],
+  ['bridget-connelly','Raised grandson John · 79 Bell Street by Glasgow’s Fruit Bazaar'],
   ['pieter-bijl','Schiedam windmills · died the exact same day as his wife (1941)'],
   ['elijah-rowntree','Brickmaker · 1887 homestead · age 66 at WWII York Arsenals'],
   ['john-e-lemee','Sewed sails for Canada’s biggest ship · 1904 midnight fire'],
@@ -1700,7 +1700,7 @@ const sourceBadge=s=>{
 const calm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
 const small=()=>innerWidth<=820;
 
-fetch('/family-tree/people.json?v=45',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
+fetch('/family-tree/people.json?v=46',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
   const by=Object.fromEntries(d.people.map(p=>[p.id,p]));
   const box=$('#scroll'),tree=$('#tree'),panel=$('#panel'),map=$('#map'),mapWrap=$('#mapWrap'),scrim=$('#scrim');
   const gens=d.people.map(p=>p.gen);
