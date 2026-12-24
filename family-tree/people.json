@@ -148,6 +148,18 @@
    "title": "The Rowntree Book (1985), Ontario Genealogical Society catalogue",
    "url": "https://vitacollections.ca/ogscollections/2734362/data"
   },
+  "lac81f": {
+   "title": "John Fountain household, 1881 census, Fenelon (Library and Archives Canada)",
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=19419479&ST=SCTB"
+  },
+  "lac81b": {
+   "title": "Abraham Brown, 1881 census, Fenelon (Library and Archives Canada)",
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=19419447&ST=SCTB"
+  },
+  "lac61a": {
+   "title": "Joseph Fountain, 1861 agricultural schedule, Victoria County (Library and Archives Canada)",
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=44820006&ST=SCTB"
+  },
   "nsa_wd": {
    "title": "William LeMee’s 1917 death registration (Nova Scotia Archives)",
    "url": "https://archives.novascotia.ca/vital-statistics/death/?ID=135482"
@@ -1265,15 +1277,16 @@
    "id": "joseph-fountain",
    "name": "Joseph Fountain",
    "relation": "5x great-grandfather",
-   "tag": "",
+   "tag": "Fenelon farmer",
    "dates": "",
    "line": "lemee",
    "x": 2780,
    "gen": -7,
    "status": "confirmed",
    "living": false,
-   "note": "Named as John’s father when John married in 1866. John was living in Fenelon Township, in Ontario’s Kawartha Lakes, by 1861.",
+   "note": "Named as John’s father when John married in 1866. He appears in his own right in the 1861 agricultural schedule for Victoria County, listed one line below his son John and one line above Abraham Brown, so the three men were working neighbouring land five years before John and Eliza married.",
    "sources": [
+    "lac61a",
     "fs_eliza"
    ],
    "born": "",
@@ -1301,14 +1314,14 @@
    "id": "abraham-brown",
    "name": "Abraham Brown",
    "relation": "5x great-grandfather",
-   "tag": "",
+   "tag": "Born in Ireland",
    "dates": "",
    "line": "lemee",
    "x": 3196,
    "gen": -7,
    "status": "confirmed",
    "living": false,
-   "note": "Named as Eliza’s father when she married in 1866. She was born in Cartwright, Ontario, so the family likely lived there in the 1840s. She named a son Joseph Abraham, which matches both of his grandfathers.",
+   "note": "Named as Eliza’s father when she married in 1866. The 1881 census of Fenelon gives him as 74, born in Ireland, Irish, Church of England, a farmer, so born about 1807. His 1871 entry, confusingly, says born in Ontario and Quaker. She was born in Cartwright, Ontario, so the family likely lived there in the 1840s. She named a son Joseph Abraham, which matches both of his grandfathers.",
    "sources": [
     "fs_eliza"
    ],
@@ -1326,8 +1339,9 @@
    "gen": -7,
    "status": "confirmed",
    "living": false,
-   "note": "Named as Eliza’s mother when she married in 1866. The record gives only her married name.",
+   "note": "Named as Eliza’s mother when she married in 1866. The record gives only her married name. The 1881 census has her at 55, so born about 1826.",
    "sources": [
+    "lac81b",
     "fs_eliza"
    ],
    "born": "",
@@ -1373,15 +1387,16 @@
    "id": "john-fountain",
    "name": "John Fountain",
    "relation": "4x great-grandfather",
-   "tag": "Kawartha Lakes",
+   "tag": "Methodist farmer",
    "dates": "Born c. 1840",
    "line": "lemee",
    "x": 2884,
    "gen": -6,
    "status": "confirmed",
    "living": false,
-   "note": "Married Eliza Brown in Victoria County, Ontario, on September 27, 1866. They had at least ten children.",
+   "note": "Married Eliza Brown in Victoria County, Ontario, on September 27, 1866. They had at least ten children. The 1881 census of Fenelon has him at 45, born in Ontario about 1836, a farmer and a Methodist, still living five households from Abraham Brown twenty years after their fathers farmed side by side.",
    "sources": [
+    "lac81f",
     "fs_eliza",
     "fs_mjf"
    ],
@@ -1399,8 +1414,9 @@
    "gen": -6,
    "status": "confirmed",
    "living": false,
-   "note": "Married at about 18. She and John had at least ten children.",
+   "note": "Married at about 18. She and John had at least ten children, and the 1881 census shows six of them at home, Mary Jane the eldest at fourteen.",
    "sources": [
+    "lac81f",
     "fs_eliza",
     "fs_mjf"
    ],
@@ -1553,7 +1569,7 @@
    "gen": -7,
    "status": "likely",
    "living": false,
-   "note": "Married Elizabeth Armstrong at Lanercost on June 4, 1783. Their other children’s baptisms leave a gap exactly where John belongs, in early 1790, and John told the 1851 census he was born in Lanercost. His own baptism hasn’t been found.",
+   "note": "Married Elizabeth Armstrong at Lanercost on June 4, 1783. Their other children’s baptisms leave a gap exactly where John belongs, in early 1790, and John told the 1851 census he was born in Lanercost. His own baptism hasn’t been found. One thing argues the other way: John’s eldest son was Joseph, and in Cumberland the first son was usually named for his father’s father, which would make John the son of a Joseph. A Joseph Rowntree witnessed this very marriage.",
    "sources": [
     "fs_jrow",
     "fs_jrowt",
