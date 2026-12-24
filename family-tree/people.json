@@ -1206,6 +1206,78 @@
   "ghci_af54": {
    "title": "George Harvey Vocational School — 1954 Architectural Forum feature & PANDA photos (New School Exhibition)",
    "url": "https://www.newschoolexhibition.net/galleries-george-harvey"
+  },
+  "sp_fc_al_m": {
+   "title": "Francis Connelly and Alice Logan, 1888 statutory marriage, Calton, Glasgow (ScotlandsPeople, Ref 644/4/313)",
+   "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "sp_jc_b": {
+   "title": "John Connelly (mother’s maiden surname Logan), 1889 statutory birth, Blackfriars, Glasgow (ScotlandsPeople, Ref 644/5/208)",
+   "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "sp_fc_91c": {
+   "title": "Francis Connelly household (Francis 24, Alice 19, John 2), 1891 Scotland Census, Blackfriars, Glasgow (ScotlandsPeople, Ref 644/5 42/17)",
+   "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "sp_fc_d": {
+   "title": "Francis Connelly (age 26), 1893 statutory death, Blackfriars, Glasgow (ScotlandsPeople, Ref 644/5/371)",
+   "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "sp_al_jc_m": {
+   "title": "Alice Connelly and James Clegg, 1897 statutory marriage, Dennistoun, Glasgow (ScotlandsPeople, Ref 644/3/379)",
+   "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "sp_al_d": {
+   "title": "Alice Clegg / Connelly / Logan (age 40, mother’s maiden surname Quigley), 1913 statutory death, Springburn, Glasgow (ScotlandsPeople, Ref 644/6/482)",
+   "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "sp_jcsr_71c": {
+   "title": "John Connolly household (John 29, Rosann 29, Thomas 7, Francis 5, John 3, James 1), 1871 Scotland Census, High Church, Glasgow (ScotlandsPeople, Ref 644/2 45/23)",
+   "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "sp_jcsr_81c": {
+   "title": "John Connolly household (John 39, Roseann 38, Thos 17, Francis 16, John 14, James 12, Peter 7), 1881 Scotland Census, Gorbals, Glasgow (ScotlandsPeople, Ref 644/12 61/26)",
+   "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "sp_tc_b": {
+   "title": "Thomas Connolly (mother’s maiden surname Marrie), 1864 statutory birth, Glasgow Central (ScotlandsPeople, Ref 644/1/170)",
+   "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "sp_jc_mm_m": {
+   "title": "John Connelly and Margaret Malone, 1908 statutory marriage, Dennistoun, Glasgow (ScotlandsPeople, Ref 644/4/263)",
+   "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "sp_jc_11c": {
+   "title": "John Connelly household (John 22, Margaret 22, John 1), 1911 Scotland Census, Blythswood, Glasgow (ScotlandsPeople, Ref 644/10 8/7)",
+   "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "sp_jcjr_b": {
+   "title": "John Connelly, 1909 statutory birth, Calton, Glasgow (ScotlandsPeople, Ref 644/3/1762)",
+   "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "sp_ec_b": {
+   "title": "Edward Connelly, 1911 statutory birth, Blythswood, Glasgow (ScotlandsPeople, Ref 644/10/530)",
+   "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "sp_mc_b": {
+   "title": "Margaret Connelly, 1917 statutory birth, Old or West Kilpatrick, Dunbartonshire (ScotlandsPeople, Ref 501/707)",
+   "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "sp_hh_mm_m": {
+   "title": "Hugh Hegarty and Mary Malone, 1907 statutory marriage, Pollokshields, Glasgow (ScotlandsPeople, Ref 644/18/223)",
+   "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "sp_mm_d": {
+   "title": "Margaret Malone (age 53, mother’s maiden surname Muldoon), 1906 statutory death, Blackfriars, Glasgow (ScotlandsPeople, Ref 644/5/90)",
+   "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "sp_em_d": {
+   "title": "Edward Malone (age 65), 1917 statutory death, Dumbarton (ScotlandsPeople, Ref 496/268)",
+   "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "sp_cl_81c": {
+   "title": "Charles Logan household (Alice age 9), 1881 Scotland Census, Calton, Glasgow (ScotlandsPeople, Ref 644/4 71/16)",
+   "url": "https://www.scotlandspeople.gov.uk/"
   }
  },
  "people": [
@@ -1216,7 +1288,7 @@
    "tag": "Halifax blacksmith",
    "dates": "1843–1926",
    "line": "lemee",
-   "x": 2612,
+   "x": 3444,
    "gen": -5,
    "status": "confirmed",
    "living": false,
@@ -1248,7 +1320,7 @@
    "tag": "English settler, 1832",
    "dates": "1790–1868",
    "line": "lemee",
-   "x": 3132,
+   "x": 3964,
    "gen": -6,
    "status": "confirmed",
    "living": false,
@@ -1284,7 +1356,7 @@
    "tag": "English settler, 1832",
    "dates": "1791–1850",
    "line": "lemee",
-   "x": 3340,
+   "x": 4172,
    "gen": -6,
    "status": "confirmed",
    "living": false,
@@ -1304,29 +1376,30 @@
    "name": "John Connelly",
    "relation": "3x great-grandfather",
    "tag": "Irish roots in Glasgow",
-   "dates": "",
+   "dates": "c. 1842–?",
    "line": "connelly",
-   "x": 284,
+   "x": 202,
    "gen": -5,
-   "status": "unverified",
+   "status": "confirmed",
    "living": false,
-   "note": "John and his wife Rose Ann Marron raised at least seven children in central Glasgow’s Central and High Church districts between 1862 and 1874 — the very decade when the old High Street and Old Wynd tenements reached a public-health crisis. Glasgow’s first Medical Officer of Health, Dr. William Tennant Gairdner, took office in 1863 “in the midst of a rising epidemic of typhus fever,” the very year their 16-month-old daughter Elisabeth died; slum clearances (captured in photographer Thomas Annan’s haunting 1868–71 images of the old closes) did not begin in earnest until 1872, a year before their baby Mary died at just five months old. His place as Eric’s direct ancestor is still being confirmed, as the exact parent-child link one generation below him remains open.\n\nYears later, his Glasgow-born sons and kinsmen still clustered tightly along Crown Street: vanman Thomas at number 75 directly across from Francis at 76, labourer James at 66 (whose son Gunner David Connolly died in Ottoman captivity after the 147-day Siege of Kut-al-Amara), Mrs. Elizabeth Connelly at 102, Edward at 113, and Bernard Connolly of Corleanamaddy, County Monaghan at 116. Together with Rose’s distinctive surname, those clues point straight back to County Monaghan in Ulster, where Connolly and Marron families lived side by side in just a few rural townlands — especially around Cornasassonagh and Ummerafree in the Barony of Farney (beside a Simon Marron), and in Rebane right next to Bernard’s home townland of Corleanamaddy.",
+   "note": "Born in Ireland around 1842, John married Rose Ann Marron in Ireland before 1862 and crossed to Scotland, settling in central Glasgow’s Central and High Church districts before moving across the Clyde to the Gorbals by 1881. Between 1862 and 1874 he and Rose Ann welcomed at least seven children during the very decade when Glasgow’s old High Street and Old Wynd tenements reached a public-health crisis. Glasgow’s first Medical Officer of Health, Dr. William Tennant Gairdner, took office in 1863 “in the midst of a rising epidemic of typhus fever,” the very year their 16-month-old daughter Elisabeth died; slum clearances (captured in photographer Thomas Annan’s haunting 1868–71 images of the old closes) did not begin in earnest until 1872, a year before their baby Mary died at just five months old. Five sons — Thomas, Francis, John, James, and Peter — grew up in their High Church and Gorbals homes.\n\nTogether with Rose Ann’s distinctive surname, family clues point straight back to County Monaghan in Ulster, where Connolly and Marron families lived side by side in just a few rural townlands — especially around Cornasassonagh and Ummerafree in the Barony of Farney (beside a Simon Marron), and in Rebane right next to Corleanamaddy, home of later Glasgow neighbour Bernard Connolly.",
    "sources": [
     "fs_francis",
     "fs_thomas",
+    "sp_tc_b",
+    "sp_jcsr_71c",
+    "sp_jcsr_81c",
     "a_francis",
     "irish",
     "gla_mig",
     "russell_1905",
     "annan_gla",
-    "proni_bc18",
-    "vr13_75",
-    "vr13_66",
-    "kut_1919"
+    "proni_bc18"
    ],
-   "born": "",
+   "born": "About 1842, Ireland",
    "died": "",
    "countries": [
+    "IE",
     "SC"
    ]
   },
@@ -1335,24 +1408,27 @@
    "name": "Rose Ann Marron",
    "relation": "3x great-grandmother",
    "tag": "Mother of at least seven",
-   "dates": "Born c. 1842",
+   "dates": "c. 1842–?",
    "line": "connelly",
-   "x": 492,
+   "x": 410,
    "gen": -5,
-   "status": "unverified",
+   "status": "confirmed",
    "living": false,
-   "note": "Rose Ann was the mother of Francis and at least six other children born in central Glasgow during the 1860s and 1870s. Her surname was spelled in several ways — Marron, Marran, Maran, and Marne — an old Irish family name overwhelmingly rooted in County Monaghan’s Barony of Farney. In the bitter years after the Great Famine, mounting rent arrears and estate clearances across Farney — where land agent William Steuart Trench wrote of £30,000 in unpaid rent on Lord Bath’s estate alone in 1851 — pushed countless displaced families onto the short steamer crossing to Glasgow.\n\nBack in Monaghan, Connolly and Marron neighbours overlapped in only a handful of rural townlands, most notably around Cornasassonagh and Ummerafree in Magheross (home to a large Marron clan, including a Simon Marron, beside a single John Connolly) and in Rebane next to Corleanamaddy, home of later Crown Street neighbour Bernard Connolly. An early Glasgow clue even shows an Irish-born teenager named Rose living on the High Street in 1851 with parents Simon and Elizabeth Marion, while her sons later clustered close together along Crown Street (Thomas at 75, James at 66, across from Francis at 76). Like her husband John, her exact link as Eric’s direct ancestor is still being confirmed.",
+   "note": "Born in Ireland around 1842, Rose Ann married John Connolly in Ireland before 1862 and crossed to Glasgow with him, raising sons Thomas, Francis, John, James, and Peter between the High Church district and the Gorbals after losing infant daughters Elisabeth and Mary. Her surname was spelled in several ways — Marron, Marran, Maran, Marrie, and Marne — an old Irish family name overwhelmingly rooted in County Monaghan’s Barony of Farney.\n\nIn the bitter years after the Great Famine, mounting rent arrears and estate clearances across Farney — where land agent William Steuart Trench wrote of £30,000 in unpaid rent on Lord Bath’s estate alone in 1851 — pushed countless displaced families onto the short steamer crossing to Glasgow. Back in Monaghan, Connolly and Marron neighbours overlapped in only a handful of rural townlands, most notably around Cornasassonagh and Ummerafree in Magheross (home to a large Marron clan, including a Simon Marron, beside a single John Connolly) and in Rebane next to Corleanamaddy.",
    "sources": [
     "fs_francis",
+    "fs_thomas",
+    "sp_tc_b",
+    "sp_jcsr_71c",
+    "sp_jcsr_81c",
     "a_francis",
     "marron",
-    "trench_1868",
-    "vr13_75",
-    "vr13_66"
+    "trench_1868"
    ],
-   "born": "About 1842",
+   "born": "About 1842, Ireland",
    "died": "",
    "countries": [
+    "IE",
     "SC"
    ]
   },
@@ -1363,7 +1439,7 @@
    "tag": "Halifax Explosion victim",
    "dates": "c. 1844–1917",
    "line": "lemee",
-   "x": 1972,
+   "x": 2804,
    "gen": -5,
    "status": "confirmed",
    "living": false,
@@ -1408,7 +1484,7 @@
    "tag": "Hessian’s granddaughter",
    "dates": "1839–1910",
    "line": "lemee",
-   "x": 2180,
+   "x": 3012,
    "gen": -5,
    "status": "confirmed",
    "living": false,
@@ -1433,7 +1509,7 @@
    "tag": "Newfoundlander",
    "dates": "1842–1927",
    "line": "lemee",
-   "x": 2820,
+   "x": 3652,
    "gen": -5,
    "status": "confirmed",
    "living": false,
@@ -1460,7 +1536,7 @@
    "tag": "Clydesdale breeder",
    "dates": "1819–1904",
    "line": "lemee",
-   "x": 3236,
+   "x": 4068,
    "gen": -5,
    "status": "confirmed",
    "living": false,
@@ -1496,7 +1572,7 @@
    "tag": "Mother of ten",
    "dates": "1840–1918",
    "line": "lemee",
-   "x": 3444,
+   "x": 4276,
    "gen": -5,
    "status": "confirmed",
    "living": false,
@@ -1521,7 +1597,7 @@
    "tag": "Rowntree Mills founder",
    "dates": "1816–1881",
    "line": "lemee",
-   "x": 3028,
+   "x": 3860,
    "gen": -5,
    "status": "confirmed",
    "living": false,
@@ -1552,29 +1628,27 @@
    "id": "francis-connelly",
    "name": "Francis Connelly",
    "relation": "2x great-grandfather",
-   "tag": "Glasgow, Irish roots",
-   "dates": "Born 1865",
+   "tag": "Glasgow iron worker",
+   "dates": "1865–1893",
    "line": "connelly",
-   "x": 388,
+   "x": 306,
    "gen": -4,
-   "status": "unverified",
+   "status": "confirmed",
    "living": false,
-   "note": "Born on July 20, 1865 in central Glasgow’s High Church district to John Connolly and Rose Ann Marran, Francis belonged to the great wave of Ulster Irish families who crossed to Scotland for work in the nineteenth century. Early family trees point to him as the father of Eric’s great-grandfather John Connelly, though that exact parent-child link is still being confirmed.\n\nBy the early 1910s, a remarkable cluster of Connelly relatives lived within steps of one another along Glasgow’s Crown Street in the Gorbals and Hutchesontown. Delivery vanman Thomas Connelly lived at 75 Crown Street directly opposite a younger ironworker named Francis Connelly at number 76; nearby lived Mrs. Elizabeth Connelly (102), Edward Connelly (113), and Bernard Connolly of Corleanamaddy, County Monaghan (116) — while Mrs. Rose Logan, a strong candidate for Alice Logan’s mother, lived down the very same street at 470 Crown Street. At 66 Crown Street lived labourer James Connelly, whose sons served in the First World War: Bugler Andrew Connolly and Gunner David Connolly of the 63rd Battery, Royal Field Artillery, who endured the gruelling 147-day Siege of Kut-al-Amara before dying in Ottoman captivity on August 17, 1916, where three in five British rank-and-file prisoners perished on the desert marches.\n\nAnother striking trail leads to 55 Young Street in Gallowgate — just 170 metres across the road from Edward Malone’s address at 38 Graham Square — home of Private Francis Connelly of the 18th Battalion Highland Light Infantry. Known as Glasgow’s “Bantam” battalion, the unit was raised for fit working-class men standing between 5′0″ and 5′3″; Private Connelly was killed in action on July 18, 1916 during a fierce German counter-attack at Longueval and Delville Wood on the Somme, and remembered with a portrait in the Glasgow Evening Times that August.",
+   "note": "Born on July 20, 1865 in central Glasgow’s High Church district to Irish-born parents John Connolly and Rose Ann Marron, Francis belonged to the great wave of Ulster Irish families who crossed to Scotland for work in the nineteenth century. He grew up between High Church and the Gorbals alongside his brothers Thomas, John, James, and Peter.\n\nIn 1888, Francis married seventeen-year-old Alice Logan in Calton, and the next year they welcomed their son John in Blackfriars, where the young family was settled together by 1891. Tragedy cut their marriage terribly short: Francis died in Blackfriars in 1893 at just twenty-six years old, leaving twenty-one-year-old Alice widowed and four-year-old John to grow up without his father.",
    "sources": [
     "fs_francis",
+    "sp_jcsr_71c",
+    "sp_jcsr_81c",
+    "sp_fc_al_m",
+    "sp_jc_b",
+    "sp_fc_91c",
+    "sp_fc_d",
     "a_john",
-    "irish",
-    "proni_bc18",
-    "si_rq76",
-    "vr13_75",
-    "vr13_66",
-    "vr13_470",
-    "snwm_fc",
-    "hli_35th",
-    "kut_1919"
+    "irish"
    ],
-   "born": "July 20, 1865",
-   "died": "",
+   "born": "July 20, 1865, High Church, Glasgow, Scotland",
+   "died": "1893, Blackfriars, Glasgow, Scotland",
    "countries": [
     "SC"
    ]
@@ -1583,37 +1657,44 @@
    "id": "alice-logan",
    "name": "Alice Logan",
    "relation": "2x great-grandmother",
-   "tag": "Possible Glasgow mother",
-   "dates": "",
+   "tag": "Widowed at 21 in Glasgow",
+   "dates": "1871–1913",
    "line": "connelly",
-   "x": 596,
+   "x": 826,
    "gen": -4,
-   "status": "unverified",
+   "status": "confirmed",
    "living": false,
-   "note": "Early family trees name Alice Logan as the mother of Eric’s great-grandfather John Connelly, though no marriage between Francis Connelly and Alice Logan has yet been found. Searches of Glasgow births from that era point to just one Alice Logan: born on September 12, 1871 in High Church, Glasgow, to carter Charles Logan (of Green Street and Bell Street, son of George Logan and Agnes Robb) and Rose Ann Quigley (of Portland Street, daughter of Daniel Quigley and Mary Robertson), who had married on May 19, 1871.\n\nThe clues pull in two intriguing directions. On one hand, by the early 1910s a Mrs. Rose Logan was living at 470 Crown Street — the very Glasgow street where six Connelly households clustered together at numbers 66 through 116. On the other hand, John Connelly was born around 1887 or 1888, meaning this 1871 Alice would have been just fifteen or sixteen at his birth, so her exact place in the family story is still being confirmed.",
+   "note": "Born on September 12, 1871 in Glasgow’s High Church district to carter Charles Logan and seamstress Rose Ann Quigley, Alice grew up in Calton surrounded by her younger brothers and sisters Charles, Mary, Hugh, and Sarah. At just seventeen, she married Francis Connelly in Calton in 1888, and the following year welcomed their son John in Blackfriars, where the young family lived together in 1891.\n\nHeartbreak arrived barely two years later: Francis died in 1893 at twenty-six, leaving Alice widowed at twenty-one with a four-year-old son. Showing quiet resilience, she rebuilt her life and married James Clegg in Dennistoun in 1897, before passing away in Springburn in 1913 at the age of forty.",
    "sources": [
-    "a_john",
     "fs_alb",
     "fs_clm",
-    "vr13_470",
-    "si_rq76"
+    "sp_cl_81c",
+    "sp_fc_al_m",
+    "sp_jc_b",
+    "sp_fc_91c",
+    "sp_fc_d",
+    "sp_al_jc_m",
+    "sp_al_d",
+    "a_john"
    ],
-   "born": "",
-   "died": "",
-   "countries": []
+   "born": "September 12, 1871, High Church, Glasgow, Scotland",
+   "died": "1913, Springburn, Glasgow, Scotland",
+   "countries": [
+    "SC"
+   ]
   },
   {
    "id": "edward-malone",
    "name": "Edward Malone",
    "relation": "2x great-grandfather",
    "tag": "Irish rag merchant in Glasgow",
-   "dates": "c. 1852–1917?",
+   "dates": "c. 1852–1917",
    "line": "connelly",
-   "x": 804,
+   "x": 1344,
    "gen": -4,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Ireland around 1852, Edward built a hard-working life in Glasgow’s industrial East End. In 1881 he was a paper-store labourer living at 38 Fordneuk Street in Camlachie — steps from paper-stock merchant William Tait’s Peel Street stores (which expanded in 1883 into Mile-End Mills along Fordneuk Street, paired with a sister mill on Belfast’s Falls Road) and directly across the road from the Barrowfield Ironworks, whose workshops turned out boilers, girders, riveted steel pipes, and prefabricated structures shipped as far away as Rio de Janeiro. A decade later he was a rag storeman in Calton, sharing a two-room “room and kitchen” flat on East Rose Street with his wife Margaret and five children — nearly twice the average crowding of two people per room that Glasgow’s pioneering public-health doctor, James Burn Russell, had sounded the alarm over just three years before.\n\nStrong clues trace Edward’s path from Belfast, where overnight G. & J. Burns steamers carried Irish families from Donegall Quay to Glasgow’s Broomielaw in eight to ten hours. Back in Belfast’s Pound Loney — near the Crumlin Road linen mills of Brookfield Linen and Edenderry Spinning, and St. Peter’s Catholic parish (opened in 1866) — the fierce August 1872 “Seven Day Civil War” brought 4,000 troops onto the streets just ten months before an Edward Malone and Margaret Malone married there on June 23, 1873. Even decades later, the Malones stayed close across both cities: when his daughter Margaret sailed for Toronto in 1920, she left her brother Edward’s care-of address at 38 Graham Square inside Glasgow’s historic 1818 Cattle Market complex just 400 metres away — and that same brother Edward boarded with the Connellys at 49 Cameron Street in Toronto in 1928.\n\nA death notice in The Glasgow Herald points to Edward dying on October 6, 1917 and being laid to rest two days later at St. Peter’s Cemetery in Dalbeth, arranged through a Calton undertaker on Tobago Street — though one final confirming detail is still needed to tie the Belfast wedding and the Glasgow home together beyond all doubt.",
+   "note": "Born in Ireland around 1852, Edward built a hard-working life in Glasgow’s industrial East End. In 1881 he was a paper-store labourer living at 38 Fordneuk Street in Camlachie — steps from paper-stock merchant William Tait’s Peel Street stores (which expanded in 1883 into Mile-End Mills along Fordneuk Street, paired with a sister mill on Belfast’s Falls Road) and directly across the road from the Barrowfield Ironworks, whose workshops turned out boilers, girders, riveted steel pipes, and prefabricated structures shipped as far away as Rio de Janeiro. A decade later he was a rag storeman in Calton, sharing a two-room “room and kitchen” flat on East Rose Street with his wife Margaret and five children — nearly twice the average crowding of two people per room that Glasgow’s pioneering public-health doctor, James Burn Russell, had sounded the alarm over just three years before.\n\nEdward and Margaret’s path ran straight from Belfast, where overnight G. & J. Burns steamers carried Irish families from Donegall Quay to Glasgow’s Broomielaw in eight to ten hours. Back in Belfast’s Pound Loney — near the Crumlin Road linen mills of Brookfield Linen and Edenderry Spinning, and St. Peter’s Catholic parish (opened in 1866) — the fierce August 1872 “Seven Day Civil War” brought 4,000 troops onto the streets just ten months before Edward married Margaret Malone there on June 23, 1873. Even decades later, the Malones stayed close across both cities: when his daughter Margaret sailed for Toronto in 1920, she left her brother Edward’s care-of address at 38 Graham Square inside Glasgow’s historic 1818 Cattle Market complex just 400 metres away — and that same brother Edward boarded with the Connellys at 49 Cameron Street in Toronto in 1928.\n\nEdward died in Dumbarton on October 6, 1917 at age sixty-five and was laid to rest two days later at St. Peter’s Cemetery in Dalbeth, Glasgow, arranged through a Calton undertaker on Tobago Street.",
    "sources": [
     "c1891",
     "c1881",
@@ -1633,10 +1714,11 @@
     "proni_jb70",
     "bel_1861d",
     "gh17_em",
-    "iln_1872"
+    "iln_1872",
+    "sp_em_d"
    ],
-   "born": "About 1852",
-   "died": "",
+   "born": "About 1852, Ireland",
+   "died": "October 6, 1917, Dumbarton, Scotland",
    "countries": [
     "IE",
     "SC"
@@ -1647,13 +1729,13 @@
    "name": "Margaret Malone",
    "relation": "2x great-grandmother",
    "tag": "Born in Liverpool",
-   "dates": "1852–?",
+   "dates": "1852–1906",
    "line": "connelly",
-   "x": 1220,
+   "x": 1812,
    "gen": -4,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
-   "note": "Born on March 1, 1852 on Cavendish Street in Liverpool’s Vauxhall district — right in the crowded Scotland Road Irish quarter whose harsh living conditions pioneering public-health doctor William Henry Duncan had exposed a few years earlier — Margaret was baptised on March 14 at St. Anthony’s Roman Catholic Church, with Michael Muldoon and Sarah Gardner standing as her godparents. Directly beneath that church lay an egg-shaped brick crypt where more than 2,000 victims of the 1847 Irish Famine typhus outbreak had been buried just five years before. As the daughter of Irish-born hairdresser Hugh Malone (sometimes spelled Maloney) and Mary Jane Muldoon, she carried all three family names in memory — explaining why later family trees called her both Muldoon and Maloney, and why she was always remembered as English-born even in Scotland.\n\nAt age nine she was living with her parents at 21 Blackstone Street in Liverpool before crossing the Irish Sea with her family to 57 Pound Street in Belfast. There, on June 23, 1873, she married Edward Malone with James Branigan and Sarah Mulholland as witnesses, before strong clues place the couple moving on to Glasgow’s Camlachie and Calton districts by 1881 — though the final thread connecting their Belfast wedding to their Glasgow home is still being confirmed.",
+   "note": "Born on March 1, 1852 on Cavendish Street in Liverpool’s Vauxhall district — right in the crowded Scotland Road Irish quarter whose harsh living conditions pioneering public-health doctor William Henry Duncan had exposed a few years earlier — Margaret was baptised on March 14 at St. Anthony’s Roman Catholic Church, with Michael Muldoon and Sarah Gardner standing as her godparents. Directly beneath that church lay an egg-shaped brick crypt where more than 2,000 victims of the 1847 Irish Famine typhus outbreak had been buried just five years before. As the daughter of Irish-born hairdresser Hugh Malone (sometimes spelled Maloney) and Mary Jane Muldoon, she carried all three family names in memory — explaining why later family trees called her both Muldoon and Maloney, and why she was always remembered as English-born even in Scotland.\n\nAt age nine she was living with her parents at 21 Blackstone Street in Liverpool before crossing the Irish Sea with her family to 57 Pound Street in Belfast. There, on June 23, 1873, she married Edward Malone with James Branigan and Sarah Mulholland as witnesses, before moving on to Glasgow’s Camlachie and Calton districts by 1881 to raise their children in the East End. Margaret died in Blackfriars, Glasgow in 1906 at age fifty-three, remembered alongside her mother’s Muldoon name — sealing the thread joining her Liverpool childhood, Belfast wedding, and Glasgow home.",
    "sources": [
     "c1891",
     "c1881",
@@ -1662,10 +1744,11 @@
     "lan_1852b",
     "fc_liv61",
     "bel_1873m",
-    "duncan_liv"
+    "duncan_liv",
+    "sp_mm_d"
    ],
-   "born": "March 1, 1852",
-   "died": "",
+   "born": "March 1, 1852, Liverpool, England",
+   "died": "1906, Blackfriars, Glasgow, Scotland",
    "countries": [
     "EN",
     "IE",
@@ -1679,7 +1762,7 @@
    "tag": "Sailmaker turned shipper",
    "dates": "1865–1942",
    "line": "lemee",
-   "x": 2300,
+   "x": 3132,
    "gen": -4,
    "status": "confirmed",
    "living": false,
@@ -1710,7 +1793,7 @@
    "tag": "Halifax to Toronto",
    "dates": "1869–1945",
    "line": "lemee",
-   "x": 2508,
+   "x": 3340,
    "gen": -4,
    "status": "confirmed",
    "living": false,
@@ -1737,7 +1820,7 @@
    "tag": "Inherited the homestead",
    "dates": "1878–1957",
    "line": "lemee",
-   "x": 3340,
+   "x": 4172,
    "gen": -4,
    "status": "confirmed",
    "living": false,
@@ -1764,7 +1847,7 @@
    "tag": "From Fenelon Township",
    "dates": "1887–1920",
    "line": "lemee",
-   "x": 3756,
+   "x": 4588,
    "gen": -4,
    "status": "confirmed",
    "living": false,
@@ -1787,13 +1870,13 @@
    "name": "John Connelly",
    "relation": "Great-grandfather",
    "tag": "Riveter from Glasgow",
-   "dates": "c. 1888–1953",
+   "dates": "1889–1953",
    "line": "connelly",
-   "x": 492,
+   "x": 566,
    "gen": -3,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Glasgow around 1887 or 1888 to Scottish-born parents of Irish Catholic roots, John came of age in the Clyde shipyards’ famed “Black Squad,” where piecework riveting teams hammered red-hot rivets inside deafening steel hulls — and where Glasgow erupted during the 1919 Forty Hours Strike and “Bloody Friday” in George Square. A brown-haired, brown-eyed tradesman with a fresh complexion, he sailed from Glasgow aboard the SS Saturnia on August 6, 1920 under Britain’s postwar Free Passage Scheme for ex-service families, landing at Quebec on August 15 — eleven years to the day before his youngest son Larry was born. With him came his wife Margaret and three young sons, John (10), Edward (9), and one-year-old Francis, the seven-to-eight-year gap between Edward and Francis spanning the First World War. Carrying £30 in cash just three months before Canada raised the landing-money requirement for tradesmen tenfold to $250, he gave his brother-in-law Edward Malone at 38 Graham Square in Glasgow as his closest tie back home and headed for Margaret’s brother-in-law Hugh Hegarty at 15 Fisken Avenue in Toronto.\n\nIn Toronto, the family moved into company housing at 49 Cameron Street in St. Mary’s Parish — whose Bathurst Street church was built over unmarked 1832–34 cholera graves — right behind Murray Printing’s brand-new six-storey, 60,000-square-foot plant at 192–194 Spadina Avenue. Built in 1920–21 for $250,000, the plant printed huge runs of Eaton’s mail-order catalogues even as owner Douglas Murray helped lead Toronto’s printing employers through the fierce 1921–24 44-Hour Workweek Printers’ Strike. Qualified as a British subject to fire industrial boilers above 50 horsepower under Ontario’s stationary-engineer rules, John lived at 49 Cameron through 1940 as his older boys went to work nearby: John Jr. at Artistic Embroidery, Sunshine Co., and Murray Printing; Edward as a garment cutter at Doherty Manufacturing at 310–316 Spadina (still standing at Spadina and Dundas) right through the 1930 and 70-day 1931 Spadina Dressmakers’ Strikes; and Frank still at home in 1939.\n\nAfter leaving Cameron Street around 1940–41, John moved two blocks south to 10 Brant Place and returned to shipbuilding during the Second World War, working at the federally run Toronto Shipbuilding yards at Fleet Street and Spadina Quay in 1943 (managed by Redfern Construction from that August). That was the exact year those waterfront slipways turned out 225-foot Royal Navy Algerine-class fleet minesweepers — among them HMS Friendship (completed September 15, 1943), which swept Gold Beach for D-Day before striking a German mine off Normandy in July 1944, and HMS Regulus (laid down in April and launched in September 1943), which sank in 46 minutes after hitting a mine in the Corfu Channel in January 1945. Number 49 Cameron vanished behind 192 Spadina by 1967, and the west side of the street was cleared the following year for Alexandra Park. John died in 1953 (his stone gives 1889 as his birth year) and is buried at Mount Hope Cemetery.",
+   "note": "Born in Glasgow’s Blackfriars district in 1889 to Francis Connelly and Alice Logan, John knew heartbreak early — losing his father at just four years old in 1893, and his mother in 1913 when he was twenty-four. Growing up in Glasgow’s Irish Catholic working-class East End, he married Margaret Malone in Dennistoun in 1908 and built a young family in Blythswood by 1911. Their Scottish-born children arrived across Glasgow and Clydebank: John in Calton in 1909, Edward in Blythswood in 1911, a baby daughter Margaret in Old Kilpatrick in 1917 (who did not make the Atlantic crossing with them in 1920), and Francis around 1918 or 1919 — the wide gap between Edward and Francis spanning the First World War.\n\nJohn came of age in the Clyde shipyards’ famed “Black Squad,” where piecework riveting teams hammered red-hot rivets inside deafening steel hulls — and where Glasgow erupted during the 1919 Forty Hours Strike and “Bloody Friday” in George Square. A brown-haired, brown-eyed tradesman with a fresh complexion, he sailed from Glasgow aboard the SS Saturnia on August 6, 1920 under Britain’s postwar Free Passage Scheme for ex-service families, landing at Quebec on August 15 — eleven years to the day before his youngest son Larry was born. With him came Margaret and their three young sons, John (10), Edward (9), and one-year-old Francis. Carrying £30 in cash just three months before Canada raised the landing-money requirement for tradesmen tenfold to $250, he gave his brother-in-law Edward Malone at 38 Graham Square in Glasgow as his closest tie back home and headed for Margaret’s brother-in-law Hugh Hegarty at 15 Fisken Avenue in Toronto.\n\nIn Toronto, the family moved into company housing at 49 Cameron Street in St. Mary’s Parish — whose Bathurst Street church was built over unmarked 1832–34 cholera graves — right behind Murray Printing’s brand-new six-storey, 60,000-square-foot plant at 192–194 Spadina Avenue. Built in 1920–21 for $250,000, the plant printed huge runs of Eaton’s mail-order catalogues even as owner Douglas Murray helped lead Toronto’s printing employers through the fierce 1921–24 44-Hour Workweek Printers’ Strike. Qualified as a British subject to fire industrial boilers above 50 horsepower under Ontario’s stationary-engineer rules, John lived at 49 Cameron through 1940 as his older boys went to work nearby: John Jr. at Artistic Embroidery, Sunshine Co., and Murray Printing; Edward as a garment cutter at Doherty Manufacturing at 310–316 Spadina (still standing at Spadina and Dundas) right through the 1930 and 70-day 1931 Spadina Dressmakers’ Strikes; and Frank still at home in 1939.\n\nAfter leaving Cameron Street around 1940–41, John moved two blocks south to 10 Brant Place and returned to shipbuilding during the Second World War, working at the federally run Toronto Shipbuilding yards at Fleet Street and Spadina Quay in 1943 (managed by Redfern Construction from that August). That was the exact year those waterfront slipways turned out 225-foot Royal Navy Algerine-class fleet minesweepers — among them HMS Friendship (completed September 15, 1943), which swept Gold Beach for D-Day before striking a German mine off Normandy in July 1944, and HMS Regulus (laid down in April and launched in September 1943), which sank in 46 minutes after hitting a mine in the Corfu Channel in January 1945. Number 49 Cameron vanished behind 192 Spadina by 1967, and the west side of the street was cleared the following year for Alexandra Park. John died in 1953 and is buried at Mount Hope Cemetery.",
    "sources": [
     "john",
     "a_john",
@@ -1825,9 +1908,16 @@
     "hms_friend",
     "can_pr22",
     "labgaz31",
-    "stmary_chol"
+    "stmary_chol",
+    "sp_jc_b",
+    "sp_fc_91c",
+    "sp_jc_mm_m",
+    "sp_jc_11c",
+    "sp_jcjr_b",
+    "sp_ec_b",
+    "sp_mc_b"
    ],
-   "born": "c. 1887–1888, Glasgow, Scotland",
+   "born": "1889, Blackfriars, Glasgow, Scotland",
    "died": "1953",
    "countries": [
     "SC",
@@ -1841,11 +1931,11 @@
    "tag": "Glaswegian, Irish roots",
    "dates": "1888–1975",
    "line": "connelly",
-   "x": 1012,
+   "x": 1578,
    "gen": -3,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Glasgow around 1888 to Irish-born rag storeman Edward Malone and his wife Margaret, she grew up in the city’s close-knit Irish working-class East End. On August 6, 1920, she set sail from Glasgow aboard the SS Saturnia with her husband John and their three young sons — John (10), Edward (9), and baby Francis (1) — arriving in Quebec nine days later and heading straight for Toronto, where her sister and brother-in-law were waiting at 15 Fisken Avenue. Even across the Atlantic, family ties stayed close: back in Glasgow her brother Edward at 38 Graham Square remained her nearest contact home, and by 1928 Edward himself had crossed to Toronto and was boarding with them at 49 Cameron Street.\n\nMargaret’s older sister Mary Ellen Malone (1884–1963), who worked as a press feeder for a Toronto publishing company, married County Tyrone-born Hugh Hegarty (1884–1968). During the First World War, Hugh trained at Camp Borden and Exhibition Camp with Toronto’s 198th Overseas Battalion — the “Canadian Buffs,” cheered on by the 1916 marching song “Hurrah for the Buffs!” — before sailing from Halifax aboard the S.S. Metagama on March 28, 1917 to reinforce the Canadian Corps overseas, and later worked in shipping for Gunns and Canada Packers at the West Toronto Stockyards. Margaret outlived John by 22 years, spending her later years at 184 Glendonwynne Road in High Park — just 400 metres from Hugh and Mary Ellen’s longtime home at 286 Willard Avenue.",
+   "note": "Born in Glasgow around 1888 to Irish-born rag storeman Edward Malone and Liverpool-born Margaret Malone (whose mother was a Muldoon), she grew up in the city’s close-knit Irish working-class East End. After losing her mother in 1906, Margaret married Clyde riveter John Connelly in Dennistoun in 1908, and by 1911 they had made their home in Blythswood with young son John (born in Calton in 1909) and baby Edward arriving that year — followed by baby daughter Margaret in Old Kilpatrick in 1917 (who did not accompany the family to Canada) and son Francis around 1918–19. On August 6, 1920, she set sail from Glasgow aboard the SS Saturnia with John and their three young sons — John (10), Edward (9), and baby Francis (1) — arriving in Quebec nine days later and heading straight for Toronto, where her sister and brother-in-law were waiting at 15 Fisken Avenue. Even across the Atlantic, family ties stayed close: back in Glasgow her brother Edward at 38 Graham Square remained her nearest contact home, and by 1928 Edward himself had crossed to Toronto and was boarding with them at 49 Cameron Street.\n\nMargaret’s older sister Mary Ellen Malone (1884–1963), who worked as a press feeder for a Toronto publishing company, had married County Tyrone-born Hugh Hegarty (1884–1968) in Pollokshields, Glasgow in 1907 before sailing ahead to Toronto in 1912. During the First World War, Hugh trained at Camp Borden and Exhibition Camp with Toronto’s 198th Overseas Battalion — the “Canadian Buffs,” cheered on by the 1916 marching song “Hurrah for the Buffs!” — before sailing from Halifax aboard the S.S. Metagama on March 28, 1917 to reinforce the Canadian Corps overseas, and later worked in shipping for Gunns and Canada Packers at the West Toronto Stockyards. Margaret outlived John by 22 years, spending her later years at 184 Glendonwynne Road in High Park — just 400 metres from Hugh and Mary Ellen’s longtime home at 286 Willard Avenue.",
    "sources": [
     "margaret",
     "a_marg",
@@ -1862,7 +1952,13 @@
     "dir59",
     "dir60",
     "cef_198",
-    "buffs_song"
+    "buffs_song",
+    "sp_jc_mm_m",
+    "sp_jc_11c",
+    "sp_hh_mm_m",
+    "sp_jcjr_b",
+    "sp_ec_b",
+    "sp_mc_b"
    ],
    "born": "1888",
    "died": "1975",
@@ -1885,7 +1981,7 @@
    "tag": "French Nova Scotian",
    "dates": "1906–1969",
    "line": "lemee",
-   "x": 2204,
+   "x": 3036,
    "gen": -3,
    "status": "confirmed",
    "living": false,
@@ -1917,7 +2013,7 @@
    "tag": "Lived to 95",
    "dates": "1910–2005",
    "line": "lemee",
-   "x": 3348,
+   "x": 4180,
    "gen": -3,
    "status": "confirmed",
    "living": false,
@@ -1942,7 +2038,7 @@
    "tag": "Nancy and Mary’s mom",
    "dates": "1932–1958",
    "line": "connelly",
-   "x": 308,
+   "x": 680,
    "gen": -2,
    "status": "confirmed",
    "living": false,
@@ -1967,7 +2063,7 @@
    "tag": "Ran a plastics company",
    "dates": "1931–2012",
    "line": "connelly",
-   "x": 700,
+   "x": 1072,
    "gen": -2,
    "status": "confirmed",
    "living": false,
@@ -2016,7 +2112,7 @@
    "tag": "French and English roots",
    "dates": "Died 1988",
    "line": "lemee",
-   "x": 2672,
+   "x": 3504,
    "gen": -2,
    "status": "confirmed",
    "living": false,
@@ -2044,7 +2140,7 @@
    "tag": "Toronto police, 34 years",
    "dates": "1936–2017",
    "line": "lemee",
-   "x": 2880,
+   "x": 3712,
    "gen": -2,
    "status": "confirmed",
    "living": false,
@@ -2075,7 +2171,7 @@
    "tag": "",
    "dates": "",
    "line": "geerts",
-   "x": 4652,
+   "x": 5484,
    "gen": -2,
    "status": "confirmed",
    "living": true,
@@ -2093,7 +2189,7 @@
    "tag": "",
    "dates": "",
    "line": "connelly",
-   "x": 268,
+   "x": 640,
    "gen": -1,
    "status": "confirmed",
    "living": true,
@@ -2112,7 +2208,7 @@
    "tag": "",
    "dates": "",
    "line": "connelly",
-   "x": 772,
+   "x": 1144,
    "gen": -1,
    "status": "confirmed",
    "living": true,
@@ -2130,7 +2226,7 @@
    "tag": "",
    "dates": "",
    "line": "connelly",
-   "x": 984,
+   "x": 1356,
    "gen": -1,
    "status": "confirmed",
    "living": true,
@@ -2149,7 +2245,7 @@
    "tag": "",
    "dates": "",
    "line": "connelly",
-   "x": 1192,
+   "x": 1564,
    "gen": -1,
    "status": "confirmed",
    "living": true,
@@ -2168,7 +2264,7 @@
    "tag": "",
    "dates": "",
    "line": "connelly",
-   "x": 1384,
+   "x": 1756,
    "gen": -1,
    "status": "confirmed",
    "living": true,
@@ -2187,7 +2283,7 @@
    "tag": "",
    "dates": "",
    "line": "geerts",
-   "x": 1624,
+   "x": 1996,
    "gen": -1,
    "status": "confirmed",
    "living": true,
@@ -2205,7 +2301,7 @@
    "tag": "",
    "dates": "",
    "line": "connelly",
-   "x": 564,
+   "x": 936,
    "gen": -1,
    "status": "confirmed",
    "living": false,
@@ -2227,7 +2323,7 @@
    "tag": "",
    "dates": "",
    "line": "connelly",
-   "x": 172,
+   "x": 544,
    "gen": 0,
    "status": "confirmed",
    "living": true,
@@ -2246,7 +2342,7 @@
    "tag": "",
    "dates": "",
    "line": "connelly",
-   "x": 364,
+   "x": 736,
    "gen": 0,
    "status": "confirmed",
    "living": true,
@@ -2265,7 +2361,7 @@
    "tag": "",
    "dates": "",
    "line": "connelly",
-   "x": 572,
+   "x": 944,
    "gen": 0,
    "status": "confirmed",
    "living": true,
@@ -2284,7 +2380,7 @@
    "tag": "",
    "dates": "",
    "line": "connelly",
-   "x": 764,
+   "x": 1136,
    "gen": 0,
    "status": "confirmed",
    "living": true,
@@ -2303,7 +2399,7 @@
    "tag": "",
    "dates": "",
    "line": "connelly",
-   "x": 1312,
+   "x": 1684,
    "gen": 0,
    "status": "confirmed",
    "living": true,
@@ -2322,7 +2418,7 @@
    "tag": "",
    "dates": "",
    "line": "eric",
-   "x": 1504,
+   "x": 1876,
    "gen": 0,
    "status": "confirmed",
    "living": true,
@@ -2341,7 +2437,7 @@
    "tag": "",
    "dates": "",
    "line": "connelly",
-   "x": 1696,
+   "x": 2068,
    "gen": 0,
    "status": "confirmed",
    "living": true,
@@ -2360,7 +2456,7 @@
    "tag": "Halifax shoemaker",
    "dates": "",
    "line": "lemee",
-   "x": 2308,
+   "x": 3140,
    "gen": -6,
    "status": "confirmed",
    "living": false,
@@ -2384,7 +2480,7 @@
    "tag": "Probably married twice",
    "dates": "",
    "line": "lemee",
-   "x": 2516,
+   "x": 3348,
    "gen": -6,
    "status": "confirmed",
    "living": false,
@@ -2408,7 +2504,7 @@
    "tag": "Newfoundland fisherman",
    "dates": "",
    "line": "lemee",
-   "x": 2716,
+   "x": 3548,
    "gen": -6,
    "status": "confirmed",
    "living": false,
@@ -2437,7 +2533,7 @@
    "tag": "Placentia, Newfoundland",
    "dates": "",
    "line": "lemee",
-   "x": 2924,
+   "x": 3756,
    "gen": -6,
    "status": "confirmed",
    "living": false,
@@ -2461,7 +2557,7 @@
    "tag": "Fenelon farmer",
    "dates": "",
    "line": "lemee",
-   "x": 3860,
+   "x": 4692,
    "gen": -7,
    "status": "confirmed",
    "living": false,
@@ -2483,7 +2579,7 @@
    "tag": "",
    "dates": "",
    "line": "lemee",
-   "x": 4068,
+   "x": 4900,
    "gen": -7,
    "status": "confirmed",
    "living": false,
@@ -2504,7 +2600,7 @@
    "tag": "Irish-born pioneer",
    "dates": "",
    "line": "lemee",
-   "x": 4276,
+   "x": 5108,
    "gen": -7,
    "status": "confirmed",
    "living": false,
@@ -2531,7 +2627,7 @@
    "tag": "",
    "dates": "",
    "line": "lemee",
-   "x": 4484,
+   "x": 5316,
    "gen": -7,
    "status": "confirmed",
    "living": false,
@@ -2553,7 +2649,7 @@
    "tag": "",
    "dates": "",
    "line": "lemee",
-   "x": 3548,
+   "x": 4380,
    "gen": -6,
    "status": "confirmed",
    "living": false,
@@ -2574,7 +2670,7 @@
    "tag": "German surname",
    "dates": "",
    "line": "lemee",
-   "x": 3756,
+   "x": 4588,
    "gen": -6,
    "status": "confirmed",
    "living": false,
@@ -2595,7 +2691,7 @@
    "tag": "Methodist farmer",
    "dates": "Born c. 1840",
    "line": "lemee",
-   "x": 3964,
+   "x": 4796,
    "gen": -6,
    "status": "confirmed",
    "living": false,
@@ -2618,7 +2714,7 @@
    "tag": "From Cartwright, Ontario",
    "dates": "Born c. 1848",
    "line": "lemee",
-   "x": 4172,
+   "x": 5004,
    "gen": -6,
    "status": "confirmed",
    "living": false,
@@ -2641,7 +2737,7 @@
    "tag": "Kawartha Lakes",
    "dates": "Born c. 1864",
    "line": "lemee",
-   "x": 3652,
+   "x": 4484,
    "gen": -5,
    "status": "confirmed",
    "living": false,
@@ -2669,7 +2765,7 @@
    "tag": "Kawartha Lakes",
    "dates": "Born c. 1867",
    "line": "lemee",
-   "x": 3860,
+   "x": 4692,
    "gen": -5,
    "status": "confirmed",
    "living": false,
@@ -2691,7 +2787,7 @@
    "tag": "Halifax mariner",
    "dates": "",
    "line": "lemee",
-   "x": 2516,
+   "x": 3348,
    "gen": -7,
    "status": "unverified",
    "living": false,
@@ -2712,7 +2808,7 @@
    "tag": "Halifax carpenter",
    "dates": "1797–1864",
    "line": "lemee",
-   "x": 1452,
+   "x": 2284,
    "gen": -6,
    "status": "likely",
    "living": false,
@@ -2739,7 +2835,7 @@
    "tag": "Another Malone",
    "dates": "1810–1891",
    "line": "lemee",
-   "x": 1660,
+   "x": 2492,
    "gen": -6,
    "status": "likely",
    "living": false,
@@ -2764,7 +2860,7 @@
    "tag": "Hessian soldier from Niederaula",
    "dates": "1754–1811",
    "line": "lemee",
-   "x": 1348,
+   "x": 2180,
    "gen": -7,
    "status": "likely",
    "living": false,
@@ -2808,7 +2904,7 @@
    "tag": "Married in Halifax, 1787",
    "dates": "c. 1770–1858",
    "line": "lemee",
-   "x": 1556,
+   "x": 2388,
    "gen": -7,
    "status": "likely",
    "living": false,
@@ -2833,7 +2929,7 @@
    "tag": "Lanercost, Cumberland",
    "dates": "1751–1838",
    "line": "lemee",
-   "x": 3028,
+   "x": 3860,
    "gen": -7,
    "status": "likely",
    "living": false,
@@ -2859,7 +2955,7 @@
    "tag": "Lanercost, Cumberland",
    "dates": "c. 1760–1826",
    "line": "lemee",
-   "x": 3236,
+   "x": 4068,
    "gen": -7,
    "status": "likely",
    "living": false,
@@ -2881,7 +2977,7 @@
    "tag": "Royal Netherlands Marine",
    "dates": "1887–1953",
    "line": "geerts",
-   "x": 4182,
+   "x": 5014,
    "gen": -3,
    "status": "confirmed",
    "living": false,
@@ -2914,7 +3010,7 @@
    "tag": "Mending seamstress",
    "dates": "Born 1887",
    "line": "geerts",
-   "x": 4590,
+   "x": 5422,
    "gen": -3,
    "status": "confirmed",
    "living": false,
@@ -2936,7 +3032,7 @@
    "tag": "Boatman & cigar maker",
    "dates": "1852–1922",
    "line": "geerts",
-   "x": 4080,
+   "x": 4912,
    "gen": -4,
    "status": "confirmed",
    "living": false,
@@ -2962,7 +3058,7 @@
    "tag": "Leiden factory worker",
    "dates": "1848–1917",
    "line": "geerts",
-   "x": 4284,
+   "x": 5116,
    "gen": -4,
    "status": "confirmed",
    "living": false,
@@ -2987,7 +3083,7 @@
    "tag": "Rotterdam dock worker",
    "dates": "1859–1941",
    "line": "geerts",
-   "x": 4488,
+   "x": 5320,
    "gen": -4,
    "status": "confirmed",
    "living": false,
@@ -3011,7 +3107,7 @@
    "tag": "Born in Rotterdam",
    "dates": "1862–1941",
    "line": "geerts",
-   "x": 4692,
+   "x": 5524,
    "gen": -4,
    "status": "confirmed",
    "living": false,
@@ -3035,7 +3131,7 @@
    "tag": "From Breda to Canada",
    "dates": "Born 1918",
    "line": "geerts",
-   "x": 4860,
+   "x": 5692,
    "gen": -2,
    "status": "confirmed",
    "living": false,
@@ -3058,7 +3154,7 @@
    "tag": "Customs officer, then policeman",
    "dates": "Born 1893",
    "line": "geerts",
-   "x": 5022,
+   "x": 5854,
    "gen": -3,
    "status": "confirmed",
    "living": false,
@@ -3090,7 +3186,7 @@
    "tag": "From Rucphen, Brabant",
    "dates": "Born 1890",
    "line": "geerts",
-   "x": 5230,
+   "x": 6062,
    "gen": -3,
    "status": "confirmed",
    "living": false,
@@ -3112,7 +3208,7 @@
    "tag": "Soldier & labourer",
    "dates": "1866–1946",
    "line": "geerts",
-   "x": 4920,
+   "x": 5752,
    "gen": -4,
    "status": "confirmed",
    "living": false,
@@ -3142,7 +3238,7 @@
    "tag": "Baarle-Nassau native",
    "dates": "c. 1850–1927",
    "line": "geerts",
-   "x": 5124,
+   "x": 5956,
    "gen": -4,
    "status": "confirmed",
    "living": false,
@@ -3164,7 +3260,7 @@
    "tag": "Alphen farmhand & labourer",
    "dates": "1835–1878",
    "line": "geerts",
-   "x": 4816,
+   "x": 5648,
    "gen": -5,
    "status": "confirmed",
    "living": false,
@@ -3186,7 +3282,7 @@
    "tag": "Brabant–Belgium border roots",
    "dates": "1832–1901",
    "line": "geerts",
-   "x": 5024,
+   "x": 5856,
    "gen": -5,
    "status": "confirmed",
    "living": false,
@@ -3210,7 +3306,7 @@
    "tag": "Carried the Geerts name",
    "dates": "1813–1898",
    "line": "geerts",
-   "x": 4816,
+   "x": 5648,
    "gen": -6,
    "status": "confirmed",
    "living": false,
@@ -3235,7 +3331,7 @@
    "tag": "Village tailor",
    "dates": "1781–1839",
    "line": "geerts",
-   "x": 4712,
+   "x": 5544,
    "gen": -7,
    "status": "confirmed",
    "living": false,
@@ -3266,7 +3362,7 @@
    "tag": "From Hulsel, Brabant",
    "dates": "1781–1864",
    "line": "geerts",
-   "x": 4920,
+   "x": 5752,
    "gen": -7,
    "status": "confirmed",
    "living": false,
@@ -3294,7 +3390,7 @@
    "tag": "Tailor from Wortel, Belgium",
    "dates": "1740–1828",
    "line": "geerts",
-   "x": 4608,
+   "x": 5440,
    "gen": -8,
    "status": "confirmed",
    "living": false,
@@ -3330,7 +3426,7 @@
    "tag": "Alphen village roots",
    "dates": "1745–1789",
    "line": "geerts",
-   "x": 4816,
+   "x": 5648,
    "gen": -8,
    "status": "confirmed",
    "living": false,
@@ -3353,7 +3449,7 @@
    "tag": "NYC hatpresser",
    "dates": "fl. 1848–1861",
    "line": "lemee",
-   "x": 1868,
+   "x": 2700,
    "gen": -6,
    "status": "likely",
    "living": false,
@@ -3379,7 +3475,7 @@
    "tag": "NYC milliner",
    "dates": "fl. 1835–1875",
    "line": "lemee",
-   "x": 2076,
+   "x": 2908,
    "gen": -6,
    "status": "likely",
    "living": false,
@@ -3405,7 +3501,7 @@
    "tag": "Belfast labourer",
    "dates": "fl. 1861–1873",
    "line": "connelly",
-   "x": 700,
+   "x": 1240,
    "gen": -5,
    "status": "likely",
    "living": false,
@@ -3429,7 +3525,7 @@
    "tag": "Milford St, Belfast",
    "dates": "fl. 1870",
    "line": "connelly",
-   "x": 908,
+   "x": 1448,
    "gen": -5,
    "status": "likely",
    "living": false,
@@ -3451,23 +3547,24 @@
    "tag": "Liverpool & Belfast hairdresser",
    "dates": "Born c. 1833",
    "line": "connelly",
-   "x": 1116,
+   "x": 1656,
    "gen": -5,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
    "countries": [
     "IE",
     "EN",
     "IE"
    ],
-   "note": "Born in Ireland around 1833 to stonemason Edward Maloney, Hugh crossed to Liverpool as a young man and worked as a hairdresser on Gay Street in the crowded Vauxhall and Scotland Road Irish quarter. Just a few years earlier, Britain’s first Medical Officer of Health, Dr. William Henry Duncan, had documented how harsh life was in that ward — two-thirds of front houses lacked yards or privies, and roughly one in every twenty-three residents died each year. Hugh married Mary Jane Muldoon at St. Peter’s in Liverpool on January 20, 1851 under the name Maloney, before shortening it to Malone by the time their daughter Margaret was baptised the next year and while raising his family at 21 Blackstone Street (where a clerk’s looping handwriting once got his name misread as “Ruth”).\n\nBy June 1873, Hugh had moved back across the Irish Sea to 57 Pound Street in Belfast, still plying his trade as a hairdresser when Margaret married there that summer. Pound Street gave its name to “the Pound,” the very neighbourhood where cavalry had charged through street battles during the August 1864 Belfast riots less than a decade earlier. Like the rest of this Belfast branch, strong clues connect Hugh to Eric’s Glasgow ancestors, though the final link between the two cities is still being confirmed.",
+   "note": "Born in Ireland around 1833 to stonemason Edward Maloney, Hugh crossed to Liverpool as a young man and worked as a hairdresser on Gay Street in the crowded Vauxhall and Scotland Road Irish quarter. Just a few years earlier, Britain’s first Medical Officer of Health, Dr. William Henry Duncan, had documented how harsh life was in that ward — two-thirds of front houses lacked yards or privies, and roughly one in every twenty-three residents died each year. Hugh married Mary Jane Muldoon at St. Peter’s in Liverpool on January 20, 1851 under the name Maloney, before shortening it to Malone by the time their daughter Margaret was baptised the next year and while raising his family at 21 Blackstone Street (where a clerk’s looping handwriting once got his name misread as “Ruth”).\n\nBy June 1873, Hugh had moved back across the Irish Sea to 57 Pound Street in Belfast, still plying his trade as a hairdresser when Margaret married Edward Malone there that summer before carrying the family name onward to Glasgow. Pound Street gave its name to “the Pound,” the very neighbourhood where cavalry had charged through street battles during the August 1864 Belfast riots less than a decade earlier.",
    "sources": [
     "lan_1851m",
     "lan_1852b",
     "fc_liv61",
     "bel_1873m",
     "duncan_liv",
-    "bel_riot64"
+    "bel_riot64",
+    "sp_mm_d"
    ],
    "born": "About 1833",
    "died": ""
@@ -3479,9 +3576,9 @@
    "tag": "Liverpool & Belfast",
    "dates": "Born c. 1834",
    "line": "connelly",
-   "x": 1324,
+   "x": 1968,
    "gen": -5,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
    "countries": [
     "IE",
@@ -3491,7 +3588,8 @@
    "sources": [
     "lan_1851m",
     "lan_1852b",
-    "fc_liv61"
+    "fc_liv61",
+    "sp_mm_d"
    ],
    "born": "About 1834",
    "died": ""
@@ -3503,7 +3601,7 @@
    "tag": "Belfast coal merchant",
    "dates": "Died 1872",
    "line": "connelly",
-   "x": 620,
+   "x": 1448,
    "gen": -6,
    "status": "likely",
    "living": false,
@@ -3527,16 +3625,17 @@
    "tag": "Stonemason",
    "dates": "fl. 1851",
    "line": "connelly",
-   "x": 828,
+   "x": 1656,
    "gen": -6,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
    "countries": [
     "IE"
    ],
-   "note": "A stonemason of Irish roots and the father of Liverpool hairdresser Hugh Malone, who married Mary Jane Muldoon at St. Peter’s in Liverpool on January 20, 1851. Strong clues place Edward at the head of this Liverpool-and-Belfast Malone line, though the final link to Eric’s Glasgow ancestors is still being confirmed.",
+   "note": "A stonemason of Irish roots and the father of Liverpool hairdresser Hugh Malone, who married Mary Jane Muldoon at St. Peter’s in Liverpool on January 20, 1851. Edward stands at the head of this Liverpool-and-Belfast Malone line whose granddaughter Margaret later settled in Glasgow.",
    "sources": [
-    "lan_1851m"
+    "lan_1851m",
+    "sp_mm_d"
    ],
    "born": "",
    "died": ""
@@ -3548,9 +3647,9 @@
    "tag": "Liverpool porter",
    "dates": "fl. 1851",
    "line": "connelly",
-   "x": 1036,
+   "x": 1864,
    "gen": -6,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
    "countries": [
     "IE",
@@ -3559,7 +3658,8 @@
    "note": "Patrick worked as a porter in Liverpool’s Vauxhall district, living with his wife Bridget on Cavendish Street in the heart of the city’s Irish quarter. In January 1851 he saw his daughter Mary Jane marry hairdresser Hugh Malone at St. Peter’s, and by December that same year his new son-in-law was standing as godfather at St. Anthony’s Roman Catholic Church for Patrick and Bridget’s baby daughter, Sarah.",
    "sources": [
     "lan_1851m",
-    "lan_1851s"
+    "lan_1851s",
+    "sp_mm_d"
    ],
    "born": "",
    "died": ""
@@ -3571,9 +3671,9 @@
    "tag": "Cavendish St, Liverpool",
    "dates": "fl. 1851",
    "line": "connelly",
-   "x": 1244,
+   "x": 2072,
    "gen": -6,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
    "countries": [
     "IE",
@@ -3581,7 +3681,141 @@
    ],
    "note": "Wife of porter Patrick Muldoon, Bridget made her home on Cavendish Street in Liverpool’s Vauxhall Irish quarter. In December 1851, she and Patrick brought their baby daughter Sarah to St. Anthony’s Roman Catholic Church to be baptised, with their son-in-law Hugh Malone standing as godfather.",
    "sources": [
-    "lan_1851s"
+    "lan_1851s",
+    "sp_mm_d"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "charles-logan",
+   "name": "Charles Logan",
+   "relation": "3x great-grandfather",
+   "tag": "Glasgow carter",
+   "dates": "c. 1850–?",
+   "line": "connelly",
+   "x": 618,
+   "gen": -5,
+   "status": "confirmed",
+   "living": false,
+   "countries": [
+    "SC"
+   ],
+   "note": "Born in Glasgow around 1850 to George Logan and Agnes Robb, Charles worked as a carter along Green Street and Bell Street in the city’s busy East End. On May 19, 1871, at twenty-one, he married eighteen-year-old seamstress Rose Ann Quigley in Glasgow. Four months later they welcomed their daughter Alice in the High Church district, going on to raise Alice alongside younger children Charles, Mary, Hugh, and Sarah in neighbouring Calton.",
+   "sources": [
+    "fs_clm",
+    "fs_alb",
+    "sp_cl_81c"
+   ],
+   "born": "About 1850, Glasgow, Scotland",
+   "died": ""
+  },
+  {
+   "id": "rose-ann-quigley",
+   "name": "Rose Ann Quigley",
+   "relation": "3x great-grandmother",
+   "tag": "Glasgow seamstress",
+   "dates": "c. 1853–?",
+   "line": "connelly",
+   "x": 1034,
+   "gen": -5,
+   "status": "confirmed",
+   "living": false,
+   "countries": [
+    "SC"
+   ],
+   "note": "Born in Glasgow around 1853 to Daniel Quigley and Mary Robertson, Rose Ann worked as a seamstress on Portland Street before marrying twenty-one-year-old carter Charles Logan on May 19, 1871 at the age of eighteen. Together they raised their daughter Alice and younger children Charles, Mary, Hugh, and Sarah in Glasgow’s High Church and Calton districts. Decades later, a widowed Mrs. Rose Logan was living on Crown Street — quite possibly the same Rose Ann, still close to her old Glasgow neighbourhood.",
+   "sources": [
+    "fs_clm",
+    "fs_alb",
+    "sp_cl_81c",
+    "sp_al_d",
+    "si_rq76",
+    "vr13_470"
+   ],
+   "born": "About 1853, Glasgow, Scotland",
+   "died": ""
+  },
+  {
+   "id": "george-logan",
+   "name": "George Logan",
+   "relation": "4x great-grandfather",
+   "tag": "Father of Charles Logan",
+   "dates": "",
+   "line": "connelly",
+   "x": 514,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "countries": [
+    "SC"
+   ],
+   "note": "The father of Glasgow carter Charles Logan and husband of Agnes Robb, George is remembered through his son’s May 1871 wedding in Glasgow, anchoring this branch of the Logan family in nineteenth-century Scotland.",
+   "sources": [
+    "fs_clm"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "agnes-robb",
+   "name": "Agnes Robb",
+   "relation": "4x great-grandmother",
+   "tag": "Mother of Charles Logan",
+   "dates": "",
+   "line": "connelly",
+   "x": 722,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "countries": [
+    "SC"
+   ],
+   "note": "The mother of Glasgow carter Charles Logan and wife of George Logan, Agnes is remembered through her son’s May 1871 wedding in Glasgow, carrying the Scottish Robb name into Eric’s Connelly line.",
+   "sources": [
+    "fs_clm"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "daniel-quigley",
+   "name": "Daniel Quigley",
+   "relation": "4x great-grandfather",
+   "tag": "Father of Rose Ann Quigley",
+   "dates": "",
+   "line": "connelly",
+   "x": 930,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "countries": [
+    "SC"
+   ],
+   "note": "The father of Glasgow seamstress Rose Ann Quigley and husband of Mary Robertson, Daniel is remembered through his daughter’s May 1871 wedding to Charles Logan in Glasgow.",
+   "sources": [
+    "fs_clm"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "mary-robertson",
+   "name": "Mary Robertson",
+   "relation": "4x great-grandmother",
+   "tag": "Mother of Rose Ann Quigley",
+   "dates": "",
+   "line": "connelly",
+   "x": 1138,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "countries": [
+    "SC"
+   ],
+   "note": "The mother of Glasgow seamstress Rose Ann Quigley and wife of Daniel Quigley, Mary is remembered through her daughter’s May 1871 wedding to Charles Logan in Glasgow.",
+   "sources": [
+    "fs_clm"
    ],
    "born": "",
    "died": ""
@@ -3950,8 +4184,9 @@
    ],
    "line": "connelly",
    "others": [
-    "John (born c. 1909)",
-    "Edward (born c. 1911)",
+    "John (born 1909)",
+    "Edward (born 1911)",
+    "Margaret (born 1917)",
     "Francis (born c. 1919)",
     "Kathleen (born c. 1921)",
     "Lillian (born c. 1924)",
@@ -3994,7 +4229,7 @@
     "tracey"
    ],
    "line": "connelly",
-   "drop": 1288
+   "drop": 1660
   },
   {
    "partners": [
@@ -4192,6 +4427,42 @@
    "others": [
     "Sarah (born December 14, 1851)"
    ]
+  },
+  {
+   "partners": [
+    "charles-logan",
+    "rose-ann-quigley"
+   ],
+   "children": [
+    "alice-logan"
+   ],
+   "line": "connelly",
+   "others": [
+    "Charles (born 1873)",
+    "Mary",
+    "Hugh",
+    "Sarah"
+   ]
+  },
+  {
+   "partners": [
+    "george-logan",
+    "agnes-robb"
+   ],
+   "children": [
+    "charles-logan"
+   ],
+   "line": "connelly"
+  },
+  {
+   "partners": [
+    "daniel-quigley",
+    "mary-robertson"
+   ],
+   "children": [
+    "rose-ann-quigley"
+   ],
+   "line": "connelly"
   }
  ]
 }

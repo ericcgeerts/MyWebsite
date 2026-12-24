@@ -1357,7 +1357,7 @@ const NEAR=.82,FAR=.58,FEATURED=[
   ['hendrik-kop','Royal Netherlands Marine · Den Helder naval garrison'],
   ['william-fisher','Prize-winning Halifax carriage forge · 1901 Royal Tour'],
   ['abraham-brown','1838 pioneer · Victoria Railway · 57-lb lock-blast boulder'],
-  ['francis-connelly','Glasgow clan mystery · WWI “Bantam” Battalion & Kut-al-Amara'],
+  ['alice-logan','Married at 17, widowed at 21 in Blackfriars, remarried'],
   ['hugh-malone','Liverpool hairdresser above St. Anthony’s Famine crypt'],
   ['alphonse-lemee','42 years at the TTC · Toronto streetcars shipped to Halifax']
 ];
@@ -1453,6 +1453,7 @@ const sourceBadge=s=>{
   if(u.includes('openarchieven.nl'))return'OpenArchives';
   if(u.includes('regionaalarchieftilburg.nl'))return'Tilburg Archives';
   if(u.includes('familysearch.org'))return'FamilySearch';
+  if(u.includes('scotlandspeople.gov.uk'))return'ScotlandsPeople';
   if(u.includes('novascotia.ca'))return'Nova Scotia Archives';
   if(u.includes('findagrave.com'))return'Find a Grave';
   if(u.includes('archive.org'))return'Internet Archive';
@@ -1474,7 +1475,7 @@ const sourceBadge=s=>{
 const calm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
 const small=()=>innerWidth<=820;
 
-fetch('/family-tree/people.json?v=40',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
+fetch('/family-tree/people.json?v=41',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
   const by=Object.fromEntries(d.people.map(p=>[p.id,p]));
   const box=$('#scroll'),tree=$('#tree'),panel=$('#panel'),map=$('#map'),mapWrap=$('#mapWrap'),scrim=$('#scrim');
   const gens=d.people.map(p=>p.gen);

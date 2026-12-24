@@ -403,27 +403,52 @@ A 6-agent historical story campaign (`people.json?v=39`, 91 people, 43 unions, 3
   - *Garnisons-Regiment von Stein/von Seitz* Fort Washington casualties, [25-day *HMS Delaware* storm voyage (1778)](https://archive.org/details/germanalliedtroo00eelkuoft/page/167/mode/2up), [Halifax night riots & Baron von Seitz's Dec 1782 sword-and-spurs burial](https://www.gutenberg.org/ebooks/38666), and [Vieth's 1782 marriage arrest](https://www.biographi.ca/en/bio/vieth_adolphus_christoph_6E.html).
   - Smoking-gun [1862 Halifax directory entry (`Lemee, Mrs. 24 Gottingen, Cap Maker`)](https://archive.org/details/cihm_37348/page/n156/mode/2up) closing Lavinia's 30-year NYC→Halifax gap *(not merged with `Sergt. Lemee, 63rd Regt.`)*; [Feb 4, 1850 Hague Street Boiler Catastrophe (67 killed)](https://archive.org/details/reportofspecialc09newy/page/8/mode/2up) across from Andrew & Henry Leme's street; [Sept 19, 1904 $200,000 fire destroying Thomas Forhan's Sail Loft](http://parkscanadahistory.com/series/chs/9/chs9-3g.htm); [Miss Margaret Mooney's Maynard St Explosion narrative (`ID=189`)](https://archives.novascotia.ca/macmechan/archives/?ID=189&Page=201761859&Transcript=2) & William's *Halifax Herald* Dec 31, 1917 p. 5 obit citation; Alphonse's [WWII National Selective Service TTC release](https://www.toronto.ca/explore-enjoy/history-art-culture/online-exhibits/web-exhibits/web-exhibits-transportation/the-ttc-100-years-of-moving-toronto/women-in-the-ttc-workforce/) while [Toronto sold streetcars to Halifax](https://coupler.ttc.ca/about-the-coupler/ttc-chronology); [Andrew Lamphier's 4 First Prizes (Oct 1868) incl. Best Steel Springs](https://archive.org/details/cihm_28981/page/n73/mode/2up) & [1901 Royal Tour Reception Committee](https://archive.org/details/touroftheirroyal00pope/page/418/mode/2up); MUN Digital Archives' [Point Verde Green 500-quintal cod catch & 1856 gale](https://collections.mun.ca/digital/collection/cns/id/27538), [1856 Placentia £600 pauper-relief fund](https://collections.mun.ca/digital/collection/publicledger/id/13813), [1861 Gibraltar Rock chart warning](https://collections.mun.ca/digital/collection/publicledger/id/16836), and [June 1, 1879 Point Verde Lighthouse](https://dai.mun.ca/pdfs/newfoundland/Newfoundlander18790610.pdf); plus Eleanor's [1954 *Architectural Forum* feature](https://www.newschoolexhibition.net/galleries-george-harvey) for George Harvey Vocational School.
 
+## Wave 6 (ScotlandsPeople Breakthrough — Connelly, Logan & Malone Sealed), December 24, 2026
+
+Direct statutory and census records from [ScotlandsPeople](https://www.scotlandspeople.gov.uk/) conclusively solved **John Connelly's (`1889–1953`)** parents, proved **Alice Logan's** life and ancestry back to Generation -6 (`Charles Logan` × `Rose Ann Quigley` → `George Logan` & `Agnes Robb`, `Daniel Quigley` & `Mary Robertson`), and sealed the Liverpool → Belfast → Glasgow **`Margaret (Malone) / Muldoon`** chain (`people.json?v=41`, 97 people, 46 unions, 318 archival sources):
+
+- **Francis Connelly (`1865–1893`) & Alice Logan (`1871–1913`) — Proved Parents of John Connelly (`1889–1953`):**
+  - **Marriage:** Francis Connelly × Alice Logan, **1888, Calton, Glasgow** (ScotlandsPeople Ref `644/4/313`).
+  - **Son John's Birth:** John Connelly (mother's maiden surname **Logan**), **1889, Blackfriars, Glasgow** (ScotlandsPeople Ref `644/5/208`).
+  - **1891 Scotland Census:** **Blackfriars, Glasgow** (ScotlandsPeople Ref `644/5 42/17`): Francis `24`, Alice `19`, John `2`.
+  - **Francis's Death:** Francis Connelly, age **26**, **1893, Blackfriars, Glasgow** (ScotlandsPeople Ref `644/5/371`) — leaving Alice widowed at 21 and John fatherless at 4. *(This also definitively rules out the earlier speculative 1916 18th HLI / 66 Crown St `David Connolly` H3 theories for Francis, since Francis died in 1893 and David's mother was Scott.)*
+  - **Alice's Remarriage & Death:** Alice Connelly × **James Clegg**, **1897, Dennistoun, Glasgow** (ScotlandsPeople Ref `644/3/379`); died **1913, Springburn, Glasgow**, age **40**, indexed under Clegg / Connelly / Logan with mother's maiden surname **Quigley** (ScotlandsPeople Ref `644/6/482`).
+- **Alice Logan's Proven Ancestry to Generation -6:**
+  - **Birth & 1881 Census:** Alice Logan, born **September 12, 1871**, High Church, Glasgow ([FamilySearch `6TFG-2JR3`](https://www.familysearch.org/ark:/61903/1:1:6TFG-2JR3)); **1881 Scotland Census, Calton, Glasgow** (ScotlandsPeople Ref `644/4 71/16`), age 9, with siblings Charles (b. 1873), Mary, Hugh, and Sarah.
+  - **Parents' Marriage:** **Charles Logan** (21, carter, parents **George Logan** & **Agnes Robb**) × **Rosan Quigley** (18, seamstress, parents **Daniel Quigley** & **Mary Robertson**), **May 19, 1871**, Glasgow ([FamilySearch `X9P8-3C57`](https://www.familysearch.org/ark:/61903/1:1:X9P8-3C57)). All six ancestors added at `confirmed`.
+- **John Connolly & Rose Ann Marron (`c. 1842–?`, Upgraded to `confirmed`):**
+  - **1871 Scotland Census:** **High Church, Glasgow** (ScotlandsPeople Ref `644/2 45/23`): John `29`, Rosann `29`, Thomas `7`, Francis `5`, John `3`, James `1`.
+  - **1881 Scotland Census:** **Gorbals, Glasgow** (ScotlandsPeople Ref `644/12 61/26`): John `39`, Roseann `38`, Thos `17`, Francis `16`, John `14`, James `12`, Peter `7`.
+  - **Thomas's Birth:** 1864, Glasgow Central, mother `Marrie` (ScotlandsPeople Ref `644/1/170`). Zero Scottish marriage found 1855–1866 → married in Ireland pre-1862 before crossing to Glasgow.
+- **John Connelly & Margaret Malone (`1908` Wedding, `1911` Census & Scottish Children):**
+  - **Marriage:** John Connelly × Margaret Malone, **1908, Dennistoun, Glasgow** (ScotlandsPeople Ref `644/4/263`).
+  - **1911 Scotland Census:** **Blythswood, Glasgow** (ScotlandsPeople Ref `644/10 8/7`): John `22`, Margaret `22`, John `1`.
+  - **Scottish-Born Children:** **John** (`1909`, Calton, Ref `644/3/1762`), **Edward** (`1911`, Blythswood, Ref `644/10/530`), and baby daughter **Margaret** (`1917`, Old or West Kilpatrick, Ref `501/707` — did not sail with the family in 1920), followed by Francis (~1918–19).
+  - **Sister's Marriage:** **Hugh Hegarty × Mary Malone**, **1907, Pollokshields, Glasgow** (ScotlandsPeople Ref `644/18/223`).
+- **Liverpool → Belfast → Glasgow `Margaret (Malone) / Muldoon` Chain 100% Sealed:**
+  - **Margaret Malone Death:** **1906, Blackfriars, Glasgow**, age **53**, mother's maiden surname **`MULDOON`** (ScotlandsPeople Ref `644/5/90`) — conclusively proving the 1852 Liverpool baby (`Margaret Malone`, parents `Hugh Malone` & `Mary Jane Muldoon`), the 1873 Belfast bride, and the 1881–1906 Glasgow mother are one and the same woman! Upgraded `margaret-muldoon`, `hugh-malone`, `mary-jane-muldoon`, `edward-maloney`, `patrick-muldoon`, and `bridget-muldoon` to **`confirmed`**.
+  - **Edward Malone Death:** **1917, Dumbarton**, age **65** (ScotlandsPeople Ref `496/268`), matching the *Glasgow Herald* October 6, 1917 death / October 8 Dalbeth Cemetery burial. `patrick-malone`, `catherine-brannigan`, and `john-brannigan` remain honestly at **`likely`** pending visual inspection of Edward's 1917 Dumbarton death certificate image naming his parents.
+
 ## Open questions
 
 - When were Eleanor and Mary born? No public source found.
 - Which of Larry's children is Jennifer's parent? She is listed as a grandchild in the obituary.
 - What was Violet's maiden name, and does her marriage record name Larry?
+- Does Edward Malone's 1917 Dumbarton death image (`496/268`) confirm his parents as Patrick Malone and Catherine Brannigan?
 - Was Sarah's father one of the Greens of Point Verde?
 - Where is John Rowntree's 1790 baptism?
 - Who were William LeMee's parents in New York?
-- Who were Margaret Malone's parents? Her brother Edward and her likely sister Mary Ellen are the way in.
-- Which Connelly or Malone came over from Ireland, and from where? For the Marrons, try Monaghan.
+- Which exact townland in County Monaghan did John Connolly and Rose Ann Marron come from before crossing to Glasgow?
 - Where did the Fountain, Brown, Davis and Weigle families come from?
-- When did Mary die?
+- When did Mary die, and what happened to John & Margaret's baby daughter Margaret (b. 1917, Old Kilpatrick)?
 - When did Larry's seven brothers and sisters die? Four rounds of searching have found nothing online.
 
 ## Where to look next
 
+- **ScotlandsPeople image purchase (about £1.50):** Edward Malone's **1917 Dumbarton death (`496/268`)** to verify his parents' names and promote `patrick-malone`, `catherine-brannigan`, and `john-brannigan` from `likely` to `confirmed`; also Francis Connelly's 1893 death (`644/5/371`) and John & Margaret's 1908 marriage (`644/4/263`) for exact street addresses and occupations.
 - **Ancestry (needs a paid membership):** Eleanor's obituary in the "Canada, Obituary Collection", which names Larry as her husband. Also the 1931 census page for John and Margaret, and Alphonse and Ila's Ontario marriage record.
 - **FamilySearch (free account):** Ontario marriages, the 1790 baptism of John Rowntree at Lanercost, Placentia church records, and Nova Scotia births, marriages and deaths.
 - **Nova Scotia Archives (free):** William LeMee's 1917 death certificate, and his notice in the Halifax Herald, December 31, 1917, page 5.
 - **Toronto Reference Library:** *The Rowntree Book*, call number 929.2 Rowntree -M 1985.
-- **Ancestry collection 8946, Ontario deaths to 1953. Do this first.** A [free search](https://www.ancestry.com/search/collections/8946/?name=John_Connelly&death=1953&name_x=1_1) shows a **John Connelly who died in York County in 1953**, with his day, birth and relatives masked. Eric's account is the free kind, so he can't open it at home. Every Fairfax County library branch has Ancestry Library Edition, [on site only](https://research.fairfaxcounty.gov/genealogy/ancestry). Search the same collection for Larry's seven brothers and sisters.
-- **Archives of Ontario (paid):** John Connelly's 1953 death registration, if Ancestry's 1953 coverage has not reached it.
-- **ScotlandsPeople (paid per record, about £1.50):** the marriage of **Hugh Hegarty and Mary Ellen Malone**, Glasgow, about **1906 to 1908**. It names her father and mother in full, which gives Margaret's parents at one stroke. Then Margaret's own 1888 or 1889 birth, the marriage of John Connelly and Margaret Malone, and Glasgow marriages for Connolly and Marron in 1861–62.
-- **Holy Cross Cemetery, Thornhill:** the office can confirm who shares Larry's plot.
+- **Ancestry collection 8946, Ontario deaths to 1953:** John Connelly's 1953 York County death registration, plus any siblings if indexed. Every Fairfax County library branch has Ancestry Library Edition, [on site only](https://research.fairfaxcounty.gov/genealogy/ancestry).
+- **Holy Cross Cemetery, Thornhill & Mount Hope Cemetery, Toronto:** the Catholic Cemeteries office can confirm plot interments for Larry, Violet, John, and Margaret.
