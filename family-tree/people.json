@@ -188,6 +188,10 @@
    "title": "The Little Dutch Church, Halifax",
    "url": "https://en.wikipedia.org/wiki/Little_Dutch_(Deutsch)_Church"
   },
+  "lac31h": {
+   "title": "Mary Hegarty, 1931 census, York Township (Library and Archives Canada)",
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=82864126&ST=SCTB"
+  },
   "heg_g": {
    "title": "Mary Ellen Malone Hegarty’s headstone, Mount Peace Cemetery (FamilySearch, free sign-in)",
    "url": "https://www.familysearch.org/ark:/61903/1:1:W9SW-DVMM"
@@ -291,10 +295,6 @@
   "kopm": {
    "title": "Hendrik Kop and Maria Bijl, 1910 marriage, The Hague (Open Archives)",
    "url": "https://www.openarchieven.nl/seek-set.php?record_archive=hga&identifier=61E4E13C-51CF-42ED-BEAE-73E3F52AB725&six=2&name=Johannes+Kop+%26+Maria+Wilhelmina+Eelders"
-  },
-  "kopreg": {
-   "title": "Hendrik Kop household, The Hague population register (Open Archives)",
-   "url": "https://www.openarchieven.nl/hga:C609C51E-C0B8-44E6-9528-AE10C7E11550/en"
   },
   "kopd": {
    "title": "Hendrik Kop, 1953 death, Baarle-Nassau (Open Archives)",
@@ -654,6 +654,45 @@
    "died": ""
   },
   {
+   "id": "edward-malone",
+   "name": "Edward Malone",
+   "relation": "2x great-grandfather",
+   "tag": "Named on Ancestry only",
+   "dates": "",
+   "line": "connelly",
+   "x": 804,
+   "gen": -4,
+   "status": "unverified",
+   "living": false,
+   "note": "Ancestry names him as Margaret’s father, and no record has been found. The name fits: she had a brother called Edward, and she and John called their second son Edward, which is where Scottish families usually used the mother’s father’s name. Her sister’s 1931 census entry says their father was born in Ireland.",
+   "sources": [
+    "a_marg",
+    "lac31h"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "margaret-muldoon",
+   "name": "Margaret Muldoon",
+   "relation": "2x great-grandmother",
+   "tag": "Named on Ancestry only",
+   "dates": "",
+   "line": "connelly",
+   "x": 1012,
+   "gen": -4,
+   "status": "unverified",
+   "living": false,
+   "note": "Ancestry names her as Margaret’s mother, and no record has been found. Both daughters’ 1931 census entries say their mother was born in Scotland. Muldoon is an Irish surname.",
+   "sources": [
+    "a_marg",
+    "lac31h",
+    "muldoon"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
    "id": "john-e-lemee",
    "name": "John E. LeMee",
    "relation": "2x great-grandfather",
@@ -776,7 +815,7 @@
    "gen": -3,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Glasgow. The 1931 census lists her ancestry as Irish. She came to Canada with John and three sons in August 1920, and outlived him by 22 years. On John’s arrival form the nearest relative back home is Edward Malone, described as John’s brother-in-law, so Edward was almost certainly Margaret’s brother. A Mary Ellen Malone, born in Scotland in 1884, married Hugh Hegarty, the brother-in-law John was heading to in Toronto, so she was probably Margaret’s sister too. Margaret’s own parents are still unknown. Her grave gives 1888 as her birth year, and Ancestry gives September 28, 1889.",
+   "note": "Born in Glasgow. The 1931 census lists her ancestry as Irish. She came to Canada with John and three sons in August 1920, and outlived him by 22 years. On John’s arrival form the nearest relative back home is Edward Malone, described as John’s brother-in-law, so Edward was almost certainly Margaret’s brother. A Mary Ellen Malone, born in Scotland in 1884, married Hugh Hegarty, the brother-in-law John was heading to in Toronto, so she was probably Margaret’s sister too. Her parents are named only on Ancestry, with no record behind them. Her grave gives 1888 as her birth year, and Ancestry gives September 28, 1889.",
    "sources": [
     "margaret",
     "a_marg",
@@ -1210,7 +1249,7 @@
    "gen": -6,
    "status": "confirmed",
    "living": false,
-   "note": "Named as William’s father when William married in Halifax in 1865. A shoemaker, like his grandson-in-law William LeMee after him. He married Elizabeth, then a young widow, in Halifax on May 20, 1841.",
+   "note": "Named as William’s father when William married in Halifax in 1865. A Joseph Fisher, shoemaker, married a widow named Elizabeth in Halifax on May 20, 1841, which fits William’s birth in 1843.",
    "sources": [
     "nsa_fm"
    ],
@@ -1221,14 +1260,14 @@
    "id": "elizabeth-lyndsay",
    "name": "Elizabeth Lyndsay",
    "relation": "4x great-grandmother",
-   "tag": "Married twice",
+   "tag": "Probably married twice",
    "dates": "",
    "line": "lemee",
    "x": 1436,
    "gen": -6,
    "status": "confirmed",
    "living": false,
-   "note": "Named as William’s mother in his 1865 marriage record, where the clerk wrote Lyndsay. Her own records spell it Linzie. She married Philip Pellier, a mariner, in Halifax in January 1838, and by May 1841, when she married Joseph Fisher, she was a widow in her twenties. A John Linzie, mariner, stood bondsman at the first wedding and was almost certainly her father.",
+   "note": "Named as William’s mother in his 1865 marriage record. She may be the Elizabeth Mary Linzie who married Philip Pellier, a mariner, in Halifax in January 1838. A widow named Elizabeth Mary Pillin, probably the same woman, married Joseph Fisher in May 1841.",
    "sources": [
     "nsa_pm",
     "nsa_fm"
@@ -1284,7 +1323,7 @@
    "gen": -7,
    "status": "confirmed",
    "living": false,
-   "note": "Named as John’s father when John married in 1866. He appears in his own right in the 1861 agricultural schedule for Victoria County, listed one line below his son John and one line above Abraham Brown, so the three men were working neighbouring land five years before John and Eliza married.",
+   "note": "Named as John’s father when John married in 1866. He appears in his own right in the 1861 agricultural schedule for Victoria County, listed between a John Fountain and Abraham Brown. That suggests the families farmed near each other five years before John and Eliza married.",
    "sources": [
     "lac61a",
     "fs_eliza"
@@ -1394,7 +1433,7 @@
    "gen": -6,
    "status": "confirmed",
    "living": false,
-   "note": "Married Eliza Brown in Victoria County, Ontario, on September 27, 1866. They had at least ten children. The 1881 census of Fenelon has him at 45, born in Ontario about 1836, a farmer and a Methodist, still living five households from Abraham Brown twenty years after their fathers farmed side by side.",
+   "note": "Married Eliza Brown in Victoria County, Ontario, on September 27, 1866. They had at least ten children. The 1881 census of Fenelon has him at 45, born in Ontario about 1836, a farmer and a Methodist, living five households from Abraham Brown.",
    "sources": [
     "lac81f",
     "fs_eliza",
@@ -1470,9 +1509,9 @@
    "line": "lemee",
    "x": 1436,
    "gen": -7,
-   "status": "likely",
+   "status": "unverified",
    "living": false,
-   "note": "Named as a bondsman, and almost certainly the father, at Elizabeth’s first marriage in Halifax in 1838. A mariner.",
+   "note": "A Halifax mariner who signed the 1838 marriage bond of an Elizabeth Mary Linzie. He may have been her father, but the bond doesn’t say how they were related.",
    "sources": [
     "nsa_pm"
    ],
@@ -1608,10 +1647,9 @@
    "gen": -3,
    "status": "likely",
    "living": false,
-   "note": "Born in Leiden on November 15, 1887. He was working as a messenger when he married Maria in The Hague on November 23, 1910. The Hague’s population register follows the family through Delft, Den Helder, Rotterdam and Schiedam as it grew to ten children. He died in Baarle-Nassau, a town woven through with pieces of Belgium. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "note": "Born in Leiden on November 15, 1887. He was working as a messenger when he married Maria in The Hague on November 23, 1910. He died in Baarle-Nassau, a town woven through with pieces of Belgium. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
    "sources": [
     "kopm",
-    "kopreg",
     "kopd"
    ],
    "born": "November 15, 1887",
@@ -1628,10 +1666,9 @@
    "gen": -3,
    "status": "likely",
    "living": false,
-   "note": "Full name Maria Magdalena Bijl, born in Schiedam on August 2, 1887. She earned her living mending clothes when she married Hendrik in 1910. Both were 23, and they went on to have ten children. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "note": "Full name Maria Magdalena Bijl, born in Schiedam on August 2, 1887. She earned her living mending clothes when she married Hendrik in 1910. Both were 23. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
    "sources": [
     "kopm",
-    "kopreg",
     "kopd"
    ],
    "born": "August 2, 1887",
@@ -2009,6 +2046,16 @@
    ],
    "children": [
     "john-connelly"
+   ],
+   "line": "connelly"
+  },
+  {
+   "partners": [
+    "edward-malone",
+    "margaret-muldoon"
+   ],
+   "children": [
+    "margaret-malone"
    ],
    "line": "connelly"
   },
