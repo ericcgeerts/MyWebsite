@@ -1344,22 +1344,22 @@ const CW=168,CH=96,ROW=196,SQ=1.0,PX=80,TOP=84,END=140,NS='http://www.w3.org/200
 const NEAR=.82,FAR=.58,FEATURED=[
   ['william-lemee','Killed on Maynard St in the 1917 Halifax Explosion'],
   ['john-connelly','Clyde riveter · SS Saturnia · built D-Day minesweepers'],
-  ['larry','EM Plastic board with Plexiglas® heirs · Heritage Red Oak'],
+  ['larry','EM Plastic board with Plexiglas® heirs · 300-year Red Oak'],
   ['nikolaus-batz','Hessian at Fort Washington · 25-day HMS Delaware storm'],
-  ['david-rowntree','Foundational Clydesdale "Cumberland" · Toronto landmarks'],
-  ['edward-malone','Belfast 1864/72 riot streets · Glasgow rag storeman'],
-  ['john-e-lemee','W.D. Lawrence sail loft · 1904 $200k midnight fire'],
-  ['joseph-rowntree','Dual Humber mills · Hurricane Hazel · saved from dump'],
-  ['margaret-malone','Glasgow mother of 8 · Spadina strikes · 198th CEF'],
+  ['david-rowntree','Famed Clydesdale “Cumberland” · Dundas St landmarks'],
+  ['edward-malone','Belfast’s 1864 & 1872 riot streets · Glasgow rag storeman'],
+  ['john-e-lemee','Sewed sails for Canada’s biggest ship · 1904 midnight fire'],
+  ['joseph-rowntree','Humber River mills · Hurricane Hazel · Rowntree Mills Park'],
+  ['margaret-malone','Glasgow mother of 8 · Spadina strikes · wartime Toronto'],
   ['lavinia-lemee','1835 NYC milliner · 1850 Hague St blast · 1862 Halifax shop'],
   ['john-rowntree','1832 cholera arrival · sailed back to Lanercost Priory'],
-  ['john-green','500-quintal Point Verde fisherman · 1856 gale · Cook chart'],
+  ['john-green','Legendary Point Verde cod catch · 1856 gale · Cook’s chart'],
   ['hendrik-kop','Royal Netherlands Marine · Den Helder naval garrison'],
-  ['william-fisher','Four-time 1868 prize carriage forge · 1901 Royal Tour'],
+  ['william-fisher','Prize-winning Halifax carriage forge · 1901 Royal Tour'],
   ['abraham-brown','1838 pioneer · Victoria Railway · 57-lb lock-blast boulder'],
-  ['francis-connelly','Crown St clan mystery · 18th HLI "Bantam" & Kut-al-Amara'],
+  ['francis-connelly','Glasgow clan mystery · WWI “Bantam” Battalion & Kut-al-Amara'],
   ['hugh-malone','Liverpool hairdresser above St. Anthony’s Famine crypt'],
-  ['alphonse-lemee','WWII TTC release · surplus Toronto streetcars to Halifax']
+  ['alphonse-lemee','42 years at the TTC · Toronto streetcars shipped to Halifax']
 ];
 const GEN=['Eric’s generation','Parents, aunts and uncles','Grandparents','Great-grandparents'];
 const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e};
@@ -1474,7 +1474,7 @@ const sourceBadge=s=>{
 const calm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
 const small=()=>innerWidth<=820;
 
-fetch('/family-tree/people.json?v=39',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
+fetch('/family-tree/people.json?v=40',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
   const by=Object.fromEntries(d.people.map(p=>[p.id,p]));
   const box=$('#scroll'),tree=$('#tree'),panel=$('#panel'),map=$('#map'),mapWrap=$('#mapWrap'),scrim=$('#scrim');
   const gens=d.people.map(p=>p.gen);
