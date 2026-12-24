@@ -797,7 +797,39 @@ a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
 .stat-lbl{font-size:11.5px;color:var(--sub)}
 .intro-guide{margin:0;font-size:14px;line-height:1.6;color:var(--sub)}
 
+.feat-head{
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  gap:8px;
+  margin:20px 0 8px;
+}
+.feat-head h3{margin:0}
+.feat-hint{
+  font-size:11px;
+  color:var(--faint);
+  letter-spacing:.02em;
+  font-variant-numeric:tabular-nums;
+}
+.feat-wheel{
+  position:relative;
+  max-height:318px;
+  overflow-y:auto;
+  overscroll-behavior:contain;
+  scroll-snap-type:y proximity;
+  padding:2px 6px 14px 1px;
+  margin-right:-4px;
+  scrollbar-width:thin;
+  scrollbar-color:var(--line-strong) transparent;
+  -webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 88%,transparent 100%);
+  mask-image:linear-gradient(to bottom,#000 0%,#000 88%,transparent 100%);
+}
+.feat-wheel::-webkit-scrollbar{width:6px}
+.feat-wheel::-webkit-scrollbar-track{background:transparent}
+.feat-wheel::-webkit-scrollbar-thumb{background:var(--line-strong);border-radius:999px}
+.feat-wheel::-webkit-scrollbar-thumb:hover{background:var(--faint)}
 .featured{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.featured li{scroll-snap-align:start}
 .feat-btn{
   display:flex;
   flex-direction:column;
@@ -819,7 +851,15 @@ a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
   transform:translateY(-1px);
 }
 .feat-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
-.feat-name{font-size:14px;font-weight:600;color:var(--ink);line-height:1.25}
+.feat-left{display:flex;align-items:baseline;gap:7px;min-width:0}
+.feat-rank{
+  font-size:10.5px;
+  font-weight:600;
+  color:var(--faint);
+  font-variant-numeric:tabular-nums;
+  flex:none;
+}
+.feat-name{font-size:14px;font-weight:600;color:var(--ink);line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .feat-sub{display:flex;align-items:baseline;justify-content:space-between;gap:8px;font-size:12px;color:var(--sub)}
 .feat-tag{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .feat-dates{font-size:11.5px;color:var(--faint);font-variant-numeric:tabular-nums;flex:none}
@@ -1301,7 +1341,26 @@ a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
 
 <script>
 const CW=168,CH=96,ROW=196,SQ=1.0,PX=80,TOP=84,END=140,NS='http://www.w3.org/2000/svg',$=s=>document.querySelector(s);
-const NEAR=.82,FAR=.58,FEATURED=['john-connelly','larry','edward-malone','william-lemee','nikolaus-batz','hendrik-kop'];
+const NEAR=.82,FAR=.58,FEATURED=[
+  ['william-lemee','Killed on Maynard St in the 1917 Halifax Explosion'],
+  ['john-connelly','Clyde riveter · SS Saturnia · built D-Day minesweepers'],
+  ['larry','EM Plastic board with Plexiglas® heirs · Heritage Red Oak'],
+  ['nikolaus-batz','Hessian at Fort Washington · 25-day HMS Delaware storm'],
+  ['david-rowntree','Foundational Clydesdale "Cumberland" · Toronto landmarks'],
+  ['edward-malone','Belfast 1864/72 riot streets · Glasgow rag storeman'],
+  ['john-e-lemee','W.D. Lawrence sail loft · 1904 $200k midnight fire'],
+  ['joseph-rowntree','Dual Humber mills · Hurricane Hazel · saved from dump'],
+  ['margaret-malone','Glasgow mother of 8 · Spadina strikes · 198th CEF'],
+  ['lavinia-lemee','1835 NYC milliner · 1850 Hague St blast · 1862 Halifax shop'],
+  ['john-rowntree','1832 cholera arrival · sailed back to Lanercost Priory'],
+  ['john-green','500-quintal Point Verde fisherman · 1856 gale · Cook chart'],
+  ['hendrik-kop','Royal Netherlands Marine · Den Helder naval garrison'],
+  ['william-fisher','Four-time 1868 prize carriage forge · 1901 Royal Tour'],
+  ['abraham-brown','1838 pioneer · Victoria Railway · 57-lb lock-blast boulder'],
+  ['francis-connelly','Crown St clan mystery · 18th HLI "Bantam" & Kut-al-Amara'],
+  ['hugh-malone','Liverpool hairdresser above St. Anthony’s Famine crypt'],
+  ['alphonse-lemee','WWII TTC release · surplus Toronto streetcars to Halifax']
+];
 const GEN=['Eric’s generation','Parents, aunts and uncles','Grandparents','Great-grandparents'];
 const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e};
 const btn=(cls,text,fn)=>{const b=el('button',cls,text);b.type='button';b.onclick=fn;return b};
@@ -1708,25 +1767,34 @@ fetch('/family-tree/people.json?v=39',{cache:'no-cache'}).then(r=>{if(!r.ok)thro
 
     out.push(el('p','intro-guide','Older generations rise toward the top of the tree. Select any person to read their biography, archival citations, and connection to Eric.'));
 
-    const featIds=FEATURED.filter(id=>by[id]&&!by[id].living);
-    if(featIds.length){
-      out.push(el('h3','','Featured Stories'));
+    const featItems=FEATURED.filter(([id])=>by[id]&&!by[id].living);
+    if(featItems.length){
+      const fHead=el('div','feat-head');
+      fHead.append(el('h3','','Featured Stories'),el('span','feat-hint',`${featItems.length} stories · scroll ↓`));
+      out.push(fHead);
+      const wheel=el('div','feat-wheel');
+      wheel.setAttribute('aria-label','Featured stories ranked by most interesting');
       const ul=el('ul','featured');
-      for(const id of featIds){
+      featItems.forEach(([id,hook],idx)=>{
         const p=by[id],li=el('li');
         const b=btn('feat-btn',null,()=>{mobileIntroOpen=false;go(id)});
         b.style.setProperty('--c',col(p));
         const tRow=el('div','feat-top');
-        tRow.append(el('span','feat-name',p.name));
+        const left=el('span','feat-left');
+        left.append(el('span','feat-rank',String(idx+1).padStart(2,'0')),el('span','feat-name',p.name));
+        tRow.append(left);
         const mf=miniFlags(countriesOf(p),'flag-md');
         if(mf)tRow.append(mf);
         const sRow=el('div','feat-sub');
-        sRow.append(el('span','feat-tag',p.tag||p.relation||''),el('span','feat-dates',p.dates||''));
+        const tag=el('span','feat-tag',hook||p.tag||p.relation||'');
+        if(hook)tag.title=hook;
+        sRow.append(tag,el('span','feat-dates',p.dates||''));
         b.append(tRow,sRow);
         li.append(b);
         ul.append(li);
-      }
-      out.push(ul);
+      });
+      wheel.append(ul);
+      out.push(wheel);
     }
 
     out.push(el('h3','','Evidence & Privacy'));
