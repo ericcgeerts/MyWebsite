@@ -1,0 +1,1535 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>CKS v1.37 Pattern Playbook &amp; Command Cheat Sheet | Eric Connelly</title>
+<style>
+:root{color-scheme:light dark;--bg:#fbfaf7;--ink:#191919;--sub:#656565;--line:#dedede;--accent:#21745a;--tint:rgba(33,116,90,.08);--codebg:rgba(0,0,0,.04)}
+@media(prefers-color-scheme:dark){:root{--bg:#141414;--ink:#ececec;--sub:#a6a6a6;--line:#303030;--accent:#93cdb4;--tint:rgba(147,205,180,.1);--codebg:rgba(255,255,255,.05)}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:740px;margin:auto;padding:clamp(36px,8vw,84px) 24px;overflow-wrap:anywhere}
+a,small,time,footer{font-size:12px;color:var(--sub)}
+a{font-size:inherit;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+a:hover,a:focus-visible{color:var(--ink);text-decoration:underline}
+nav{display:flex;gap:14px 16px;flex-wrap:wrap;align-items:center}
+nav a,footer a{font-size:13px;text-decoration:none}
+nav a:hover{color:var(--ink)}
+h1{font-size:clamp(24px,5vw,32px);font-weight:500;line-height:1.22;letter-spacing:-.75px;margin:34px 0 10px}
+h2{font-size:19px;font-weight:550;letter-spacing:-.3px;margin:36px 0 10px;padding-top:20px;border-top:1px solid var(--line);scroll-margin-top:10px}
+h3{font-size:16px;margin:0;font-weight:600;line-height:1.35;letter-spacing:-.2px}
+p{margin:8px 0;color:inherit}
+header p{color:var(--sub)}
+ul{margin:6px 0 4px;padding-left:18px}
+li{margin:4px 0;color:var(--sub)}
+li b,td b,strong{color:var(--ink)}
+code{font:12.5px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:color-mix(in srgb,var(--line) 45%,transparent);padding:1px 5px;border-radius:4px}
+pre{margin:0;padding:12px 58px 12px 14px;overflow-x:auto;font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--codebg);border:1px solid var(--line);border-radius:6px;tab-size:2}
+pre code{background:none;padding:0;border-radius:0;font-size:inherit;color:var(--ink)}
+.cb{position:relative;margin:10px 0}
+.copy{position:absolute;top:8px;right:8px;border:1px solid var(--line);background:var(--bg);color:var(--sub);font:500 11px/1 Inter,ui-sans-serif,system-ui,sans-serif;padding:5px 8px;border-radius:4px;cursor:pointer}
+.copy:hover,.copy:focus-visible{color:var(--ink);border-color:var(--accent)}
+.copy.ok{color:var(--accent);border-color:var(--accent)}
+aside{border-left:2px solid var(--accent);padding-left:16px;margin:20px 0;color:var(--sub)}
+aside b{color:var(--ink)}
+.wrap{overflow-x:auto;margin:12px 0;-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;font-size:13px;line-height:1.48}
+th,td{text-align:left;vertical-align:top;padding:8px 12px 8px 0;border-bottom:1px solid var(--line)}
+th{font-size:12px;font-weight:600;color:var(--sub);white-space:nowrap}
+td{color:var(--sub)}
+td:first-child{color:var(--ink)}
+td:last-child,th:last-child{padding-right:0}
+.quick{border:1px solid var(--line);border-radius:8px;padding:16px 18px;margin:22px 0;background:color-mix(in srgb,var(--line) 12%,transparent)}
+.quick h2{margin:0 0 8px;padding:0;border:0;font-size:16px}
+.quick-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:10px 0 12px}
+@media(max-width:620px){.quick-grid{grid-template-columns:1fr}}
+.quick-box{font-size:13px;color:var(--sub)}
+.quick-box b{color:var(--ink)}
+.quick-box ul{margin:4px 0 0;padding-left:16px}
+.progress-wrap{margin:24px 0 16px}
+.progress-meta{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+progress{width:100%;height:8px;accent-color:var(--accent);display:block}
+.controls{position:sticky;top:0;z-index:10;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin-bottom:18px}
+.search-row{display:flex;gap:8px;align-items:center;margin-bottom:10px}
+.search-row input[type="search"]{flex:1;min-width:0;padding:8px 11px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:14px/1.4 Inter,ui-sans-serif,system-ui,sans-serif}
+.search-row input[type="search"]:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+.filters{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.fbtn{border:1px solid var(--line);background:transparent;color:var(--sub);font:500 12px/1.2 Inter,ui-sans-serif,system-ui,sans-serif;padding:5px 9px;border-radius:999px;cursor:pointer}
+.fbtn:hover{color:var(--ink);border-color:var(--accent)}
+.fbtn[aria-pressed="true"]{background:var(--tint);color:var(--accent);border-color:var(--accent)}
+.filter-meta{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:8px;font-size:12px;color:var(--sub)}
+.link-btn{border:0;background:none;padding:0;color:var(--accent);font:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.link-btn:hover{color:var(--ink)}
+.card{border:1px solid var(--line);border-radius:8px;padding:18px 18px 14px;margin:0 0 18px;scroll-margin-top:110px}
+.card.drilled{border-color:color-mix(in srgb,var(--accent) 45%,var(--line));background:color-mix(in srgb,var(--tint) 35%,transparent)}
+.card-head{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding-bottom:10px;border-bottom:1px solid var(--line);margin-bottom:12px}
+.card-title{min-width:0}
+.tag{display:inline-block;font:500 11px/1.2 Inter,ui-sans-serif,system-ui,sans-serif;color:var(--accent);background:var(--tint);padding:3px 7px;border-radius:4px;margin-bottom:6px;letter-spacing:.1px}
+.drill{display:flex;align-items:center;gap:6px;flex:none;font-size:12px;color:var(--sub);cursor:pointer;user-select:none;padding-top:2px}
+.drill input{accent-color:var(--accent);width:15px;height:15px;margin:0;cursor:pointer}
+.drill input:checked+span{color:var(--accent);font-weight:500}
+.sec{margin:11px 0}
+.sec-label{font-size:11.5px;font-weight:600;text-transform:uppercase;letter-spacing:.45px;color:var(--sub);margin:0 0 4px}
+.sec p{margin:4px 0;font-size:14px;color:var(--sub)}
+.sec p b,.sec p strong{color:var(--ink)}
+.trap{border-left:2px solid var(--accent);padding:4px 0 4px 12px;margin:10px 0;font-size:13.5px;color:var(--sub)}
+.trap b{color:var(--ink)}
+.meta-list{margin:4px 0;padding-left:18px;font-size:13.5px}
+.meta-list li{margin:3px 0}
+.empty{display:none;padding:24px 0;text-align:center;color:var(--sub);font-size:14px}
+.hidden{display:none!important}
+small,footer{display:block;margin-top:14px}
+footer{border-top:1px solid var(--line);padding-top:16px;margin-top:35px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media print{
+  nav,.controls,.copy,.drill,.link-btn,footer{display:none!important}
+  main{max-width:none;padding:0}
+  .card,.quick{break-inside:avoid;border-color:#ccc;background:none}
+  pre{white-space:pre-wrap;overflow:visible;padding:10px 12px;background:#f7f7f7;border-color:#ccc}
+  a{color:#191919;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="/cks.html">← CKS 4-day plan</a><a href="/cert-plan.html">Cert plan</a><a href="/">Home</a></nav>
+
+<header>
+<h1>CKS v1.37 Pattern Playbook &amp; Command Cheat Sheet</h1>
+<p>All 20 canonical <a href="https://github.com/cncf/curriculum/blob/main/cks/README.md">CNCF CKS curriculum</a> task archetypes for Kubernetes v1.37—built strictly from official documentation and public practice patterns so nothing on exam day feels unfamiliar.</p>
+</header>
+
+<section class="quick" id="first-60" aria-label="First 60 seconds and allowed documentation routes">
+<h2>First 60 seconds &amp; allowed-doc search routes</h2>
+<div class="quick-grid">
+<div class="quick-box">
+<b>Per-task SSH host discipline</b>
+<ul>
+<li>SSH to the exact host in the task infobox (<code>ssh &lt;host&gt;</code>); run <code>sudo -i</code> for host/control-plane edits; <code>exit</code> back to <code>base</code> after every task.</li>
+<li><code>k</code> + Bash completion, <code>yq</code>, <code>curl</code>, <code>wget</code>, and <code>man</code> are pre-configured on SSH hosts (<code>base</code> has none).</li>
+<li>Fast YAML boost: <code>export do="--dry-run=client -o yaml"</code> and <code>echo "set et ts=2 sw=2" &gt;&gt; ~/.vimrc</code>.</li>
+<li><b>Backup rule:</b> ALWAYS copy static pod manifests to <code>/tmp/</code>—never inside <code>/etc/kubernetes/manifests/</code>.</li>
+</ul>
+</div>
+<div class="quick-box">
+<b>PSI desktop shortcuts &amp; non-allowlisted tools</b>
+<ul>
+<li>Terminal copy/paste: <code>Ctrl+Shift+C</code> / <code>Ctrl+Shift+V</code> · Firefox: <code>Ctrl+C</code> / <code>Ctrl+V</code>.</li>
+<li>Close tab: <code>Ctrl+Alt+W</code> (never <code>Ctrl+W</code>) · Find cursor: <code>Ctrl+Alt+K</code> · <code>Insert</code> key is blocked.</li>
+<li><b>Local <code>--help</code> / <code>man</code> only</b> (NOT on global allowlist): <code>trivy</code>, <code>kube-bench</code>, <code>crictl</code>, <code>apparmor_parser</code>, <code>kubesec</code>, <code>kube-linter</code>, <code>strace</code>, <code>sha512sum</code>, <code>ss</code>.</li>
+<li>Never click external results outside the <a href="https://docs.linuxfoundation.org/tc-docs/certification/certification-resources-allowed#certified-kubernetes-security-specialist-cks">LF CKS allowlist</a> unless in a task Quick Reference box.</li>
+</ul>
+</div>
+</div>
+<div class="wrap">
+<table>
+<thead><tr><th>Allowlisted site</th><th>Fastest search terms / routes</th><th>Archetypes</th></tr></thead>
+<tbody>
+<tr><td><a href="https://kubernetes.io/docs/">kubernetes.io/docs</a></td><td><code>network policies</code> · <code>kube-apiserver</code> · <code>KubeletConfiguration</code> · <code>rbac</code> · <code>service accounts</code> · <code>NodeRestriction</code> · <code>kubeadm upgrade</code> · <code>apparmor</code> · <code>seccomp</code> · <code>pod security admission</code> · <code>encrypt data</code> · <code>runtime class</code> · <code>ImagePolicyWebhook</code> · <code>ValidatingAdmissionPolicy</code> · <code>auditing</code></td><td>1–13, 15, 17, 18, 20</td></tr>
+<tr><td><a href="https://kubernetes.io/blog/">kubernetes.io/blog</a></td><td>Allowlisted companion blog for Kubernetes release &amp; security feature notes</td><td>General v1.37</td></tr>
+<tr><td><a href="https://etcd.io/docs/">etcd.io/docs</a></td><td><code>client-cert-auth</code> · <code>etcdctl</code></td><td>2, 12</td></tr>
+<tr><td><a href="https://kubernetes.github.io/ingress-nginx/user-guide/nginx-configuration/">ingress-nginx docs</a></td><td><code>ssl-redirect</code> · <code>force-ssl-redirect</code></td><td>3</td></tr>
+<tr><td><a href="https://istio.io/latest/docs/">istio.io/latest/docs</a></td><td><code>Mutual TLS Migration</code> · <code>PeerAuthentication</code></td><td>14</td></tr>
+<tr><td><a href="https://docs.cilium.io/">docs.cilium.io</a></td><td><code>Transparent Encryption</code> · <code>WireGuard</code> · <code>CiliumNetworkPolicy</code></td><td>14</td></tr>
+<tr><td><a href="https://kubernetes-sigs.github.io/bom/cli-reference/">bom CLI reference</a></td><td><code>bom generate</code> (<code>--image</code>, <code>--format</code>, <code>--output</code>)</td><td>16</td></tr>
+<tr><td><a href="https://falco.org/docs/">falco.org/docs</a></td><td><code>Rules</code> · <code>Configuration</code> · <code>Supported Fields</code></td><td>19</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section class="progress-wrap" aria-label="Drill completion progress">
+<div class="progress-meta">
+<small><output id="prog-out" aria-live="polite">0 of 20 patterns drilled</output> · Saved locally in this browser.</small>
+<button type="button" class="link-btn" id="reset-drills" style="font-size:12px">Reset checks</button>
+</div>
+<progress id="prog-bar" aria-label="Drilled archetypes" value="0" max="20"></progress>
+</section>
+
+<section class="controls" aria-label="Search and filter patterns">
+<div class="search-row">
+<input type="search" id="search" placeholder="Search patterns, flags, paths, commands (press / to focus)..." aria-label="Search CKS patterns">
+<button type="button" class="fbtn" id="hide-drilled" aria-pressed="false">Hide drilled</button>
+</div>
+<div class="filters" role="group" aria-label="Filter by CKS domain">
+<button type="button" class="fbtn" data-domain="all" aria-pressed="true">All (20)</button>
+<button type="button" class="fbtn" data-domain="d1" aria-pressed="false">D1 · Setup 15% (4)</button>
+<button type="button" class="fbtn" data-domain="d2" aria-pressed="false">D2 · Hardening 15% (4)</button>
+<button type="button" class="fbtn" data-domain="d3" aria-pressed="false">D3 · System 10% (2)</button>
+<button type="button" class="fbtn" data-domain="d4" aria-pressed="false">D4 · Microservices 20% (4)</button>
+<button type="button" class="fbtn" data-domain="d5" aria-pressed="false">D5 · Supply Chain 20% (3)</button>
+<button type="button" class="fbtn" data-domain="d6" aria-pressed="false">D6 · Runtime 20% (3)</button>
+</div>
+<div class="filter-meta">
+<span id="match-count">Showing 20 of 20 patterns</span>
+<button type="button" class="link-btn hidden" id="clear-filters">Clear search &amp; filters</button>
+</div>
+</section>
+
+<div id="cards">
+
+<!-- ==================== DOMAIN 1: CLUSTER SETUP (15%) ==================== -->
+
+<article class="card" id="a1" data-domain="d1" data-id="1">
+<div class="card-head">
+<div class="card-title">
+<span class="tag">D1 · Cluster Setup (15%) · #01</span>
+<h3>NetworkPolicies: Default-Deny, DNS 53, AND vs OR, Metadata Block &amp; Pod-Label Fix</h3>
+</div>
+<label class="drill"><input type="checkbox" class="drill-cb" data-key="cks-playbook-v1-1"><span>Drilled</span></label>
+</div>
+<div class="sec">
+<div class="sec-label">Trigger Cue</div>
+<p>Isolate namespace X, deny all ingress/egress except specific peers, allow DNS while blocking cloud metadata (<code>169.254.169.254/32</code>), restrict traffic to pods matching BOTH a namespace label and pod label, or fix connectivity without modifying a locked <code>NetworkPolicy</code>.</p>
+</div>
+<div class="sec">
+<div class="sec-label">Exact v1.37 YAML / CLI</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># 1. Default-deny all Ingress + Egress in namespace
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: default-deny-all
+  namespace: app-ns
+spec:
+  podSelector: {}
+  policyTypes:
+    - Ingress
+    - Egress
+---
+# 2. Allow DNS (UDP+TCP 53) + external egress EXCEPT cloud metadata 169.254.169.254/32
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: allow-dns-and-egress-no-metadata
+  namespace: app-ns
+spec:
+  podSelector: {}
+  policyTypes:
+    - Egress
+  egress:
+    - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: kube-system
+          podSelector:
+            matchLabels:
+              k8s-app: kube-dns
+      ports:
+        - protocol: UDP
+          port: 53
+        - protocol: TCP
+          port: 53
+    - to:
+        - ipBlock:
+            cidr: 0.0.0.0/0
+            except:
+              - 169.254.169.254/32</code></pre></div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># 3. AND (one dash = BOTH must match) vs OR (two dashes = EITHER matches)
+ingress:
+  - from:
+      - namespaceSelector:
+          matchLabels:
+            kubernetes.io/metadata.name: frontend
+        podSelector:               # no dash -> AND with namespaceSelector
+          matchLabels:
+            role: web
+
+# 4. Locked-policy pod-label fix (when task forbids editing NetworkPolicy)
+kubectl -n app-ns describe netpol locked-policy
+kubectl -n app-ns label pod target-pod access=allowed --overwrite
+kubectl -n app-ns patch deploy target-deploy --type=merge \
+  -p '{"spec":{"template":{"metadata":{"labels":{"access":"allowed"}}}}}'</code></pre></div>
+</div>
+<div class="sec">
+<div class="sec-label">Key Paths &amp; Allowed Doc Links</div>
+<ul class="meta-list">
+<li>Working manifests: <code>/tmp/netpol-*.yaml</code> · Inspect live objects: <code>kubectl get netpol -A -o yaml</code></li>
+<li><a href="https://kubernetes.io/docs/concepts/services-networking/network-policies/">Network Policies</a> (search: <code>network policies</code>) · <a href="https://kubernetes.io/docs/tasks/administer-cluster/declare-network-policy/">Declare Network Policy</a> (search: <code>declare network policy</code>)</li>
+</ul>
+</div>
+<div class="trap"><b>Top Trap:</b> Putting a second dash (<code>-</code>) before <code>podSelector:</code> under <code>from:</code>/<code>to:</code> turns an <b>AND</b> rule into an overly permissive <b>OR</b> rule. Also remember both <b>UDP and TCP port 53</b> when restricting egress, and use built-in <code>kubernetes.io/metadata.name</code> when a namespace lacks custom labels.</div>
+<div class="sec">
+<div class="sec-label">10-Second Proof</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code>kubectl -n app-ns exec deploy/client -- sh -c 'nc -vz -w 2 &lt;target-svc&gt; &lt;port&gt; &amp;&amp; nc -vz -w 2 169.254.169.254 80'
+# Target succeeds (exit 0); 169.254.169.254 times out. Inspect labels:
+kubectl -n app-ns get netpol,pods --show-labels</code></pre></div>
+</div>
+</article>
+
+<article class="card" id="a2" data-domain="d1" data-id="2">
+<div class="card-head">
+<div class="card-title">
+<span class="tag">D1 · Cluster Setup (15%) · #02</span>
+<h3>CIS Benchmarks via <code>kube-bench</code> (<code>kube-apiserver</code>, <code>kubelet</code>, <code>etcd</code>)</h3>
+</div>
+<label class="drill"><input type="checkbox" class="drill-cb" data-key="cks-playbook-v1-2"><span>Drilled</span></label>
+</div>
+<div class="sec">
+<div class="sec-label">Trigger Cue</div>
+<p>Run <code>kube-bench</code> on a control-plane or worker node, remediate specific CIS Benchmark <code>FAIL</code> IDs (1.2.x apiserver, 2.x etcd, 4.2.x kubelet), or fix insecure static-pod/kubelet flags.</p>
+</div>
+<div class="sec">
+<div class="sec-label">Exact v1.37 YAML / CLI</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># Backup static manifests OUTSIDE /etc/kubernetes/manifests/ first!
+sudo mkdir -p /tmp/manifests-bak &amp;&amp; sudo cp /etc/kubernetes/manifests/*.yaml /tmp/manifests-bak/
+
+# Run targeted CIS checks
+sudo kube-bench run --targets=master,etcd --check=1.2.1,1.2.15,2.1,2.2
+sudo kube-bench run --targets=node --check=4.2.1,4.2.2,4.2.3,4.2.6</code></pre></div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># Common kube-apiserver flags (/etc/kubernetes/manifests/kube-apiserver.yaml)
+- --anonymous-auth=false
+- --profiling=false
+- --authorization-mode=Node,RBAC
+- --enable-admission-plugins=NodeRestriction
+- --kubelet-certificate-authority=/etc/kubernetes/pki/ca.crt
+- --service-account-lookup=true
+
+# Common etcd flags (/etc/kubernetes/manifests/etcd.yaml)
+- --client-cert-auth=true
+- --peer-client-cert-auth=true
+- --auto-tls=false
+- --peer-auto-tls=false
+
+# Common kubelet config (/var/lib/kubelet/config.yaml) -> then reload &amp; restart kubelet
+authentication:
+  anonymous:
+    enabled: false
+  webhook:
+    enabled: true
+  x509:
+    clientCAFile: /etc/kubernetes/pki/ca.crt
+authorization:
+  mode: Webhook
+readOnlyPort: 0
+protectKernelDefaults: true
+rotateCertificates: true</code></pre></div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code>sudo systemctl daemon-reload &amp;&amp; sudo systemctl restart kubelet
+sudo systemctl status kubelet --no-pager</code></pre></div>
+</div>
+<div class="sec">
+<div class="sec-label">Key Paths &amp; Allowed Doc Links</div>
+<ul class="meta-list">
+<li><code>/etc/kubernetes/manifests/kube-apiserver.yaml</code>, <code>etcd.yaml</code>, <code>kube-controller-manager.yaml</code>, <code>kube-scheduler.yaml</code></li>
+<li><code>/var/lib/kubelet/config.yaml</code> · <code>/usr/lib/systemd/system/kubelet.service.d/10-kubeadm.conf</code></li>
+<li><a href="https://kubernetes.io/docs/reference/command-line-tools-reference/kube-apiserver/">kube-apiserver flags</a> · <a href="https://kubernetes.io/docs/reference/config-api/kubelet-config.v1beta1/">KubeletConfiguration v1beta1</a> · <a href="https://kubernetes.io/docs/tasks/administer-cluster/kubelet-config-file/">kubelet config file</a> · <a href="https://etcd.io/docs/">etcd docs</a> · <code>kube-bench run --help</code> (<b>Local --help only</b>)</li>
+</ul>
+</div>
+<div class="trap"><b>Top Trap:</b> Enabling <code>protectKernelDefaults: true</code> without matching host sysctls can stop <code>kubelet</code> from starting (check <code>journalctl -xeu kubelet</code>). Never save <code>.bak</code> files inside <code>/etc/kubernetes/manifests/</code>, and always restart <code>kubelet</code> after editing <code>/var/lib/kubelet/config.yaml</code>.</div>
+<div class="sec">
+<div class="sec-label">10-Second Proof</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code>sudo kube-bench run --targets=master,etcd --check=&lt;failed-ids&gt; | grep -E '\[(PASS|FAIL|WARN)\]'
+sudo kube-bench run --targets=node --check=&lt;failed-ids&gt; | grep -E '\[(PASS|FAIL|WARN)\]' &amp;&amp; sudo systemctl is-active kubelet</code></pre></div>
+</div>
+</article>
+
+<article class="card" id="a3" data-domain="d1" data-id="3">
+<div class="card-head">
+<div class="card-title">
+<span class="tag">D1 · Cluster Setup (15%) · #03</span>
+<h3>Ingress TLS Termination &amp; NGINX <code>ssl-redirect</code></h3>
+</div>
+<label class="drill"><input type="checkbox" class="drill-cb" data-key="cks-playbook-v1-3"><span>Drilled</span></label>
+</div>
+<div class="sec">
+<div class="sec-label">Trigger Cue</div>
+<p>Expose a Service over HTTPS using cert/key files on disk, wire <code>spec.tls</code> on an Ingress, or force/disable HTTP-to-HTTPS redirect (308) with <code>ingress-nginx</code> annotations.</p>
+</div>
+<div class="sec">
+<div class="sec-label">Exact v1.37 YAML / CLI</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># 1. Create TLS Secret in the EXACT same namespace as the Ingress
+kubectl -n prod create secret tls web-tls \
+  --cert=/path/to/tls.crt \
+  --key=/path/to/tls.key
+
+# Verify existing IngressClass name first
+kubectl get ingressclass</code></pre></div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code>apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: secure-ingress
+  namespace: prod
+  annotations:
+    nginx.ingress.kubernetes.io/ssl-redirect: "true"
+    # Use force-ssl-redirect: "true" ONLY if task demands redirect without spec.tls / behind upstream TLS
+spec:
+  ingressClassName: nginx
+  tls:
+    - hosts:
+        - app.example.com
+      secretName: web-tls
+  rules:
+    - host: app.example.com
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: web-svc
+                port:
+                  number: 80</code></pre></div>
+</div>
+<div class="sec">
+<div class="sec-label">Key Paths &amp; Allowed Doc Links</div>
+<ul class="meta-list">
+<li>Provided cert/key files on host (e.g., <code>/tmp/tls.crt</code>, <code>/tmp/tls.key</code>) · Ingress manifest <code>/tmp/ingress.yaml</code></li>
+<li><a href="https://kubernetes.io/docs/concepts/services-networking/ingress/">Ingress TLS docs</a> (search: <code>ingress tls</code>) · <a href="https://kubernetes.github.io/ingress-nginx/user-guide/nginx-configuration/annotations/">ingress-nginx annotations</a> (search: <code>ssl-redirect</code>)</li>
+</ul>
+</div>
+<div class="trap"><b>Top Trap:</b> Creating the TLS <code>Secret</code> in <code>default</code> instead of the Ingress's namespace, mismatching <code>spec.tls[].hosts</code> vs <code>spec.rules[].host</code>, omitting <code>spec.ingressClassName</code>, or writing unquoted booleans (<code>true</code>) instead of quoted strings (<code>"true"</code>) in YAML annotations.</div>
+<div class="sec">
+<div class="sec-label">10-Second Proof</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code>kubectl -n prod get ingress secure-ingress
+curl -sI -H "Host: app.example.com" http://&lt;INGRESS_IP&gt;/ | head -n 5
+curl -skI --resolve app.example.com:443:&lt;INGRESS_IP&gt; https://app.example.com/ | head -n 5</code></pre></div>
+</div>
+</article>
+
+<article class="card" id="a4" data-domain="d1" data-id="4">
+<div class="card-head">
+<div class="card-title">
+<span class="tag">D1 · Cluster Setup (15%) · #04</span>
+<h3>Platform Binary Checksum Verification (<code>sha512sum</code>)</h3>
+</div>
+<label class="drill"><input type="checkbox" class="drill-cb" data-key="cks-playbook-v1-4"><span>Drilled</span></label>
+</div>
+<div class="sec">
+<div class="sec-label">Trigger Cue</div>
+<p>Verify integrity of Kubernetes binaries (<code>kube-apiserver</code>, <code>kubelet</code>, <code>kubectl</code>, <code>kube-controller-manager</code>) against expected SHA-512 digests and identify or remove any tampered binary.</p>
+</div>
+<div class="sec">
+<div class="sec-label">Exact v1.37 YAML / CLI</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># 1. Compute SHA-512 digests directly
+sha512sum /usr/bin/kubectl /usr/bin/kubelet /usr/bin/kubeadm
+
+# 2. Check against a single expected hash (TWO spaces between hash and path)
+echo "&lt;expected_sha512_hash&gt;  /path/to/binary" | sha512sum --check
+
+# 3. Check when a .sha512 file contains ONLY the raw hash (no filename)
+echo "$(cat kubelet.sha512)  /usr/bin/kubelet" | sha512sum --check
+
+# 4. Check when checksums file already has "&lt;hash&gt;  &lt;filename&gt;" lines
+sha512sum -c checksums.sha512</code></pre></div>
+</div>
+<div class="sec">
+<div class="sec-label">Key Paths &amp; Allowed Doc Links</div>
+<ul class="meta-list">
+<li><code>/usr/bin/kubectl</code>, <code>/usr/bin/kubelet</code>, <code>/usr/bin/kubeadm</code>, <code>/usr/local/bin/*</code>, or prompt directory (e.g., <code>/opt/binaries/</code>)</li>
+<li><a href="https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/">Validate kubectl binary</a> (search: <code>validate the binary</code>) · <code>sha512sum --help</code> (<b>Local --help only</b>)</li>
+</ul>
+</div>
+<div class="trap"><b>Top Trap:</b> Running <code>sha256sum</code> (64 hex chars) when given a 128-hex-char <b>SHA-512</b> digest, or feeding a raw hash-only <code>.sha512</code> file straight to <code>sha512sum -c</code> without appending two spaces and the target path. Never eyeball 128 hex characters—let <code>sha512sum --check</code> compare.</div>
+<div class="sec">
+<div class="sec-label">10-Second Proof</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code>echo "$(cat /path/to/expected.sha512)  /path/to/binary" | sha512sum --check
+# Expect: /path/to/binary: OK (exit 0) or FAILED (exit 1) for a tampered binary</code></pre></div>
+</div>
+</article>
+
+<!-- ==================== DOMAIN 2: CLUSTER HARDENING (15%) ==================== -->
+
+<article class="card" id="a5" data-domain="d2" data-id="5">
+<div class="card-head">
+<div class="card-title">
+<span class="tag">D2 · Cluster Hardening (15%) · #05</span>
+<h3>RBAC Least Privilege &amp; <code>kubectl auth can-i</code></h3>
+</div>
+<label class="drill"><input type="checkbox" class="drill-cb" data-key="cks-playbook-v1-5"><span>Drilled</span></label>
+</div>
+<div class="sec">
+<div class="sec-label">Trigger Cue</div>
+<p>Audit and narrow an overly permissive <code>ClusterRole</code>/<code>Role</code> (wildcards <code>*</code>, <code>secrets</code>, <code>pods/exec</code>, <code>impersonate</code>), grant a ServiceAccount/User only specific verbs on specific resources in one namespace, or delete excessive cluster-admin bindings.</p>
+</div>
+<div class="sec">
+<div class="sec-label">Exact v1.37 YAML / CLI</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># 1. Audit ALL RoleBindings and ClusterRoleBindings for a subject
+kubectl get rolebindings,clusterrolebindings -A -o json | \
+  jq -r '.items[] | select(.subjects[]?.name=="app-sa") | "\(.kind) \(.metadata.namespace // "cluster")/\(.metadata.name) -&gt; \(.roleRef.kind)/\(.roleRef.name)"'
+
+# 2. Create minimal namespaced Role + RoleBinding imperatively
+kubectl -n dev create role pod-reader --verb=get,list --resource=pods
+kubectl -n dev create rolebinding pod-reader-binding \
+  --role=pod-reader --serviceaccount=dev:app-sa
+
+# 3. Remove over-permissive binding
+kubectl delete clusterrolebinding overprivileged-binding</code></pre></div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># Declarative Role when restricting resourceNames (note: list/watch do not work with resourceNames)
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: cm-specific-reader
+  namespace: dev
+rules:
+  - apiGroups: [""]
+    resources: ["configmaps"]
+    resourceNames: ["app-config"]
+    verbs: ["get"]</code></pre></div>
+</div>
+<div class="sec">
+<div class="sec-label">Key Paths &amp; Allowed Doc Links</div>
+<ul class="meta-list">
+<li>Cluster API objects: <code>kubectl get role,rolebinding -n &lt;ns&gt;</code> · <code>kubectl get clusterrole,clusterrolebinding</code></li>
+<li><a href="https://kubernetes.io/docs/reference/access-authn-authz/rbac/">Using RBAC Authorization</a> (search: <code>using rbac authorization</code>) · <a href="https://kubernetes.io/docs/concepts/security/rbac-good-practices/">RBAC Good Practices</a> (search: <code>rbac good practices</code>)</li>
+</ul>
+</div>
+<div class="trap"><b>Top Trap:</b> RBAC is <b>strictly additive</b> (no deny rules)—tightening one <code>Role</code> while leaving a second <code>ClusterRoleBinding</code> or <code>RoleBinding</code> attached still grants full access. Also watch <code>ClusterRoleBinding</code> vs namespaced <code>RoleBinding</code>, and remember <code>resourceNames</code> cannot be paired with <code>list</code>/<code>watch</code>.</div>
+<div class="sec">
+<div class="sec-label">10-Second Proof</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code>kubectl auth can-i get pods -n dev --as=system:serviceaccount:dev:app-sa     # expect: yes
+kubectl auth can-i delete pods -n dev --as=system:serviceaccount:dev:app-sa  # expect: no
+kubectl auth can-i get secrets -A --as=system:serviceaccount:dev:app-sa      # expect: no</code></pre></div>
+</div>
+</article>
+
+<article class="card" id="a6" data-domain="d2" data-id="6">
+<div class="card-head">
+<div class="card-title">
+<span class="tag">D2 · Cluster Hardening (15%) · #06</span>
+<h3>ServiceAccount <code>automountServiceAccountToken: false</code> &amp; Projected Bound Tokens</h3>
+</div>
+<label class="drill"><input type="checkbox" class="drill-cb" data-key="cks-playbook-v1-6"><span>Drilled</span></label>
+</div>
+<div class="sec">
+<div class="sec-label">Trigger Cue</div>
+<p>Stop pods from auto-mounting the default ServiceAccount token, disable token mounting on a ServiceAccount or Pod, or mount a short-lived projected bound token with a custom <code>audience</code> and <code>expirationSeconds</code>.</p>
+</div>
+<div class="sec">
+<div class="sec-label">Exact v1.37 YAML / CLI</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># 1. Disable automatic token mounting on a ServiceAccount
+kubectl -n prod patch serviceaccount default -p '{"automountServiceAccountToken": false}'
+# Recreate existing pods so the change takes effect!
+kubectl -n prod rollout restart deployment</code></pre></div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># 2. Pod-level opt-out + explicit projected bound token (omit volumes if zero token access is wanted)
+apiVersion: v1
+kind: Pod
+metadata:
+  name: bounded-token-pod
+  namespace: prod
+spec:
+  serviceAccountName: app-sa
+  automountServiceAccountToken: false
+  containers:
+    - name: app
+      image: busybox:1.36
+      command: ["sleep", "3600"]
+      volumeMounts:
+        - name: bound-token
+          mountPath: /var/run/secrets/tokens
+          readOnly: true
+  volumes:
+    - name: bound-token
+      projected:
+        sources:
+          - serviceAccountToken:
+              path: api-token
+              expirationSeconds: 3600   # minimum 600s
+              audience: vault</code></pre></div>
+</div>
+<div class="sec">
+<div class="sec-label">Key Paths &amp; Allowed Doc Links</div>
+<ul class="meta-list">
+<li>Default token path in container: <code>/var/run/secrets/kubernetes.io/serviceaccount/token</code> · Projected path: <code>mountPath/path</code></li>
+<li><a href="https://kubernetes.io/docs/tasks/configure-pod-container/configure-service-account/">Configure Service Accounts for Pods</a> (search: <code>configure service accounts</code>) · <a href="https://kubernetes.io/docs/concepts/security/service-accounts/">Service Accounts</a></li>
+</ul>
+</div>
+<div class="trap"><b>Top Trap:</b> Patching <code>automountServiceAccountToken: false</code> on a <code>ServiceAccount</code> does <b>NOT</b> remove the token from already-running Pods—you must recreate/rollout-restart workloads. Also note <code>Pod.spec.automountServiceAccountToken</code> overrides the ServiceAccount setting if both are set, and <code>expirationSeconds</code> must be at least <code>600</code>.</div>
+<div class="sec">
+<div class="sec-label">10-Second Proof</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># Verify default token is absent:
+kubectl -n prod exec &lt;pod&gt; -- ls /var/run/secrets/kubernetes.io/serviceaccount 2&gt;&amp;1
+# Decode projected JWT claims (aud, exp) when projected volume is used:
+kubectl -n prod exec bounded-token-pod -- cat /var/run/secrets/tokens/api-token | cut -d. -f2 | base64 -d 2&gt;/dev/null; echo</code></pre></div>
+</div>
+</article>
+
+<article class="card" id="a7" data-domain="d2" data-id="7">
+<div class="card-head">
+<div class="card-title">
+<span class="tag">D2 · Cluster Hardening (15%) · #07</span>
+<h3>API Server Hardening (<code>NodeRestriction</code>, Anonymous Auth) &amp; <code>crictl</code> Crash Recovery</h3>
+</div>
+<label class="drill"><input type="checkbox" class="drill-cb" data-key="cks-playbook-v1-7"><span>Drilled</span></label>
+</div>
+<div class="sec">
+<div class="sec-label">Trigger Cue</div>
+<p>Harden <code>kube-apiserver</code> (<code>NodeRestriction</code>, <code>--anonymous-auth=false</code>, <code>--authorization-mode=Node,RBAC</code>, remove <code>system:anonymous</code> bindings) OR recover immediately when a manifest edit causes <code>kubectl</code> to return <code>connection refused</code> on <code>:6443</code>.</p>
+</div>
+<div class="sec">
+<div class="sec-label">Exact v1.37 YAML / CLI</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># 1. Always back up OUTSIDE /etc/kubernetes/manifests/ before editing
+sudo cp /etc/kubernetes/manifests/kube-apiserver.yaml /tmp/kube-apiserver.yaml.bak
+
+# Hardened flags in /etc/kubernetes/manifests/kube-apiserver.yaml:
+#   - --anonymous-auth=false
+#   - --authorization-mode=Node,RBAC
+#   - --enable-admission-plugins=NodeRestriction
+
+# Remove any dangerous anonymous/unauthenticated bindings
+kubectl get clusterrolebindings -o wide | grep -E 'anonymous|unauthenticated'</code></pre></div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># 2. Static-pod crash recovery playbook when kubectl fails
+sudo crictl ps -a --name kube-apiserver
+sudo crictl logs &lt;container-id&gt;
+# If no container spawned (invalid YAML syntax), inspect kubelet logs:
+sudo journalctl -u kubelet -n 50 --no-pager | grep -i apiserver
+# Fix manifest (or restore /tmp/kube-apiserver.yaml.bak); wait ~20s or restart kubelet:
+sudo systemctl restart kubelet</code></pre></div>
+</div>
+<div class="sec">
+<div class="sec-label">Key Paths &amp; Allowed Doc Links</div>
+<ul class="meta-list">
+<li><code>/etc/kubernetes/manifests/kube-apiserver.yaml</code> · Backup: <code>/tmp/kube-apiserver.yaml.bak</code></li>
+<li><code>/etc/crictl.yaml</code> · <code>/run/containerd/containerd.sock</code> · <code>/var/log/pods/kube-system_kube-apiserver-*</code></li>
+<li><a href="https://kubernetes.io/docs/reference/access-authn-authz/node/">Node Authorizer &amp; NodeRestriction</a> (search: <code>NodeRestriction</code>) · <a href="https://kubernetes.io/docs/reference/access-authn-authz/authentication/#anonymous-requests">Anonymous Requests</a> · <a href="https://kubernetes.io/docs/tasks/debug/debug-cluster/crictl/">crictl debugging</a></li>
+</ul>
+</div>
+<div class="trap"><b>Top Trap:</b> Passing <code>--enable-admission-plugins</code> twice in <code>kube-apiserver.yaml</code> overrides the earlier flag instead of merging (always comma-separate: <code>NodeRestriction,ImagePolicyWebhook</code>). Also verify <code>Node</code> is in <code>--authorization-mode=Node,RBAC</code>, and wait ~20 seconds for restart before assuming a crash.</div>
+<div class="sec">
+<div class="sec-label">10-Second Proof</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code>kubectl get --raw /readyz &amp;&amp; echo " OK"
+curl -sk -o /dev/null -w "%{http_code}\n" https://127.0.0.1:6443/api/v1/namespaces   # expect: 401
+ps -ef | grep kube-apiserver | grep -E 'anonymous-auth=false|NodeRestriction|Node,RBAC'</code></pre></div>
+</div>
+</article>
+
+<article class="card" id="a8" data-domain="d2" data-id="8">
+<div class="card-head">
+<div class="card-title">
+<span class="tag">D2 · Cluster Hardening (15%) · #08</span>
+<h3><code>kubeadm</code> Control-Plane &amp; Worker Node Upgrade (v1.37)</h3>
+</div>
+<label class="drill"><input type="checkbox" class="drill-cb" data-key="cks-playbook-v1-8"><span>Drilled</span></label>
+</div>
+<div class="sec">
+<div class="sec-label">Trigger Cue</div>
+<p>Upgrade a control-plane or worker node from <code>v1.36.x</code> to <code>v1.37.x</code> (or patch upgrade <code>v1.37.x</code> → <code>v1.37.y</code>) using <code>kubeadm</code>, draining workloads first and uncordoning afterward.</p>
+</div>
+<div class="sec">
+<div class="sec-label">Exact v1.37 YAML / CLI</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># 1. Update APT repo to v1.37 (required for minor bump 1.36 -&gt; 1.37)
+echo "deb [signed-by=/etc/apt/keyrings/kubernetes-apt-keyring.gpg] https://pkgs.k8s.io/core:/stable:/v1.37/deb/ /" | \
+  sudo tee /etc/apt/sources.list.d/kubernetes.list
+sudo apt-get update &amp;&amp; apt-cache madison kubeadm | head -n 5</code></pre></div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># 2. CONTROL-PLANE UPGRADE
+sudo apt-mark unhold kubeadm &amp;&amp; sudo apt-get install -y kubeadm='1.37.x-*' &amp;&amp; sudo apt-mark hold kubeadm
+sudo kubeadm upgrade plan
+sudo kubeadm upgrade apply v1.37.x
+
+kubectl drain &lt;cp-node&gt; --ignore-daemonsets --delete-emptydir-data
+sudo apt-mark unhold kubelet kubectl &amp;&amp; \
+  sudo apt-get install -y kubelet='1.37.x-*' kubectl='1.37.x-*' &amp;&amp; \
+  sudo apt-mark hold kubelet kubectl
+sudo systemctl daemon-reload &amp;&amp; sudo systemctl restart kubelet
+kubectl uncordon &lt;cp-node&gt;</code></pre></div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># 3. WORKER NODE UPGRADE (drain from control plane, SSH to worker, uncordon from control plane)
+# On control plane:
+kubectl drain &lt;worker-node&gt; --ignore-daemonsets --delete-emptydir-data
+
+# On worker node (after updating kubernetes.list if minor bump):
+sudo apt-get update
+sudo apt-mark unhold kubeadm &amp;&amp; sudo apt-get install -y kubeadm='1.37.x-*' &amp;&amp; sudo apt-mark hold kubeadm
+sudo kubeadm upgrade node
+sudo apt-mark unhold kubelet kubectl &amp;&amp; \
+  sudo apt-get install -y kubelet='1.37.x-*' kubectl='1.37.x-*' &amp;&amp; \
+  sudo apt-mark hold kubelet kubectl
+sudo systemctl daemon-reload &amp;&amp; sudo systemctl restart kubelet
+
+# Back on control plane:
+kubectl uncordon &lt;worker-node&gt;</code></pre></div>
+</div>
+<div class="sec">
+<div class="sec-label">Key Paths &amp; Allowed Doc Links</div>
+<ul class="meta-list">
+<li><code>/etc/apt/sources.list.d/kubernetes.list</code> · <code>/etc/apt/keyrings/kubernetes-apt-keyring.gpg</code> · <code>/etc/kubernetes/manifests/</code></li>
+<li><a href="https://kubernetes.io/docs/tasks/administer-cluster/kubeadm/kubeadm-upgrade/">Upgrading kubeadm Clusters</a> (search: <code>upgrading kubeadm clusters</code>) · <a href="https://kubernetes.io/docs/tasks/administer-cluster/kubeadm/upgrading-linux-nodes/">Upgrading Linux Nodes</a></li>
+</ul>
+</div>
+<div class="trap"><b>Top Trap:</b> Running <code>kubeadm upgrade apply</code> on a worker node (workers use <code>kubeadm upgrade node</code>), forgetting to bump <code>kubernetes.list</code> to <code>v1.37</code> before <code>apt-get update</code>, or forgetting <code>kubectl uncordon</code> at the end. In v1.37, legacy <code>kubeadm</code> <code>v1beta3</code> config API is removed (use <code>v1beta4</code> or <code>kubeadm config migrate</code> if passing <code>--config</code>).</div>
+<div class="sec">
+<div class="sec-label">10-Second Proof</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code>kubectl get nodes -o wide
+# Expect: STATUS=Ready (not SchedulingDisabled) and VERSION=v1.37.x</code></pre></div>
+</div>
+</article>
+
+<!-- ==================== DOMAIN 3: SYSTEM HARDENING (10%) ==================== -->
+
+<article class="card" id="a9" data-domain="d3" data-id="9">
+<div class="card-head">
+<div class="card-title">
+<span class="tag">D3 · System Hardening (10%) · #09</span>
+<h3>Host OS &amp; Docker Socket Hardening (<code>ss</code>, <code>:2375</code>, <code>systemd</code>, <code>apt purge</code>, PKI Perms)</h3>
+</div>
+<label class="drill"><input type="checkbox" class="drill-cb" data-key="cks-playbook-v1-9"><span>Drilled</span></label>
+</div>
+<div class="sec">
+<div class="sec-label">Trigger Cue</div>
+<p>Reduce host attack surface, close exposed TCP ports/services (especially unencrypted Docker <code>0.0.0.0:2375</code>, <code>apache2</code>, <code>nginx</code>, <code>vsftpd</code>), remove users from the <code>docker</code> group, purge unneeded packages, or tighten <code>/var/run/docker.sock</code> and <code>/etc/kubernetes/pki/</code> permissions.</p>
+</div>
+<div class="sec">
+<div class="sec-label">Exact v1.37 YAML / CLI</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># 1. Inspect listening sockets &amp; owning systemd unit
+sudo ss -tulpn
+ps -fp &lt;PID&gt; &amp;&amp; systemctl status &lt;PID&gt; --no-pager
+
+# 2. Find &amp; remove exposed Docker TCP socket (:2375)
+sudo grep -rn '2375\|tcp://' /lib/systemd/system/docker.service /etc/systemd/system/docker* /etc/docker/ 2&gt;/dev/null
+# Remove `-H tcp://0.0.0.0:2375` from ExecStart (keep `-H fd://`) AND any `"hosts"` tcp entry in /etc/docker/daemon.json
+sudo systemctl daemon-reload &amp;&amp; sudo systemctl restart docker
+sudo gpasswd -d &lt;username&gt; docker
+sudo chmod 660 /var/run/docker.sock &amp;&amp; sudo chown root:docker /var/run/docker.sock
+
+# 3. Stop, disable, and purge unwanted OS services &amp; packages
+sudo systemctl disable --now &lt;service&gt;
+sudo apt-get purge -y &lt;package&gt; &amp;&amp; sudo apt-get autoremove -y
+
+# 4. Harden Kubernetes PKI, kubeconfigs, and static pod manifest permissions
+sudo chmod 600 /etc/kubernetes/pki/*.key /etc/kubernetes/pki/etcd/*.key /etc/kubernetes/*.conf /etc/kubernetes/manifests/*.yaml
+sudo chown root:root /etc/kubernetes/pki/*.key /etc/kubernetes/*.conf /etc/kubernetes/manifests/*.yaml</code></pre></div>
+</div>
+<div class="sec">
+<div class="sec-label">Key Paths &amp; Allowed Doc Links</div>
+<ul class="meta-list">
+<li><code>/etc/docker/daemon.json</code> · <code>/lib/systemd/system/docker.service</code> · <code>/var/run/docker.sock</code> (<code>0660</code>)</li>
+<li><code>/etc/kubernetes/pki/*.key</code> (<code>0600</code>), <code>*.crt</code> (<code>0644</code>), <code>/etc/kubernetes/*.conf</code> &amp; <code>manifests/*.yaml</code> (<code>0600</code>)</li>
+<li><a href="https://kubernetes.io/docs/tasks/administer-cluster/securing-a-cluster/">Securing a Cluster</a> (search: <code>securing a cluster</code>) · <a href="https://kubernetes.io/docs/setup/best-practices/certificates/">PKI Certificates</a> · <code>ss --help</code>, <code>man systemctl</code> (<b>Local --help / man only</b>)</li>
+</ul>
+</div>
+<div class="trap"><b>Top Trap:</b> Editing <code>docker.service</code> without <code>systemctl daemon-reload</code> (changes are ignored), or setting <code>"hosts"</code> in <code>/etc/docker/daemon.json</code> while <code>docker.service</code> still passes <code>-H fd://</code> (Docker refuses to start). Also always <code>disable --now</code>, not just <code>stop</code>.</div>
+<div class="sec">
+<div class="sec-label">10-Second Proof</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code>sudo ss -tulpn | grep -E ':2375|&lt;unwanted-port&gt;' || echo "PORT CLOSED"
+stat -c "%a %U:%G %n" /var/run/docker.sock /etc/kubernetes/admin.conf /etc/kubernetes/pki/apiserver.key</code></pre></div>
+</div>
+</article>
+
+<article class="card" id="a10" data-domain="d3" data-id="10">
+<div class="card-head">
+<div class="card-title">
+<span class="tag">D3 · System Hardening (10%) · #10</span>
+<h3>AppArmor (v1.37 GA <code>appArmorProfile</code>) &amp; Seccomp (<code>RuntimeDefault</code> / <code>Localhost</code>)</h3>
+</div>
+<label class="drill"><input type="checkbox" class="drill-cb" data-key="cks-playbook-v1-10"><span>Drilled</span></label>
+</div>
+<div class="sec">
+<div class="sec-label">Trigger Cue</div>
+<p>Load an AppArmor profile onto worker node(s) and enforce it via native Kubernetes v1.37 fields, or apply a <code>RuntimeDefault</code> / custom <code>Localhost</code> Seccomp JSON profile under <code>/var/lib/kubelet/seccomp/</code>.</p>
+</div>
+<div class="sec">
+<div class="sec-label">Exact v1.37 YAML / CLI</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># On EVERY worker node where the Pod may schedule:
+# 1. Load AppArmor profile in enforce mode and verify profile NAME (not filename)
+sudo apparmor_parser -q /etc/apparmor.d/&lt;profile-file&gt;
+sudo aa-status | grep &lt;profile-name&gt;
+
+# 2. Place custom Seccomp profile under kubelet's default root
+sudo mkdir -p /var/lib/kubelet/seccomp/profiles
+sudo cp /tmp/audit.json /var/lib/kubelet/seccomp/profiles/audit.json</code></pre></div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># v1.37 GA native fields (NEVER use deprecated beta AppArmor annotations)
+apiVersion: v1
+kind: Pod
+metadata:
+  name: confined-pod
+  namespace: default
+spec:
+  securityContext:
+    seccompProfile:
+      type: RuntimeDefault
+    appArmorProfile:
+      type: RuntimeDefault
+  containers:
+    - name: worker
+      image: busybox:1.36
+      command: ["sh", "-c", "sleep 3600"]
+      securityContext:
+        allowPrivilegeEscalation: false
+        appArmorProfile:
+          type: Localhost
+          localhostProfile: k8s-deny-write        # profile NAME inside file, NO "localhost/" prefix
+        seccompProfile:
+          type: Localhost
+          localhostProfile: profiles/audit.json   # relative to /var/lib/kubelet/seccomp/</code></pre></div>
+</div>
+<div class="sec">
+<div class="sec-label">Key Paths &amp; Allowed Doc Links</div>
+<ul class="meta-list">
+<li>AppArmor host profiles: <code>/etc/apparmor.d/&lt;file&gt;</code> · Seccomp host profiles: <code>/var/lib/kubelet/seccomp/&lt;rel-path&gt;.json</code></li>
+<li><a href="https://kubernetes.io/docs/tutorials/security/apparmor/">AppArmor Tutorial</a> (search: <code>apparmor</code>) · <a href="https://kubernetes.io/docs/tutorials/security/seccomp/">Seccomp Tutorial</a> (search: <code>seccomp</code>) · <a href="https://kubernetes.io/docs/tasks/configure-pod-container/security-context/">Security Context</a> · <code>apparmor_parser --help</code> (<b>Local --help only</b>)</li>
+</ul>
+</div>
+<div class="trap"><b>Top Trap:</b> Using deprecated <code>container.apparmor.security.beta.kubernetes.io/*</code> annotations instead of GA <code>securityContext.appArmorProfile</code>; passing the AppArmor <b>filename</b> instead of the profile <b>name</b> declared inside it; passing an absolute path for <code>seccompProfile.localhostProfile</code>; or loading profiles on the control plane instead of the worker node.</div>
+<div class="sec">
+<div class="sec-label">10-Second Proof</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code>kubectl get pod confined-pod -o jsonpath='{.status.phase}{"\n"}'
+kubectl exec confined-pod -- cat /proc/1/attr/current      # expect: k8s-deny-write (enforce)
+kubectl exec confined-pod -- grep ^Seccomp /proc/1/status  # expect: Seccomp: 2 (filter mode)</code></pre></div>
+</div>
+</article>
+
+<!-- ==================== DOMAIN 4: MICROSERVICE VULNERABILITIES (20%) ==================== -->
+
+<article class="card" id="a11" data-domain="d4" data-id="11">
+<div class="card-head">
+<div class="card-title">
+<span class="tag">D4 · Microservice Vulnerabilities (20%) · #11</span>
+<h3>Pod Security Admission (PSA) &amp; <code>restricted</code> <code>securityContext</code></h3>
+</div>
+<label class="drill"><input type="checkbox" class="drill-cb" data-key="cks-playbook-v1-11"><span>Drilled</span></label>
+</div>
+<div class="sec">
+<div class="sec-label">Trigger Cue</div>
+<p>Enforce Pod Security Standards (<code>restricted</code> or <code>baseline</code>) on a namespace via <code>enforce</code>, <code>warn</code>, and <code>audit</code> labels, or fix a Deployment/Pod rejected by PodSecurity admission. (<code>PodSecurityPolicy</code> was removed in v1.25.)</p>
+</div>
+<div class="sec">
+<div class="sec-label">Exact v1.37 YAML / CLI</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># Label namespace with enforce, warn, and audit modes (or pin v1.37 if specified)
+kubectl label namespace &lt;ns&gt; \
+  pod-security.kubernetes.io/enforce=restricted \
+  pod-security.kubernetes.io/enforce-version=latest \
+  pod-security.kubernetes.io/warn=restricted \
+  pod-security.kubernetes.io/warn-version=latest \
+  pod-security.kubernetes.io/audit=restricted \
+  pod-security.kubernetes.io/audit-version=latest \
+  --overwrite</code></pre></div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># Minimal Pod spec passing the v1.37 "restricted" profile (all 4 mandatory controls)
+apiVersion: v1
+kind: Pod
+metadata:
+  name: restricted-app
+  namespace: &lt;ns&gt;
+spec:
+  securityContext:
+    runAsNonRoot: true
+    runAsUser: 1000           # optional if image USER is numeric non-root; never 0
+    seccompProfile:
+      type: RuntimeDefault
+  containers:
+  - name: app
+    image: nginxinc/nginx-unprivileged:1.27
+    securityContext:
+      allowPrivilegeEscalation: false
+      capabilities:
+        drop:
+          - ALL               # only NET_BIND_SERVICE may be added back if needed</code></pre></div>
+</div>
+<div class="sec">
+<div class="sec-label">Key Paths &amp; Allowed Doc Links</div>
+<ul class="meta-list">
+<li>Namespace labels: <code>kubectl get ns &lt;ns&gt; --show-labels</code> · Cluster-wide PSA: <code>PodSecurityConfiguration</code> via <code>--admission-control-config-file</code></li>
+<li><a href="https://kubernetes.io/docs/concepts/security/pod-security-admission/">Pod Security Admission</a> (search: <code>Pod Security Admission</code>) · <a href="https://kubernetes.io/docs/concepts/security/pod-security-standards/">Pod Security Standards</a> (search: <code>Pod Security Standards</code>)</li>
+</ul>
+</div>
+<div class="trap"><b>Top Trap:</b> Omitting any of the 4 required <code>restricted</code> fields (<code>runAsNonRoot: true</code>, <code>seccompProfile.type: RuntimeDefault</code>, <code>allowPrivilegeEscalation: false</code>, <code>capabilities.drop: ["ALL"]</code>) or putting <code>allowPrivilegeEscalation</code>/<code>capabilities</code> under the <b>Pod</b> <code>securityContext</code> instead of the <b>container</b> <code>securityContext</code>. Labeling a namespace does not evict already-running Pods.</div>
+<div class="sec">
+<div class="sec-label">10-Second Proof</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code>kubectl run psa-deny-test -n &lt;ns&gt; --image=nginx --restart=Never --dry-run=server
+# Expect: Error from server (Forbidden): violates PodSecurity "restricted:latest"
+kubectl -n &lt;ns&gt; get pods</code></pre></div>
+</div>
+</article>
+
+<article class="card" id="a12" data-domain="d4" data-id="12">
+<div class="card-head">
+<div class="card-title">
+<span class="tag">D4 · Microservice Vulnerabilities (20%) · #12</span>
+<h3>Secrets Hygiene &amp; <code>etcd</code> Encryption at Rest (<code>EncryptionConfiguration</code> v1)</h3>
+</div>
+<label class="drill"><input type="checkbox" class="drill-cb" data-key="cks-playbook-v1-12"><span>Drilled</span></label>
+</div>
+<div class="sec">
+<div class="sec-label">Trigger Cue</div>
+<p>Enable encryption at rest for <code>Secret</code> objects in <code>etcd</code> using <code>aescbc</code> (or rotate a key), re-encrypt existing secrets, prove ciphertext in <code>etcd</code>, or mount Secrets as read-only volumes instead of env vars.</p>
+</div>
+<div class="sec">
+<div class="sec-label">Exact v1.37 YAML / CLI</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code>cp /etc/kubernetes/manifests/kube-apiserver.yaml /tmp/kube-apiserver.yaml.bak
+head -c 32 /dev/urandom | base64     # only if prompt does not provide a key
+mkdir -p /etc/kubernetes/enc</code></pre></div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># /etc/kubernetes/enc/enc.yaml (aescbc FIRST for writes; identity LAST for reading legacy plaintext)
+apiVersion: apiserver.config.k8s.io/v1
+kind: EncryptionConfiguration
+resources:
+  - resources:
+      - secrets
+    providers:
+      - aescbc:
+          keys:
+            - name: key1
+              secret: &lt;32-BYTE-BASE64-KEY&gt;
+      - identity: {}</code></pre></div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># Add to /etc/kubernetes/manifests/kube-apiserver.yaml (flag + hostPath mount)
+# command:
+- --encryption-provider-config=/etc/kubernetes/enc/enc.yaml
+# volumeMounts:
+- name: enc
+  mountPath: /etc/kubernetes/enc
+  readOnly: true
+# volumes:
+- name: enc
+  hostPath:
+    path: /etc/kubernetes/enc
+    type: DirectoryOrCreate</code></pre></div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># After kube-apiserver restarts, re-encrypt ALL pre-existing secrets:
+kubectl get secrets --all-namespaces -o json | kubectl replace -f -</code></pre></div>
+</div>
+<div class="sec">
+<div class="sec-label">Key Paths &amp; Allowed Doc Links</div>
+<ul class="meta-list">
+<li><code>/etc/kubernetes/enc/enc.yaml</code> · <code>/etc/kubernetes/manifests/kube-apiserver.yaml</code> · <code>/etc/kubernetes/manifests/etcd.yaml</code> (read exact cert paths)</li>
+<li>Secret hygiene: mount via <code>volumes[].secret.secretName</code> + <code>volumeMounts[].readOnly: true</code> instead of <code>env</code>/<code>envFrom</code></li>
+<li><a href="https://kubernetes.io/docs/tasks/administer-cluster/encrypt-data/">Encrypting Confidential Data at Rest</a> (search: <code>Encrypting Confidential Data at Rest</code>) · <a href="https://etcd.io/docs/">etcd docs</a> (search: <code>etcdctl</code>)</li>
+</ul>
+</div>
+<div class="trap"><b>Top Trap:</b> Placing <code>identity: {}</code> <b>above</b> <code>aescbc</code> (the first provider handles writes, leaving new secrets plaintext!), omitting the <code>hostPath</code> mount in <code>kube-apiserver.yaml</code>, or forgetting <code>kubectl get secrets --all-namespaces -o json | kubectl replace -f -</code> so old secrets stay plaintext in <code>etcd</code>.</div>
+<div class="sec">
+<div class="sec-label">10-Second Proof</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code>ETCDCTL_API=3 etcdctl \
+  --endpoints=https://127.0.0.1:2379 \
+  --cacert=/etc/kubernetes/pki/etcd/ca.crt \
+  --cert=/etc/kubernetes/pki/etcd/server.crt \
+  --key=/etc/kubernetes/pki/etcd/server.key \
+  get /registry/secrets/&lt;ns&gt;/&lt;secret-name&gt; | hexdump -C | head -n 6
+# Expect header: k8s:enc:aescbc:v1:key1:</code></pre></div>
+</div>
+</article>
+
+<article class="card" id="a13" data-domain="d4" data-id="13">
+<div class="card-head">
+<div class="card-title">
+<span class="tag">D4 · Microservice Vulnerabilities (20%) · #13</span>
+<h3>Sandboxed Runtimes (<code>RuntimeClass</code> — gVisor <code>runsc</code> / Kata)</h3>
+</div>
+<label class="drill"><input type="checkbox" class="drill-cb" data-key="cks-playbook-v1-13"><span>Drilled</span></label>
+</div>
+<div class="sec">
+<div class="sec-label">Trigger Cue</div>
+<p>Isolate untrusted workloads under a sandboxed container runtime (<code>gVisor</code> / <code>runsc</code> or <code>Kata Containers</code> / <code>kata</code>), create a cluster-scoped <code>RuntimeClass</code>, and assign Pods/Deployments to it.</p>
+</div>
+<div class="sec">
+<div class="sec-label">Exact v1.37 YAML / CLI</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># 1. Confirm exact containerd runtime handler name on the worker node
+grep -n "runtimes\." /etc/containerd/config.toml</code></pre></div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># 2. Create cluster-scoped RuntimeClass
+apiVersion: node.k8s.io/v1
+kind: RuntimeClass
+metadata:
+  name: gvisor       # exact name requested by task (e.g., gvisor, untrusted, kata)
+handler: runsc       # must match containerd handler (runsc for gVisor, kata for Kata)</code></pre></div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># 3. Assign RuntimeClass to an existing Deployment
+kubectl -n &lt;ns&gt; patch deployment &lt;name&gt; \
+  -p '{"spec":{"template":{"spec":{"runtimeClassName":"gvisor"}}}}'
+kubectl -n &lt;ns&gt; rollout status deployment &lt;name&gt;</code></pre></div>
+</div>
+<div class="sec">
+<div class="sec-label">Key Paths &amp; Allowed Doc Links</div>
+<ul class="meta-list">
+<li><code>/etc/containerd/config.toml</code> (on worker node) · Pod field: <code>spec.runtimeClassName</code></li>
+<li><a href="https://kubernetes.io/docs/concepts/containers/runtime-class/">Runtime Class</a> (search: <code>Runtime Class</code>)</li>
+</ul>
+</div>
+<div class="trap"><b>Top Trap:</b> Putting the <code>RuntimeClass</code> name (<code>gvisor</code>) in <code>handler:</code> instead of the CRI handler in <code>/etc/containerd/config.toml</code> (<code>runsc</code>), or setting <code>runtimeClassName</code> under <code>Deployment.spec</code> instead of <code>Deployment.spec.template.spec</code>.</div>
+<div class="sec">
+<div class="sec-label">10-Second Proof</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code>kubectl -n &lt;ns&gt; get pod &lt;pod&gt; -o jsonpath='{.spec.runtimeClassName}{"\n"}'
+kubectl -n &lt;ns&gt; exec &lt;pod&gt; -- dmesg | head -n 5   # gVisor prints "Starting gVisor..."
+kubectl -n &lt;ns&gt; exec &lt;pod&gt; -- uname -r            # Kata shows isolated guest kernel</code></pre></div>
+</div>
+</article>
+
+<article class="card" id="a14" data-domain="d4" data-id="14">
+<div class="card-head">
+<div class="card-title">
+<span class="tag">D4 · Microservice Vulnerabilities (20%) · #14</span>
+<h3>Pod-to-Pod Encryption (Istio <code>STRICT</code> mTLS &amp; Cilium WireGuard / IPsec)</h3>
+</div>
+<label class="drill"><input type="checkbox" class="drill-cb" data-key="cks-playbook-v1-14"><span>Drilled</span></label>
+</div>
+<div class="sec">
+<div class="sec-label">Trigger Cue</div>
+<p>Enforce <code>STRICT</code> mutual TLS between pods in a namespace using Istio sidecar injection and <code>PeerAuthentication</code>, OR verify Cilium transparent WireGuard/IPsec encryption and restrict pod traffic with a <code>CiliumNetworkPolicy</code>.</p>
+</div>
+<div class="sec">
+<div class="sec-label">Exact v1.37 YAML / CLI</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># --- ISTIO STRICT mTLS ---
+kubectl label namespace &lt;ns&gt; istio-injection=enabled --overwrite
+# CRITICAL: restart existing workloads so Envoy sidecars inject (2/2 Ready)
+kubectl -n &lt;ns&gt; rollout restart deployment &amp;&amp; kubectl -n &lt;ns&gt; rollout status deployment</code></pre></div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># Enforce STRICT mTLS for namespace (use namespace: istio-system for mesh-wide)
+apiVersion: security.istio.io/v1
+kind: PeerAuthentication
+metadata:
+  name: default
+  namespace: &lt;ns&gt;
+spec:
+  mtls:
+    mode: STRICT
+---
+# --- CILIUM IDENTITY-BASED POLICY (cilium.io/v2) ---
+apiVersion: cilium.io/v2
+kind: CiliumNetworkPolicy
+metadata:
+  name: allow-frontend-to-api
+  namespace: &lt;ns&gt;
+spec:
+  endpointSelector:
+    matchLabels:
+      app: api
+  ingress:
+  - fromEndpoints:
+    - matchLabels:
+        app: frontend
+    toPorts:
+    - ports:
+      - port: "8080"
+        protocol: TCP</code></pre></div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># Check Cilium transparent encryption (cilium-dbg on modern Cilium; cilium on older builds)
+kubectl -n kube-system exec ds/cilium -c cilium-agent -- cilium-dbg encrypt status
+# Fallback:
+kubectl -n kube-system exec ds/cilium -c cilium-agent -- cilium encrypt status</code></pre></div>
+</div>
+<div class="sec">
+<div class="sec-label">Key Paths &amp; Allowed Doc Links</div>
+<ul class="meta-list">
+<li>Istio: namespace label <code>istio-injection=enabled</code> · <code>PeerAuthentication</code> (<code>security.istio.io/v1</code>) · <code>istio-system</code></li>
+<li>Cilium: <code>CiliumNetworkPolicy</code> (<code>cilium.io/v2</code>) · <code>ConfigMap/cilium-config</code> in <code>kube-system</code></li>
+<li><a href="https://istio.io/latest/docs/tasks/security/authentication/mtls-migration/">Istio mTLS Migration</a> · <a href="https://istio.io/latest/docs/reference/config/security/peer_authentication/">PeerAuthentication</a> · <a href="https://docs.cilium.io/en/stable/security/network/encryption/">Cilium Encryption</a> · <a href="https://docs.cilium.io/en/stable/security/network/encryption-wireguard/">WireGuard</a> · <a href="https://docs.cilium.io/en/stable/security/policy/language/">CiliumNetworkPolicy</a></li>
+</ul>
+</div>
+<div class="trap"><b>Top Trap:</b> Labeling <code>istio-injection=enabled</code> and forgetting to <b>restart</b> existing Deployments—old pods stay <code>1/1</code> without an <code>istio-proxy</code> sidecar and break under <code>STRICT</code> mTLS. Also note modern <code>istioctl</code> replaced legacy <code>authn tls-check</code> with <code>istioctl x describe pod &lt;pod&gt;.&lt;ns&gt;</code>.</div>
+<div class="sec">
+<div class="sec-label">10-Second Proof</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># Istio: confirm 2/2 Ready sidecars and STRICT mTLS policy
+kubectl -n &lt;ns&gt; get pods
+istioctl x describe pod &lt;pod&gt;.&lt;ns&gt;       # (legacy Istio: istioctl authn tls-check &lt;pod&gt;.&lt;ns&gt;)
+# Cilium: confirm active WireGuard/IPsec encryption &amp; peer count
+kubectl -n kube-system exec ds/cilium -c cilium-agent -- cilium-dbg encrypt status</code></pre></div>
+</div>
+</article>
+
+<!-- ==================== DOMAIN 5: SUPPLY CHAIN SECURITY (20%) ==================== -->
+
+<article class="card" id="a15" data-domain="d5" data-id="15">
+<div class="card-head">
+<div class="card-title">
+<span class="tag">D5 · Supply Chain Security (20%) · #15</span>
+<h3>Dockerfile &amp; Kubernetes Manifest Static Hardening</h3>
+</div>
+<label class="drill"><input type="checkbox" class="drill-cb" data-key="cks-playbook-v1-15"><span>Drilled</span></label>
+</div>
+<div class="sec">
+<div class="sec-label">Trigger Cue</div>
+<p>Harden a <code>Dockerfile</code> (minimal distroless/alpine multi-stage base, numeric non-root <code>USER</code>, pinned <code>@sha256:</code> digests) or audit/fix insecure Kubernetes manifests manually or with <code>trivy config</code>, <code>kubesec</code>, or <code>kube-linter</code>.</p>
+</div>
+<div class="sec">
+<div class="sec-label">Exact v1.37 YAML / CLI</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># Hardened multi-stage Dockerfile: distroless + @sha256: digest + numeric non-root USER + exec ENTRYPOINT
+FROM golang:1.23-alpine AS builder
+WORKDIR /src
+COPY . .
+RUN CGO_ENABLED=0 go build -o /out/app .
+
+FROM gcr.io/distroless/static-debian12:nonroot@sha256:&lt;64-hex-digest&gt;
+# Alpine alternative when shell/tools are required:
+# FROM alpine:3.21@sha256:&lt;64-hex-digest&gt;
+# RUN adduser -D -u 10001 appuser
+COPY --from=builder /out/app /app
+USER 65532:65532
+ENTRYPOINT ["/app"]</code></pre></div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># Resolve immutable @sha256: digest and pin Deployment
+kubectl -n &lt;ns&gt; get pod &lt;pod&gt; -o jsonpath='{.status.containerStatuses[*].imageID}{"\n"}'
+crictl images --digests | grep &lt;image-name&gt;
+kubectl -n &lt;ns&gt; set image deployment/&lt;name&gt; &lt;container&gt;=&lt;registry&gt;/&lt;repo&gt;@sha256:&lt;64-hex-digest&gt;
+
+# Static analysis tools (use whichever is installed)
+trivy config --severity CRITICAL,HIGH /path/to/manifests/
+kubesec scan /path/to/manifest.yaml
+kube-linter lint /path/to/manifests/</code></pre></div>
+</div>
+<div class="sec">
+<div class="sec-label">Key Paths &amp; Allowed Doc Links</div>
+<ul class="meta-list">
+<li>Manifest checklist: pin <code>@sha256:</code> digest, <code>automountServiceAccountToken: false</code>, remove <code>hostNetwork</code>/<code>hostPID</code>/<code>hostIPC</code>/<code>privileged</code>/<code>docker.sock</code>, set <code>runAsNonRoot</code>, <code>readOnlyRootFilesystem</code>, <code>allowPrivilegeEscalation: false</code>, <code>capabilities.drop: ["ALL"]</code>, <code>seccompProfile: RuntimeDefault</code>, and resource limits.</li>
+<li><a href="https://kubernetes.io/docs/concepts/containers/images/">Container Images</a> (search: <code>Images</code>) · <a href="https://kubernetes.io/docs/tasks/configure-pod-container/security-context/">Security Context</a> · <code>trivy config --help</code>, <code>kubesec --help</code>, <code>kube-linter --help</code> (<b>Local --help only</b>)</li>
+</ul>
+</div>
+<div class="trap"><b>Top Trap:</b> Using a string username (<code>USER nonroot</code>) instead of a numeric UID (<code>USER 65532:65532</code>) breaks pods with <code>runAsNonRoot: true</code> (<code>CreateContainerConfigError</code> because kubelet cannot resolve string usernames). Also use exec-form <code>ENTRYPOINT ["/app"]</code> in distroless images (no <code>/bin/sh</code>).</div>
+<div class="sec">
+<div class="sec-label">10-Second Proof</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code>trivy config --severity CRITICAL,HIGH /path/to/manifest.yaml
+kubectl -n &lt;ns&gt; get deploy &lt;name&gt; -o jsonpath='{.spec.template.spec.containers[*].image}{"\n"}'
+kubectl -n &lt;ns&gt; get pods</code></pre></div>
+</div>
+</article>
+
+<article class="card" id="a16" data-domain="d5" data-id="16">
+<div class="card-head">
+<div class="card-title">
+<span class="tag">D5 · Supply Chain Security (20%) · #16</span>
+<h3>Trivy Vulnerability Scanning &amp; SBOM Generation (<code>trivy</code> &amp; <code>bom</code>)</h3>
+</div>
+<label class="drill"><input type="checkbox" class="drill-cb" data-key="cks-playbook-v1-16"><span>Drilled</span></label>
+</div>
+<div class="sec">
+<div class="sec-label">Trigger Cue</div>
+<p>Scan container images across a namespace for <code>CRITICAL</code>/<code>HIGH</code> vulnerabilities (or a specific CVE/library), generate an SPDX or CycloneDX SBOM to an exact output path using <code>bom</code> or <code>trivy</code>, and update or remove the vulnerable Deployment.</p>
+</div>
+<div class="sec">
+<div class="sec-label">Exact v1.37 YAML / CLI</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># 1. List ALL images (containers + initContainers) in a namespace
+kubectl -n &lt;ns&gt; get pods -o jsonpath='{range .items[*]}{.metadata.name}{"\t"}{range .spec.containers[*]}{.image}{" "}{end}{range .spec.initContainers[*]}{.image}{" "}{end}{"\n"}{end}'
+
+# 2. Scan with Trivy (add --skip-db-update if offline)
+trivy image --severity CRITICAL,HIGH &lt;image:tag&gt;
+trivy image -q --severity CRITICAL,HIGH --ignore-unfixed &lt;image:tag&gt;
+trivy image -q &lt;image:tag&gt; | grep -E "CVE-20|openssl|libcrypto"
+
+# 3. Generate SPDX SBOM with kubernetes-sigs/bom (--format json OR tag-value)
+bom generate --image &lt;image:tag&gt; --format json --output /path/to/sbom.spdx.json
+
+# 4. Generate/scan SPDX JSON or CycloneDX SBOM with Trivy
+trivy image --format spdx-json --output /path/to/sbom.spdx.json &lt;image:tag&gt;
+trivy image --format cyclonedx --output /path/to/sbom.cdx.json &lt;image:tag&gt;
+trivy sbom --severity CRITICAL,HIGH /path/to/sbom.spdx.json
+
+# 5. Remediate Deployment
+kubectl -n &lt;ns&gt; set image deployment/&lt;name&gt; &lt;container&gt;=&lt;safe-image&gt;
+kubectl -n &lt;ns&gt; rollout status deployment/&lt;name&gt;</code></pre></div>
+</div>
+<div class="sec">
+<div class="sec-label">Key Paths &amp; Allowed Doc Links</div>
+<ul class="meta-list">
+<li>Exact prompt SBOM output file (e.g., <code>/opt/sbom.spdx.json</code>) · Local Trivy cache: <code>~/.cache/trivy/</code></li>
+<li><a href="https://kubernetes-sigs.github.io/bom/cli-reference/">bom CLI Reference</a> &amp; <a href="https://kubernetes-sigs.github.io/bom/cli-reference/bom_generate/">bom generate</a> (officially allowlisted) · <code>trivy image --help</code>, <code>trivy sbom --help</code> (<b>Local --help only</b>)</li>
+</ul>
+</div>
+<div class="trap"><b>Top Trap:</b> Mixing up format names between tools—<code>bom generate</code> takes <code>--format json</code> or <code>tag-value</code> (NOT <code>spdx-json</code>), whereas <code>trivy image</code> takes <code>--format spdx-json</code> or <code>cyclonedx</code>. Also remember to inspect <code>initContainers</code> when hunting vulnerable images across a namespace.</div>
+<div class="sec">
+<div class="sec-label">10-Second Proof</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code>jq '{spdxVersion, bomFormat, name}' /path/to/sbom.spdx.json 2&gt;/dev/null || head -n 15 /path/to/sbom.spdx.json
+kubectl -n &lt;ns&gt; get pods -o jsonpath='{range .items[*]}{.metadata.name}{"\t"}{.spec.containers[*].image}{"\t"}{.status.phase}{"\n"}{end}'</code></pre></div>
+</div>
+</article>
+
+<article class="card" id="a17" data-domain="d5" data-id="17">
+<div class="card-head">
+<div class="card-title">
+<span class="tag">D5 · Supply Chain Security (20%) · #17</span>
+<h3>Image Admission Control (<code>ImagePolicyWebhook</code> &amp; CEL <code>ValidatingAdmissionPolicy</code>)</h3>
+</div>
+<label class="drill"><input type="checkbox" class="drill-cb" data-key="cks-playbook-v1-17"><span>Drilled</span></label>
+</div>
+<div class="sec">
+<div class="sec-label">Trigger Cue</div>
+<p>Reject untrusted, unscanned, or mutable-tag container images at admission—either by enabling <code>ImagePolicyWebhook</code> (fail-closed <code>defaultAllow: false</code>) on <code>kube-apiserver</code> or enforcing a native GA CEL <code>ValidatingAdmissionPolicy</code> + <code>ValidatingAdmissionPolicyBinding</code>.</p>
+</div>
+<div class="sec">
+<div class="sec-label">Exact v1.37 YAML / CLI</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># OPTION A: ImagePolicyWebhook (back up kube-apiserver.yaml to /tmp/ first!)
+# /etc/kubernetes/epconfig/admission_configuration.yaml
+apiVersion: apiserver.config.k8s.io/v1
+kind: AdmissionConfiguration
+plugins:
+- name: ImagePolicyWebhook
+  configuration:
+    imagePolicy:
+      kubeConfigFile: /etc/kubernetes/epconfig/kubeconfig.yaml
+      allowTTL: 50
+      denyTTL: 50
+      retryBackoff: 500
+      defaultAllow: false</code></pre></div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># Add to /etc/kubernetes/manifests/kube-apiserver.yaml (APPEND — keep NodeRestriction!)
+# command:
+- --enable-admission-plugins=NodeRestriction,ImagePolicyWebhook
+- --admission-control-config-file=/etc/kubernetes/epconfig/admission_configuration.yaml
+# volumeMounts:
+- name: epconfig
+  mountPath: /etc/kubernetes/epconfig
+  readOnly: true
+# volumes:
+- name: epconfig
+  hostPath:
+    path: /etc/kubernetes/epconfig
+    type: DirectoryOrCreate</code></pre></div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># OPTION B: Native GA CEL ValidatingAdmissionPolicy + Binding
+apiVersion: admissionregistration.k8s.io/v1
+kind: ValidatingAdmissionPolicy
+metadata:
+  name: enforce-trusted-images
+spec:
+  failurePolicy: Fail
+  matchConstraints:
+    resourceRules:
+    - apiGroups: [""]
+      apiVersions: ["v1"]
+      operations: ["CREATE", "UPDATE"]
+      resources: ["pods"]
+  validations:
+  - expression: "object.spec.containers.all(c, c.image.startsWith('registry.k8s.io/') &amp;&amp; !c.image.endsWith(':latest'))"
+    message: "Images must come from registry.k8s.io/ and must not use :latest."
+---
+apiVersion: admissionregistration.k8s.io/v1
+kind: ValidatingAdmissionPolicyBinding
+metadata:
+  name: enforce-trusted-images-binding
+spec:
+  policyName: enforce-trusted-images
+  validationActions: [Deny]
+  matchResources:
+    namespaceSelector:
+      matchLabels:
+        env: prod</code></pre></div>
+</div>
+<div class="sec">
+<div class="sec-label">Key Paths &amp; Allowed Doc Links</div>
+<ul class="meta-list">
+<li><code>/etc/kubernetes/manifests/kube-apiserver.yaml</code> · <code>/etc/kubernetes/epconfig/</code> (admission config, webhook kubeconfig, CA/client certs)</li>
+<li><a href="https://kubernetes.io/docs/reference/access-authn-authz/admission-controllers/#imagepolicywebhook">ImagePolicyWebhook docs</a> (search: <code>ImagePolicyWebhook</code>) · <a href="https://kubernetes.io/docs/reference/access-authn-authz/validating-admission-policy/">ValidatingAdmissionPolicy (CEL)</a> (search: <code>ValidatingAdmissionPolicy</code>)</li>
+</ul>
+</div>
+<div class="trap"><b>Top Trap:</b> Leaving <code>defaultAllow: true</code> (fails open!), dropping <code>NodeRestriction</code> when editing <code>--enable-admission-plugins</code>, referencing cert/kubeconfig paths that aren't mounted inside the <code>kube-apiserver</code> container via <code>hostPath</code>, or creating a CEL policy without a matching <code>ValidatingAdmissionPolicyBinding</code> (<code>validationActions: [Deny]</code>).</div>
+<div class="sec">
+<div class="sec-label">10-Second Proof</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code>kubectl run blocked-img -n &lt;ns&gt; --image=nginx:latest --restart=Never
+# Expect: Error from server (Forbidden): ... image policy webhook backend denied (or CEL denial message)</code></pre></div>
+</div>
+</article>
+
+<!-- ==================== DOMAIN 6: MONITORING, LOGGING & RUNTIME (20%) ==================== -->
+
+<article class="card" id="a18" data-domain="d6" data-id="18">
+<div class="card-head">
+<div class="card-title">
+<span class="tag">D6 · Monitoring, Logging &amp; Runtime (20%) · #18</span>
+<h3>Kubernetes Audit Logging (<code>AuditPolicy</code> First-Match-Wins + <code>hostPath</code> Mounts)</h3>
+</div>
+<label class="drill"><input type="checkbox" class="drill-cb" data-key="cks-playbook-v1-18"><span>Drilled</span></label>
+</div>
+<div class="sec">
+<div class="sec-label">Trigger Cue</div>
+<p>Enable or modify Kubernetes API auditing with specific levels (<code>RequestResponse</code>, <code>Request</code>, <code>Metadata</code>, <code>None</code>) for target resources/namespaces, configure retention flags, and verify events land in the host audit log.</p>
+</div>
+<div class="sec">
+<div class="sec-label">Exact v1.37 YAML / CLI</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code>cp /etc/kubernetes/manifests/kube-apiserver.yaml /tmp/kube-apiserver.yaml.bak
+mkdir -p /etc/kubernetes/audit /var/log/kubernetes/audit</code></pre></div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># /etc/kubernetes/audit/policy.yaml — FIRST MATCHING RULE WINS (most specific first, catch-all last!)
+apiVersion: audit.k8s.io/v1
+kind: Policy
+omitStages:
+  - "RequestReceived"
+rules:
+  - level: RequestResponse
+    resources:
+    - group: ""
+      resources: ["pods"]
+    namespaces: ["prod"]
+  - level: Metadata
+    resources:
+    - group: ""
+      resources: ["secrets", "configmaps"]
+  - level: None
+    verbs: ["get", "list", "watch"]
+    resources:
+    - group: ""
+      resources: ["endpoints", "services"]
+  - level: Metadata     # catch-all ALWAYS LAST</code></pre></div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># Add to /etc/kubernetes/manifests/kube-apiserver.yaml (flags + BOTH hostPath mounts)
+# command:
+- --audit-policy-file=/etc/kubernetes/audit/policy.yaml
+- --audit-log-path=/var/log/kubernetes/audit/audit.log
+- --audit-log-maxage=30
+- --audit-log-maxbackup=10
+- --audit-log-maxsize=100
+# volumeMounts:
+- name: audit-policy
+  mountPath: /etc/kubernetes/audit/policy.yaml
+  readOnly: true
+- name: audit-log
+  mountPath: /var/log/kubernetes/audit
+  readOnly: false
+# volumes:
+- name: audit-policy
+  hostPath:
+    path: /etc/kubernetes/audit/policy.yaml
+    type: File
+- name: audit-log
+  hostPath:
+    path: /var/log/kubernetes/audit
+    type: DirectoryOrCreate</code></pre></div>
+</div>
+<div class="sec">
+<div class="sec-label">Key Paths &amp; Allowed Doc Links</div>
+<ul class="meta-list">
+<li><code>/etc/kubernetes/audit/policy.yaml</code> · <code>/var/log/kubernetes/audit/audit.log</code> · <code>/etc/kubernetes/manifests/kube-apiserver.yaml</code></li>
+<li><a href="https://kubernetes.io/docs/tasks/debug/debug-cluster/audit/">Kubernetes Auditing</a> (search: <code>Auditing</code>)</li>
+</ul>
+</div>
+<div class="trap"><b>Top Trap:</b> Placing a broad catch-all rule (<code>level: Metadata</code> or <code>None</code>) <b>above</b> specific rules—evaluation stops at the first match! Also remember <code>readOnly: false</code> on the audit log <code>hostPath</code> mount, and use <code>group: "apps"</code> (not <code>""</code>) for <code>deployments</code>/<code>daemonsets</code>.</div>
+<div class="sec">
+<div class="sec-label">10-Second Proof</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code>kubectl -n prod get pods &gt;/dev/null
+grep '"namespace":"prod"' /var/log/kubernetes/audit/audit.log | tail -n 5 | jq '{level,verb,objectRef}'</code></pre></div>
+</div>
+</article>
+
+<article class="card" id="a19" data-domain="d6" data-id="19">
+<div class="card-head">
+<div class="card-title">
+<span class="tag">D6 · Monitoring, Logging &amp; Runtime (20%) · #19</span>
+<h3>Falco Runtime Detection &amp; Custom Rules</h3>
+</div>
+<label class="drill"><input type="checkbox" class="drill-cb" data-key="cks-playbook-v1-19"><span>Drilled</span></label>
+</div>
+<div class="sec">
+<div class="sec-label">Trigger Cue</div>
+<p>Customize a Falco rule's alert output fields (e.g., <code>%evt.time</code>, <code>%container.id</code>, <code>%k8s.pod.name</code>, <code>%proc.cmdline</code>), override/add a rule in <code>/etc/falco/falco_rules.local.yaml</code>, configure <code>/etc/falco/falco.yaml</code> outputs, restart Falco, or inspect alerts to locate a rogue Pod.</p>
+</div>
+<div class="sec">
+<div class="sec-label">Exact v1.37 YAML / CLI</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># 1. Check rule loading order, outputs, and existing rule definition
+grep -n -E "rules_file|file_output|syslog_output|stdout_output" /etc/falco/falco.yaml
+grep -n -A 12 "rule: &lt;Rule Name&gt;" /etc/falco/falco_rules.yaml</code></pre></div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># 2. Override/add rule in /etc/falco/falco_rules.local.yaml (loaded AFTER falco_rules.yaml)
+- rule: Read sensitive file untrusted
+  desc: Detect untrusted reads of /etc/shadow inside containers
+  condition: &gt;
+    open_read and container and fd.name = /etc/shadow
+  output: &gt;
+    %evt.time,%user.uid,%container.id,%container.name,%k8s.pod.name,%proc.cmdline
+  priority: WARNING
+  tags: [filesystem]</code></pre></div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># 3. Validate syntax BEFORE restarting, then restart exact active Falco unit
+falco --validate /etc/falco/falco_rules.local.yaml
+systemctl list-units --type=service 'falco*'
+systemctl restart 'falco*' &amp;&amp; systemctl status 'falco*' --no-pager
+
+# 4. Inspect live alerts (journal or 30s foreground capture)
+journalctl -u 'falco*' -n 30 --no-pager
+falco -M 30</code></pre></div>
+</div>
+<div class="sec">
+<div class="sec-label">Key Paths &amp; Allowed Doc Links</div>
+<ul class="meta-list">
+<li><code>/etc/falco/falco.yaml</code> · <code>/etc/falco/falco_rules.yaml</code> (reference) · <code>/etc/falco/falco_rules.local.yaml</code> · <code>/etc/falco/rules.d/</code></li>
+<li><a href="https://falco.org/docs/concepts/rules/">Falco Rules</a> (search: <code>Rules</code>) · <a href="https://falco.org/docs/configuration/">Falco Configuration</a> · <a href="https://falco.org/docs/reference/rules/supported-fields/">Supported Fields</a> (search: <code>Supported Fields</code>)</li>
+</ul>
+</div>
+<div class="trap"><b>Top Trap:</b> Running <code>systemctl restart falco</code> when the node runs <code>falco-modern-bpf.service</code> (or <code>falco-bpf</code>/<code>falco-kmod</code>)—check <code>systemctl list-units 'falco*'</code> first! Never prefix fields with <code>%</code> inside <code>condition:</code> (<code>%</code> is only for <code>output:</code>), and always run <code>falco --validate</code> before restarting.</div>
+<div class="sec">
+<div class="sec-label">10-Second Proof</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code>systemctl is-active 'falco*'
+journalctl -u 'falco*' --since "1 min ago" --no-pager | tail -n 15</code></pre></div>
+</div>
+</article>
+
+<article class="card" id="a20" data-domain="d6" data-id="20">
+<div class="card-head">
+<div class="card-title">
+<span class="tag">D6 · Monitoring, Logging &amp; Runtime (20%) · #20</span>
+<h3>Runtime Forensics &amp; Container Immutability (<code>crictl</code>, <code>strace</code>, Scale to <code>0</code>, <code>readOnlyRootFilesystem</code>)</h3>
+</div>
+<label class="drill"><input type="checkbox" class="drill-cb" data-key="cks-playbook-v1-20"><span>Drilled</span></label>
+</div>
+<div class="sec">
+<div class="sec-label">Trigger Cue</div>
+<p>Trace suspicious syscalls or processes on a worker node (<code>crictl</code>, <code>/proc/&lt;pid&gt;/</code>, <code>strace</code>), neutralize a compromised workload so it does not respawn, and/or enforce <code>readOnlyRootFilesystem: true</code> with writable <code>emptyDir</code> mounts.</p>
+</div>
+<div class="sec">
+<div class="sec-label">Exact v1.37 YAML / CLI</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># 1. Map running container -&gt; Pod, Namespace, and Host PID on worker node
+crictl ps
+crictl inspect &lt;container-id&gt; | jq '{pid:.info.pid, pod:.status.labels["io.kubernetes.pod.name"], ns:.status.labels["io.kubernetes.pod.namespace"]}'
+
+# 2. Inspect binary, cmdline, open FDs, and sample live syscalls safely
+ls -la /proc/&lt;pid&gt;/exe /proc/&lt;pid&gt;/fd
+tr '\0' ' ' &lt; /proc/&lt;pid&gt;/cmdline; echo
+timeout 5 strace -f -p &lt;pid&gt; -e trace=kill,openat,execve,connect 2&gt;&amp;1 | head -n 30
+
+# 3. Neutralize compromised workload: trace ownerReferences and scale Deployment to 0 (NEVER just delete Pod!)
+kubectl -n &lt;ns&gt; get pod &lt;pod&gt; -o jsonpath='{.metadata.ownerReferences[*].kind}/{.metadata.ownerReferences[*].name}{"\n"}'
+kubectl -n &lt;ns&gt; get rs &lt;rs-name&gt; -o jsonpath='{.metadata.ownerReferences[*].kind}/{.metadata.ownerReferences[*].name}{"\n"}'
+kubectl -n &lt;ns&gt; scale deployment &lt;deploy-name&gt; --replicas=0</code></pre></div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># 4. Enforce immutable root filesystem + writable emptyDir scratch volumes
+spec:
+  containers:
+  - name: app
+    image: nginx:1.27
+    securityContext:
+      readOnlyRootFilesystem: true
+    volumeMounts:
+    - name: tmp
+      mountPath: /tmp
+    - name: cache
+      mountPath: /var/cache/nginx
+    - name: run
+      mountPath: /var/run
+  volumes:
+  - name: tmp
+    emptyDir: {}
+  - name: cache
+    emptyDir: {}
+  - name: run
+    emptyDir: {}</code></pre></div>
+</div>
+<div class="sec">
+<div class="sec-label">Key Paths &amp; Allowed Doc Links</div>
+<ul class="meta-list">
+<li><code>/proc/&lt;pid&gt;/exe</code>, <code>cmdline</code>, <code>fd/</code>, <code>environ</code> · <code>/etc/crictl.yaml</code> · <code>/run/containerd/containerd.sock</code></li>
+<li><a href="https://kubernetes.io/docs/tasks/configure-pod-container/security-context/">Security Context</a> (<code>readOnlyRootFilesystem</code>) · <code>crictl --help</code>, <code>man strace</code>, <code>man proc</code> (<b>Local --help / man only</b>)</li>
+</ul>
+</div>
+<div class="trap"><b>Top Trap:</b> Running <code>kubectl delete pod &lt;bad-pod&gt;</code> on a Deployment-managed Pod—the ReplicaSet immediately respawns it! Trace <code>ownerReferences</code> and run <code>kubectl scale deployment &lt;name&gt; --replicas=0</code>. For <code>readOnlyRootFilesystem: true</code>, check <code>kubectl logs</code> for <code>Read-only file system</code> errors and mount <code>emptyDir</code> on writable cache/PID/tmp paths.</div>
+<div class="sec">
+<div class="sec-label">10-Second Proof</div>
+<div class="cb"><button type="button" class="copy" aria-label="Copy code">Copy</button><pre><code># Forensics neutralization: confirm Deployment is 0/0 and Pod is gone
+kubectl -n &lt;ns&gt; get deploy &lt;deploy-name&gt; &amp;&amp; kubectl -n &lt;ns&gt; get pods
+# Immutability: rootfs write denied, emptyDir write succeeds
+kubectl -n &lt;ns&gt; exec &lt;pod&gt; -- sh -c 'touch /rootfs-test 2&gt;&amp;1; touch /tmp/ok &amp;&amp; echo TMP_OK'</code></pre></div>
+</div>
+</article>
+
+</div>
+
+<div class="empty" id="empty-state">
+<p>No patterns match the current search or filter.</p>
+<button type="button" class="link-btn" id="empty-clear">Reset search &amp; filters</button>
+</div>
+
+<footer><a href="/cks.html">← CKS 4-day plan</a> · <a href="/cert-plan.html">Cert plan</a> · Aligned to CNCF CKS Curriculum &amp; Kubernetes v1.37 (December 2026)</footer>
+</main>
+<script>
+const cards=Array.from(document.querySelectorAll('article.card'))
+const checks=Array.from(document.querySelectorAll('input.drill-cb'))
+const progBar=document.getElementById('prog-bar')
+const progOut=document.getElementById('prog-out')
+const searchEl=document.getElementById('search')
+const filterBtns=Array.from(document.querySelectorAll('.fbtn[data-domain]'))
+const hideDrilledBtn=document.getElementById('hide-drilled')
+const matchCount=document.getElementById('match-count')
+const clearBtn=document.getElementById('clear-filters')
+const emptyState=document.getElementById('empty-state')
+const emptyClear=document.getElementById('empty-clear')
+const resetBtn=document.getElementById('reset-drills')
+
+let activeDomain='all'
+let hideDrilled=false
+
+const cardText=new Map(cards.map(c=>[c,c.textContent.toLowerCase()]))
+
+function updateProgress(){
+ const n=checks.filter(c=>c.checked).length
+ progBar.max=checks.length
+ progBar.value=n
+ progOut.textContent=n+' of '+checks.length+' patterns drilled'
+}
+
+function applyFilters(){
+ const q=searchEl.value.trim().toLowerCase()
+ const terms=q?q.split(/\s+/).filter(Boolean):[]
+ let shown=0
+ cards.forEach(c=>{
+  const domOk=activeDomain==='all'||c.dataset.domain===activeDomain
+  const drilledOk=!hideDrilled||!c.classList.contains('drilled')
+  const txt=cardText.get(c)
+  const qOk=!terms.length||terms.every(t=>txt.includes(t))
+  const vis=domOk&&drilledOk&&qOk
+  c.classList.toggle('hidden',!vis)
+  if(vis)shown++
+ })
+ matchCount.textContent='Showing '+shown+' of '+cards.length+' patterns'
+ const dirty=Boolean(q)||activeDomain!=='all'||hideDrilled
+ clearBtn.classList.toggle('hidden',!dirty)
+ emptyState.style.display=shown===0?'block':'none'
+}
+
+checks.forEach(cb=>{
+ const k=cb.dataset.key
+ const card=cb.closest('article.card')
+ try{cb.checked=localStorage.getItem(k)==='1'}catch{}
+ card.classList.toggle('drilled',cb.checked)
+ cb.addEventListener('change',()=>{
+  card.classList.toggle('drilled',cb.checked)
+  try{localStorage.setItem(k,cb.checked?'1':'0')}catch{}
+  updateProgress()
+  if(hideDrilled)applyFilters()
+ })
+})
+
+filterBtns.forEach(btn=>{
+ btn.addEventListener('click',()=>{
+  activeDomain=btn.dataset.domain
+  filterBtns.forEach(b=>b.setAttribute('aria-pressed',String(b===btn)))
+  applyFilters()
+ })
+})
+
+hideDrilledBtn.addEventListener('click',()=>{
+ hideDrilled=!hideDrilled
+ hideDrilledBtn.setAttribute('aria-pressed',String(hideDrilled))
+ applyFilters()
+})
+
+searchEl.addEventListener('input',applyFilters)
+
+function resetFilters(){
+ searchEl.value=''
+ activeDomain='all'
+ hideDrilled=false
+ filterBtns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.domain==='all')))
+ hideDrilledBtn.setAttribute('aria-pressed','false')
+ applyFilters()
+}
+clearBtn.addEventListener('click',resetFilters)
+emptyClear.addEventListener('click',resetFilters)
+
+resetBtn.addEventListener('click',()=>{
+ checks.forEach(cb=>{
+  cb.checked=false
+  cb.closest('article.card').classList.remove('drilled')
+  try{localStorage.removeItem(cb.dataset.key)}catch{}
+ })
+ updateProgress()
+ applyFilters()
+})
+
+document.addEventListener('keydown',e=>{
+ if(e.key==='/'&&document.activeElement!==searchEl&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)){
+  e.preventDefault()
+  searchEl.focus()
+ }else if(e.key==='Escape'&&document.activeElement===searchEl){
+  if(searchEl.value){searchEl.value='';applyFilters()}
+  searchEl.blur()
+ }
+})
+
+document.querySelectorAll('.cb .copy').forEach(btn=>{
+ btn.addEventListener('click',async()=>{
+  const code=btn.parentElement.querySelector('code').textContent
+  let copied=false
+  try{
+   await navigator.clipboard.writeText(code)
+   copied=true
+  }catch{
+   const ta=document.createElement('textarea')
+   ta.value=code
+   ta.style.position='fixed'
+   ta.style.opacity='0'
+   document.body.appendChild(ta)
+   ta.select()
+   try{copied=document.execCommand('copy')}catch{}
+   document.body.removeChild(ta)
+  }
+  if(copied){
+   btn.textContent='Copied'
+   btn.classList.add('ok')
+   setTimeout(()=>{btn.textContent='Copy';btn.classList.remove('ok')},1400)
+  }
+ })
+})
+
+updateProgress()
+applyFilters()
+</script>
+</body>
+</html>
