@@ -31,7 +31,6 @@ try{const t=localStorage.getItem('ft-theme');if(t==='light'||t==='dark')document
   --shadow-pop:0 12px 32px rgba(28,27,24,.14),0 2px 6px rgba(28,27,24,.06);
   --connelly:#1F6A52;
   --lemee:#9A5B13;
-  --violet:#7A427E;
   --geerts:#285A8C;
   --accent:#1F6A52;
   --st-confirmed:#1F6A52;
@@ -55,7 +54,6 @@ try{const t=localStorage.getItem('ft-theme');if(t==='light'||t==='dark')document
     --shadow-pop:0 14px 36px rgba(0,0,0,.55);
     --connelly:#7CC5A8;
     --lemee:#E2B066;
-    --violet:#CE9AD4;
     --geerts:#88B7E4;
     --accent:#7CC5A8;
     --st-confirmed:#7CC5A8;
@@ -79,7 +77,6 @@ try{const t=localStorage.getItem('ft-theme');if(t==='light'||t==='dark')document
   --shadow-pop:0 14px 36px rgba(0,0,0,.55);
   --connelly:#7CC5A8;
   --lemee:#E2B066;
-  --violet:#CE9AD4;
   --geerts:#88B7E4;
   --accent:#7CC5A8;
   --st-confirmed:#7CC5A8;
@@ -1418,7 +1415,7 @@ const sourceBadge=s=>{
 const calm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
 const small=()=>innerWidth<=820;
 
-fetch('/family-tree/people.json?v=35',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
+fetch('/family-tree/people.json?v=36',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
   const by=Object.fromEntries(d.people.map(p=>[p.id,p]));
   const box=$('#scroll'),tree=$('#tree'),panel=$('#panel'),map=$('#map'),mapWrap=$('#mapWrap'),scrim=$('#scrim');
   const gens=d.people.map(p=>p.gen);
@@ -1466,8 +1463,6 @@ fetch('/family-tree/people.json?v=35',{cache:'no-cache'}).then(r=>{if(!r.ok)thro
         if(dest==='CA'&&!orig)orig='NL';
       }else if(p.line==='connelly'){
         dest=/\b(?:sailed to Quebec|came to Canada|raised at 49 Cameron|Toronto, Ontario|Bolton, Ontario)\b/i.test(t)?'CA':(orig==='IE'||orig==='EN'?'SC':null);
-      }else if(p.line==='violet'){
-        dest='CA';
       }else if(orig&&orig!=='CA'){
         const partnerCA=mine.flatMap(u=>u.partners).filter(i=>i!==p.id).some(i=>settledCA(by[i]));
         dest=settledCA(p)||partnerCA?'CA':null;

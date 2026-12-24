@@ -4,7 +4,6 @@
  "lines": {
   "connelly": "Connelly and Malone",
   "lemee": "LeMee and Rowntree",
-  "violet": "Violet’s line",
   "geerts": "Geerts and Kop"
  },
  "sources": {
@@ -1693,7 +1692,7 @@
    "relation": "Larry’s first wife",
    "tag": "Nancy and Mary’s mom",
    "dates": "1932–1958",
-   "line": "violet",
+   "line": "connelly",
    "x": 308,
    "gen": -2,
    "status": "confirmed",
@@ -1839,7 +1838,7 @@
    "relation": "Half-aunt",
    "tag": "",
    "dates": "",
-   "line": "violet",
+   "line": "connelly",
    "x": 268,
    "gen": -1,
    "status": "confirmed",
@@ -1858,7 +1857,7 @@
    "relation": "Mary’s husband",
    "tag": "",
    "dates": "",
-   "line": "violet",
+   "line": "connelly",
    "x": 772,
    "gen": -1,
    "status": "confirmed",
@@ -1951,7 +1950,7 @@
    "relation": "Half-aunt",
    "tag": "",
    "dates": "Died by 2012",
-   "line": "violet",
+   "line": "connelly",
    "x": 564,
    "gen": -1,
    "status": "confirmed",
@@ -1973,7 +1972,7 @@
    "relation": "Half-cousin",
    "tag": "",
    "dates": "",
-   "line": "violet",
+   "line": "connelly",
    "x": 172,
    "gen": 0,
    "status": "confirmed",
@@ -1992,7 +1991,7 @@
    "relation": "Half-cousin",
    "tag": "",
    "dates": "",
-   "line": "violet",
+   "line": "connelly",
    "x": 364,
    "gen": 0,
    "status": "confirmed",
@@ -2011,7 +2010,7 @@
    "relation": "Half-cousin",
    "tag": "",
    "dates": "",
-   "line": "violet",
+   "line": "connelly",
    "x": 572,
    "gen": 0,
    "status": "confirmed",
@@ -2030,7 +2029,7 @@
    "relation": "Half-cousin",
    "tag": "",
    "dates": "",
-   "line": "violet",
+   "line": "connelly",
    "x": 764,
    "gen": 0,
    "status": "confirmed",
@@ -3706,7 +3705,7 @@
     "nancy",
     "mary"
    ],
-   "line": "violet"
+   "line": "connelly"
   },
   {
    "partners": [
@@ -3820,7 +3819,7 @@
     "lissa",
     "erica"
    ],
-   "line": "violet"
+   "line": "connelly"
   },
   {
    "partners": [
@@ -3831,7 +3830,7 @@
     "jessica",
     "allison"
    ],
-   "line": "violet"
+   "line": "connelly"
   },
   {
    "partners": [
