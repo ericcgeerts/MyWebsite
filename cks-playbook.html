@@ -11,8 +11,8 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
 main{max-width:740px;margin:auto;padding:clamp(32px,7vw,72px) 24px;overflow-wrap:anywhere}
-a,small,footer{font-size:12px;color:var(--sub)}
-a{font-size:inherit;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+small,footer{font-size:12px;color:var(--sub)}
+a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
 a:hover,a:focus-visible{color:var(--ink)}
 nav{display:flex;gap:14px 16px;flex-wrap:wrap;align-items:center}
 nav a,footer a{font-size:13px;text-decoration:none}
@@ -34,7 +34,7 @@ td{color:var(--sub)}td:first-child{color:var(--ink);white-space:nowrap}td:last-c
 .quick{border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin:16px 0;background:color-mix(in srgb,var(--line) 12%,transparent);font-size:13px}
 .qgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:6px}
 @media(max-width:620px){.qgrid{grid-template-columns:1fr}}
-.prog{margin:14px 0 10px}.pmeta{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:4px}
+.prog{margin:14px 0 10px}.pmeta{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:4px;font-size:12px}
 progress{width:100%;height:7px;accent-color:var(--accent);display:block}
 .controls{position:sticky;top:0;z-index:10;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--line);margin-bottom:14px}
 .srow{display:flex;gap:8px;margin-bottom:7px}
@@ -46,10 +46,17 @@ progress{width:100%;height:7px;accent-color:var(--accent);display:block}
 .fbtn[aria-pressed="true"]{background:var(--tint);color:var(--accent);border-color:var(--accent)}
 .fmeta{display:flex;justify-content:space-between;align-items:center;margin-top:6px;font-size:12px;color:var(--sub)}
 .lbtn{border:0;background:none;padding:0;color:var(--accent);font:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
-.card{border:1px solid var(--line);border-radius:8px;padding:12px 14px 10px;margin:0 0 12px;scroll-margin-top:104px}
+.card{border:1px solid var(--line);border-radius:8px;padding:12px 14px 10px;margin:0 0 12px;scroll-margin-top:152px}
 .card.drilled{border-color:color-mix(in srgb,var(--accent) 45%,var(--line));background:color-mix(in srgb,var(--tint) 30%,transparent)}
 .ch{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding-bottom:6px;border-bottom:1px solid var(--line);margin-bottom:6px}
+.ch>div:first-child{min-width:0}
 .tag{display:inline-block;font:500 11px/1.2 inherit;color:var(--accent);background:var(--tint);padding:2px 6px;border-radius:4px;margin-bottom:3px}
+.pace{font-size:11px;color:var(--sub);margin-left:6px;white-space:nowrap}
+.act{display:flex;align-items:center;gap:8px;flex:none}
+.tmr{border:1px solid var(--line);background:transparent;color:var(--sub);font:500 11.5px/1 inherit;font-variant-numeric:tabular-nums;padding:3px 7px;border-radius:4px;cursor:pointer;min-width:40px;text-align:center}
+.tmr:hover,.tmr:focus-visible,.tmr.run{color:var(--accent);border-color:var(--accent)}
+.tmr.run{background:var(--tint)}
+.tmr.done{background:var(--accent);color:var(--bg);border-color:var(--accent);font-weight:600}
 .drill{display:flex;align-items:center;gap:5px;flex:none;font-size:12px;color:var(--sub);cursor:pointer;user-select:none}
 .drill input{accent-color:var(--accent);width:15px;height:15px;margin:0;cursor:pointer}
 .drill input:checked+span{color:var(--accent);font-weight:500}
@@ -59,7 +66,7 @@ progress{width:100%;height:7px;accent-color:var(--accent);display:block}
 .hidden{display:none!important}
 small,footer{display:block;margin-top:12px}footer{border-top:1px solid var(--line);padding-top:14px;margin-top:26px}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-@media print{nav,.controls,.copy,.drill,.lbtn,footer{display:none!important}main{max-width:none;padding:0}.card,.quick{break-inside:avoid;border-color:#ccc;background:none}pre{white-space:pre-wrap;padding:8px 10px;background:#f7f7f7;border-color:#ccc}a{color:#191919;text-decoration:none}}
+@media print{nav,.controls,.copy,.tmr,.drill,.lbtn,footer{display:none!important}main{max-width:none;padding:0}.card,.quick{break-inside:avoid;border-color:#ccc;background:none}pre{white-space:pre-wrap;padding:8px 10px;background:#f7f7f7;border-color:#ccc}a{color:#191919;text-decoration:none}}
 </style>
 </head>
 <body>
@@ -68,7 +75,7 @@ small,footer{display:block;margin-top:12px}footer{border-top:1px solid var(--lin
 
 <header>
 <h1>CKS v1.37 Pattern Playbook</h1>
-<p>All 20 canonical <a href="https://github.com/cncf/curriculum/blob/main/cks/README.md">CNCF CKS</a> v1.37 archetypes—Trigger, copy-ready YAML/CLI, Trap, Proof, allowlisted doc &amp; lab.</p>
+<p>All 20 <a href="https://github.com/cncf/curriculum/blob/main/cks/README.md">CNCF CKS</a> v1.37 archetypes—pace target, 1-click timer, copy-ready YAML/CLI, trap, proof &amp; allowlisted docs.</p>
 </header>
 
 <section class="quick" id="first-60" aria-label="First 60 seconds and allowed-doc routes">
@@ -90,7 +97,7 @@ small,footer{display:block;margin-top:12px}footer{border-top:1px solid var(--lin
 <tbody>
 <tr><td><a href="https://kubernetes.io/docs/">k8s.io/docs</a> · <a href="https://kubernetes.io/blog/">/blog</a></td><td><code>network policies</code> · <code>kube-apiserver</code> · <code>KubeletConfiguration</code> · <code>rbac</code> · <code>service accounts</code> · <code>NodeRestriction</code> · <code>kubeadm upgrade</code> · <code>apparmor</code> · <code>seccomp</code> · <code>pod security admission</code> · <code>encrypt data</code> · <code>runtime class</code> · <code>ImagePolicyWebhook</code> · <code>ValidatingAdmissionPolicy</code> · <code>auditing</code></td><td>1–13,15,17–18,20</td></tr>
 <tr><td><a href="https://etcd.io/docs/">etcd.io/docs</a> · <a href="https://kubernetes.github.io/ingress-nginx/user-guide/nginx-configuration/">ingress-nginx</a></td><td><code>client-cert-auth</code> · <code>etcdctl</code> · <code>ssl-redirect</code></td><td>2,3,12</td></tr>
-<tr><td><a href="https://istio.io/latest/docs/">istio.io/docs</a> · <a href="https://docs.cilium.io/">docs.cilium.io</a></td><td><code>Mutual TLS Migration</code> · <code>PeerAuthentication</code> · <code>Transparent Encryption</code> · <code>CiliumNetworkPolicy</code></td><td>14</td></tr>
+<tr><td><a href="https://istio.io/latest/docs/">istio.io/docs</a> · <a href="https://docs.cilium.io/">docs.cilium.io</a></td><td><code>PeerAuthentication</code> · <code>Transparent Encryption</code> · <code>Mutual Authentication</code> · <code>CiliumNetworkPolicy</code></td><td>14</td></tr>
 <tr><td><a href="https://kubernetes-sigs.github.io/bom/cli-reference/">bom CLI</a> · <a href="https://falco.org/docs/">falco.org/docs</a></td><td><code>bom generate</code> · <code>Rules</code> · <code>Supported Fields</code></td><td>16,19</td></tr>
 </tbody>
 </table></div>
@@ -99,18 +106,19 @@ small,footer{display:block;margin-top:12px}footer{border-top:1px solid var(--lin
 <section class="prog" aria-label="Drill progress">
 <div class="pmeta">
 <small><output id="prog-out" aria-live="polite">0 of 20 patterns drilled</output> · Saved locally.</small>
-<button type="button" class="lbtn" id="reset-drills" style="font-size:12px">Reset</button>
+<button type="button" class="lbtn" id="reset-drills">Reset</button>
 </div>
 <progress id="prog-bar" aria-label="Drilled archetypes" value="0" max="20"></progress>
 </section>
 
 <section class="controls" aria-label="Search and filter">
 <div class="srow">
-<input type="search" id="search" placeholder="Search patterns, flags, paths, commands (press / to focus)..." aria-label="Search CKS patterns">
+<input type="search" id="search" placeholder="Search patterns, flags, paths, commands (/)" aria-label="Search CKS patterns">
 <button type="button" class="fbtn" id="hide-drilled" aria-pressed="false">Hide drilled</button>
 </div>
-<div class="filters" role="group" aria-label="Filter by domain">
+<div class="filters" role="group" aria-label="Filter by domain or pace">
 <button type="button" class="fbtn" data-domain="all" aria-pressed="true">All (20)</button>
+<button type="button" class="fbtn" id="quick-wins" aria-pressed="false">Quick wins (7)</button>
 <button type="button" class="fbtn" data-domain="d1" aria-pressed="false">D1 Setup 15% (4)</button>
 <button type="button" class="fbtn" data-domain="d2" aria-pressed="false">D2 Hardening 15% (4)</button>
 <button type="button" class="fbtn" data-domain="d3" aria-pressed="false">D3 System 10% (2)</button>
@@ -126,9 +134,9 @@ small,footer{display:block;margin-top:12px}footer{border-top:1px solid var(--lin
 
 <div id="cards">
 
-<article class="card" id="a1" data-domain="d1">
-<div class="ch"><div><span class="tag">D1 · #01</span><h3>NetworkPolicies: Default-Deny, DNS 53, AND/OR, Metadata Block</h3></div>
-<label class="drill"><input type="checkbox" data-key="cks-playbook-v1-1"><span>Drilled</span></label></div>
+<article class="card" id="a1" data-domain="d1" data-tier="core">
+<div class="ch"><div><span class="tag">D1 · #01</span><span class="pace">6m · Core</span><h3>NetworkPolicies: Default-Deny, DNS 53, AND/OR, Metadata Block</h3></div>
+<div class="act"><button type="button" class="tmr" data-min="6">6m</button><label class="drill"><input type="checkbox" data-key="cks-playbook-v1-1"><span>Drilled</span></label></div></div>
 <p><b>Trigger:</b> Default-deny ns, allow DNS + egress minus <code>169.254.169.254/32</code>, combine ns+pod selectors, or relabel pods under a locked policy.</p>
 <div class="cb"><button type="button" class="copy">Copy</button><pre><code>apiVersion: networking.k8s.io/v1
 kind: NetworkPolicy
@@ -154,9 +162,9 @@ kubectl -n app-ns label pod target-pod access=allowed --overwrite</code></pre></
 <p class="links"><b>Docs &amp; Labs:</b> <a href="https://kubernetes.io/docs/concepts/services-networking/network-policies/">NetworkPolicies</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/networkpolicy-create-default-deny">Default deny</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/networkpolicy-namespace-communication">NS access</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/networkpolicy-metadata-protection">Metadata</a></p>
 </article>
 
-<article class="card" id="a2" data-domain="d1">
-<div class="ch"><div><span class="tag">D1 · #02</span><h3>CIS Benchmarks via <code>kube-bench</code> (<code>apiserver</code>, <code>etcd</code>, <code>kubelet</code>)</h3></div>
-<label class="drill"><input type="checkbox" data-key="cks-playbook-v1-2"><span>Drilled</span></label></div>
+<article class="card" id="a2" data-domain="d1" data-tier="heavy">
+<div class="ch"><div><span class="tag">D1 · #02</span><span class="pace">8m · Heavy</span><h3>CIS Benchmarks via <code>kube-bench</code> (<code>apiserver</code>, <code>etcd</code>, <code>kubelet</code>)</h3></div>
+<div class="act"><button type="button" class="tmr" data-min="8">8m</button><label class="drill"><input type="checkbox" data-key="cks-playbook-v1-2"><span>Drilled</span></label></div></div>
 <p><b>Trigger:</b> Run <code>kube-bench</code> and fix CIS <code>FAIL</code> IDs in static manifests or <code>/var/lib/kubelet/config.yaml</code>.</p>
 <div class="cb"><button type="button" class="copy">Copy</button><pre><code>sudo mkdir -p /tmp/bak &amp;&amp; sudo cp /etc/kubernetes/manifests/*.yaml /tmp/bak/
 sudo kube-bench run --targets=master,etcd --check=1.2.1,1.2.15,2.1,2.2
@@ -170,9 +178,9 @@ sudo systemctl daemon-reload &amp;&amp; sudo systemctl restart kubelet</code></p
 <p class="links"><b>Docs &amp; Lab:</b> <code>kube-bench run --help</code> (Local) · <a href="https://kubernetes.io/docs/reference/command-line-tools-reference/kube-apiserver/">apiserver</a> · <a href="https://kubernetes.io/docs/reference/config-api/kubelet-config.v1beta1/">KubeletConfig</a> · <a href="https://etcd.io/docs/">etcd</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/cis-benchmarks-kube-bench-fix-controlplane">CIS lab</a></p>
 </article>
 
-<article class="card" id="a3" data-domain="d1">
-<div class="ch"><div><span class="tag">D1 · #03</span><h3>Ingress TLS Termination &amp; NGINX <code>ssl-redirect</code></h3></div>
-<label class="drill"><input type="checkbox" data-key="cks-playbook-v1-3"><span>Drilled</span></label></div>
+<article class="card" id="a3" data-domain="d1" data-tier="quick">
+<div class="ch"><div><span class="tag">D1 · #03</span><span class="pace">5m · Quick win</span><h3>Ingress TLS Termination &amp; NGINX <code>ssl-redirect</code></h3></div>
+<div class="act"><button type="button" class="tmr" data-min="5">5m</button><label class="drill"><input type="checkbox" data-key="cks-playbook-v1-3"><span>Drilled</span></label></div></div>
 <p><b>Trigger:</b> Expose a Service over HTTPS with TLS cert/key files, <code>spec.tls</code>, and <code>ingress-nginx</code> redirect annotations.</p>
 <div class="cb"><button type="button" class="copy">Copy</button><pre><code>kubectl -n prod create secret tls web-tls --cert=/tmp/tls.crt --key=/tmp/tls.key
 kubectl get ingressclass</code></pre></div>
@@ -191,9 +199,9 @@ spec:
 <p class="links"><b>Docs &amp; Lab:</b> <a href="https://kubernetes.io/docs/concepts/services-networking/ingress/">Ingress TLS</a> · <a href="https://kubernetes.github.io/ingress-nginx/user-guide/nginx-configuration/annotations/">ingress-nginx</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/ingress-secure">Ingress lab</a></p>
 </article>
 
-<article class="card" id="a4" data-domain="d1">
-<div class="ch"><div><span class="tag">D1 · #04</span><h3>Platform Binary Checksum Verification (<code>sha512sum</code>)</h3></div>
-<label class="drill"><input type="checkbox" data-key="cks-playbook-v1-4"><span>Drilled</span></label></div>
+<article class="card" id="a4" data-domain="d1" data-tier="quick">
+<div class="ch"><div><span class="tag">D1 · #04</span><span class="pace">4m · Quick win</span><h3>Platform Binary Checksum Verification (<code>sha512sum</code>)</h3></div>
+<div class="act"><button type="button" class="tmr" data-min="4">4m</button><label class="drill"><input type="checkbox" data-key="cks-playbook-v1-4"><span>Drilled</span></label></div></div>
 <p><b>Trigger:</b> Verify <code>kubelet</code>/<code>kubectl</code>/<code>kube-apiserver</code> binaries against SHA-512 hashes and flag or delete tampered ones.</p>
 <div class="cb"><button type="button" class="copy">Copy</button><pre><code>sha512sum /usr/bin/kubectl /usr/bin/kubelet /usr/bin/kubeadm
 echo "$(cat kubelet.sha512)  /usr/bin/kubelet" | sha512sum --check   # TWO spaces
@@ -203,9 +211,9 @@ sha512sum -c checksums.sha512</code></pre></div>
 <p class="links"><b>Docs &amp; Lab:</b> <code>sha512sum --help</code> (Local) · <a href="https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/">Validate binary</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/verify-platform-binaries-kubelet">Verify binary lab</a></p>
 </article>
 
-<article class="card" id="a5" data-domain="d2">
-<div class="ch"><div><span class="tag">D2 · #05</span><h3>RBAC Least Privilege &amp; <code>kubectl auth can-i</code></h3></div>
-<label class="drill"><input type="checkbox" data-key="cks-playbook-v1-5"><span>Drilled</span></label></div>
+<article class="card" id="a5" data-domain="d2" data-tier="quick">
+<div class="ch"><div><span class="tag">D2 · #05</span><span class="pace">5m · Quick win</span><h3>RBAC Least Privilege &amp; <code>kubectl auth can-i</code></h3></div>
+<div class="act"><button type="button" class="tmr" data-min="5">5m</button><label class="drill"><input type="checkbox" data-key="cks-playbook-v1-5"><span>Drilled</span></label></div></div>
 <p><b>Trigger:</b> Audit/remove wildcard <code>ClusterRole</code>/<code>ClusterRoleBinding</code> grants (<code>*</code>, <code>secrets</code>, <code>pods/exec</code>) and narrow to namespaced <code>Role</code>/<code>RoleBinding</code>.</p>
 <div class="cb"><button type="button" class="copy">Copy</button><pre><code>kubectl get rolebindings,clusterrolebindings -A -o json | \
   jq -r '.items[] | select(.subjects[]?.name=="app-sa") | "\(.kind) \(.metadata.namespace//"cluster")/\(.metadata.name) -&gt; \(.roleRef.kind)/\(.roleRef.name)"'
@@ -217,9 +225,9 @@ kubectl delete clusterrolebinding overprivileged-crb</code></pre></div>
 <p class="links"><b>Docs &amp; Labs:</b> <a href="https://kubernetes.io/docs/reference/access-authn-authz/rbac/">RBAC</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/rbac-user-permissions">RBAC user</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/rbac-serviceaccount-permissions">RBAC SA</a></p>
 </article>
 
-<article class="card" id="a6" data-domain="d2">
-<div class="ch"><div><span class="tag">D2 · #06</span><h3>ServiceAccount <code>automountServiceAccountToken</code> &amp; Projected Tokens</h3></div>
-<label class="drill"><input type="checkbox" data-key="cks-playbook-v1-6"><span>Drilled</span></label></div>
+<article class="card" id="a6" data-domain="d2" data-tier="quick">
+<div class="ch"><div><span class="tag">D2 · #06</span><span class="pace">4m · Quick win</span><h3>ServiceAccount <code>automountServiceAccountToken</code> &amp; Projected Tokens</h3></div>
+<div class="act"><button type="button" class="tmr" data-min="4">4m</button><label class="drill"><input type="checkbox" data-key="cks-playbook-v1-6"><span>Drilled</span></label></div></div>
 <p><b>Trigger:</b> Disable auto-mounted SA tokens on a ServiceAccount/Pod, or mount a projected bound token with <code>audience</code> &amp; <code>expirationSeconds</code>.</p>
 <div class="cb"><button type="button" class="copy">Copy</button><pre><code>kubectl -n prod patch sa default -p '{"automountServiceAccountToken": false}'
 kubectl -n prod rollout restart deploy   # existing pods keep old mount until restarted!</code></pre></div>
@@ -233,9 +241,9 @@ kubectl -n prod rollout restart deploy   # existing pods keep old mount until re
 <p class="links"><b>Docs &amp; Lab:</b> <a href="https://kubernetes.io/docs/tasks/configure-pod-container/configure-service-account/">ServiceAccounts</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/serviceaccount-token-mounting">SA token lab</a></p>
 </article>
 
-<article class="card" id="a7" data-domain="d2">
-<div class="ch"><div><span class="tag">D2 · #07</span><h3>API Server Hardening (<code>NodeRestriction</code>) &amp; <code>crictl</code> Recovery</h3></div>
-<label class="drill"><input type="checkbox" data-key="cks-playbook-v1-7"><span>Drilled</span></label></div>
+<article class="card" id="a7" data-domain="d2" data-tier="core">
+<div class="ch"><div><span class="tag">D2 · #07</span><span class="pace">6m · Core</span><h3>API Server Hardening (<code>NodeRestriction</code>) &amp; <code>crictl</code> Recovery</h3></div>
+<div class="act"><button type="button" class="tmr" data-min="6">6m</button><label class="drill"><input type="checkbox" data-key="cks-playbook-v1-7"><span>Drilled</span></label></div></div>
 <p><b>Trigger:</b> Harden <code>kube-apiserver</code> (<code>NodeRestriction</code>, <code>--anonymous-auth=false</code>, <code>Node,RBAC</code>) or recover from <code>:6443 connection refused</code>.</p>
 <div class="cb"><button type="button" class="copy">Copy</button><pre><code>sudo cp /etc/kubernetes/manifests/kube-apiserver.yaml /tmp/kube-apiserver.yaml.bak
 # Flags: --anonymous-auth=false --authorization-mode=Node,RBAC --enable-admission-plugins=NodeRestriction
@@ -247,9 +255,9 @@ sudo journalctl -u kubelet -n 40 --no-pager | grep -i apiserver</code></pre></di
 <p class="links"><b>Docs &amp; Labs:</b> <a href="https://kubernetes.io/docs/reference/access-authn-authz/node/">NodeRestriction</a> · <a href="https://kubernetes.io/docs/tasks/debug/debug-cluster/crictl/">crictl</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/apiserver-crash">Crash</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/apiserver-misconfigured">Misconfig</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/apiserver-node-restriction">NodeRestriction</a></p>
 </article>
 
-<article class="card" id="a8" data-domain="d2">
-<div class="ch"><div><span class="tag">D2 · #08</span><h3><code>kubeadm</code> Control-Plane &amp; Worker Upgrade (v1.37)</h3></div>
-<label class="drill"><input type="checkbox" data-key="cks-playbook-v1-8"><span>Drilled</span></label></div>
+<article class="card" id="a8" data-domain="d2" data-tier="heavy">
+<div class="ch"><div><span class="tag">D2 · #08</span><span class="pace">8m · Heavy</span><h3><code>kubeadm</code> Control-Plane &amp; Worker Upgrade (v1.37)</h3></div>
+<div class="act"><button type="button" class="tmr" data-min="8">8m</button><label class="drill"><input type="checkbox" data-key="cks-playbook-v1-8"><span>Drilled</span></label></div></div>
 <p><b>Trigger:</b> Upgrade a control-plane or worker node to <code>v1.37.x</code> via <code>kubeadm</code>, draining first and uncordoning afterward.</p>
 <div class="cb"><button type="button" class="copy">Copy</button><pre><code>echo "deb [signed-by=/etc/apt/keyrings/kubernetes-apt-keyring.gpg] https://pkgs.k8s.io/core:/stable:/v1.37/deb/ /" | sudo tee /etc/apt/sources.list.d/kubernetes.list
 sudo apt-get update &amp;&amp; apt-cache madison kubeadm | head -n 5
@@ -264,15 +272,15 @@ kubectl uncordon &lt;node&gt;              # from control plane</code></pre></di
 <p class="links"><b>Docs &amp; Labs:</b> <a href="https://kubernetes.io/docs/tasks/administer-cluster/kubeadm/kubeadm-upgrade/">kubeadm upgrade</a> · <a href="https://kubernetes.io/docs/tasks/administer-cluster/kubeadm/upgrading-linux-nodes/">Linux nodes</a> · <a href="https://killer.sh/cks">Killer.sh</a> · <a href="https://labs.iximiuz.com/">iximiuz</a></p>
 </article>
 
-<article class="card" id="a9" data-domain="d3">
-<div class="ch"><div><span class="tag">D3 · #09</span><h3>Host OS &amp; Docker Socket Hardening (<code>ss</code>, <code>:2375</code>, PKI)</h3></div>
-<label class="drill"><input type="checkbox" data-key="cks-playbook-v1-9"><span>Drilled</span></label></div>
+<article class="card" id="a9" data-domain="d3" data-tier="quick">
+<div class="ch"><div><span class="tag">D3 · #09</span><span class="pace">5m · Quick win</span><h3>Host OS &amp; Docker Socket Hardening (<code>ss</code>, <code>:2375</code>, PKI)</h3></div>
+<div class="act"><button type="button" class="tmr" data-min="5">5m</button><label class="drill"><input type="checkbox" data-key="cks-playbook-v1-9"><span>Drilled</span></label></div></div>
 <p><b>Trigger:</b> Close exposed ports (Docker <code>:2375</code>), disable/purge services/packages, remove <code>docker</code> group users, or tighten <code>docker.sock</code> &amp; PKI perms.</p>
 <div class="cb"><button type="button" class="copy">Copy</button><pre><code>sudo ss -tulpn &amp;&amp; systemctl status &lt;PID&gt; --no-pager
 sudo grep -rn '2375\|tcp://' /lib/systemd/system/docker.service /etc/systemd/system/docker* /etc/docker/ 2&gt;/dev/null
 # Remove -H tcp://0.0.0.0:2375 from ExecStart (keep -H fd://) and tcp hosts from /etc/docker/daemon.json
 sudo systemctl daemon-reload &amp;&amp; sudo systemctl restart docker
-sudo gpasswd -d &lt;user&gt; docker &amp;&amp; sudo chmod 660 /var/run/docker.sock &amp;&amp; sudo chown root:docker /var/run/docker.sock
+sudo gpasswd -d &lt;user&gt; docker &amp;&amp; sudo chmod 660 /var/run/docker.sock &amp;&amp; sudo chown root:root /var/run/docker.sock   # or root:docker per task
 sudo systemctl disable --now &lt;svc&gt; &amp;&amp; sudo apt-get purge -y &lt;pkg&gt;
 sudo chmod 600 /etc/kubernetes/pki/*.key /etc/kubernetes/pki/etcd/*.key /etc/kubernetes/*.conf /etc/kubernetes/manifests/*.yaml</code></pre></div>
 <p class="trap"><b>Trap:</b> Skipping <code>daemon-reload</code> after editing <code>docker.service</code>, conflicting <code>daemon.json</code> <code>hosts</code> with <code>-H fd://</code>, or using <code>stop</code> without <code>disable --now</code>.</p>
@@ -280,9 +288,9 @@ sudo chmod 600 /etc/kubernetes/pki/*.key /etc/kubernetes/pki/etcd/*.key /etc/kub
 <p class="links"><b>Docs &amp; Labs:</b> <code>ss --help</code> / <code>man systemctl</code> (Local) · <a href="https://kubernetes.io/docs/tasks/administer-cluster/securing-a-cluster/">Securing a Cluster</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/system-hardening-close-open-ports">Open ports</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/system-hardening-manage-packages">Packages</a></p>
 </article>
 
-<article class="card" id="a10" data-domain="d3">
-<div class="ch"><div><span class="tag">D3 · #10</span><h3>AppArmor (v1.37 GA <code>appArmorProfile</code>) &amp; Seccomp</h3></div>
-<label class="drill"><input type="checkbox" data-key="cks-playbook-v1-10"><span>Drilled</span></label></div>
+<article class="card" id="a10" data-domain="d3" data-tier="core">
+<div class="ch"><div><span class="tag">D3 · #10</span><span class="pace">6m · Core</span><h3>AppArmor (v1.37 GA <code>appArmorProfile</code>) &amp; Seccomp</h3></div>
+<div class="act"><button type="button" class="tmr" data-min="6">6m</button><label class="drill"><input type="checkbox" data-key="cks-playbook-v1-10"><span>Drilled</span></label></div></div>
 <p><b>Trigger:</b> Load AppArmor on worker node(s) using GA <code>appArmorProfile</code>, or apply a <code>Localhost</code> Seccomp JSON profile under <code>/var/lib/kubelet/seccomp/</code>.</p>
 <div class="cb"><button type="button" class="copy">Copy</button><pre><code># On EVERY worker node where the Pod may schedule:
 sudo apparmor_parser -q /etc/apparmor.d/&lt;file&gt; &amp;&amp; sudo aa-status | grep &lt;profile-name&gt;
@@ -302,9 +310,9 @@ spec:
 <p class="links"><b>Docs &amp; Lab:</b> <a href="https://kubernetes.io/docs/tutorials/security/apparmor/">AppArmor</a> · <a href="https://kubernetes.io/docs/tutorials/security/seccomp/">Seccomp</a> · <code>apparmor_parser --help</code> (Local) · <a href="https://killercoda.com/killer-shell-cks/scenario/apparmor">AppArmor lab</a></p>
 </article>
 
-<article class="card" id="a11" data-domain="d4">
-<div class="ch"><div><span class="tag">D4 · #11</span><h3>Pod Security Admission (PSA) &amp; <code>restricted</code> <code>securityContext</code></h3></div>
-<label class="drill"><input type="checkbox" data-key="cks-playbook-v1-11"><span>Drilled</span></label></div>
+<article class="card" id="a11" data-domain="d4" data-tier="quick">
+<div class="ch"><div><span class="tag">D4 · #11</span><span class="pace">5m · Quick win</span><h3>Pod Security Admission (PSA) &amp; <code>restricted</code> <code>securityContext</code></h3></div>
+<div class="act"><button type="button" class="tmr" data-min="5">5m</button><label class="drill"><input type="checkbox" data-key="cks-playbook-v1-11"><span>Drilled</span></label></div></div>
 <p><b>Trigger:</b> Label a namespace with PSA <code>restricted</code>/<code>baseline</code> modes, or fix a workload rejected by PSA (PSP removed in v1.25).</p>
 <div class="cb"><button type="button" class="copy">Copy</button><pre><code>kubectl label ns &lt;ns&gt; pod-security.kubernetes.io/enforce=restricted \
   pod-security.kubernetes.io/warn=restricted pod-security.kubernetes.io/audit=restricted --overwrite</code></pre></div>
@@ -317,9 +325,9 @@ spec:
 <p class="links"><b>Docs &amp; Labs:</b> <a href="https://kubernetes.io/docs/concepts/security/pod-security-admission/">PSA</a> · <a href="https://kubernetes.io/docs/concepts/security/pod-security-standards/">PSS</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/privileged-containers">Privileged pods</a> · <a href="https://labs.iximiuz.com/">iximiuz</a></p>
 </article>
 
-<article class="card" id="a12" data-domain="d4">
-<div class="ch"><div><span class="tag">D4 · #12</span><h3>Secrets Hygiene &amp; <code>etcd</code> Encryption at Rest</h3></div>
-<label class="drill"><input type="checkbox" data-key="cks-playbook-v1-12"><span>Drilled</span></label></div>
+<article class="card" id="a12" data-domain="d4" data-tier="heavy">
+<div class="ch"><div><span class="tag">D4 · #12</span><span class="pace">8m · Heavy</span><h3>Secrets Hygiene &amp; <code>etcd</code> Encryption at Rest</h3></div>
+<div class="act"><button type="button" class="tmr" data-min="8">8m</button><label class="drill"><input type="checkbox" data-key="cks-playbook-v1-12"><span>Drilled</span></label></div></div>
 <p><b>Trigger:</b> Encrypt Secrets in <code>etcd</code> with <code>aescbc</code>, re-encrypt existing Secrets, verify ciphertext in <code>etcd</code>, or mount Secrets read-only.</p>
 <div class="cb"><button type="button" class="copy">Copy</button><pre><code># /etc/kubernetes/enc/enc.yaml (aescbc FIRST for writes; identity LAST for legacy reads)
 apiVersion: apiserver.config.k8s.io/v1
@@ -336,9 +344,9 @@ kubectl get secrets -A -o json | kubectl replace -f -   # re-encrypt existing Se
 <p class="links"><b>Docs &amp; Lab:</b> <a href="https://kubernetes.io/docs/tasks/administer-cluster/encrypt-data/">Encrypt Data</a> · <a href="https://etcd.io/docs/">etcd</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/secret-etcd-encryption">etcd lab</a></p>
 </article>
 
-<article class="card" id="a13" data-domain="d4">
-<div class="ch"><div><span class="tag">D4 · #13</span><h3>Sandboxed Runtimes (<code>RuntimeClass</code> — gVisor <code>runsc</code> / Kata)</h3></div>
-<label class="drill"><input type="checkbox" data-key="cks-playbook-v1-13"><span>Drilled</span></label></div>
+<article class="card" id="a13" data-domain="d4" data-tier="quick">
+<div class="ch"><div><span class="tag">D4 · #13</span><span class="pace">4m · Quick win</span><h3>Sandboxed Runtimes (<code>RuntimeClass</code> — gVisor <code>runsc</code> / Kata)</h3></div>
+<div class="act"><button type="button" class="tmr" data-min="4">4m</button><label class="drill"><input type="checkbox" data-key="cks-playbook-v1-13"><span>Drilled</span></label></div></div>
 <p><b>Trigger:</b> Create a cluster-scoped <code>RuntimeClass</code> matching containerd’s handler (<code>runsc</code>/<code>kata</code>) and assign Pods/Deployments via <code>spec.runtimeClassName</code>.</p>
 <div class="cb"><button type="button" class="copy">Copy</button><pre><code>apiVersion: node.k8s.io/v1
 kind: RuntimeClass
@@ -351,10 +359,10 @@ kubectl -n &lt;ns&gt; patch deploy &lt;name&gt; -p '{"spec":{"template":{"spec":
 <p class="links"><b>Docs &amp; Lab:</b> <a href="https://kubernetes.io/docs/concepts/containers/runtime-class/">RuntimeClass</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/sandbox-gvisor">gVisor lab</a></p>
 </article>
 
-<article class="card" id="a14" data-domain="d4">
-<div class="ch"><div><span class="tag">D4 · #14</span><h3>Pod-to-Pod Encryption (Istio <code>STRICT</code> mTLS &amp; Cilium)</h3></div>
-<label class="drill"><input type="checkbox" data-key="cks-playbook-v1-14"><span>Drilled</span></label></div>
-<p><b>Trigger:</b> Enable Istio sidecar injection + <code>PeerAuthentication STRICT</code>, or verify Cilium WireGuard/IPsec &amp; apply <code>CiliumNetworkPolicy</code>.</p>
+<article class="card" id="a14" data-domain="d4" data-tier="core">
+<div class="ch"><div><span class="tag">D4 · #14</span><span class="pace">6m · Core</span><h3>Pod-to-Pod Encryption (Istio <code>STRICT</code> mTLS &amp; Cilium)</h3></div>
+<div class="act"><button type="button" class="tmr" data-min="6">6m</button><label class="drill"><input type="checkbox" data-key="cks-playbook-v1-14"><span>Drilled</span></label></div></div>
+<p><b>Trigger:</b> Enable Istio sidecar injection + <code>PeerAuthentication STRICT</code>, or verify Cilium encryption &amp; apply L3/L4 mutual-auth <code>CiliumNetworkPolicy</code>.</p>
 <div class="cb"><button type="button" class="copy">Copy</button><pre><code>kubectl label ns &lt;ns&gt; istio-injection=enabled --overwrite
 kubectl -n &lt;ns&gt; rollout restart deploy   # CRITICAL: inject 2/2 sidecars!
 kubectl -n kube-system exec ds/cilium -c cilium-agent -- cilium-dbg encrypt status   # fallback: cilium</code></pre></div>
@@ -365,18 +373,21 @@ spec: { mtls: { mode: STRICT } }
 ---
 apiVersion: cilium.io/v2
 kind: CiliumNetworkPolicy
-metadata: { name: allow-front-to-api, namespace: &lt;ns&gt; }
+metadata: { name: mutual-auth-policy, namespace: &lt;ns&gt; }
 spec:
   endpointSelector: { matchLabels: { app: api } }
-  ingress: [{ fromEndpoints: [{ matchLabels: { app: frontend } }], toPorts: [{ ports: [{ port: "8080", protocol: TCP }] }] }]</code></pre></div>
-<p class="trap"><b>Trap:</b> Skipping <code>rollout restart</code> after <code>istio-injection=enabled</code> (pods stay <code>1/1</code> and fail under <code>STRICT</code>); use <code>istioctl x describe pod &lt;pod&gt;.&lt;ns&gt;</code>.</p>
+  ingress:
+  - fromEndpoints: [{ matchLabels: { io.kubernetes.pod.namespace: &lt;ns&gt; } }]
+    authentication: { mode: "required" }
+  - fromEntities: [host]   # allow host probes/traffic without mutual auth</code></pre></div>
+<p class="trap"><b>Trap:</b> Skipping <code>rollout restart</code> after <code>istio-injection=enabled</code> (pods stay <code>1/1</code> and fail under <code>STRICT</code>); omitting <code>fromEntities: [host]</code> breaks unauthenticated host probes.</p>
 <p><b>Proof:</b> <code>kubectl -n &lt;ns&gt; get pods</code> (<code>2/2</code>) · <code>istioctl x describe pod &lt;pod&gt;.&lt;ns&gt;</code> · <code>cilium-dbg encrypt status</code></p>
-<p class="links"><b>Docs &amp; Labs:</b> <a href="https://istio.io/latest/docs/tasks/security/authentication/mtls-migration/">Istio mTLS</a> · <a href="https://istio.io/latest/docs/reference/config/security/peer_authentication/">PeerAuth</a> · <a href="https://docs.cilium.io/en/stable/security/network/encryption/">Cilium Encryption</a> · <a href="https://docs.cilium.io/en/stable/security/policy/language/">CiliumNP</a> · <a href="https://labs.iximiuz.com/">iximiuz</a></p>
+<p class="links"><b>Docs &amp; Labs:</b> <a href="https://istio.io/latest/docs/tasks/security/authentication/mtls-migration/">Istio mTLS</a> · <a href="https://istio.io/latest/docs/reference/config/security/peer_authentication/">PeerAuth</a> · <a href="https://docs.cilium.io/en/stable/security/network/encryption/">Cilium Encryption</a> · <a href="https://docs.cilium.io/en/stable/network/servicemesh/mutual-authentication/mutual-authentication-example/">Cilium mAuth</a> · <a href="https://docs.cilium.io/en/stable/security/policy/language/">CiliumNP</a> · <a href="https://labs.iximiuz.com/">iximiuz</a></p>
 </article>
 
-<article class="card" id="a15" data-domain="d5">
-<div class="ch"><div><span class="tag">D5 · #15</span><h3>Dockerfile &amp; Manifest Static Hardening (<code>@sha256:</code>)</h3></div>
-<label class="drill"><input type="checkbox" data-key="cks-playbook-v1-15"><span>Drilled</span></label></div>
+<article class="card" id="a15" data-domain="d5" data-tier="core">
+<div class="ch"><div><span class="tag">D5 · #15</span><span class="pace">6m · Core</span><h3>Dockerfile &amp; Manifest Static Hardening (<code>@sha256:</code>)</h3></div>
+<div class="act"><button type="button" class="tmr" data-min="6">6m</button><label class="drill"><input type="checkbox" data-key="cks-playbook-v1-15"><span>Drilled</span></label></div></div>
 <p><b>Trigger:</b> Harden a <code>Dockerfile</code> (multi-stage distroless, numeric <code>USER</code>, pinned <code>@sha256:</code>) or fix manifests via <code>trivy config</code>/<code>kubesec</code>/<code>kube-linter</code>.</p>
 <div class="cb"><button type="button" class="copy">Copy</button><pre><code>FROM golang:1.23-alpine AS builder
 WORKDIR /src
@@ -394,9 +405,9 @@ trivy config --severity CRITICAL,HIGH /path/to/manifests/   # or: kubesec scan /
 <p class="links"><b>Docs &amp; Labs:</b> <code>trivy config --help</code> (Local) · <a href="https://kubernetes.io/docs/concepts/containers/images/">Images</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/image-use-digest">Digests</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/container-image-footprint-user">Footprint</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/container-hardening">Hardening</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/static-manual-analysis-k8s">K8s</a>/<a href="https://killercoda.com/killer-shell-cks/scenario/static-manual-analysis-docker">Docker</a></p>
 </article>
 
-<article class="card" id="a16" data-domain="d5">
-<div class="ch"><div><span class="tag">D5 · #16</span><h3>Trivy Vulnerability Scanning &amp; SBOMs (<code>trivy</code> &amp; <code>bom</code>)</h3></div>
-<label class="drill"><input type="checkbox" data-key="cks-playbook-v1-16"><span>Drilled</span></label></div>
+<article class="card" id="a16" data-domain="d5" data-tier="core">
+<div class="ch"><div><span class="tag">D5 · #16</span><span class="pace">6m · Core</span><h3>Trivy Vulnerability Scanning &amp; SBOMs (<code>trivy</code> &amp; <code>bom</code>)</h3></div>
+<div class="act"><button type="button" class="tmr" data-min="6">6m</button><label class="drill"><input type="checkbox" data-key="cks-playbook-v1-16"><span>Drilled</span></label></div></div>
 <p><b>Trigger:</b> Scan namespace images for <code>CRITICAL</code>/<code>HIGH</code> CVEs or a package, write SPDX/CycloneDX SBOM with <code>bom</code>/<code>trivy</code>, and patch the Deployment.</p>
 <div class="cb"><button type="button" class="copy">Copy</button><pre><code>kubectl -n &lt;ns&gt; get pods -o jsonpath='{range .items[*]}{.metadata.name}{"\t"}{range .spec.containers[*]}{.image}{" "}{end}{range .spec.initContainers[*]}{.image}{" "}{end}{"\n"}{end}'
 trivy image -q --severity CRITICAL,HIGH &lt;image:tag&gt;
@@ -408,9 +419,9 @@ trivy sbom --severity CRITICAL,HIGH /opt/sbom.spdx.json</code></pre></div>
 <p class="links"><b>Docs &amp; Lab:</b> <a href="https://kubernetes-sigs.github.io/bom/cli-reference/">bom CLI</a> · <a href="https://kubernetes-sigs.github.io/bom/cli-reference/bom_generate/">bom generate</a> · <code>trivy image --help</code> (Local) · <a href="https://killercoda.com/killer-shell-cks/scenario/image-vulnerability-scanning-trivy">Trivy lab</a></p>
 </article>
 
-<article class="card" id="a17" data-domain="d5">
-<div class="ch"><div><span class="tag">D5 · #17</span><h3>Image Admission (<code>ImagePolicyWebhook</code> &amp; CEL <code>ValidatingAdmissionPolicy</code>)</h3></div>
-<label class="drill"><input type="checkbox" data-key="cks-playbook-v1-17"><span>Drilled</span></label></div>
+<article class="card" id="a17" data-domain="d5" data-tier="heavy">
+<div class="ch"><div><span class="tag">D5 · #17</span><span class="pace">8m · Heavy</span><h3>Image Admission (<code>ImagePolicyWebhook</code> &amp; CEL <code>ValidatingAdmissionPolicy</code>)</h3></div>
+<div class="act"><button type="button" class="tmr" data-min="8">8m</button><label class="drill"><input type="checkbox" data-key="cks-playbook-v1-17"><span>Drilled</span></label></div></div>
 <p><b>Trigger:</b> Block untrusted/mutable images at admission via fail-closed <code>ImagePolicyWebhook</code> (<code>defaultAllow: false</code>) or GA CEL <code>ValidatingAdmissionPolicy</code> + Binding.</p>
 <div class="cb"><button type="button" class="copy">Copy</button><pre><code># A) /etc/kubernetes/epconfig/admission_configuration.yaml
 # kube-apiserver: --enable-admission-plugins=NodeRestriction,ImagePolicyWebhook --admission-control-config-file=... + hostPath mount
@@ -438,9 +449,9 @@ spec: { policyName: enforce-trusted-images, validationActions: [Deny], matchReso
 <p class="links"><b>Docs &amp; Lab:</b> <a href="https://kubernetes.io/docs/reference/access-authn-authz/admission-controllers/#imagepolicywebhook">ImagePolicyWebhook</a> · <a href="https://kubernetes.io/docs/reference/access-authn-authz/validating-admission-policy/">CEL Policy</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/image-policy-webhook-setup">Webhook lab</a></p>
 </article>
 
-<article class="card" id="a18" data-domain="d6">
-<div class="ch"><div><span class="tag">D6 · #18</span><h3>Kubernetes Audit Logging (<code>AuditPolicy</code> + <code>hostPath</code>)</h3></div>
-<label class="drill"><input type="checkbox" data-key="cks-playbook-v1-18"><span>Drilled</span></label></div>
+<article class="card" id="a18" data-domain="d6" data-tier="heavy">
+<div class="ch"><div><span class="tag">D6 · #18</span><span class="pace">8m · Heavy</span><h3>Kubernetes Audit Logging (<code>AuditPolicy</code> + <code>hostPath</code>)</h3></div>
+<div class="act"><button type="button" class="tmr" data-min="8">8m</button><label class="drill"><input type="checkbox" data-key="cks-playbook-v1-18"><span>Drilled</span></label></div></div>
 <p><b>Trigger:</b> Enable/edit API audit logging with ordered rules (first match wins), retention flags, and both policy + log <code>hostPath</code> mounts.</p>
 <div class="cb"><button type="button" class="copy">Copy</button><pre><code># /etc/kubernetes/audit/policy.yaml — FIRST MATCH WINS (specific first, catch-all last!)
 apiVersion: audit.k8s.io/v1
@@ -458,9 +469,9 @@ rules:
 <p class="links"><b>Docs &amp; Lab:</b> <a href="https://kubernetes.io/docs/tasks/debug/debug-cluster/audit/">Auditing</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/auditing-enable-audit-logs">Audit lab</a></p>
 </article>
 
-<article class="card" id="a19" data-domain="d6">
-<div class="ch"><div><span class="tag">D6 · #19</span><h3>Falco Runtime Detection &amp; Custom Rules</h3></div>
-<label class="drill"><input type="checkbox" data-key="cks-playbook-v1-19"><span>Drilled</span></label></div>
+<article class="card" id="a19" data-domain="d6" data-tier="heavy">
+<div class="ch"><div><span class="tag">D6 · #19</span><span class="pace">8m · Heavy</span><h3>Falco Runtime Detection &amp; Custom Rules</h3></div>
+<div class="act"><button type="button" class="tmr" data-min="8">8m</button><label class="drill"><input type="checkbox" data-key="cks-playbook-v1-19"><span>Drilled</span></label></div></div>
 <p><b>Trigger:</b> Override/add a rule in <code>/etc/falco/falco_rules.local.yaml</code> with exact output fields, validate &amp; restart <code>falco*</code>, or hunt a rogue Pod.</p>
 <div class="cb"><button type="button" class="copy">Copy</button><pre><code># /etc/falco/falco_rules.local.yaml (% ONLY in output:, NEVER in condition:)
 - rule: Read sensitive file untrusted
@@ -477,9 +488,9 @@ sudo systemctl restart 'falco*' &amp;&amp; journalctl -u 'falco*' -n 25 --no-pag
 <p class="links"><b>Docs &amp; Lab:</b> <a href="https://falco.org/docs/concepts/rules/">Falco Rules</a> · <a href="https://falco.org/docs/configuration/">Config</a> · <a href="https://falco.org/docs/reference/rules/supported-fields/">Fields</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/falco-change-rule">Falco lab</a></p>
 </article>
 
-<article class="card" id="a20" data-domain="d6">
-<div class="ch"><div><span class="tag">D6 · #20</span><h3>Runtime Forensics &amp; Immutability (<code>crictl</code>, <code>strace</code>, Scale <code>0</code>, <code>readOnlyRootFilesystem</code>)</h3></div>
-<label class="drill"><input type="checkbox" data-key="cks-playbook-v1-20"><span>Drilled</span></label></div>
+<article class="card" id="a20" data-domain="d6" data-tier="core">
+<div class="ch"><div><span class="tag">D6 · #20</span><span class="pace">6m · Core</span><h3>Runtime Forensics &amp; Immutability (<code>crictl</code>, <code>strace</code>, Scale <code>0</code>, <code>readOnlyRootFilesystem</code>)</h3></div>
+<div class="act"><button type="button" class="tmr" data-min="6">6m</button><label class="drill"><input type="checkbox" data-key="cks-playbook-v1-20"><span>Drilled</span></label></div></div>
 <p><b>Trigger:</b> Trace rogue syscalls/processes on a worker, neutralize a compromised workload permanently, or enforce <code>readOnlyRootFilesystem: true</code> + <code>emptyDir</code>.</p>
 <div class="cb"><button type="button" class="copy">Copy</button><pre><code>crictl ps
 crictl inspect &lt;cid&gt; | jq '{pid:.info.pid, pod:.status.labels["io.kubernetes.pod.name"], ns:.status.labels["io.kubernetes.pod.namespace"]}'
@@ -502,15 +513,15 @@ kubectl -n &lt;ns&gt; scale deploy &lt;deploy-name&gt; --replicas=0   # NEVER ju
 <footer><a href="/cks.html">← CKS 4-day plan</a> · <a href="/cert-plan.html">Cert plan</a> · CNCF CKS &amp; Kubernetes v1.37 (December 2026)</footer>
 </main>
 <script>
-const cards=Array.from(document.querySelectorAll('article.card')),checks=Array.from(document.querySelectorAll('.drill input')),progBar=document.getElementById('prog-bar'),progOut=document.getElementById('prog-out'),searchEl=document.getElementById('search'),filterBtns=Array.from(document.querySelectorAll('.fbtn[data-domain]')),hideBtn=document.getElementById('hide-drilled'),matchCount=document.getElementById('match-count'),clearBtn=document.getElementById('clear-filters'),emptyState=document.getElementById('empty-state')
-let activeDomain='all',hideDrilled=false
+const cards=Array.from(document.querySelectorAll('article.card')),checks=Array.from(document.querySelectorAll('.drill input')),progBar=document.getElementById('prog-bar'),progOut=document.getElementById('prog-out'),searchEl=document.getElementById('search'),filterBtns=Array.from(document.querySelectorAll('.fbtn[data-domain]')),quickBtn=document.getElementById('quick-wins'),hideBtn=document.getElementById('hide-drilled'),matchCount=document.getElementById('match-count'),clearBtn=document.getElementById('clear-filters'),emptyState=document.getElementById('empty-state')
+let activeDomain='all',quickOnly=false,hideDrilled=false
 const cardText=new Map(cards.map(c=>[c,c.textContent.toLowerCase()]))
 function updateProgress(){const n=checks.filter(c=>c.checked).length;progBar.max=checks.length;progBar.value=n;progOut.textContent=n+' of '+checks.length+' patterns drilled'}
 function applyFilters(){
  const q=searchEl.value.trim().toLowerCase(),terms=q?q.split(/\s+/).filter(Boolean):[];let shown=0
- cards.forEach(c=>{const vis=(activeDomain==='all'||c.dataset.domain===activeDomain)&&(!hideDrilled||!c.classList.contains('drilled'))&&(!terms.length||terms.every(t=>cardText.get(c).includes(t)));c.classList.toggle('hidden',!vis);if(vis)shown++})
+ cards.forEach(c=>{const vis=(activeDomain==='all'||c.dataset.domain===activeDomain)&&(!quickOnly||c.dataset.tier==='quick')&&(!hideDrilled||!c.classList.contains('drilled'))&&(!terms.length||terms.every(t=>cardText.get(c).includes(t)));c.classList.toggle('hidden',!vis);if(vis)shown++})
  matchCount.textContent='Showing '+shown+' of '+cards.length+' patterns'
- clearBtn.classList.toggle('hidden',!(q||activeDomain!=='all'||hideDrilled))
+ clearBtn.classList.toggle('hidden',!(q||activeDomain!=='all'||quickOnly||hideDrilled))
  emptyState.style.display=shown?'none':'block'
 }
 checks.forEach(cb=>{
@@ -518,14 +529,26 @@ checks.forEach(cb=>{
  try{cb.checked=localStorage.getItem(k)==='1'}catch{};card.classList.toggle('drilled',cb.checked)
  cb.addEventListener('change',()=>{card.classList.toggle('drilled',cb.checked);try{localStorage.setItem(k,cb.checked?'1':'0')}catch{};updateProgress();if(hideDrilled)applyFilters()})
 })
-filterBtns.forEach(b=>b.addEventListener('click',()=>{activeDomain=b.dataset.domain;filterBtns.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));applyFilters()}))
+filterBtns.forEach(b=>b.addEventListener('click',()=>{if(b.dataset.domain==='all'&&activeDomain==='all'&&quickOnly){quickOnly=false;quickBtn.setAttribute('aria-pressed','false')}activeDomain=b.dataset.domain;filterBtns.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));applyFilters()}))
+quickBtn.addEventListener('click',()=>{quickOnly=!quickOnly;quickBtn.setAttribute('aria-pressed',String(quickOnly));applyFilters()})
 hideBtn.addEventListener('click',()=>{hideDrilled=!hideDrilled;hideBtn.setAttribute('aria-pressed',String(hideDrilled));applyFilters()})
 searchEl.addEventListener('input',applyFilters)
-function resetFilters(){searchEl.value='';activeDomain='all';hideDrilled=false;filterBtns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.domain==='all')));hideBtn.setAttribute('aria-pressed','false');applyFilters()}
+function resetFilters(){searchEl.value='';activeDomain='all';quickOnly=false;hideDrilled=false;filterBtns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.domain==='all')));quickBtn.setAttribute('aria-pressed','false');hideBtn.setAttribute('aria-pressed','false');applyFilters()}
 clearBtn.addEventListener('click',resetFilters)
 document.getElementById('empty-clear').addEventListener('click',resetFilters)
 document.getElementById('reset-drills').addEventListener('click',()=>{checks.forEach(cb=>{cb.checked=false;cb.closest('article.card').classList.remove('drilled');try{localStorage.removeItem(cb.dataset.key)}catch{}});updateProgress();applyFilters()})
 document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==searchEl&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();searchEl.focus()}else if(e.key==='Escape'&&document.activeElement===searchEl){if(searchEl.value){searchEl.value='';applyFilters()}searchEl.blur()}})
+document.querySelectorAll('.tmr').forEach(btn=>{
+ const mins=+btn.dataset.min,fmt=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0')
+ let id=null,end=0
+ btn.title='Start / reset timer';btn.setAttribute('aria-label','Start '+mins+'m drill timer')
+ const tick=()=>{const rem=Math.ceil((end-Date.now())/1000);if(rem<=0){clearInterval(id);id=null;btn.classList.remove('run');btn.classList.add('done');btn.textContent='0:00';btn.setAttribute('aria-label','Timer done, click to reset')}else btn.textContent=fmt(rem)}
+ btn.addEventListener('click',()=>{
+  if(btn.classList.contains('run')||btn.classList.contains('done')){clearInterval(id);id=null;btn.classList.remove('run','done');btn.textContent=mins+'m';btn.setAttribute('aria-label','Start '+mins+'m drill timer');return}
+  end=Date.now()+mins*60000;btn.classList.add('run');btn.textContent=fmt(mins*60);btn.setAttribute('aria-label','Reset '+mins+'m drill timer')
+  id=setInterval(tick,1000)
+ })
+})
 document.querySelectorAll('.cb .copy').forEach(btn=>btn.addEventListener('click',async()=>{
  const code=btn.parentElement.querySelector('code').textContent;let ok=false
  try{await navigator.clipboard.writeText(code);ok=true}catch{const ta=document.createElement('textarea');ta.value=code;ta.style.cssText='position:fixed;opacity:0';document.body.appendChild(ta);ta.select();try{ok=document.execCommand('copy')}catch{};document.body.removeChild(ta)}
