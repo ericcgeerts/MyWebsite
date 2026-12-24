@@ -148,6 +148,26 @@
    "title": "The Rowntree Book (1985), Ontario Genealogical Society catalogue",
    "url": "https://vitacollections.ca/ogscollections/2734362/data"
   },
+  "nsa_wd": {
+   "title": "William LeMee’s 1917 death registration (Nova Scotia Archives)",
+   "url": "https://archives.novascotia.ca/vital-statistics/death/?ID=135482"
+  },
+  "nsa_wm": {
+   "title": "William Lemee and Emma Bates, 1863 marriage bond (Nova Scotia Archives)",
+   "url": "https://archives.novascotia.ca/vital-statistics/marriage/?ID=10716"
+  },
+  "nsa_fm": {
+   "title": "Joseph Fisher and Elizabeth Mary Pillin, 1841 marriage bond (Nova Scotia Archives)",
+   "url": "https://archives.novascotia.ca/vital-statistics/marriage/?ID=7390"
+  },
+  "nsa_pm": {
+   "title": "Philip Pellier and Elizabeth Mary Linzie, 1838 marriage bond (Nova Scotia Archives)",
+   "url": "https://archives.novascotia.ca/vital-statistics/marriage/?ID=6801"
+  },
+  "nsa_sd": {
+   "title": "Sarah Fisher’s 1927 death registration (Nova Scotia Archives)",
+   "url": "https://archives.novascotia.ca/vital-statistics/death/?ID=229153"
+  },
   "hetrina": {
    "title": "Nikolaus Baetz of Niederaula in HETRINA, the index of Hessian soldiers in America (Hessisches Institut für Landesgeschichte)",
    "url": "https://lagis.hessen.de/resolve/de/hetrina/38075"
@@ -467,13 +487,13 @@
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "American-born shoemaker of French descent. In the late 1880s his shop was at 446 Upper Water Street, on the Halifax waterfront, and the family lived next door. He died at home, at 49 Maynard Street, on December 29, 1917, aged 73. Nova Scotia’s official Remembrance Book counts him among the dead, “from effects of the Explosion” 23 days earlier.",
+   "note": "Born in New York, and a musician before he was a shoemaker: at his marriage in Halifax in January 1863, aged about nineteen, the record calls him a musician, and he signed his name “William Lemée”. In the late 1880s his shop was at 446 Upper Water Street, on the Halifax waterfront, and the family lived next door. His death registration gives his age as 73, his religion as Church of England, his address as 59 Maynard Street, and the cause as injuries from the explosion of December 6, 1917, which he survived for 23 days. Nova Scotia’s official Remembrance Book counts him among the dead. His parents are not named on the registration: the form asked for them only when the dead person was unmarried, and by then he was a widower.",
    "sources": [
+    "nsa_wd",
+    "nsa_wm",
     "book",
     "will",
-    "french",
-    "nsa",
-    "dir87"
+    "french"
    ],
    "born": "About September 1844",
    "died": "December 29, 1917"
@@ -489,7 +509,7 @@
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "Baptized at St. George’s Anglican Church in Halifax on November 3, 1839. She married William in Halifax in 1863. They are named together on a headstone at Camp Hill Cemetery, which gives her birth year as 1842. Her death record also makes her about three years younger than the baptism does.",
+   "note": "Baptized at St. George’s Anglican Church in Halifax on November 3, 1839. The bond for her marriage to William is dated January 29, 1863, and licensed the Reverend John Knox of the Tabernacle congregation to marry them. They are named together on a headstone at Camp Hill Cemetery, which gives her birth year as 1842. Her death record also makes her about three years younger than the baptism does.",
    "sources": [
     "will",
     "emma_g",
@@ -510,11 +530,12 @@
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "Came to Halifax from Newfoundland and lived to 85. Her marriage record says she was from Placentia, the old French capital. Her grave page says St. John’s.",
+   "note": "Born in March 1842 and came to Nova Scotia about 1857, as a girl of fifteen. Her marriage record says she was from Placentia, the old French capital; her death record says St. John’s. She died at 50 Almon Street, Halifax, aged 85, and was buried at Mount Olivet on September 12, 1927.",
    "sources": [
     "sarahg",
     "fishmar",
-    "fs_marg87"
+    "fs_marg87",
+    "nsa_sd"
    ],
    "born": "March 1842",
    "died": "September 9, 1927"
@@ -1170,16 +1191,16 @@
    "id": "joseph-fisher",
    "name": "Joseph Fisher",
    "relation": "4x great-grandfather",
-   "tag": "",
+   "tag": "Halifax shoemaker",
    "dates": "",
    "line": "lemee",
    "x": 1228,
    "gen": -6,
    "status": "confirmed",
    "living": false,
-   "note": "Named as William’s father when William married in Halifax in 1865. William was born in Halifax.",
+   "note": "Named as William’s father when William married in Halifax in 1865. A shoemaker, like his grandson-in-law William LeMee after him. He married Elizabeth, then a young widow, in Halifax on May 20, 1841.",
    "sources": [
-    "fishmar"
+    "nsa_fm"
    ],
    "born": "",
    "died": ""
@@ -1188,16 +1209,17 @@
    "id": "elizabeth-lyndsay",
    "name": "Elizabeth Lyndsay",
    "relation": "4x great-grandmother",
-   "tag": "",
+   "tag": "Married twice",
    "dates": "",
    "line": "lemee",
    "x": 1436,
    "gen": -6,
    "status": "confirmed",
    "living": false,
-   "note": "Named as William’s mother in his 1865 marriage record. Lyndsay is an old spelling of Lindsay.",
+   "note": "Named as William’s mother in his 1865 marriage record, where the clerk wrote Lyndsay. Her own records spell it Linzie. She married Philip Pellier, a mariner, in Halifax in January 1838, and by May 1841, when she married Joseph Fisher, she was a widow in her twenties. A John Linzie, mariner, stood bondsman at the first wedding and was almost certainly her father.",
    "sources": [
-    "fishmar"
+    "nsa_pm",
+    "nsa_fm"
    ],
    "born": "",
    "died": ""
@@ -1232,7 +1254,7 @@
    "gen": -6,
    "status": "confirmed",
    "living": false,
-   "note": "Named as Sarah’s mother in her 1865 marriage record. Sarah’s 1927 death record also gives her mother’s surname as Miller. Another daughter, Margaret, married Thomas McCready in Halifax in 1878.",
+   "note": "Named as Mary, or Mary Ann, Miller of Placentia in the Halifax marriage records of three of her daughters, in 1865, 1878 and 1885. Sarah’s 1927 death record also gives her mother’s surname as Miller.",
    "sources": [
     "fishmar"
    ],
@@ -1421,6 +1443,24 @@
     "fs_lulum"
    ],
    "born": "About 1867",
+   "died": ""
+  },
+  {
+   "id": "john-linzie",
+   "name": "John Linzie",
+   "relation": "5x great-grandfather",
+   "tag": "",
+   "dates": "",
+   "line": "lemee",
+   "x": 1436,
+   "gen": -7,
+   "status": "likely",
+   "living": false,
+   "note": "Named as a bondsman, and almost certainly the father, at Elizabeth’s first marriage in Halifax in 1838. A mariner.",
+   "sources": [
+    "nsa_pm"
+   ],
+   "born": "",
    "died": ""
   },
   {
@@ -1821,6 +1861,15 @@
   },
   {
    "partners": [
+    "john-linzie"
+   ],
+   "children": [
+    "elizabeth-lyndsay"
+   ],
+   "line": "lemee"
+  },
+  {
+   "partners": [
     "joseph-fisher",
     "elizabeth-lyndsay"
    ],
@@ -1844,7 +1893,7 @@
    "line": "lemee",
    "others": [
     "Margaret McCready",
-    "Jane (born c. 1854)"
+    "Jane Morris (born c. 1854)"
    ]
   },
   {
