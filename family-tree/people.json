@@ -1949,7 +1949,7 @@
    "name": "Mary",
    "relation": "Half-aunt",
    "tag": "",
-   "dates": "Died by 2012",
+   "dates": "",
    "line": "connelly",
    "x": 564,
    "gen": -1,
@@ -1961,7 +1961,7 @@
     "family"
    ],
    "born": "",
-   "died": "2012 or earlier",
+   "died": "",
    "countries": [
     "CA"
    ]
