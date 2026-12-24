@@ -31,10 +31,6 @@
    "title": "John Connelly, Ancestry compiled record",
    "url": "https://www.ancestry.com/genealogy/records/john-connelly-24-475gq3"
   },
-  "a_francis": {
-   "title": "Francis Connelly, Ancestry compiled record",
-   "url": "https://www.ancestry.com/genealogy/records/francis-connelly-24-419m6f1"
-  },
   "alph": {
    "title": "Alphonse LeMee grave, Prospect Cemetery, Toronto",
    "url": "https://www.findagrave.com/memorial/276495213/alphonse-lemee"
@@ -259,14 +255,6 @@
    "title": "Hugh Hegarty household, 1921 census, Toronto (FamilySearch, free sign-in)",
    "url": "https://www.familysearch.org/ark:/61903/1:1:X7J9-Q9FN"
   },
-  "fs_thomas": {
-   "title": "Thomas Connelly, 1864 birth, Central Glasgow (FamilySearch, free sign-in)",
-   "url": "https://www.familysearch.org/ark:/61903/1:1:X9P8-Z77B"
-  },
-  "marron": {
-   "title": "The surname Marron (Surname Database)",
-   "url": "https://surnamedb.com/Surname/Marron"
-  },
   "fishmar": {
    "title": "1865 marriage of William James Fisher and Sarah Green, St. Mary’s, Halifax",
    "url": "https://ngb.chebucto.org/Parish/oc-halifax-rc-nfld-marriages1830-1900-oc.shtml"
@@ -386,10 +374,6 @@
   "c1921_jc": {
    "title": "John Connelly household, 1921 Census of Canada, 49 Cameron St, Ward 4, Toronto (age 33; both parents born Scotland; FamilySearch, free sign-in)",
    "url": "https://www.familysearch.org/ark:/61903/1:1:X7NJ-P9BD"
-  },
-  "fs_francis": {
-   "title": "Francis Connolly, 1865 birth, Glasgow (FamilySearch, free sign-in)",
-   "url": "https://www.familysearch.org/ark:/61903/1:1:FQNR-X58"
   },
   "fs_marg87": {
    "title": "Margaret Fisher and John LeMee, 1887 church marriage, Halifax (FamilySearch, free sign-in)",
@@ -875,10 +859,6 @@
    "title": "Dr. James Burn Russell, Life in One Room, Glasgow, 1888 (Internet Archive)",
    "url": "https://archive.org/details/b21450912"
   },
-  "russell_1905": {
-   "title": "Public Health Administration in Glasgow, 1905, Dr. W. T. Gairdner on 1863 typhus & 1866 Improvement Act (Internet Archive)",
-   "url": "https://archive.org/details/b21359660"
-  },
   "annan_gla": {
    "title": "Thomas Annan: The Old Closes and Streets of Glasgow, 1868–71 (University of Glasgow Special Collections)",
    "url": "https://www.gla.ac.uk/myglasgow/library/files/special/exhibns/month/Mar2006.html"
@@ -890,10 +870,6 @@
   "stpeter_hist": {
    "title": "St. Peter’s Cathedral Belfast, opened October 14, 1866 (St. Peter’s Parish)",
    "url": "https://www.stpetersbelfast.ie/our-history"
-  },
-  "trench_1868": {
-   "title": "William Steuart Trench, Realities of Irish Life, 1868, p. 172, Bath & Shirley Farney estates (Internet Archive)",
-   "url": "https://archive.org/details/realitiesirishl00trengoog"
   },
   "penny_1863": {
    "title": "Virginia Penny, The Employments of Women, 1863, NYC millinery trade (Internet Archive)",
@@ -999,10 +975,6 @@
    "title": "Sarah Muldoon (born Dec 14, 1851, parents Patrick Muldoon & Bridget, godfather Hugh Mullaney), Dec 28, 1851 baptism, St. Anthony’s RC, Liverpool, LDS Film 1545921 (LanOPC)",
    "url": "https://www.lan-opc.org.uk/"
   },
-  "proni_bc18": {
-   "title": "Bernard Connolly (Corleanamaddy, Co. Monaghan & 116 Crown St, Glasgow, died Mar 23, 1918), original will (PRONI)",
-   "url": "https://apps.proni.gov.uk/DCAL_PRONI_WillsCalendar/A-0048-0605-0.png"
-  },
   "si_rq76": {
    "title": "Rose Ann Quigley or Logan (sewer, Portland St, Glasgow, age 23), 1876 Duke St Prison register, NRS HH21/32/31 p. 20 (Scottish Indexes)",
    "url": "https://www.scottishindexes.com/prisontranscript.aspx?prisonid=323102026"
@@ -1010,18 +982,6 @@
   "dir43_jc": {
    "title": "Might’s Toronto City Directory, 1943, p. 273 & Street p. 76, John Connelly, Toronto Shipbuilding Co., 10 Brant Pl (Internet Archive)",
    "url": "https://archive.org/details/torontocitydirectory1943/page/n456/mode/2up"
-  },
-  "vr13_75": {
-   "title": "1913–14 Glasgow Valuation Roll, Ward 9, p. 114 (TGSV09114), 75 Crown Street: Thomas Connelly, vanman (TheGlasgowStory)",
-   "url": "https://www.theglasgowstory.com/images/TGSV09114.jpg"
-  },
-  "vr13_66": {
-   "title": "1913–14 Glasgow Valuation Roll, Ward 9, p. 155 (TGSV09155), 66 Crown Street: James Connelly, labourer (TheGlasgowStory)",
-   "url": "https://www.theglasgowstory.com/images/TGSV09155.jpg"
-  },
-  "vr13_470": {
-   "title": "1913–14 Glasgow Valuation Roll, Ward 19, p. 31 (TGSV19031), 470 Crown Street: Mrs. Rose Logan (TheGlasgowStory)",
-   "url": "https://www.theglasgowstory.com/images/TGSV19031.jpg"
   },
   "gh17_em": {
    "title": "Edward Malone death notice (died Oct 6, buried Oct 8, 1917, Dalbeth Cemetery), The Glasgow Herald, Monday, Oct 8, 1917, p. 1, col. 2 (Google News Archive)",
@@ -1034,10 +994,6 @@
   "fs_alb": {
    "title": "Alice Logan (parents Charles Logan & Rose Ann Quigley), Sept 12, 1871 birth, High Church, Glasgow (FamilySearch, free sign-in)",
    "url": "https://www.familysearch.org/ark:/61903/1:1:6TFG-2JR3"
-  },
-  "snwm_fc": {
-   "title": "Private Francis Connolly (#5614, 18th Bn Highland Light Infantry, born Glasgow, 55 Young St, Gallowgate, KIA July 18, 1916), Scottish National War Memorial",
-   "url": "https://www.snwm.org/roll-search/?id=19669"
   },
   "corp_em81": {
    "title": "EM Plastic & Electric Products Ltd., June 30, 1981 coast-to-coast amalgamation (Toronto, Montreal, Vancouver; Corporations Canada)",
@@ -1114,14 +1070,6 @@
   "tri_1938": {
    "title": "Toronto Hospital for Incurables (130 Dunn Ave), 1938 physiotherapy milestone (UTSIC)",
    "url": "https://utsic.utoronto.ca/wpm_collection/health-sciences/toronto-rehabilitation-institute-collection/"
-  },
-  "hli_35th": {
-   "title": "Lt.-Col. H. M. Davson, History of the 35th Division in the Great War (1926), p. 36, 18th HLI Bantams at Longueval & Delville Wood, July 18, 1916 (Internet Archive)",
-   "url": "https://archive.org/details/35thdivision/page/36/mode/2up"
-  },
-  "kut_1919": {
-   "title": "Maj. E. W. C. Sandes, In Kut and Captivity (1919), pp. 451 & 475, 63rd Battery RFA surrender & Ottoman POW march (Internet Archive)",
-   "url": "https://archive.org/details/inkutcaptivitywi00sand/page/451/mode/2up"
   },
   "bel_riot64": {
    "title": "1865 UK Parliamentary Commission Report on the 1864 Belfast Riots, pp. 136 & 342, Milford St & Pound St (Internet Archive)",
@@ -1216,7 +1164,7 @@
    "url": "https://www.scotlandspeople.gov.uk/"
   },
   "sp_fc_91c": {
-   "title": "Francis Connelly household (Francis 24, Alice 19, John 2), 1891 Scotland Census, Blackfriars, Glasgow (ScotlandsPeople, Ref 644/5 42/17)",
+   "title": "John Connelly household (John 44, Bridget 44, Ellen 11, Francis 24, Alice 19, John 2), 1891 Scotland Census, Blackfriars, Glasgow (ScotlandsPeople, Ref 644/5 42/17)",
    "url": "https://www.scotlandspeople.gov.uk/"
   },
   "sp_fc_d": {
@@ -1229,18 +1177,6 @@
   },
   "sp_al_d": {
    "title": "Alice Clegg / Connelly / Logan (age 40, mother’s maiden surname Quigley), 1913 statutory death, Springburn, Glasgow (ScotlandsPeople, Ref 644/6/482)",
-   "url": "https://www.scotlandspeople.gov.uk/"
-  },
-  "sp_jcsr_71c": {
-   "title": "John Connolly household (John 29, Rosann 29, Thomas 7, Francis 5, John 3, James 1), 1871 Scotland Census, High Church, Glasgow (ScotlandsPeople, Ref 644/2 45/23)",
-   "url": "https://www.scotlandspeople.gov.uk/"
-  },
-  "sp_jcsr_81c": {
-   "title": "John Connolly household (John 39, Roseann 38, Thos 17, Francis 16, John 14, James 12, Peter 7), 1881 Scotland Census, Gorbals, Glasgow (ScotlandsPeople, Ref 644/12 61/26)",
-   "url": "https://www.scotlandspeople.gov.uk/"
-  },
-  "sp_tc_b": {
-   "title": "Thomas Connolly (mother’s maiden surname Marrie), 1864 statutory birth, Glasgow Central (ScotlandsPeople, Ref 644/1/170)",
    "url": "https://www.scotlandspeople.gov.uk/"
   },
   "sp_jc_mm_m": {
@@ -1278,6 +1214,514 @@
   "sp_cl_81c": {
    "title": "Charles Logan household (Alice age 9), 1881 Scotland Census, Calton, Glasgow (ScotlandsPeople, Ref 644/4 71/16)",
    "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "sp_jcsr_81h": {
+   "title": "John Connelly household (John 34, Bridget 34, Francis 14, Ellen 1), 1881 Scotland Census, Hutchesontown, Glasgow (ScotlandsPeople, Ref 644/11 91/21)",
+   "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "sp_ec_80b": {
+   "title": "Helen Connolly, 1880 statutory birth, Blackfriars, Glasgow (ScotlandsPeople, Ref 644/5/187)",
+   "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "sp_bc_01c": {
+   "title": "Bridget Connelly household (Bridget 56, Ellen 21, grandson John Connelly 12), 1901 Scotland Census, Blackfriars, Glasgow (ScotlandsPeople, Ref 644/5 36/31)",
+   "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "sp_hhc_b": {
+   "title": "Hugh Hackett Clegg (mother’s maiden surname Logan), 1905 statutory birth, Calton, Glasgow (ScotlandsPeople, Ref 644/4/390)",
+   "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "sp_jtc_b": {
+   "title": "James Thomas Clegg (mother’s maiden surname Logan), 1907 statutory birth, Calton, Glasgow (ScotlandsPeople, Ref 644/3/666)",
+   "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "sp_jtc_d": {
+   "title": "James Thomas Clegg (age 0, mother’s maiden surname Logan), 1907 statutory death, Calton, Glasgow (ScotlandsPeople, Ref 644/3/785)",
+   "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "sp_ac_11c": {
+   "title": "James Clegg household (James 40, Alice 39, Hugh 6), 1911 Scotland Census, Calton, Glasgow (ScotlandsPeople, Ref 644/3 30/5)",
+   "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "sp_mc_d18": {
+   "title": "Margaret Connolly (age 0), 1918 statutory death, Old or West Kilpatrick, Dunbartonshire (ScotlandsPeople, Ref 501/597)",
+   "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "sp_fac_b19": {
+   "title": "Francis Anthony Connelly, 1919 statutory birth, Old or West Kilpatrick, Dunbartonshire (ScotlandsPeople, Ref 501/120)",
+   "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "sp_raq_d": {
+   "title": "Rose Ann Logan (Quigley, age 71, mother’s maiden surname Robertson), 1927 statutory death, Springburn, Glasgow (ScotlandsPeople, Ref 644/6/570)",
+   "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "sp_dq_mr_m": {
+   "title": "Daniel Quigley and Mary Robertson, May 8, 1846 Catholic marriage, St. Andrew’s, Glasgow (ScotlandsPeople)",
+   "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "sp_dq_61c": {
+   "title": "Daniel Quigley household, 1861 Scotland Census, Calton, Glasgow (ScotlandsPeople, Ref 644/4 17/13)",
+   "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "sp_dq_71c": {
+   "title": "Daniel Quigley household, 1871 Scotland Census, High Church, Glasgow (ScotlandsPeople, Ref 644/2 45/19)",
+   "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "sp_dq_d": {
+   "title": "Daniel Quigley (age 54, mother’s maiden surname Ramsay), 1875 statutory death, Blackfriars, Glasgow (ScotlandsPeople, Ref 644/5/260)",
+   "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "sp_mr_d": {
+   "title": "Mary Quigley (Robertson, age 42, mother’s maiden surname Ogilvie), 1867 statutory death, High Church, Glasgow (ScotlandsPeople, Ref 644/2/1353)",
+   "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "sp_ar_d": {
+   "title": "Agnes Logan (Robb, age 43, mother’s maiden surname Johnston), 1864 statutory death, High Church, Glasgow (ScotlandsPeople, Ref 644/2/928)",
+   "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "sp_al_51c": {
+   "title": "Agnes Logan household (Agnes 35, James 13, Martha 11, George 5, Charles 2), 1851 Scotland Census, Barony, Glasgow (ScotlandsPeople, Ref 622/148/16)",
+   "url": "https://www.scotlandspeople.gov.uk/"
+  },
+  "gla_chal11": {
+   "title": "Dr. A. K. Chalmers, A Short Review of the Public Health Administration in Glasgow (1911), pp. 27–28, Blackfriars mortality & ticketed houses (Internet Archive)",
+   "url": "https://archive.org/details/b24920769"
+  },
+  "gla_spring": {
+   "title": "Springburn (1830s–1914) — St Rollox, Cowlairs Incline & North British Locomotive Co. (TheGlasgowStory)",
+   "url": "https://www.theglasgowstory.com/story/?id=TGSDG06"
+  },
+  "gla_loco": {
+   "title": "Vehicles and Locomotives (1830s–1914) — Hyde Park, Atlas & Europe’s largest engine builder (TheGlasgowStory)",
+   "url": "https://www.theglasgowstory.com/story/?id=TGSDE09"
+  },
+  "gla_nbl": {
+   "title": "North British Locomotive Company — Springburn street haulage to the Clyde docks (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/North_British_Locomotive_Company"
+  },
+  "gla_singer": {
+   "title": "Singer Clydebank Factory — 1869 Bridgeton works, 200-ft clock tower & 14,000 workers (West Dunbartonshire Museums)",
+   "url": "https://www.west-dunbarton.gov.uk/leisure-parks-events/museums-and-galleries/collections/singer/"
+  },
+  "singer_wwi": {
+   "title": "Singer Corporation — WWI Clydebank munitions production (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Singer_Corporation"
+  },
+  "gla_jbrown": {
+   "title": "John Brown & Company, Clydebank (West Dunbartonshire Museums)",
+   "url": "https://www.west-dunbarton.gov.uk/leisure-parks-events/museums-and-galleries/collections/shipbuilding/shipbuilding-clydebank/john-browns/"
+  },
+  "hms_hood": {
+   "title": "HMS Hood — keel laid September 1, 1916 at John Brown’s, Clydebank (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/HMS_Hood"
+  },
+  "gla_rent15": {
+   "title": "1915 Glasgow Rent Strikes & wartime Rent Restriction Act (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/1915_Glasgow_rent_strikes"
+  },
+  "gla_calton": {
+   "title": "Calton (1770s–1830s) — 1787 weavers’ strike & East End tenements (TheGlasgowStory)",
+   "url": "https://www.theglasgowstory.com/story/?id=TGSCG03"
+  },
+  "gla_roads": {
+   "title": "Roads (1830s–1914) — Glasgow’s ring of draught-horse stables (TheGlasgowStory)",
+   "url": "https://www.theglasgowstory.com/story/?id=TGSDD01"
+  },
+  "gla_caml": {
+   "title": "Camlachie (1770s–1830s) — weaving village to industrial corridor (TheGlasgowStory)",
+   "url": "https://www.theglasgowstory.com/story/?id=TGSCG08"
+  },
+  "gla_vhbrick": {
+   "title": "Vinegar Hill Brickworks, Camlachie (1847–1862, Scottish Brick History)",
+   "url": "https://www.scottishbrickhistory.co.uk/vinegar-hill-brickworks-camlachie-glasgow/"
+  },
+  "gla_vhill": {
+   "title": "Vinegarhill, Glasgow — winter quarters of the Glasgow Fair showpeople (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Vinegarhill"
+  },
+  "gla_dir51": {
+   "title": "Post-Office Annual Glasgow Directory, 1851–52, p. 621, D. King & Co., Vinegar Makers, Camlachie (Internet Archive)",
+   "url": "https://archive.org/details/postofficeannual185152gla"
+  },
+  "vr13_ow": {
+   "title": "1913–14 Glasgow Valuation Roll, Old Wynd (TGSV09083, cleared of dwellings; TheGlasgowStory)",
+   "url": "https://www.theglasgowstory.com/images/TGSV09083.jpg"
+  },
+  "vr13_vh": {
+   "title": "1913–14 Glasgow Valuation Roll, Vinegarhill St (TGSV04173, Scenic Railway & Mission to Caravan Dwellers; TheGlasgowStory)",
+   "url": "https://www.theglasgowstory.com/images/TGSV04173.jpg"
+  },
+  "si_dq46": {
+   "title": "Daniel Quigley (labourer, Old Wynd, age 21), 1846 Duke St Prison register (Scottish Indexes)",
+   "url": "https://www.scottishindexes.com/prisontranscript.aspx?prisonid=820223835"
+  },
+  "si_mq60": {
+   "title": "Mary Robertson or Quigley (washer, age 35), 1860 Duke St Prison register (Scottish Indexes)",
+   "url": "https://www.scottishindexes.com/prisontranscript.aspx?prisonid=821007833"
+  },
+  "si_cl73": {
+   "title": "Charles Logan (carter, Green St, Calton), 1873 Duke St Prison register (Scottish Indexes)",
+   "url": "https://www.scottishindexes.com/prisontranscript.aspx?prisonid=322416232"
+  },
+  "si_cl78": {
+   "title": "Charles Logan (carter, Bell St, Calton), 1878 Duke St Prison register (Scottish Indexes)",
+   "url": "https://www.scottishindexes.com/prisontranscript.aspx?prisonid=323608416"
+  },
+  "fc_cl51": {
+   "title": "1851 Scotland Census, 7 Vinegar Hill St, Camlachie — Agnes Logan & sons George (5) and Charles (2) (FreeCEN)",
+   "url": "https://www.freecen.org.uk/search_records/5a14e2e3f4040b9d6ee7d45f/charles-logan-1851-lanarkshire-barony-1849-"
+  },
+  "nl_maczek": {
+   "title": "Maczek Memorial Breda — Liberation of Breda on October 29, 1944",
+   "url": "https://www.maczekmemorialbreda.nl/en/"
+  },
+  "nl_lib_br": {
+   "title": "Liberation Route Europe — Liberation of Breda (October 29, 1944)",
+   "url": "https://www.liberationroute.com/pois/701/liberation-of-breda"
+  },
+  "nl_lib_bn": {
+   "title": "Liberation Route Europe — Liberation of Baarle-Nassau (October 3, 1944)",
+   "url": "https://www.liberationroute.com/pois/700/liberation-of-baarle-nassau"
+  },
+  "nl_can": {
+   "title": "Dutch Canadians — Postwar Dutch emigration wave (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dutch_Canadians"
+  },
+  "delph_kop11": {
+   "title": "Rotterdamsch Nieuwsblad, Sept 30, 1911 — birth of Pieternella Cornelia, daughter of Hendrik Kop & Maria Magdalena Bijl in Delft (Delpher)",
+   "url": "https://www.delpher.nl/nl/kranten/view?coll=ddd&identifier=ddd:010200177:mpeg21:a0090"
+  },
+  "ade_kop11": {
+   "title": "Hendrik Kop & Maria Magdalena Bijl, Delft Gezinskaart 1910–1911 (Archief Delft / OpenArchives API)",
+   "url": "https://api.openarch.nl/1.0/records/show.json?archive=ade&identifier=b315ff3f-c9bd-a88e-e432-c75b9b49f1ec"
+  },
+  "nl_marines": {
+   "title": "Netherlands Marine Corps (Korps Mariniers) — Mariniersmuseum",
+   "url": "https://www.mariniersmuseum.nl/en/"
+  },
+  "nl_willem": {
+   "title": "Willemsoord naval base, Den Helder (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Willemsoord"
+  },
+  "nl_oostpl": {
+   "title": "Marinierskazerne Oostplein, Rotterdam (Wikipedia NL)",
+   "url": "https://nl.wikipedia.org/wiki/Marinierskazerne_Oostplein"
+  },
+  "nl_bevrijd": {
+   "title": "Dutch Liberation Day — May 5, Bevrijdingsdag (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Liberation_Day_(Netherlands)"
+  },
+  "nl_schiedam": {
+   "title": "Windmills of Schiedam — “Black Nazareth” & De Noord (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Windmills_of_Schiedam"
+  },
+  "nl_afrika": {
+   "title": "Afrikaanderwijk, Rotterdam — 1920s port-worker district (Wikipedia NL)",
+   "url": "https://nl.wikipedia.org/wiki/Afrikaanderwijk"
+  },
+  "delph_ag17": {
+   "title": "De Grondwet, Aug 14, 1917 — birth notice of Cornelis Jacobus Johannes, son of Alphonsus Geerts & Petronella van Oers, residing in Roosendaal (Delpher)",
+   "url": "https://www.delpher.nl/nl/kranten/view?coll=ddd&identifier=MMGARO01:000171809:mpeg21:a0010"
+  },
+  "nl_baarle": {
+   "title": "Baarle-Hertog & Baarle-Nassau exclaves and WWI secret Allied radio station (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Baarle-Hertog"
+  },
+  "nl_doden": {
+   "title": "Wire of Death (Dodendraad) — WWI 2,000-volt Belgian–Dutch border fence (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Wire_of_Death"
+  },
+  "nl_roos": {
+   "title": "Roosendaal — Dutch–Belgian border railway junction (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Roosendaal"
+  },
+  "nl_oudenb": {
+   "title": "Basilica of Saints Agatha and Barbara, Oudenbosch (Wikipedia NL)",
+   "url": "https://nl.wikipedia.org/wiki/Basiliek_van_de_H.H._Agatha_en_Barbara"
+  },
+  "nl_drie": {
+   "title": "De Drie Hoefijzers brewery, Ceresstraat, Breda (Wikipedia NL)",
+   "url": "https://nl.wikipedia.org/wiki/De_Drie_Hoefijzers"
+  },
+  "nl_rucphen": {
+   "title": "Rucphen — West Brabant heathlands & border history (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rucphen"
+  },
+  "hga_kop13": {
+   "title": "Johannes Kop & Maria Wilhelmina Eeldert, The Hague Gezinskaart 1913–1939, Hooftskade 34, R.C. / N.H. (Haags Gemeentearchief / OpenArchives API)",
+   "url": "https://api.openarch.nl/1.0/records/show.json?archive=hga&identifier=FDE4CF6A-9BC3-4CD2-9F8D-EB343F4A42E5"
+  },
+  "nl_chol66": {
+   "title": "1866 cholera pandemic in the Netherlands (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/1863%E2%80%931875_cholera_pandemic"
+  },
+  "nl_geregr": {
+   "title": "Geregracht canal, Leiden cloth-making quarter (Wikipedia NL)",
+   "url": "https://nl.wikipedia.org/wiki/Geregracht"
+  },
+  "delph_bijl41": {
+   "title": "Rotterdamsch Nieuwsblad, May 19, 1941 — same-day deaths of Pieter Johannes Bijl (81) and his widow Pieternella Cornelia Gijsen (78) (Delpher)",
+   "url": "https://www.delpher.nl/nl/kranten/view?coll=ddd&identifier=ddd:011002633:mpeg21:a0150"
+  },
+  "srt_bijlgk": {
+   "title": "Pieter Johannes Bijl & Pieternella Cornelia Gijsen, Rotterdam Gezinskaart, Stuurmansstraat 21 & Mathenesserdijk (Stadsarchief Rotterdam)",
+   "url": "https://hdl.handle.net/21.12133/4E4A3FE3A7534A94BD124785DC0B40FD"
+  },
+  "ade_bijlgk": {
+   "title": "Pieter Johannes Bijl & Pieternella Cornelia Gijsen, Delft Gezinskaart (Archief Delft / OpenArchives API)",
+   "url": "https://api.openarch.nl/1.0/records/show.json?archive=ade&identifier=19486ea8-500d-e6d9-21d9-53dfac7a32f9"
+  },
+  "nl_nww": {
+   "title": "Nieuwe Waterweg (1872) & Rotterdam port boom (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nieuwe_Waterweg"
+  },
+  "nl_delfsh": {
+   "title": "Delfshaven, Rotterdam — maritime quarter (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Delfshaven"
+  },
+  "nl_markiez": {
+   "title": "Markiezenhof, Bergen op Zoom — late-Gothic palace & 3rd Infantry barracks (Wikipedia NL)",
+   "url": "https://nl.wikipedia.org/wiki/Markiezenhof"
+  },
+  "bhi_mlg17": {
+   "title": "Maria Louisa Geerts, May 5, 1917 marriage, Baarle-Nassau (BHIC / OpenArchives API)",
+   "url": "https://api.openarch.nl/1.0/records/show.json?archive=bhi&identifier=41709759-5f74-70d0-8e67-680d6b7df05a"
+  },
+  "nl_bels": {
+   "title": "Bels Lijntje — Tilburg–Alphen–Baarle-Nassau–Turnhout railway, opened Oct 1867 (Wikipedia NL)",
+   "url": "https://nl.wikipedia.org/wiki/Spoorlijn_Tilburg_-_Turnhout"
+  },
+  "nl_alphenk": {
+   "title": "Sint-Willibrorduskerk, Alphen — 1500 Gothic tower (Wikipedia NL)",
+   "url": "https://nl.wikipedia.org/wiki/Sint-Willibrorduskerk_(Alphen)"
+  },
+  "nl_burgst": {
+   "title": "Dutch civil registry — Burgerlijke stand, introduced 1811 (Wikipedia NL)",
+   "url": "https://nl.wikipedia.org/wiki/Burgerlijke_stand"
+  },
+  "nl_staats": {
+   "title": "Staats-Brabant — Generality Lands of the Dutch Republic (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Staats-Brabant"
+  },
+  "nl_schuil": {
+   "title": "Dutch barn & clandestine churches — Schuilkerk (Wikipedia NL)",
+   "url": "https://nl.wikipedia.org/wiki/Schuilkerk"
+  },
+  "nl_hulsel": {
+   "title": "Hulsel & De Acht Zaligheden — 710 AD Brabant Kempen origins (Wikipedia NL)",
+   "url": "https://nl.wikipedia.org/wiki/Hulsel"
+  },
+  "nl_wortel": {
+   "title": "Wortel-Kolonie (founded 1822) & UNESCO Colonies of Benevolence (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Colonies_of_Benevolence"
+  },
+  "arch_davp": {
+   "title": "Davenport-Perth (formerly Davenport Methodist) Church Fonds (Archeion)",
+   "url": "https://www.archeion.ca/davenport-perth-united-church-toronto-ont"
+  },
+  "dir18_er": {
+   "title": "Might’s Toronto City Directory, 1918, pp. 424 & 1162 — Elijah Rowntree brickmaker beside four Old Weston Rd brickworks (Internet Archive)",
+   "url": "https://archive.org/details/torontodirec191800midiuoft/page/424/mode/2up"
+  },
+  "dir20_er": {
+   "title": "Might’s Toronto City Directory, 1920, pp. 471 & 1270 — Joshua at 615, Elijah brickmaker at 681 Old Weston Rd (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1920/page/471/mode/2up"
+  },
+  "dir38_er": {
+   "title": "Might’s Toronto City Directory, 1938, p. 1496 — Elijah & Elmer at 681 Old Weston Rd; twin Elisha at 130 Dunn Ave (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1938/page/1496/mode/2up"
+  },
+  "dir45_ya": {
+   "title": "Might’s Toronto City Directory, 1945, pp. 1013 & 1446 — Elijah Rowntree at York Arsenals Ltd. (824–832 Old Weston Rd) (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1945/page/1446/mode/2up"
+  },
+  "to_stocky": {
+   "title": "Ontario Stockyards / Union Stock Yards (opened 1903, WWI horse corrals; Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ontario_Stockyards"
+  },
+  "to_junct": {
+   "title": "The Junction, Toronto — “dry” 1904–2000 (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/The_Junction"
+  },
+  "whel_1860": {
+   "title": "W. Whellan, History and Topography of Cumberland (1860), pp. 695 & 700, Palmer Hill, King Water, Birdoswald & Lanercost (Internet Archive)",
+   "url": "https://archive.org/details/historytopograph00whel/page/695/mode/2up"
+  },
+  "vch_kingw": {
+   "title": "Kingwater township — Tercrosset & 18,770-acre moorland (Cumbria County History Trust)",
+   "url": "https://www.cumbriacountyhistory.org.uk/township/kingwater"
+  },
+  "vch_asker": {
+   "title": "Askerton township — 1807 6,000-acre commons enclosure & Askerton Castle (Cumbria County History Trust)",
+   "url": "https://www.cumbriacountyhistory.org.uk/township/askerton"
+  },
+  "vch_bramp": {
+   "title": "Brampton — market town & 1836 horse-drawn “Dandy” railway (Cumbria County History Trust)",
+   "url": "https://www.cumbriacountyhistory.org.uk/township/brampton"
+  },
+  "eh_birdos": {
+   "title": "Birdoswald Roman Fort on Hadrian’s Wall (English Heritage)",
+   "url": "https://www.english-heritage.org.uk/visit/places/birdoswald-roman-fort-hadrians-wall/"
+  },
+  "bp_1596": {
+   "title": "The Border Papers, Vol. 2 (1896), p. 188 — 1596 Gilsland “black maile” inquiry, Armstrongs & Bells (Internet Archive)",
+   "url": "https://archive.org/details/borderpaperscale02grea/page/188/mode/2up"
+  },
+  "uk_reiv": {
+   "title": "Border Reivers & Lord William “Belted Will” Howard (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Border_reivers"
+  },
+  "nsa_wm06": {
+   "title": "William Malone (98th Regiment, with permission of Lt.-Col. William Douglas) & Hannah Dorothy Marlow, Nov 10, 1806 marriage bond (Nova Scotia Archives)",
+   "url": "https://archives.novascotia.ca/vital-statistics/marriage/?ID=2069"
+  },
+  "nsa_hb26": {
+   "title": "Henry Bates (mariner) & Mary Ann Malone, Oct 20, 1826 marriage bond co-signed by grocer Richard Marshall (Nova Scotia Archives)",
+   "url": "https://archives.novascotia.ca/vital-statistics/marriage/?ID=5038"
+  },
+  "nsa_wm28": {
+   "title": "William Malone (shoemaker) & Elizabeth Parsons, May 26, 1828 marriage bond (Nova Scotia Archives)",
+   "url": "https://archives.novascotia.ca/vital-statistics/marriage/?ID=5288"
+  },
+  "nsa_sl06": {
+   "title": "Antoine Noël & Sarah Linzie, June 20, 1806 marriage bond (Nova Scotia Archives)",
+   "url": "https://archives.novascotia.ca/vital-statistics/marriage/?ID=2033"
+  },
+  "chs_cit1": {
+   "title": "John Joseph Greenough, The Halifax Citadel, 1825–60 — Dec 1830 120-ft bastion wall collapse (Parks Canada CHS No. 17)",
+   "url": "https://parkscanadahistory.com/series/chs/17/chs17-1i.htm"
+  },
+  "hfx_doug": {
+   "title": "Lt.-Col. William Douglas & 98th Regiment of Foot — 1814 Castine expedition (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/98th_Regiment_of_Foot"
+  },
+  "rms_brit": {
+   "title": "RMS Britannia (July 1840 Halifax arrival) & 1841 Halifax city incorporation (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/RMS_Britannia"
+  },
+  "bonny_42": {
+   "title": "Sir Richard H. Bonnycastle, Newfoundland in 1842 — Placentia fishery (MUN Digital Archives)",
+   "url": "https://collections.mun.ca/digital/collection/cns/id/68831"
+  },
+  "mary_cam": {
+   "title": "Cameron — Boice’s Corners (1860), cheese factory, agentless railway station & Long Beach (Maryboro Lodge Museum)",
+   "url": "https://maryboro.ca/story/cameron/"
+  },
+  "mary_lumb": {
+   "title": "Lumber Kings of the Kawarthas — Mossom Boyd & spring log drives (Maryboro Lodge Museum)",
+   "url": "https://maryboro.ca/story/lumber-kings-of-the-kawarthas/"
+  },
+  "mary_tvn": {
+   "title": "The Trent Valley Navigation Company — Esturion & Sturgeon Lake steamers (Maryboro Lodge Museum)",
+   "url": "https://maryboro.ca/story/the-trent-valley-navigation-company/"
+  },
+  "mary_vr78": {
+   "title": "Opening of the Victoria Railway to Haliburton, 1878 (Maryboro Lodge Museum)",
+   "url": "https://maryboro.ca/story/opening-of-the-victoria-railway-to-haliburton-1878/"
+  },
+  "kirk_12": {
+   "title": "Watson Kirkconnell, Victoria County Centennial History (1921), pp. 12–48 — pioneer cabins, ox backlogs, Woodman whistle, circuit riders & German settlers (Internet Archive)",
+   "url": "https://archive.org/details/victoriacountyce00kirk/page/12/mode/2up"
+  },
+  "gore60_m": {
+   "title": "Gore’s Liverpool Directory, 1860, p. 182 — Bernard Malone, hairdresser, 4 Gay St (Internet Archive)",
+   "url": "https://archive.org/details/goresliverpooldi1860lond/page/182/mode/2up"
+  },
+  "gore60_mu": {
+   "title": "Gore’s Liverpool Directory, 1860, p. 197 — John Muldoon, hairdresser, 25 Great Crosshall St (Internet Archive)",
+   "url": "https://archive.org/details/goresliverpooldi1860lond/page/197/mode/2up"
+  },
+  "gore60_bl": {
+   "title": "Gore’s Liverpool Directory, 1860, p. 85 — 23 Blackstone St next-door neighbour Lawrence Pierce Downie (Internet Archive)",
+   "url": "https://archive.org/details/goresliverpooldi1860lond/page/85/mode/2up"
+  },
+  "duncan43_v": {
+   "title": "Dr. W. H. Duncan, Physical Causes of High Rate of Mortality in Liverpool (1843), p. 47 — Vauxhall courts/cellars & 1-in-27 fever rate (Internet Archive)",
+   "url": "https://archive.org/details/b22387341/page/47/mode/2up"
+  },
+  "liv_stgh": {
+   "title": "St. George’s Hall, Liverpool & Jesse Hartley’s 1848 Bramley-Moore Dock (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/St_George%27s_Hall,_Liverpool"
+  },
+  "liv_clar": {
+   "title": "Clarence Dock, Liverpool — 1847 Irish Famine landing (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Clarence_Dock"
+  },
+  "liv_stpet": {
+   "title": "St. Peter’s Church, Liverpool (1704–1922 parish pro-cathedral; Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/St_Peter%27s_Church,_Liverpool"
+  },
+  "dal_cors": {
+   "title": "Dr. James Robert Corston fonds — North End Halifax physician (MemoryNS / Dalhousie Archives)",
+   "url": "https://memoryns.ca/james-r-corston-fonds"
+  },
+  "hfx_stgr": {
+   "title": "St. George’s (Round) Church, Halifax — built 1800 (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/St._George%27s_(Round)_Church_(Halifax,_Nova_Scotia)"
+  },
+  "hfx_gott": {
+   "title": "Gottingen Street, Halifax (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gottingen_Street"
+  },
+  "dir23_lm": {
+   "title": "Might’s Toronto City Directory, 1923, p. 1146 — John E. & Laura LeMee, 536 Front St W (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1923/page/1146/mode/2up"
+  },
+  "dir44_ml": {
+   "title": "Might’s Toronto City Directory, 1944, p. 2122 — Mrs. Margaret LeMee, 24 O’Leary Ave (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1944/page/2122/mode/2up"
+  },
+  "dir45_ml": {
+   "title": "Might’s Toronto City Directory, 1945, p. 2185 — Mrs. Margaret LeMee, 24 O’Leary Ave (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1945/page/2185/mode/2up"
+  },
+  "ttc_512": {
+   "title": "Route 512L — The St. Clair / Earlscourt Streetcar (Transit Toronto)",
+   "url": "https://transittoronto.ca/streetcar/4112.shtml"
+  },
+  "dir57_el": {
+   "title": "Might’s Toronto City Directory, 1957, p. 945 — Eleanor LeMee (Bank of Commerce, 37 Hanson Rd) & Ronald A. G. LeMee (CNR Sunnyside) (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1957/page/n945/mode/2up"
+  },
+  "dir60_rl": {
+   "title": "Might’s Toronto City Directory, 1960, p. 759 — Ronald LeMee, officer, Metro Police (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1960/page/n877/mode/2up"
+  },
+  "dir68_rl": {
+   "title": "Might’s Toronto City Directory, 1968, p. 1525 — R. LeMee, Apt. 308, Bay Park Apartments, 1741 Bayview Ave (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1968/page/1525/mode/2up"
+  },
+  "dir70_rl": {
+   "title": "Might’s Toronto City Directory, 1970, p. 764 — Ronald A. LeMee, Metro Police, 308–1741 Bayview Ave (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydir1970/page/764/mode/2up"
+  },
+  "to_ccn": {
+   "title": "Commerce Court North — 25 King Street West (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Commerce_Court_North"
+  },
+  "to_mtp": {
+   "title": "Metropolitan Toronto Police (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Metropolitan_Toronto_Police"
+  },
+  "dir55_wa": {
+   "title": "Might’s Toronto City Directory, 1955, p. 131 — Waringstown Drive new Wexford bungalows (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1955/page/131/mode/2up"
+  },
+  "dir65_lc": {
+   "title": "Might’s Greater Toronto City Directory, 1965, p. 274 & Street p. 178 — Lawrence Connelly homeowner at 78 Coral Gable Dr (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1965/page/n394/mode/2up"
+  },
+  "dir44_jc": {
+   "title": "Might’s Toronto City Directory, 1944, p. 282 & Street p. 77 — John Connelly (silk-screen printer, Holland & Neil) & William Menton (active service) at 10 Brant Pl (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1944/page/n1826/mode/2up"
+  },
+  "dir59_gl": {
+   "title": "Might’s Toronto City Directory, 1959, Street p. 283 — Margaret Connelly (wid. John) residing with William Menton at 184 Glendonwynne Rd (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1959/page/n1864/mode/2up"
+  },
+  "dir62_gl": {
+   "title": "Might’s Toronto City Directory, 1962, Street p. 300 — 160–190 Glendonwynne Rd cleared for Western Technical-Commercial School (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1962/page/n1927/mode/2up"
   }
  },
  "people": [
@@ -1324,7 +1768,7 @@
    "gen": -6,
    "status": "confirmed",
    "living": false,
-   "note": "In 1832, John sailed from northern England to Canada with his wife, Mary, and seven children — losing an eighth child, baby Rachel, who was born and died at sea. They stepped ashore in York in the middle of the devastating summer cholera epidemic that killed roughly 200 townspeople, about five percent of the population, and pushed the town toward incorporation as the City of Toronto. After farming in York, the family bought 32 acres along the Humber River, between the river and today’s Kipling Avenue in Etobicoke.\n\nWhen Mary died in 1850, John sailed back across the Atlantic to his native Cumberland, where he remarried — though his bond to Canada endured: in 1851 he shipped his son David the stallion “Cumberland,” one of the two foundational Clydesdales of Upper Canada. John was laid to rest in the shadow of medieval Lanercost Priory, the 1169 border abbey built largely from stones taken from nearby Hadrian’s Wall, once raided by William Wallace and Robert the Bruce and used as the winter court of an ailing King Edward I in 1306–07.",
+   "note": "Growing up in Lanercost during the sweeping 1807 enclosure of six thousand acres of upland commons, John married Mary Bell in nearby Brampton in 1815 before leading his family across the Atlantic in 1832 with seven children — losing newborn baby Rachel at sea and stepping ashore in York in the middle of the deadly summer cholera epidemic that claimed roughly one in twenty townspeople. After farming in York, the family bought thirty-two acres along the Humber River, between the river and today’s Kipling Avenue in Etobicoke.\n\nMary’s death in January 1850 broke his tie to the New World: John sailed back to his native Cumberland, where the newly linked Brampton railway and its horse-drawn “Dandy” carriage now connected his old market town to the wider world. Even after remarrying back in England, he kept his bond to his Canadian sons alive — gifting David the stallion “Cumberland” in 1851, one of the founding sires of Canada’s Clydesdale breed. John died on December 12, 1868, nearly eighty years old, and rests in the churchyard of medieval Lanercost Priory, built centuries earlier from the stones of nearby Hadrian’s Wall.",
    "sources": [
     "johnr",
     "ehs",
@@ -1332,7 +1776,9 @@
     "mpg",
     "aghr_cumb",
     "ht_1832",
-    "eh_lanercost"
+    "eh_lanercost",
+    "vch_asker",
+    "vch_bramp"
    ],
    "born": "February 1790",
    "died": "December 12, 1868",
@@ -1360,9 +1806,13 @@
    "gen": -6,
    "status": "confirmed",
    "living": false,
-   "note": "Mary married John Rowntree in Brampton, Cumberland, on December 2, 1815, and seventeen years later braved the 1832 Atlantic crossing to Canada with seven children, suffering the heartbreak of losing a newborn at sea. After eighteen years building a new life along the Humber River, she died in 1850 and was laid to rest in the family burial ground in Etobicoke, where no markers survive today.",
+   "note": "Born on July 28, 1791, Mary carried another proud Cumberland border name — the Bells had held watch and farmland around Brampton, Walton Wood, and Gilsland since Elizabethan days. On December 2, 1815, she married John Rowntree in Brampton, the lively market town of the Barony of Gilsland known for its corn markets, shoemakers, and coal waggonways. Seventeen years later, with seven children in tow, Mary left Cumberland behind and braved the 1832 Atlantic crossing to Upper Canada, suffering the heartbreak of giving birth to and losing baby Rachel at sea.\n\nThe family stepped ashore at York in the middle of the deadly summer cholera epidemic that claimed roughly one in twenty townspeople. From those harrowing first weeks, Mary helped clear and build a new home on thirty-two acres beside the Humber River in Etobicoke. After eighteen years in Canada, she died on January 5, 1850, and was laid to rest in the family burying ground on Lot 27 in Etobicoke — a quiet pioneer plot whose markers have long since vanished — shortly before her grieving husband sailed back across the Atlantic to England.",
    "sources": [
-    "maryb"
+    "maryb",
+    "ht_1832",
+    "vch_bramp",
+    "bp_1596",
+    "ehs"
    ],
    "born": "July 28, 1791",
    "died": "January 5, 1850",
@@ -1375,60 +1825,57 @@
    "id": "john-connelly-sr",
    "name": "John Connelly",
    "relation": "3x great-grandfather",
-   "tag": "Irish roots in Glasgow",
-   "dates": "c. 1842–?",
+   "tag": "Blackfriars, Glasgow",
+   "dates": "Born c. 1847",
    "line": "connelly",
    "x": 202,
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Ireland around 1842, John married Rose Ann Marron in Ireland before 1862 and crossed to Scotland, settling in central Glasgow’s Central and High Church districts before moving across the Clyde to the Gorbals by 1881. Between 1862 and 1874 he and Rose Ann welcomed at least seven children during the very decade when Glasgow’s old High Street and Old Wynd tenements reached a public-health crisis. Glasgow’s first Medical Officer of Health, Dr. William Tennant Gairdner, took office in 1863 “in the midst of a rising epidemic of typhus fever,” the very year their 16-month-old daughter Elisabeth died; slum clearances (captured in photographer Thomas Annan’s haunting 1868–71 images of the old closes) did not begin in earnest until 1872, a year before their baby Mary died at just five months old. Five sons — Thomas, Francis, John, James, and Peter — grew up in their High Church and Gorbals homes.\n\nTogether with Rose Ann’s distinctive surname, family clues point straight back to County Monaghan in Ulster, where Connolly and Marron families lived side by side in just a few rural townlands — especially around Cornasassonagh and Ummerafree in the Barony of Farney (beside a Simon Marron), and in Rebane right next to Corleanamaddy, home of later Glasgow neighbour Bernard Connolly.",
+   "note": "Born around 1847, John settled in Glasgow with his wife Bridget by 1880 — living first in Hutchesontown, where they raised teenage son Francis and baby daughter Ellen, before moving across the river to Glasgow’s ancient Blackfriars neighbourhood along the High Street.\n\nIn 1891, John and Bridget’s Blackfriars home was lively and full: at forty-four, they shared their flat with eleven-year-old Ellen, twenty-four-year-old Francis, Francis’s nineteen-year-old bride Alice Logan, and their two-year-old grandson, John. John senior had likely passed away before 1901, when widowed Bridget was heading the Blackfriars household on her own and helping raise twelve-year-old John.",
    "sources": [
-    "fs_francis",
-    "fs_thomas",
-    "sp_tc_b",
-    "sp_jcsr_71c",
-    "sp_jcsr_81c",
-    "a_francis",
+    "sp_jcsr_81h",
+    "sp_ec_80b",
+    "sp_fc_91c",
+    "sp_bc_01c",
     "irish",
-    "gla_mig",
-    "russell_1905",
-    "annan_gla",
-    "proni_bc18"
+    "gla_mig"
    ],
-   "born": "About 1842, Ireland",
+   "born": "c. 1847",
    "died": "",
    "countries": [
-    "IE",
     "SC"
    ]
   },
   {
-   "id": "rose-marne",
-   "name": "Rose Ann Marron",
+   "id": "bridget-connelly",
+   "name": "Bridget Connelly",
    "relation": "3x great-grandmother",
-   "tag": "Mother of at least seven",
-   "dates": "c. 1842–?",
+   "tag": "Raised grandson John",
+   "dates": "Born c. 1845",
    "line": "connelly",
    "x": 410,
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Ireland around 1842, Rose Ann married John Connolly in Ireland before 1862 and crossed to Glasgow with him, raising sons Thomas, Francis, John, James, and Peter between the High Church district and the Gorbals after losing infant daughters Elisabeth and Mary. Her surname was spelled in several ways — Marron, Marran, Maran, Marrie, and Marne — an old Irish family name overwhelmingly rooted in County Monaghan’s Barony of Farney.\n\nIn the bitter years after the Great Famine, mounting rent arrears and estate clearances across Farney — where land agent William Steuart Trench wrote of £30,000 in unpaid rent on Lord Bath’s estate alone in 1851 — pushed countless displaced families onto the short steamer crossing to Glasgow. Back in Monaghan, Connolly and Marron neighbours overlapped in only a handful of rural townlands, most notably around Cornasassonagh and Ummerafree in Magheross (home to a large Marron clan, including a Simon Marron, beside a single John Connolly) and in Rebane next to Corleanamaddy.",
+   "note": "Born around 1845 to 1847, Bridget raised her children Francis and Ellen alongside her husband John across Glasgow’s Hutchesontown and Blackfriars wards — sharing their High Street home with young Francis, his bride Alice Logan, and two-year-old grandson John in 1891.\n\nWhen tragedy struck again and again — losing Francis at twenty-six in 1893, losing her husband John, and seeing young widow Alice remarry in 1897 — Bridget stepped forward with quiet devotion. In 1901, at fifty-six, she and her twenty-one-year-old daughter Ellen were raising twelve-year-old grandson John right in Blackfriars, giving the future Clyde riveter and Toronto grandfather a steady, loving home through the hardest years of his childhood.",
    "sources": [
-    "fs_francis",
-    "fs_thomas",
-    "sp_tc_b",
-    "sp_jcsr_71c",
-    "sp_jcsr_81c",
-    "a_francis",
-    "marron",
-    "trench_1868"
+    "sp_jcsr_81h",
+    "sp_ec_80b",
+    "sp_fc_91c",
+    "sp_bc_01c",
+    "annan_gla"
    ],
-   "born": "About 1842, Ireland",
+   "born": "c. 1845–1847",
    "died": "",
+   "images": [
+    {
+     "url": "/family-tree/media/glasgow-high-street-close-1868.jpg",
+     "caption": "Families gathered in a narrow stone close off Glasgow’s High Street, photographed by Thomas Annan in the late 1860s just steps from the Blackfriars neighbourhood where John and Bridget Connelly later raised their family — and where widowed Bridget helped raise her twelve-year-old grandson John.",
+     "credit": "Thomas Annan (1868–1871; LACMA, Public Domain)"
+    }
+   ],
    "countries": [
-    "IE",
     "SC"
    ]
   },
@@ -1488,13 +1935,17 @@
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "Born on August 11, 1839 and baptized at Halifax’s St. George’s Round Church — the successor to the Little Dutch Church where her Hessian grandfather Nikolaus Batz had married — Emma was likely the daughter of Halifax carpenter George Bates and Sophia Malone. She married musician William N. LeMee in January 1863, and soon spent a brief Civil War-era stay with him in New York, where their eldest son William Jr. was born.\n\nBack in Halifax, tragedy struck in February 1872 when seven-year-old William died of heart disease, just two months after the birth of their daughter Florence Lavinia. Emma lived out nearly her entire adult life within 300 metres of St. George’s — along Gottingen, Upper Water, Gerrish, and finally 59 Maynard Street — passing away there on May 12, 1910, seven years before the Halifax Explosion struck the very same house.",
+   "note": "Born on August 11, 1839 and baptized at Halifax’s St. George’s Round Church — the rare circular wooden sanctuary built in 1800 with the backing of Queen Victoria’s father, Prince Edward, Duke of Kent, and successor to the Little Dutch Church where her Hessian grandfather Nikolaus Batz had married — Emma was likely the daughter of Halifax carpenter George Bates and Sophia Malone. She married musician William N. LeMee in January 1863, and soon spent a brief Civil War-era stay with him in New York, where their eldest son William Jr. was born.\n\nBack in Halifax, tragedy struck on February 10, 1872 when seven-year-old William died of heart disease, just two months after the birth of their daughter Florence Lavinia. St. George’s remained Emma’s spiritual anchor her whole life: living nearly all her adult years within three hundred metres of it along Cornwallis, Gottingen (named in 1764 for the German university town of Göttingen, echoing her Hessian roots), Upper Water, Gerrish, and finally 59 Maynard Street, she watched Gottingen grow from quiet North Suburb lanes into Halifax’s bustling Victorian streetcar corridor. After a one-week battle with bronchopneumonia, Emma died at 59 Maynard Street on May 12, 1910 — seven years before the Halifax Explosion struck the very same house — and was laid to rest at Camp Hill Cemetery. In a poignant thread of neighbourhood continuity, the physician who tended Emma in her final week, local doctor and city alderman Dr. James R. Corston, was the very same doctor who fought to save her husband William for twenty-three days after the 1917 blast.",
    "sources": [
     "will",
     "emma_g",
     "fs_emmad",
     "fs_bates",
-    "nsa_ed"
+    "nsa_ed",
+    "nsa_wnd",
+    "dal_cors",
+    "hfx_stgr",
+    "hfx_gott"
    ],
    "born": "August 11, 1839",
    "died": "May 12, 1910",
@@ -1569,19 +2020,23 @@
    "id": "sarah-rossiter",
    "name": "Sarah M. Rossiter",
    "relation": "3x great-grandmother",
-   "tag": "Mother of ten",
+   "tag": "Mother of nine",
    "dates": "1840–1918",
    "line": "lemee",
    "x": 4276,
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "Born in England, Sarah was the niece of David Rowntree’s first wife, Sarah Lee. Two years after her aunt’s death, she married David in 1866 and stepped into the busy Rowntree homestead in York Township, going on to raise ten children of her own.",
+   "note": "Born in England on June 18, 1840, Sarah Maria Rossiter was the niece of David Rowntree’s first wife, Yorkshire-born Sarah Lee. When her aunt died in 1864, twenty-five-year-old Sarah stepped into one of the busiest farmsteads in York Township, marrying David in 1866 and helping care for his eleven older children before bearing nine of her own: Jane, Lizzie, Jeremiah, Benjamin, Mary, Joshua, twin sons Elijah and Elisha, and youngest daughter Annie.\n\nLife on the sprawling Rowntree farm along Old Weston Road was anything but quiet. After fire destroyed the family’s first house, Sarah and David rebuilt in 1887 in sturdy brick at the corner of Old Weston Road and today’s Rowntree Avenue. The family worshipped at Davenport Methodist Church — a congregation born in a pioneer log cabin in 1818 and enlarged in 1900 to hold over four hundred neighbours — and in December 1899 Sarah stood beside David at his eightieth birthday gathering, surrounded by sixty grandchildren and thirteen great-grandchildren. Widowed in March 1904, she lived fourteen more years watching the countryside transform around her: the Union Stock Yards had just opened blocks away, West Toronto Junction voted itself “dry” that very year (a local ban that lasted nearly a century), and brickworks rose along the road before her passing on May 20, 1918.",
    "sources": [
     "sarahm",
     "mpg",
     "a_sarahr",
-    "h1885"
+    "h1885",
+    "york07",
+    "arch_davp",
+    "to_stocky",
+    "to_junct"
    ],
    "born": "June 18, 1840",
    "died": "May 20, 1918",
@@ -1617,6 +2072,11 @@
      "url": "/family-tree/media/joseph-rowntree-portrait.jpg",
      "caption": "Joseph Rowntree (1816–1881), founder of Greenholme Mills on the Humber River (Rowntree Mills Park).",
      "credit": "FamilySearch Memories (LHQV-214) / Find a Grave"
+    },
+    {
+     "url": "/family-tree/media/humber-river-hazel-1954.jpg",
+     "caption": "Floodwaters and wreckage along the Humber River after Hurricane Hazel struck Toronto on October 15, 1954 — the storm that swept away cottages on Joseph Rowntree’s old mill flats and led to the creation of Rowntree Mills Park.",
+     "credit": "James Victor Salmon, Toronto Public Library (1954, Public Domain)"
     }
    ],
    "countries": [
@@ -1628,26 +2088,26 @@
    "id": "francis-connelly",
    "name": "Francis Connelly",
    "relation": "2x great-grandfather",
-   "tag": "Glasgow iron worker",
-   "dates": "1865–1893",
+   "tag": "Blackfriars, Glasgow",
+   "dates": "c. 1866–1893",
    "line": "connelly",
    "x": 306,
    "gen": -4,
    "status": "confirmed",
    "living": false,
-   "note": "Born on July 20, 1865 in central Glasgow’s High Church district to Irish-born parents John Connolly and Rose Ann Marron, Francis belonged to the great wave of Ulster Irish families who crossed to Scotland for work in the nineteenth century. He grew up between High Church and the Gorbals alongside his brothers Thomas, John, James, and Peter.\n\nIn 1888, Francis married seventeen-year-old Alice Logan in Calton, and the next year they welcomed their son John in Blackfriars, where the young family was settled together by 1891. Tragedy cut their marriage terribly short: Francis died in Blackfriars in 1893 at just twenty-six years old, leaving twenty-one-year-old Alice widowed and four-year-old John to grow up without his father.",
+   "note": "Born around 1866 or 1867 to John and Bridget Connelly, Francis grew up in Glasgow alongside his much younger sister Ellen, living in Hutchesontown as a teenager before the family settled in Blackfriars off the High Street. In 1888 he married seventeen-year-old Alice Logan in Calton, and the next year they welcomed their son John in Blackfriars — where, in 1891, young Francis, Alice, and two-year-old John all lived right under his parents’ roof with John, Bridget, and eleven-year-old Ellen.\n\nThe very year Francis and Alice wed, Glasgow’s chief medical officer delivered a famous lecture titled Life in One Room, warning that overcrowding in the city’s oldest tenements was cutting working lives terribly short. Blackfriars was one of the hardest-hit wards in Glasgow: many flats were “ticketed houses,” with small tin plates nailed to their doors fixing the legal number of sleepers and letting inspectors knock at any hour of the night. City health figures from the era show Blackfriars carried more than triple the death rate of wealthy Kelvinside, with lung illnesses claiming nearly a third of all lives, infectious fevers running seven times higher, and fewer than one in five residents living past sixty. Francis paid that steep price himself, dying in Blackfriars in 1893 at just twenty-six — leaving twenty-one-year-old Alice widowed and four-year-old John to grow up without his father.",
    "sources": [
-    "fs_francis",
-    "sp_jcsr_71c",
-    "sp_jcsr_81c",
+    "sp_jcsr_81h",
     "sp_fc_al_m",
     "sp_jc_b",
     "sp_fc_91c",
     "sp_fc_d",
     "a_john",
-    "irish"
+    "irish",
+    "russell_1888",
+    "gla_chal11"
    ],
-   "born": "July 20, 1865, High Church, Glasgow, Scotland",
+   "born": "c. 1866–1867",
    "died": "1893, Blackfriars, Glasgow, Scotland",
    "countries": [
     "SC"
@@ -1664,7 +2124,7 @@
    "gen": -4,
    "status": "confirmed",
    "living": false,
-   "note": "Born on September 12, 1871 in Glasgow’s High Church district to carter Charles Logan and seamstress Rose Ann Quigley, Alice grew up in Calton surrounded by her younger brothers and sisters Charles, Mary, Hugh, and Sarah. At just seventeen, she married Francis Connelly in Calton in 1888, and the following year welcomed their son John in Blackfriars, where the young family lived together in 1891.\n\nHeartbreak arrived barely two years later: Francis died in 1893 at twenty-six, leaving Alice widowed at twenty-one with a four-year-old son. Showing quiet resilience, she rebuilt her life and married James Clegg in Dennistoun in 1897, before passing away in Springburn in 1913 at the age of forty.",
+   "note": "Born on September 12, 1871 in Glasgow’s High Church district to carter Charles Logan and seamstress Rose Ann Quigley, Alice grew up in Calton surrounded by her younger brothers and sisters Charles, Mary, Hugh, and Sarah. At just seventeen, she married Francis Connelly in Calton in 1888, and the following year welcomed their son John in Blackfriars, where the young couple lived under Francis’s parents’ roof in 1891.\n\nHeartbreak arrived barely two years later: Francis died in Blackfriars in 1893 at twenty-six, leaving Alice widowed at twenty-one with a four-year-old son. Showing quiet resilience, she rebuilt her life and married James Clegg in Dennistoun in 1897 (while young John was lovingly raised nearby in Blackfriars by his grandmother Bridget Connelly and aunt Ellen). Alice and James welcomed two sons in Calton — Hugh Hackett Clegg in 1905 and baby James Thomas Clegg in 1907, who sadly died in infancy that same year — and were raising six-year-old Hugh together in Calton in 1911.\n\nAlice spent her final chapter in Springburn, where she died in 1913 at forty. By then, Springburn had grown from a small weaving hamlet into Scotland’s roaring “railway metropolis” — home to four colossal locomotive complexes: the Caledonian Railway’s St Rollox works, the North British Railway’s Cowlairs works at the top of the steep cable-hauled incline out of Queen Street, and the giant Hyde Park and Atlas plants. After Glasgow’s private engine-makers merged in 1903 into the North British Locomotive Company — the largest locomotive builder in Europe and the British Empire, employing 8,000 workers — newly built steam engines bound for India, Africa, Australia, and South America rumbled slowly down Springburn’s cobbled streets behind heavy traction engines on their way to the Clyde docks, a thunderous backdrop to Alice’s final years.",
    "sources": [
     "fs_alb",
     "fs_clm",
@@ -1675,7 +2135,15 @@
     "sp_fc_d",
     "sp_al_jc_m",
     "sp_al_d",
-    "a_john"
+    "a_john",
+    "sp_bc_01c",
+    "sp_hhc_b",
+    "sp_jtc_b",
+    "sp_jtc_d",
+    "sp_ac_11c",
+    "gla_spring",
+    "gla_loco",
+    "gla_nbl"
    ],
    "born": "September 12, 1871, High Church, Glasgow, Scotland",
    "died": "1913, Springburn, Glasgow, Scotland",
@@ -1753,6 +2221,13 @@
     "EN",
     "IE",
     "SC"
+   ],
+   "images": [
+    {
+     "url": "/family-tree/media/st-anthonys-liverpool.jpg",
+     "caption": "St. Anthony’s Roman Catholic Church on Liverpool’s Scotland Road, where baby Margaret Malone was baptised in March 1852 just above the crypt holding victims of the 1847 Irish Famine.",
+     "credit": "Rept0n1x, Wikimedia Commons (2013, CC BY-SA 3.0)"
+    }
    ]
   },
   {
@@ -1784,6 +2259,13 @@
    "died": "August 2, 1942",
    "countries": [
     "CA"
+   ],
+   "images": [
+    {
+     "url": "/family-tree/media/wd-lawrence-maitland-1874.jpg",
+     "caption": "The giant 262-foot wooden ship William D. Lawrence on the stocks at Maitland, Nova Scotia in 1874 — whose vast canvas sails were sewn in the Halifax sail loft where John E. LeMee later worked.",
+     "credit": "Nova Scotia Archives (1874, Public Domain)"
+    }
    ]
   },
   {
@@ -1797,7 +2279,7 @@
    "gen": -4,
    "status": "confirmed",
    "living": false,
-   "note": "The daughter of Halifax carriage blacksmith William James Fisher and Newfoundland-born Sarah Green, Margaret was born on March 12, 1869 and married sailmaker John E. LeMee at St. Mary’s Basilica at eighteen in 1887. By the turn of the century she and John were living just two doors down from her parents on Grafton Street, though those Halifax years also brought deep heartbreak with the loss of three infant children — Margaret in 1894, Clarence in 1895, and Edna Marie in 1911.\n\nThe winter of 1917–18 tested the family from every side. Living at 21 Quinpool Road, a mile and a half from Pier 6, Margaret had two sons — George A. and Joseph H. — away on First World War active service when the Halifax Explosion struck; her father-in-law died from his blast wounds on December 29, and her daughter Nellie married just four days later. At fifty-one Margaret packed up for a second life in Toronto, anchoring the family home at 24 O’Leary Avenue in Oakwood until her death on August 9, 1945.",
+   "note": "The daughter of Halifax carriage blacksmith William James Fisher and Newfoundland-born Sarah Green, Margaret was born on March 12, 1869 and married sailmaker John E. LeMee at St. Mary’s Basilica at eighteen in 1887. By the turn of the century she and John were living just two doors down from her parents on Grafton Street, though those Halifax years also brought deep heartbreak with the loss of three infant children — Margaret in 1894, Clarence in 1895, and Edna Marie in 1911.\n\nThe winter of 1917–18 tested the family from every side. Living at 21 Quinpool Road, a mile and a half from Pier 6, Margaret had two sons — George A. and Joseph H. — away on First World War active service when the Halifax Explosion struck; her father-in-law died from his blast wounds on December 29, and her daughter Nellie married just four days later. At fifty-one, Margaret packed up for a second life in Toronto, arriving right as the newly formed Toronto Transportation Commission (1921) modernized the St. Clair Avenue West streetcar line and turned former market gardens into thriving working-class brick neighbourhoods for British and Maritime newcomers. From their first Toronto home at 536 Front Street West — where daughter Laura also lived while clerking for a local merchant — Margaret and John followed the streetcar suburbs through Wychwood, Earlscourt, and Oakwood. After John’s death in 1942, Margaret stayed on as head of her household at 24 O’Leary Avenue through three more wartime years — with her son Alphonse away on active service — until her own death on August 9, 1945.",
    "sources": [
     "margf",
     "wjohne",
@@ -1805,7 +2287,11 @@
     "fs_nellie",
     "nsa_mfb",
     "nsa_jem",
-    "nsa_nm"
+    "nsa_nm",
+    "dir23_lm",
+    "dir44_ml",
+    "dir45_ml",
+    "ttc_512"
    ],
    "born": "March 12, 1869",
    "died": "August 9, 1945",
@@ -1824,7 +2310,7 @@
    "gen": -4,
    "status": "confirmed",
    "living": false,
-   "note": "Born in York Township in October 1878 (sometimes given as 1879), Elijah was the twin brother of Elisha and the son who carried on his father David’s West Toronto homestead. For decades he owned the 1887 brick farmhouse at 681 Old Weston Road, watching the rural landscape around him change fast — first with neighbouring brickworks operating right next door, and then in 1921, when real estate pioneer A. E. LePage turned most of the remaining Rowntree farmland into an affordable-housing neighbourhood that gave the city Rowntree Avenue.\n\nWidowed young when his wife, Lulu, died in 1920, Elijah stayed closely bound to his family. In 1938, while living with his son Elmer, his twin Elisha was a patient at Toronto’s Hospital for Incurables at 130 Dunn Avenue in the very year physiotherapy was introduced there. During the Second World War, Elijah shared the Old Weston Road house with his daughter Ila and her children while Alphonse was in uniform, and later moved with them to 37 Hanson Road, where they cared for him until his death in 1957.",
+   "note": "Born on October 22, 1878, as the twin brother of Elisha, Elijah inherited his father David’s 1887 brick farmhouse at 681 Old Weston Road and carried on the family’s local brickmaking tradition. In the late 1910s he worked as a brickmaker on a single stretch of road lined with four separate brickyards — right next door to James Smith’s brickworks and just down the block from his brother Joshua — while the vast Union Stock Yards and its wartime horse corrals hummed only blocks away. In 1921, real estate pioneer A. E. LePage subdivided most of the remaining Rowntree farmland into affordable housing, giving the city Rowntree Avenue right at Elijah’s doorstep.\n\nWidowed at forty-one when Lulu died in 1920, Elijah remained a steady anchor for his family. In 1938 he shared the house with his son Elmer while his twin Elisha was cared for at Toronto’s Hospital for Incurables in the very year physiotherapy was introduced there. During the Second World War, while his son-in-law Alphonse LeMee was away on active service and daughter Ila raised young Ronald and Eleanor under his roof, sixty-six-year-old Elijah did his part on the home front — walking just up the street to 824–832 Old Weston Road to work at York Arsenals, a Crown munitions plant turning out artillery shell components for the Allied war effort. In 1950 he moved with Ila and Alphonse to 37 Hanson Road in Fairbank, where they cared for him until his death in August 1957.",
    "sources": [
     "elijah",
     "mpg",
@@ -1832,12 +2318,25 @@
     "york08",
     "dir17r",
     "york07",
-    "tri_1938"
+    "tri_1938",
+    "dir18_er",
+    "dir20_er",
+    "dir38_er",
+    "dir45_ya",
+    "to_stocky",
+    "tpl_weston"
    ],
    "born": "October 22, 1878",
    "died": "August 25, 1957",
    "countries": [
     "CA"
+   ],
+   "images": [
+    {
+     "url": "/family-tree/media/weston-carnegie-library.jpg",
+     "caption": "Weston’s 1914 brick Carnegie Library — built on land sold by Elijah’s brother David Rowntree Jr. and a neighbourhood landmark just up the road from the Old Weston Road farmhouse where Elijah lived for decades.",
+     "credit": "Rc620, Wikimedia Commons (2009, CC BY-SA 3.0)"
+    }
    ]
   },
   {
@@ -1851,13 +2350,17 @@
    "gen": -4,
    "status": "confirmed",
    "living": false,
-   "note": "Lulu was born in Fenelon Township in the Kawarthas on November 15, 1887 (her headstone reads 1888), right as the timber boom lifted the township to its all-time population peak of 3,969. The daughter of Frank Davis and Mary Jane Fountain, she grew up on their farm near the hamlet of Cameron — diagonally across the country road from her great-grandfather Abraham Brown and right beside the Victoria Railway flag station.\n\nLike so many young people from rural Ontario — Fenelon’s population had shrunk by a third, to 2,648, by the year she died — Lulu moved south to Toronto by 1908. She married Elijah Rowntree in 1909, but her life was cut painfully short: she died on March 6, 1920, at just 32, leaving behind her ten-year-old daughter, Ila.",
+   "note": "Lulu was born in Fenelon Township in the Kawarthas on November 15, 1887 (her headstone reads 1888), right as the timber boom lifted the township to its all-time population peak of 3,969. The daughter of Frank Davis and Mary Jane Fountain, she grew up on their farm near the hamlet of Cameron — diagonally across the country road from her great-grandfather Abraham Brown and right beside the Victoria Railway flag station.\n\nMoving south to Toronto by 1908 as rural Fenelon Township’s population ebbed, Lulu married brickmaker Elijah Rowntree in 1909 and settled into the sturdy 1887 brick farmhouse at 681 Old Weston Road. Her new neighbourhood was a world away from quiet Cameron Lake: four bustling brickworks lined her block of Weston Road, and just blocks to the south the rebuilt Union Stock Yards — nicknamed the heart of “Hogtown” — turned into a massive military corral for thousands of First World War horses during the years she was raising young Ila. Her life was cut heartbreakingly short on March 6, 1920, at just thirty-two, leaving ten-year-old Ila and Elijah behind; she rests with generations of Rowntrees in nearby Prospect Cemetery.",
    "sources": [
     "lulu",
     "fs_lulub",
     "fs_lulum",
     "vic90",
-    "kirk_1921"
+    "kirk_1921",
+    "dir18_er",
+    "dir20_er",
+    "to_stocky",
+    "prospect_tclf"
    ],
    "born": "November 15, 1887",
    "died": "March 6, 1920",
@@ -1876,7 +2379,7 @@
    "gen": -3,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Glasgow’s Blackfriars district in 1889 to Francis Connelly and Alice Logan, John knew heartbreak early — losing his father at just four years old in 1893, and his mother in 1913 when he was twenty-four. Growing up in Glasgow’s Irish Catholic working-class East End, he married Margaret Malone in Dennistoun in 1908 and built a young family in Blythswood by 1911. Their Scottish-born children arrived across Glasgow and Clydebank: John in Calton in 1909, Edward in Blythswood in 1911, a baby daughter Margaret in Old Kilpatrick in 1917 (who did not make the Atlantic crossing with them in 1920), and Francis around 1918 or 1919 — the wide gap between Edward and Francis spanning the First World War.\n\nJohn came of age in the Clyde shipyards’ famed “Black Squad,” where piecework riveting teams hammered red-hot rivets inside deafening steel hulls — and where Glasgow erupted during the 1919 Forty Hours Strike and “Bloody Friday” in George Square. A brown-haired, brown-eyed tradesman with a fresh complexion, he sailed from Glasgow aboard the SS Saturnia on August 6, 1920 under Britain’s postwar Free Passage Scheme for ex-service families, landing at Quebec on August 15 — eleven years to the day before his youngest son Larry was born. With him came Margaret and their three young sons, John (10), Edward (9), and one-year-old Francis. Carrying £30 in cash just three months before Canada raised the landing-money requirement for tradesmen tenfold to $250, he gave his brother-in-law Edward Malone at 38 Graham Square in Glasgow as his closest tie back home and headed for Margaret’s brother-in-law Hugh Hegarty at 15 Fisken Avenue in Toronto.\n\nIn Toronto, the family moved into company housing at 49 Cameron Street in St. Mary’s Parish — whose Bathurst Street church was built over unmarked 1832–34 cholera graves — right behind Murray Printing’s brand-new six-storey, 60,000-square-foot plant at 192–194 Spadina Avenue. Built in 1920–21 for $250,000, the plant printed huge runs of Eaton’s mail-order catalogues even as owner Douglas Murray helped lead Toronto’s printing employers through the fierce 1921–24 44-Hour Workweek Printers’ Strike. Qualified as a British subject to fire industrial boilers above 50 horsepower under Ontario’s stationary-engineer rules, John lived at 49 Cameron through 1940 as his older boys went to work nearby: John Jr. at Artistic Embroidery, Sunshine Co., and Murray Printing; Edward as a garment cutter at Doherty Manufacturing at 310–316 Spadina (still standing at Spadina and Dundas) right through the 1930 and 70-day 1931 Spadina Dressmakers’ Strikes; and Frank still at home in 1939.\n\nAfter leaving Cameron Street around 1940–41, John moved two blocks south to 10 Brant Place and returned to shipbuilding during the Second World War, working at the federally run Toronto Shipbuilding yards at Fleet Street and Spadina Quay in 1943 (managed by Redfern Construction from that August). That was the exact year those waterfront slipways turned out 225-foot Royal Navy Algerine-class fleet minesweepers — among them HMS Friendship (completed September 15, 1943), which swept Gold Beach for D-Day before striking a German mine off Normandy in July 1944, and HMS Regulus (laid down in April and launched in September 1943), which sank in 46 minutes after hitting a mine in the Corfu Channel in January 1945. Number 49 Cameron vanished behind 192 Spadina by 1967, and the west side of the street was cleared the following year for Alexandra Park. John died in 1953 and is buried at Mount Hope Cemetery.",
+   "note": "Born in Glasgow’s Blackfriars district in 1889 to Francis Connelly and Alice Logan, John knew heartbreak early — losing his father at just four years old in 1893. After his mother remarried James Clegg in 1897, twelve-year-old John stayed right in Blackfriars, raised in a warm household headed by his widowed grandmother Bridget Connelly (fifty-six) and his twenty-one-year-old aunt Ellen. Growing up in Glasgow’s Irish Catholic working-class East End, he married Margaret Malone in Dennistoun in 1908 and built a young family in Blythswood by 1911. Their Scottish-born children arrived across Glasgow and Clydebank: John in Calton in 1909, Edward in Blythswood in 1911, baby daughter Margaret in Old Kilpatrick in 1917 (likely lost in infancy in 1918), and Francis Anthony in 1919.\n\nThose wartime Clydebank years put John and Margaret at the fever pitch of the First World War. Yards from the river, John Brown & Company was hammering together the 860-foot armoured hull of the battlecruiser HMS Hood (whose keel had been laid on September 1, 1916), while neighbouring Dalmuir turned out warships around the clock. Towering over the town stood the 200-foot four-faced clock tower of the Singer Sewing Machine factory — then the largest factory in the world, with five-ton clock faces that took four men fifteen minutes twice a week to wind — whose 14,000 workers (roughly seven in ten women by war’s end) turned out 303 million artillery shells, fuses, grenades, aeroplane parts, and even 361,000 horseshoes. Tens of thousands of war workers flooded Clydebank and Old Kilpatrick, squeezing housing so tightly that Clydeside tenants forced Parliament to freeze rents at 1914 levels.\n\nJohn came of age in the Clyde shipyards’ famed “Black Squad,” where piecework riveting teams hammered red-hot rivets inside deafening steel hulls — and where Glasgow erupted during the 1919 Forty Hours Strike and “Bloody Friday” in George Square. A brown-haired, brown-eyed tradesman with a fresh complexion, he sailed from Glasgow aboard the SS Saturnia on August 6, 1920 under Britain’s postwar Free Passage Scheme for ex-service families, landing at Quebec on August 15 — eleven years to the day before his son Larry was born. With him came Margaret and their three young sons, John (10), Edward (9), and one-year-old Francis. Carrying £30 in cash just three months before Canada raised the landing-money requirement for tradesmen tenfold to $250, he gave his brother-in-law Edward Malone at 38 Graham Square in Glasgow as his closest tie back home and headed for Margaret’s brother-in-law Hugh Hegarty at 15 Fisken Avenue in Toronto.\n\nIn Toronto, the family moved into company housing at 49 Cameron Street in St. Mary’s Parish — whose Bathurst Street church was built over unmarked 1832–34 cholera graves — right behind Murray Printing’s brand-new six-storey, 60,000-square-foot plant at 192–194 Spadina Avenue. Built in 1920–21 for $250,000, the plant printed huge runs of Eaton’s mail-order catalogues even as owner Douglas Murray helped lead Toronto’s printing employers through the fierce 1921–24 44-Hour Workweek Printers’ Strike. Qualified as a British subject to fire industrial boilers above 50 horsepower under Ontario’s stationary-engineer rules, John lived at 49 Cameron through 1940 as his older boys went to work nearby: John Jr. at Artistic Embroidery, Sunshine Co., and Murray Printing; Edward as a garment cutter at Doherty Manufacturing at 310–316 Spadina right through the 1930 and 70-day 1931 Spadina Dressmakers’ Strikes; and Frank still at home in 1939.\n\nAfter leaving Cameron Street around 1940–41, John moved two blocks south to 10 Brant Place and returned to shipbuilding during the Second World War, working at the federally run Toronto Shipbuilding yards at Fleet Street and Spadina Quay in 1943. That exact year those waterfront slipways turned out 225-foot Royal Navy Algerine-class fleet minesweepers — among them HMS Friendship (completed September 15, 1943), which swept Gold Beach for D-Day before striking a German mine off Normandy in July 1944, and HMS Regulus (laid down in April and launched in September 1943), which sank in 46 minutes after hitting a mine in the Corfu Channel in January 1945. In 1944, John stayed on at 10 Brant Place working as a silk-screen printer for Holland & Neil while sharing the house with his son-in-law William Menton, who was serving on Second World War active duty. Number 49 Cameron vanished behind 192 Spadina by 1967, and the west side of the street was cleared the following year for Alexandra Park. John died in 1953 and is buried at Mount Hope Cemetery.",
    "sources": [
     "john",
     "a_john",
@@ -1915,13 +2418,29 @@
     "sp_jc_11c",
     "sp_jcjr_b",
     "sp_ec_b",
-    "sp_mc_b"
+    "sp_mc_b",
+    "sp_bc_01c",
+    "sp_mc_d18",
+    "sp_fac_b19",
+    "gla_singer",
+    "singer_wwi",
+    "gla_jbrown",
+    "hms_hood",
+    "gla_rent15",
+    "dir44_jc"
    ],
    "born": "1889, Blackfriars, Glasgow, Scotland",
    "died": "1953",
    "countries": [
     "SC",
     "CA"
+   ],
+   "images": [
+    {
+     "url": "/family-tree/media/ss-saturnia-1914.jpg",
+     "caption": "The Donaldson Line steamship SS Saturnia, the very vessel that carried John Connelly, his wife Margaret, and their three young sons from Glasgow to Canada in August 1920.",
+     "credit": "Wikimedia Commons (April 21, 1914, Public Domain)"
+    }
    ]
   },
   {
@@ -1935,7 +2454,7 @@
    "gen": -3,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Glasgow around 1888 to Irish-born rag storeman Edward Malone and Liverpool-born Margaret Malone (whose mother was a Muldoon), she grew up in the city’s close-knit Irish working-class East End. After losing her mother in 1906, Margaret married Clyde riveter John Connelly in Dennistoun in 1908, and by 1911 they had made their home in Blythswood with young son John (born in Calton in 1909) and baby Edward arriving that year — followed by baby daughter Margaret in Old Kilpatrick in 1917 (who did not accompany the family to Canada) and son Francis around 1918–19. On August 6, 1920, she set sail from Glasgow aboard the SS Saturnia with John and their three young sons — John (10), Edward (9), and baby Francis (1) — arriving in Quebec nine days later and heading straight for Toronto, where her sister and brother-in-law were waiting at 15 Fisken Avenue. Even across the Atlantic, family ties stayed close: back in Glasgow her brother Edward at 38 Graham Square remained her nearest contact home, and by 1928 Edward himself had crossed to Toronto and was boarding with them at 49 Cameron Street.\n\nMargaret’s older sister Mary Ellen Malone (1884–1963), who worked as a press feeder for a Toronto publishing company, had married County Tyrone-born Hugh Hegarty (1884–1968) in Pollokshields, Glasgow in 1907 before sailing ahead to Toronto in 1912. During the First World War, Hugh trained at Camp Borden and Exhibition Camp with Toronto’s 198th Overseas Battalion — the “Canadian Buffs,” cheered on by the 1916 marching song “Hurrah for the Buffs!” — before sailing from Halifax aboard the S.S. Metagama on March 28, 1917 to reinforce the Canadian Corps overseas, and later worked in shipping for Gunns and Canada Packers at the West Toronto Stockyards. Margaret outlived John by 22 years, spending her later years at 184 Glendonwynne Road in High Park — just 400 metres from Hugh and Mary Ellen’s longtime home at 286 Willard Avenue.",
+   "note": "Born in Glasgow around 1888 to Irish-born rag storeman Edward Malone and Liverpool-born Margaret Malone (whose mother was a Muldoon), she grew up in the city’s close-knit Irish working-class East End. After losing her mother in 1906, Margaret married Clyde riveter John Connelly in Dennistoun in 1908, and by 1911 they had made their home in Blythswood with young son John (born in Calton in 1909) and baby Edward arriving that year. During the First World War they moved out to Clydebank’s booming shipyard and munitions belt in Old Kilpatrick — right beside John Brown’s yard building HMS Hood and Singer’s giant 14,000-worker shell factory — welcoming baby daughter Margaret in 1917 (likely lost in infancy in 1918) and son Francis Anthony in 1919.\n\nOn August 6, 1920, she set sail from Glasgow aboard the SS Saturnia with John and their three young sons — John (10), Edward (9), and baby Francis (1) — arriving in Quebec nine days later and heading straight for Toronto, where her sister and brother-in-law were waiting at 15 Fisken Avenue. Even across the Atlantic, family ties stayed close: back in Glasgow her brother Edward at 38 Graham Square remained her nearest contact home, and by 1928 Edward himself had crossed to Toronto and was boarding with them at 49 Cameron Street.\n\nMargaret’s older sister Mary Ellen Malone (1884–1963), who worked as a press feeder for a Toronto publishing company, had married County Tyrone-born Hugh Hegarty (1884–1968) in Pollokshields, Glasgow in 1907 before sailing ahead to Toronto in 1912. During the First World War, Hugh trained at Camp Borden and Exhibition Camp with Toronto’s 198th Overseas Battalion — the “Canadian Buffs,” cheered on by the 1916 marching song “Hurrah for the Buffs!” — before sailing from Halifax aboard the S.S. Metagama on March 28, 1917 to reinforce the Canadian Corps overseas, and later worked in shipping for Gunns and Canada Packers at the West Toronto Stockyards.\n\nDuring the Second World War, Margaret and John lived at 10 Brant Place alongside their son-in-law William Menton while he served on active duty in 1944. Outliving John by twenty-two years, Margaret later shared a home with William Menton’s family at 184 Glendonwynne Road in High Park (1959–60) — just 400 metres from Hugh and Mary Ellen’s longtime home at 286 Willard Avenue — right before the entire west side of that block was expropriated and demolished in 1961–62 for the expansion of Western Technical-Commercial School. Margaret died in 1975 and rests beside John at Mount Hope Cemetery.",
    "sources": [
     "margaret",
     "a_marg",
@@ -1958,7 +2477,14 @@
     "sp_hh_mm_m",
     "sp_jcjr_b",
     "sp_ec_b",
-    "sp_mc_b"
+    "sp_mc_b",
+    "sp_mc_d18",
+    "sp_fac_b19",
+    "gla_singer",
+    "hms_hood",
+    "dir44_jc",
+    "dir59_gl",
+    "dir62_gl"
    ],
    "born": "1888",
    "died": "1975",
@@ -2017,13 +2543,15 @@
    "gen": -3,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Toronto on February 7, 1910, into the York Township neighbourhood her Rowntree forebears had farmed for generations, Ila knew early grief — losing her mother, Lulu, when she was ten and an infant daughter in 1934. While her husband, Alphonse, was away on active service during the Second World War (1942–45), she raised Ronald and Eleanor at her father Elijah’s home at 681 Old Weston Road, the sturdy brick farmhouse her grandfather David had built in 1887.\n\nYears later she returned the care, welcoming Elijah into her own home at 37 Hanson Road in Fairbank from 1950 until his passing in 1957. Widowed in October 1969, Ila kept her Hanson Road home for decades, outliving Alphonse by thirty-five years and her daughter Eleanor by seventeen. She lived to 95 and rests alongside generations of her family in Prospect Cemetery.",
+   "note": "Born on February 7, 1910, into the brickmaking and stockyards corridor her Rowntree forebears had farmed for generations, Ila grew up watching her grandfather’s fields become Rowntree Avenue in 1921 — just a year after losing her mother, Lulu, at age ten — and later endured the loss of an infant daughter in 1934. During the Second World War (1942–45), while her husband Alphonse was away on active service, Ila kept a warm wartime home for Ronald and Eleanor inside her father Elijah’s brick house at 681 Old Weston Road, right as her sixty-six-year-old father walked up the block to work shifts at the York Arsenals munitions plant and nearby Weston Road streetcars carried war workers past the Union Stock Yards (newly reorganized as the Ontario Stockyards in 1944).\n\nYears later she returned the care, welcoming Elijah into her own home at 37 Hanson Road in Fairbank from 1950 until his passing in 1957. Widowed in October 1969, Ila kept her Hanson Road home for decades, outliving Alphonse by thirty-five years and her daughter Eleanor by seventeen. She lived to 95 and rests alongside generations of her family in Prospect Cemetery.",
    "sources": [
     "ila",
     "others",
     "dir71",
     "dir73",
-    "prospect_tclf"
+    "prospect_tclf",
+    "dir45_ya",
+    "to_stocky"
    ],
    "born": "February 7, 1910",
    "died": "April 13, 2005",
@@ -2042,13 +2570,14 @@
    "gen": -2,
    "status": "confirmed",
    "living": false,
-   "note": "Violet died tragically young, in her mid-twenties. During her years with Larry in a newly built bungalow at 64 Waringstown Drive in Scarborough’s Wexford-Maryvale neighbourhood (1956–58), the young family belonged to Precious Blood Parish on Lawrence Avenue East — a congregation that had started in a vacant Methodist chapel nicknamed “the pigeon church” before postwar bungalows swelled it past a thousand families and brought a rebuilt sanctuary in the mid-1950s, a few years before nearby Annunciation Parish opened in 1962.\n\nShe was laid to rest in Section 6 of Holy Cross Catholic Cemetery in Thornhill, where Larry would later be buried as well. Because the cemetery had only opened in 1954 under Cardinal McGuigan, Violet’s 1958 grave was among its very earliest.",
+   "note": "Violet died tragically young, in her mid-twenties. During her years with Larry in a newly built bungalow at 64 Waringstown Drive in Scarborough’s Wexford-Maryvale neighbourhood (1956–58) — newly carved out of former Wexford farmland in 1955–56, a crossroads settled a century earlier by County Wexford immigrants — the street was full of young postwar families, with neighbours including a TTC driver, an Eaton’s typist, a railway comptometer operator, a police mechanic, and a young university professor. The young family belonged to Precious Blood Parish on Lawrence Avenue East, a congregation that had started in a vacant Methodist chapel nicknamed “the pigeon church” before postwar bungalows swelled it past a thousand families and brought a rebuilt sanctuary in the mid-1950s, a few years before nearby Annunciation Parish opened in 1962.\n\nShe was laid to rest in Section 6 of Holy Cross Catholic Cemetery in Thornhill, where Larry would later be buried as well. Because the cemetery had only opened in 1954 under Cardinal McGuigan, Violet’s 1958 grave was among its very earliest.",
    "sources": [
     "violet",
     "egan",
     "family",
     "hc_wiki",
-    "wexford_shs"
+    "wexford_shs",
+    "dir55_wa"
    ],
    "born": "1932",
    "died": "1958",
@@ -2067,7 +2596,7 @@
    "gen": -2,
    "status": "confirmed",
    "living": false,
-   "note": "His full first name was Lawrence, though everyone knew him as Larry. The youngest of eight children, he grew up at 49 Cameron Street in downtown Toronto’s St. Mary’s Parish — where the church at Bathurst and Adelaide stood above unmarked 1832–34 cholera graves, with St. Mary’s Separate School on McDonnell Square and Ogden Public School a block away. As a young man, his addresses traced postwar Toronto’s rapid outward boom: driving for Diamond Taxi from an Annex rooming house at 65 Walmer Road in 1954 — the same year Canada’s first subway opened on Yonge Street and Hurricane Hazel devastated the Humber Valley — before moving into a new Bathurst Manor walk-up at 3851 Bathurst Street in 1955, and then a brand-new Scarborough bungalow at 64 Waringstown Drive in Wexford-Maryvale from 1956 to 1960 while working for Canadian Westinghouse Supply.\n\nFrom there, Larry built a remarkable career in Canada’s plastics and sign-supply industry. He joined Acme Electric Supply in 1959 — a company that had earlier shared 387 Dundas Street East with manufacturers’ agent Eugen Meth — rising to general manager of Acme Electric at 12 LePage Court in Downsview by 1966 and vice-president of Eugene Meth & Associates by 1970. On August 15, 1967 — his 36th birthday — EM Plastic & Electric Products was incorporated, putting Larry on a five-member national board alongside Otto Röhm (son and successor of the German chemist who invented Plexiglas®) and Dr. Gerhard Ziener, chief executive of Röhm GmbH in Darmstadt.\n\nFor years, Larry lived at 78 Coral Gable Drive in Weston, tucked right between a fellow EM Plastic director at number 80 and Toronto’s 250-to-350-year-old Heritage Red Oak next door at number 76 (whose neighbouring bungalow was cleared in 2026 to turn the lot into a permanent public parkette around the tree). Working out of 34 Millwick Drive and 430 Norfinch Drive, he served as vice-president, general manager, and president, guiding EM Plastic through its 1981 coast-to-coast amalgamation across Toronto, Montreal, and Vancouver and its 1989 merger with Rotomatic. One former employee summed him up simply as “a boss, a mentor, a friend.” He spent his later years in Bolton, in Caledon.",
+   "note": "His full first name was Lawrence, though everyone knew him as Larry. The youngest of the eight surviving Connelly children, he grew up at 49 Cameron Street in downtown Toronto’s St. Mary’s Parish — where the church at Bathurst and Adelaide stood above unmarked 1832–34 cholera graves, with St. Mary’s Separate School on McDonnell Square and Ogden Public School a block away. As a young man, his addresses traced postwar Toronto’s rapid outward boom: driving for Diamond Taxi from an Annex rooming house at 65 Walmer Road in 1954 — the same year Canada’s first subway opened on Yonge Street and Hurricane Hazel devastated the Humber Valley — before moving into a new Bathurst Manor walk-up at 3851 Bathurst Street in 1955, and then a brand-new Scarborough bungalow at 64 Waringstown Drive in Wexford-Maryvale from 1956 to 1960 while working for Canadian Westinghouse Supply. After losing his first wife Violet in 1958, he married Eleanor LeMee between late 1958 and 1964.\n\nFrom there, Larry built a remarkable career in Canada’s plastics and sign-supply industry. He joined Acme Electric Supply in 1959 — a company that had earlier shared 387 Dundas Street East with manufacturers’ agent Eugen Meth and moved west to Industry Street in York Township in 1962 — rising to general manager of Acme Electric at 12 LePage Court in Downsview by 1966 and vice-president of Eugene Meth & Associates by 1969–70. On August 15, 1967 — his 36th birthday — EM Plastic & Electric Products was incorporated, putting Larry on a five-member national board alongside Otto Röhm (son and successor of the German chemist who invented Plexiglas®) and Dr. Gerhard Ziener, chief executive of Röhm GmbH in Darmstadt.\n\nFrom at least 1965 onward, Larry made his home at 78 Coral Gable Drive in Weston, tucked right between a fellow EM Plastic director at number 80 and Toronto’s 250-to-350-year-old Heritage Red Oak next door at number 76 (whose neighbouring bungalow was cleared in 2026 to turn the lot into a permanent public parkette around the tree). Working out of 34 Millwick Drive and 430 Norfinch Drive, he served as vice-president, general manager, and president, guiding EM Plastic through its 1981 coast-to-coast amalgamation across Toronto, Montreal, and Vancouver and its 1989 merger with Rotomatic. One former employee summed him up simply as “a boss, a mentor, a friend.” He spent his later years in Bolton, in Caledon.",
    "sources": [
     "egan",
     "card",
@@ -2097,7 +2626,8 @@
     "corp_em81",
     "corp_em89",
     "ziener_hb",
-    "stmary_chol"
+    "stmary_chol",
+    "dir65_lc"
    ],
    "born": "August 15, 1931",
    "died": "September 20, 2012",
@@ -2116,7 +2646,7 @@
    "gen": -2,
    "status": "confirmed",
    "living": false,
-   "note": "Eleanor Deloris LeMee was Larry’s second wife and the mother of Kelly and Tracey. Through her father she carried French Nova Scotian roots, and through her mother, English Canadian ones. She spent her childhood at 681 Old Weston Road during her father’s wartime service and later at 37 Hanson Road in Toronto’s Fairbank neighbourhood.\n\nFor high school she attended the brand-new George Harvey Vocational School at 1700 Keele Street, a striking modernist technical and commercial school designed by John B. Parkin. Opened in September 1952 with dedicated typing and stenography classrooms, the school drew international praise in Architectural Forum the very year Eleanor graduated (1954) for its “strictly Miesian, very pure” exposed-steel design and “acres of glass block.” Still living at home at 37 Hanson Road by 1957, she put those skills to work as a stenographer for the Canadian Bank of Commerce — four years before its 1961 merger into CIBC, when its 34-storey King Street West tower still stood as the tallest building in the British Commonwealth.",
+   "note": "Eleanor Deloris LeMee was Larry’s second wife and the mother of Kelly and Tracey. Through her father she carried French Nova Scotian roots, and through her mother, English Canadian ones. She spent her childhood at 681 Old Weston Road during her father’s wartime service and later at 37 Hanson Road in Toronto’s Fairbank neighbourhood.\n\nFor high school she attended the brand-new George Harvey Vocational School at 1700 Keele Street, a striking modernist technical and commercial school designed by John B. Parkin. Opened in September 1952 with dedicated typing and stenography classrooms, the school drew international praise in Architectural Forum the very year Eleanor graduated (1954) for its “strictly Miesian, very pure” exposed-steel design and “acres of glass block.” Still living at home with her parents at 37 Hanson Road in 1957, she put those skills to work as a stenographer for the Canadian Bank of Commerce — four years before its 1961 merger into CIBC, when the bank’s 1931 Art Deco flagship at 25 King Street West still towered 34 storeys above the city as the tallest building in the British Commonwealth — before leaving Fairbank and marrying Larry Connelly between late 1958 and 1964.",
    "sources": [
     "others",
     "tree",
@@ -2125,7 +2655,9 @@
     "french",
     "dir57",
     "ghci",
-    "ghci_af54"
+    "ghci_af54",
+    "dir57_el",
+    "to_ccn"
    ],
    "born": "",
    "died": "June 7, 1988",
@@ -2144,12 +2676,17 @@
    "gen": -2,
    "status": "confirmed",
    "living": false,
-   "note": "Eleanor’s older brother, born in Toronto on April 30, 1936, grew up on Old Weston Road and Hanson Road in York Township. He went on to devote 34 years to the Metropolitan Toronto Police Force, which had been forged on January 1, 1957 from thirteen local forces — including York Township’s — under Chief John Chisholm. By the early 1970s he was living at Bay Park Apartments at 1741 Bayview Avenue in Leaside.\n\nOff duty, Ron played tennis in Toronto and Naples, Florida, followed the Maple Leafs, and loved a good conversation about politics. He died on June 6, 2017, and rests in Prospect Cemetery alongside his parents and his great-grandfather David Rowntree.",
+   "note": "Eleanor’s older brother, born in Toronto on April 30, 1936, grew up on Old Weston Road and Hanson Road in York Township. Before putting on a police uniform, young Ron worked in the late 1950s (1957–59) as a ticket clerk for Canadian National Railways at Sunnyside Station. By 1960 he had joined the Metropolitan Toronto Police Force — forged on January 1, 1957 from thirteen local forces, including York Township’s, under Chief John Chisholm — devoting 34 years to policing a rapidly growing metropolis, from the era of Metro’s famous chrome-yellow scout cars through the transformation of midtown Toronto. From at least 1968 into the early 1970s he lived in Apartment 308 of Bay Park Apartments, a three-storey brick walk-up at 1741 Bayview Avenue at Parkhurst Boulevard in Leaside, right in the heart of a friendly Bayview village strip of local pharmacies, shoe shops, a ski shop, and neighbourhood diners.\n\nOff duty, Ron played tennis in Toronto and Naples, Florida, followed the Maple Leafs, and loved a good conversation about politics. He died on June 6, 2017, and rests in Prospect Cemetery alongside his parents and his great-grandfather David Rowntree.",
    "sources": [
     "ron",
     "ronobit",
     "dir71",
-    "prospect_tclf"
+    "prospect_tclf",
+    "dir57_el",
+    "dir60_rl",
+    "dir68_rl",
+    "dir70_rl",
+    "to_mtp"
    ],
    "born": "April 30, 1936",
    "died": "June 6, 2017",
@@ -2460,12 +2997,13 @@
    "gen": -6,
    "status": "confirmed",
    "living": false,
-   "note": "A Halifax shoemaker, Joseph married widow Elizabeth Mary Pillin in an Anglican service on May 20, 1841, signing his name cleanly alongside painter James George. Because Joseph belonged to the Church of England, their son William James was raised Protestant before being baptized Catholic on his wedding day in 1865. Joseph and Elizabeth also raised sons John Henry and Joseph Alexander in Halifax.",
+   "note": "A Halifax shoemaker, Joseph married young widow Elizabeth Mary Pillion in an Anglican ceremony on May 20, 1841, signing his name in a neat, steady hand alongside Halifax painter James George on their £100 wedding bond. Their wedding coincided with a turning point for the port city: Halifax had just been incorporated as a city that spring, and Samuel Cunard’s new transatlantic steamships had begun making regular harbour calls, bringing brisk business to downtown tradesmen, workshops, and shoemakers.\n\nBecause Joseph belonged to the Church of England, their son William James was raised Protestant before being baptized Catholic on his own wedding day in 1865. Together, Joseph and Elizabeth also raised sons John Henry and Joseph Alexander in Halifax, anchoring the Fisher name in the city for generations.",
    "sources": [
     "nsa_fm",
     "fishmar",
     "nsa_fgm",
-    "nsa_jfm"
+    "nsa_jfm",
+    "rms_brit"
    ],
    "born": "",
    "died": "",
@@ -2484,12 +3022,13 @@
    "gen": -6,
    "status": "confirmed",
    "living": false,
-   "note": "The mother of Halifax blacksmith William James Fisher, Elizabeth appears to have married twice in Halifax. Early clues point to her starting out as Elizabeth Mary Linzie, who wed mariner Philip Pellier in January 1838, before marrying shoemaker Joseph Fisher as a young widow named Elizabeth Mary Pillin in May 1841.",
+   "note": "Mother of Halifax carriage blacksmith William James Fisher, Elizabeth lived through a dramatic, bittersweet chapter on the Halifax waterfront between 1838 and 1841. In January 1838 — just six months into the reign of the young Queen Victoria — she married mariner Philip Pellier under the name Elizabeth Mary Linzie. Philip signed their wedding bond in crisp cursive as “Ph. Pellier,” a traditional French abbreviation common among Channel Island and Cape Breton seafaring families whose name still marks Pellier Harbour on the Bras d’Or Lakes.\n\nWhat happened to Philip over the next three years remains one of the family tree’s quiet mysteries: no Nova Scotia death notice or shipwreck roll survives to tell whether he was lost at sea or taken by illness, only that by May 1841 Elizabeth stood at the altar again as a young widow — her married surname written phonetically by the clerk as “Pillion.” Her second wedding to Halifax shoemaker Joseph Fisher took place in the very year Halifax incorporated as a city, and ten months after Samuel Cunard’s steamship Britannia steamed into the harbour on her historic maiden Atlantic crossing.",
    "sources": [
     "nsa_pm",
     "nsa_fm",
     "fishmar",
-    "nsa_fgm"
+    "nsa_fgm",
+    "rms_brit"
    ],
    "born": "",
    "died": "",
@@ -2524,6 +3063,13 @@
    "died": "",
    "countries": [
     "CA"
+   ],
+   "images": [
+    {
+     "url": "/family-tree/media/placentia-beach-1900.jpg",
+     "caption": "Placentia’s cobble beach, fishing stages, and windswept headland curving toward Point Verde around 1900 — the Atlantic coast that fisherman John Green and his family called home.",
+     "credit": "C. W. Vernon (c. 1900, Public Domain)"
+    }
    ]
   },
   {
@@ -2537,12 +3083,15 @@
    "gen": -6,
    "status": "confirmed",
    "living": false,
-   "note": "Known as Mary — and sometimes Mary Ann — Miller, she was born in Newfoundland and married Placentia fisherman John Green. Together they raised at least four daughters, including Sarah, Margaret, and Jane, who all eventually left Placentia’s rocky shore to build new lives in Halifax during the late 1800s.",
+   "note": "Known as Mary — and sometimes Mary Ann — Miller, she was born in Newfoundland and married Placentia fisherman John Green. Together they raised at least four daughters, including Sarah, Margaret, and Jane, who all left Placentia’s rocky headland for new lives in Halifax during the late 1800s. The Millers were part of a long-rooted Placentia Bay community — a harbour so famed in colonial days that in 1786 the young Prince William Henry, future King William IV, had sat there personally as naval judge.\n\nAs a fisherman’s wife on Placentia Bay in the 1840s and 1850s, Mary belonged to the indispensable “shore crew” who turned raw catch into Newfoundland’s lifeblood. Placentia was famous across the island for its broad, smooth cobble beach where families laid salted cod directly on sun-warmed gravel stones to cure — demanding constant watchfulness from wives and daughters who washed, turned, and raced to stack the fish into protective piles whenever fog or rain rolled off the bay.",
    "sources": [
     "fishmar",
     "nsa_sd",
     "nsa_mmd",
-    "nsa_jgm"
+    "nsa_jgm",
+    "mun_plac",
+    "bonny_42",
+    "verde"
    ],
    "born": "",
    "died": "",
@@ -2561,10 +3110,13 @@
    "gen": -7,
    "status": "confirmed",
    "living": false,
-   "note": "Father of John Fountain, Joseph was already farming in Victoria County by 1861 — working land right next door to Abraham Brown. Living as close neighbours likely brought the two families together years before John and Eliza married in 1866.",
+   "note": "Father of John Fountain, Joseph was already clearing and farming land in Victoria County by 1861 — working a homestead right beside Abraham Brown just as their nearby crossroads, once known as Boice’s Corners, received its post office and took the new name Cameron in 1860. Life on a mid-century Kawartha stump farm was relentless physical work: early Fenelon settlers felled and burned hardwood slashings, then “bushed in” their first wheat by hitching oxen to a felled treetop and dragging its branches between charred stumps.\n\nYet the frontier around Joseph was changing fast. Each spring, daring river drivers sent towering log drives thundering down the Gull and Burnt Rivers into Cameron Lake for Bobcaygeon lumber baron Mossom Boyd’s mills. And when the Woodman — the Kawartha Lakes’ very first steamboat — sounded its steam whistle across nearby Sturgeon Lake in the 1850s, old settlers recalled bolting outdoors to pen their livestock, mistaking the strange shriek for a howling pack of wolves. Living as close neighbours through those formative frontier years brought the Fountain and Brown families together long before John and Eliza married in 1866.",
    "sources": [
     "lac61a",
-    "fs_eliza"
+    "fs_eliza",
+    "mary_cam",
+    "mary_lumb",
+    "kirk_12"
    ],
    "born": "",
    "died": "",
@@ -2583,9 +3135,10 @@
    "gen": -7,
    "status": "confirmed",
    "living": false,
-   "note": "Mother of John Fountain and wife of Joseph, Elizabeth helped raise the Fountain family in Victoria County, though her maiden name has not yet come down to us.",
+   "note": "Wife of Joseph and mother of John Fountain, Elizabeth helped build the Fountain homestead in Victoria County during the rugged decades when Fenelon Township was still being carved out of virgin bush, though her maiden name has not yet come down to us.\n\nRunning a Kawartha pioneer home demanded endless ingenuity from sunrise to dusk. Before matches were common, keeping the hearth fire alive was vital — settlers sometimes hitched an ox to drag a two-foot-thick backlog straight through the cabin door so it would smoulder for three or four days — while children gathered sackfuls of moss to chink gaps between the logs. Pioneer mothers spun their own flannel and fullcloth, boarded the travelling tailor and shoemaker once a year to outfit the family, and gathered with neighbouring women for lively quilting bees and apple-paring bees that doubled as the settlement’s warmest social lifelines.",
    "sources": [
-    "fs_eliza"
+    "fs_eliza",
+    "kirk_12"
    ],
    "born": "",
    "died": "",
@@ -2631,10 +3184,13 @@
    "gen": -7,
    "status": "confirmed",
    "living": false,
-   "note": "Born around 1826, Ann married pioneer farmer Abraham Brown and raised their family — including daughter Eliza — as they moved from Cartwright Township north to Fenelon Township, though her maiden name has yet to be rediscovered.",
+   "note": "Born around 1826, Ann married Irish-born pioneer Abraham Brown and helped carve not one but two Ontario homesteads out of the woods, though her maiden surname has yet to be rediscovered. Through the 1840s and early 1850s — as Cartwright Township’s population surged with Irish settlers turning dense oak and maple forest near Lake Scugog into farms — Ann raised her young family there, welcoming daughter Eliza around 1848.\n\nRather than settling into comfort, she and Abraham later pulled up stakes and moved farther north into Victoria County, farming beside the Fountains just as the local crossroads of Boice’s Corners became the post-office village of Cameron in 1860. Through harsh winters, logging bees, and a lifetime of farm labour, Ann helped establish a family foothold near Cameron that would span three generations.",
    "sources": [
     "lac81b",
-    "fs_eliza"
+    "fs_eliza",
+    "durham_38",
+    "mary_cam",
+    "kirk_12"
    ],
    "born": "",
    "died": "",
@@ -2653,9 +3209,12 @@
    "gen": -6,
    "status": "confirmed",
    "living": false,
-   "note": "The father of Frank Davis, he and his wife, Eliza Weigle, are remembered through their son’s 1885 wedding in Fenelon Falls, though the rest of his life story remains to be uncovered.",
+   "note": "Father of Frank Davis, James and his wife, Eliza Weigle, are remembered through their son’s October 1885 marriage in Fenelon Falls, though the wider arc of James’s own life remains to be uncovered. By the time Frank settled into the Kawarthas, the region around Fenelon Falls and Cameron was drawing young farmhands and tradesmen from across Ontario — pulled by Mossom Boyd’s booming lumber drives pouring into Cameron Lake, regular steamboats crisscrossing Sturgeon Lake, and the newly opened Victoria Railway linking the northern townships to Lindsay and beyond.",
    "sources": [
-    "fs_mjf"
+    "fs_mjf",
+    "mary_lumb",
+    "mary_tvn",
+    "mary_vr78"
    ],
    "born": "",
    "died": "",
@@ -2674,9 +3233,10 @@
    "gen": -6,
    "status": "confirmed",
    "living": false,
-   "note": "Wife of James Davis and mother of Frank Davis, Eliza carried the surname Weigle — an unusual German family name in nineteenth-century Ontario, especially in the Kawarthas. Little else is known about her life beyond Frank’s 1885 wedding in Fenelon Falls, and even the exact spelling of her maiden name remains an intriguing clue for future family research.",
+   "note": "Wife of James Davis and mother of Frank Davis, Eliza carried the surname Weigle — a rare German family name in the nineteenth-century Kawarthas, where Irish, English, and Scottish settlers overwhelmingly outnumbered the county’s tiny German-origin community of barely three hundred residents. Beyond Frank’s October 1885 wedding in Fenelon Falls, her earlier life remains a compelling open chapter, and even the exact handwritten spelling of her maiden name stays high on the family’s future research list.",
    "sources": [
-    "fs_mjf"
+    "fs_mjf",
+    "kirk_12"
    ],
    "born": "",
    "died": "",
@@ -2695,11 +3255,14 @@
    "gen": -6,
    "status": "confirmed",
    "living": false,
-   "note": "An Ontario-born Methodist farmer (born in the late 1830s), John married Eliza Brown in Victoria County on September 27, 1866. Together they built a bustling life in Fenelon Township, raising at least ten children just a few farms down the road from Eliza’s father, Abraham Brown.",
+   "note": "An Ontario-born Methodist farmer born in the late 1830s, John married neighbour Eliza Brown in Victoria County on September 27, 1866, and together they raised at least ten children just a few farms down the road from her father, Abraham Brown. John’s Methodist faith placed him right in the spiritual mainstream of Victoria County, where early horseback circuit riders — nicknamed “saddlebags” — had ridden forest trails from cabin to cabin until Methodism became the county’s largest denomination.\n\nJohn’s family farmed in the orbit of Cameron, a pure farming crossroads halfway between Lindsay and Fenelon Falls with a general store, blacksmith, school, churches, and a bustling cheese factory just north of the village. By the late 1870s, the arrival of the Victoria Railway — complete with Cameron’s famously busy yet unstaffed flag station, weigh scale, and freight shed — linked farms like John’s straight out to broader Ontario markets.",
    "sources": [
     "lac81f",
     "fs_eliza",
-    "fs_mjf"
+    "fs_mjf",
+    "mary_cam",
+    "mary_vr78",
+    "kirk_12"
    ],
    "born": "About 1840",
    "died": "",
@@ -2718,11 +3281,15 @@
    "gen": -6,
    "status": "confirmed",
    "living": false,
-   "note": "Born around 1848 while her parents, Abraham and Ann Brown, were clearing frontier land in Cartwright Township north of Lake Scugog, Eliza moved north with them to Victoria County and married neighbour John Fountain at about eighteen in 1866. She and John went on to have at least ten children, with Mary Jane leading the lively household as the eldest.",
+   "note": "Born around 1848 while her parents, Abraham and Ann Brown, were clearing bush in Cartwright Township beside Lake Scugog, Eliza grew up along the very pioneer corridor that fed northern settlement: in winter, local farmers hauled grain by sleigh across the frozen lake through Caesarea on the long road south to Lake Ontario. Moving north with her parents to Victoria County, she married neighbouring farmer John Fountain at about eighteen in September 1866.\n\nOver the next two decades, Eliza anchored a bustling Fenelon Township household of at least ten children — with eldest daughter Mary Jane helping lead the way — as the Kawarthas transformed around them from isolated clearings into a lively crossroads of steamboats like Mossom Boyd’s Esturion and newly laid Victoria Railway tracks running past Cameron.",
    "sources": [
     "lac81f",
     "fs_eliza",
-    "fs_mjf"
+    "fs_mjf",
+    "mary_cam",
+    "mary_tvn",
+    "mary_vr78",
+    "kirk_12"
    ],
    "born": "About 1848",
    "died": "",
@@ -2756,6 +3323,13 @@
    "died": "",
    "countries": [
     "CA"
+   ],
+   "images": [
+    {
+     "url": "/family-tree/media/fenelon-falls-lock-1958.jpg",
+     "caption": "The stone lock and waterfall at Fenelon Falls on the Trent-Severn Waterway, where dynamite crews were carving the canal channel the very autumn Frank Davis and Mary Jane Fountain married in 1885.",
+     "credit": "Archives of Ontario (1958, Open Government Licence – Ontario)"
+    }
    ]
   },
   {
@@ -2769,10 +3343,13 @@
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "The eldest child in John Fountain and Eliza Brown’s large Fenelon Township family, Mary Jane married Frank Davis in Fenelon Falls around age eighteen in October 1885. Together they farmed near Cameron, right across the road from her grandfather Abraham Brown, where they welcomed their daughter Lulu.",
+   "note": "The eldest child in John Fountain and Eliza Brown’s lively family of at least ten children, Mary Jane grew up on a Fenelon Township farm near Cameron — a tight-knit crossroads seven miles from Fenelon Falls and seven miles from Lindsay, where neighbours gathered at the schoolhouse, churches, cheese factory, and summer picnics down at Long Beach on Sturgeon Lake.\n\nAround age eighteen, on October 21, 1885, she married Frank Davis in Fenelon Falls right in the middle of the lumber town’s most dramatic autumn of rebuilding and canal-lock construction. Soon after, Mary Jane and Frank settled on their own farm near Cameron — kitty-corner across the country road from her eighty-year-old grandfather, Abraham Brown, and within earshot of trains stopping at Cameron’s busy station — where they welcomed their daughter Lulu.",
    "sources": [
     "fs_mjf",
-    "fs_lulum"
+    "fs_lulum",
+    "mary_cam",
+    "vic90",
+    "mary_dyn"
    ],
    "born": "About 1867",
    "died": "",
@@ -2791,9 +3368,10 @@
    "gen": -7,
    "status": "unverified",
    "living": false,
-   "note": "A Halifax mariner who stood up for Elizabeth Mary Linzie at her January 1838 wedding in Halifax. Although the clerk wrote the name as “Linzie,” he signed his own hand clearly as “John Lindsay.” He was likely Elizabeth’s father or an older brother.",
+   "note": "A Halifax mariner who stood up beside Philip Pellier as bondsman at Elizabeth Mary Linzie’s January 1838 wedding, John was almost certainly Elizabeth’s father or older brother. Though the colonial clerk jotted his name down phonetically as “John Linzie,” John signed the bottom of the wedding bond himself in flowing, practiced calligraphy as “John Lindsay.”\n\nThe Lindsays seem to have moved easily in Halifax’s cosmopolitan French-and-Channel-Island seafaring circle: thirty-two years earlier, in June 1806, another Halifax woman recorded as “Sarah Linzie” had married Antoine Noël — just as Elizabeth Mary would wed mariner Philip Pellier in 1838.",
    "sources": [
-    "nsa_pm"
+    "nsa_pm",
+    "nsa_sl06"
    ],
    "born": "",
    "died": "",
@@ -2812,7 +3390,7 @@
    "gen": -6,
    "status": "likely",
    "living": false,
-   "note": "Born on January 3, 1797 — likely a son of former Hessian soldier Nikolaus Batz and Sophia Katzenbauer — George worked as a Halifax carpenter. He married Sophia Malone in an Anglican ceremony on October 14, 1832, signing his name in crisp cursive with grocer Richard Marshall standing beside him. By 1838, the year before Emma was born, George headed a busy household of six with four children under six, living close by his brother Henry’s widowed wife, Mary Ann.\n\nGeorge and Sophia raised their family in Halifax’s North End, where the Bates and LeMee households stayed close neighbours for decades — George’s son John Albert Bates named a daughter Emma Sophia in 1876, and John Albert’s widow Abigail later lived at 80 Gerrish Street, right across the road from Emma and William LeMee at number 81. George died on July 14, 1864; while Emma’s exact parentage isn’t written down in one single place, every clue points to George and Sophia as her parents.",
+   "note": "Born on January 3, 1797 — likely a son of former Hessian soldier Nikolaus Batz and Sophia Katzenbauer — George made his living as a carpenter in Halifax’s North End. His prime working years unfolded directly beneath one of the biggest building sagas in British North America: from 1828 to 1856, the British Army laboured to rebuild the massive stone Halifax Citadel overlooking his streets. Skilled local tradesmen were in such short supply that the Royal Engineers had to ship masons over from England, and in December 1830 two newly built stretches of bastion wall — 120 feet in all — collapsed in the damp Nova Scotia frosts, forcing Colonel Gustavus Nicolls to admit he had “made a little too free with the Climate.”\n\nGeorge and his brother Henry, a mariner, bound their families tightly to the Malones when Henry married Mary Ann Malone in 1826 and George married her sister Sophia in October 1832 — both brothers turning to the same Halifax grocer, Richard Marshall, to stand beside them and sign their £100 wedding bonds. By 1838, a year before Emma was born, George headed a lively North End household of six with four young children, living near Henry’s widow, Mary Ann. The Bates and LeMee families remained close Gerrish Street neighbours for decades after George’s death on July 14, 1864.",
    "sources": [
     "emma_g",
     "bates_a",
@@ -2820,7 +3398,9 @@
     "nsa_gbm",
     "hfx69b",
     "bates_76",
-    "nsa_c38_gb"
+    "nsa_c38_gb",
+    "nsa_hb26",
+    "chs_cit1"
    ],
    "born": "January 3, 1797",
    "died": "July 14, 1864",
@@ -2839,13 +3419,17 @@
    "gen": -6,
    "status": "likely",
    "living": false,
-   "note": "Born in 1810, Sophia may have been the daughter of William Malone — a soldier of the 98th Foot — and Hannah Dorothy Marlow, who married in Halifax in 1806. She married Halifax carpenter George William Bates in 1832, and together they raised a large North End family that almost certainly included Emma Bates. After George’s death in 1864, Sophia lived at 25 Bauer Street alongside her son-in-law Nelson Ott, who — like William LeMee — worked as a shoemaker. She outlived George by nearly thirty years, dying in 1891.",
+   "note": "Born in Halifax in 1810, Sophia was likely the daughter of Private William Malone of the 98th Regiment of Foot and Hannah Dorothy Marlow. Military marriage in garrison Halifax was tightly controlled: when William wed Hannah in November 1806, he first had to secure written permission from his commanding officer, Lieutenant-Colonel William Douglas — the same officer who would sail out of Halifax in August 1814, when Sophia was four years old, to capture Castine and occupy eastern Maine during the War of 1812.\n\nSophia grew up inside a close-knit waterfront family where two Malone sisters married two Bates brothers: Mary Ann wed mariner Henry Bates in October 1826, and Sophia wed his brother, carpenter George Bates, six years later in October 1832 — with the very same neighbourhood grocer, Richard Marshall, signing the £100 wedding bond for both ceremonies. (A likely brother, Halifax shoemaker William Malone, married in 1828.) After George’s death in 1864, Sophia lived for decades in Halifax’s North End at 25 Bauer Street alongside her son-in-law, shoemaker Nelson Ott, outliving her husband by nearly thirty years until her passing in 1891.",
    "sources": [
     "emma_g",
     "fs_bates",
     "nsa_gbm",
     "hfx69b",
-    "bates_76"
+    "bates_76",
+    "nsa_wm06",
+    "nsa_hb26",
+    "nsa_wm28",
+    "hfx_doug"
    ],
    "born": "1810",
    "died": "1891",
@@ -2933,14 +3517,18 @@
    "gen": -7,
    "status": "likely",
    "living": false,
-   "note": "A yeoman farmer from Palmerhill in Lanercost parish — border country right beside Hadrian’s Wall — James married Elizabeth Armstrong of nearby Crosset at medieval Lanercost Priory on June 4, 1783, with fellow yeoman John Armstrong of Burnside standing beside them. Together they raised a large family in the shadow of the old priory.\n\nEarly clues strongly point to James as the father of John Rowntree, who emigrated to Canada in 1832: John was born in Lanercost right in a natural gap among James and Elizabeth’s children in early 1790, even though John’s own baptism hasn’t turned up. A couple of small mysteries remain — John named his eldest son Joseph, a Cumberland custom usually reserved for the grandfather, though a Joseph Rowntree who witnessed James’s wedding had died by 1788 — and James himself may have been born in either 1751 or 1756 to a family with two half-brothers of the same name.",
+   "note": "A yeoman farmer from Palmer Hill in Lanercost parish — an upland hill farm set beside the King Water on the wild edge of Spadeadam Waste, only a few miles north of Birdoswald Roman Fort and Hadrian’s Wall — James married Elizabeth Armstrong of neighbouring Tercrosset (“Crosset”) at medieval Lanercost Priory on June 4, 1783, with fellow yeoman John Armstrong of Burnside standing surety. Their parish lay in the ancient Barony of Gilsland, where the nave of the ruined abbey still served as the parish church and open upland grazing was transformed in 1807 when Parliament enclosed six thousand acres of Lanercost and Askerton commons.\n\nEarly clues strongly point to James as the father of John Rowntree, who emigrated to Canada in 1832: John was born in Lanercost right in a natural gap among James and Elizabeth’s children in early 1790, even though John’s own baptism hasn’t turned up. A couple of small mysteries remain — John named his eldest son Joseph, a Cumberland custom usually reserved for the grandfather, though a Joseph Rowntree who witnessed James’s wedding had died by 1788 — and James himself may have been born in either 1751 or 1756 to a family with two half-brothers of the same name.",
    "sources": [
     "fs_jrow",
     "fs_jrowt",
     "fs_j51",
     "lan_hm",
     "carl_bond",
-    "eh_lanercost"
+    "eh_lanercost",
+    "whel_1860",
+    "vch_kingw",
+    "vch_asker",
+    "eh_birdos"
    ],
    "born": "Baptized March 10, 1751",
    "died": "December 31, 1838",
@@ -2959,10 +3547,16 @@
    "gen": -7,
    "status": "likely",
    "living": false,
-   "note": "Raised at Crosset in Cumberland’s border country beside Lanercost Priory and Hadrian’s Wall, Elizabeth belonged to the Armstrongs — one of the most storied families of the old Anglo-Scottish border. After marrying James Rowntree at the priory in June 1783, she raised at least eight children there between 1784 and 1800, likely including John, who carried the family name to Canada.",
+   "note": "Elizabeth grew up at Tercrosset — written simply as “Crosset” on her wedding papers — a lonely upland farmstead in the moorland township of Kingwater, where barely four hundred people lived across nearly nineteen thousand acres of fell and peat moss north of Hadrian’s Wall. Just down the valley stood medieval Lanercost Priory, the ruined border fort of Triermain, and Askerton Castle, once headquarters of the border officers guarding the Barony of Gilsland.\n\nHer surname belonged to one of the fiercest riding clans of the Anglo-Scottish frontier. Two centuries before Elizabeth’s wedding, Elizabethan state papers were filled with Gilsland Armstrongs riding out from Bewcastle and Askerton on midnight cattle raids — the very turf where harassed tenants coined the word “blackmail” for protection tribute paid to border riders — until Naworth Castle’s formidable Lord William “Belted Will” Howard brought law to the valley. By Elizabeth’s day, the Armstrongs of Tercrosset and Burnside were peaceful yeoman farmers. When she married neighbour James Rowntree of Palmer Hill at Lanercost Priory on June 4, 1783, fellow yeoman John Armstrong of Burnside stood surety for them; together Elizabeth and James raised at least eight children beneath the priory’s ancient walls, likely including John, who carried the family to Canada.",
    "sources": [
     "fs_jrow",
-    "fs_jrowt"
+    "fs_jrowt",
+    "carl_bond",
+    "vch_kingw",
+    "vch_asker",
+    "eh_birdos",
+    "bp_1596",
+    "uk_reiv"
    ],
    "born": "About 1760",
    "died": "1826",
@@ -2981,14 +3575,20 @@
    "gen": -3,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Leiden on November 15, 1887, Hendrik was working as a messenger when he married Maria Bijl in The Hague on November 23, 1910. Before long he joined the Royal Netherlands Marine Corps (Korps Mariniers), serving as a marine second class at the Den Helder naval base from March 1914 into the early 1920s. Later in life he settled south in the border town of Baarle-Nassau, where he died on May 5, 1953.\n\nThe Second World War brought difficult years for his children as well. Two of his older sons born in Den Helder — Hendrik Jr. (born November 7, 1920) and Jan (born November 29, 1921) — were caught up in Germany’s wartime civilian labour draft (Arbeidsinzet) and sent to work in Essen, Cologne, and Ravensburg as civilian labourers rather than in military service.",
+   "note": "Born in Leiden on November 15, 1887, Hendrik was working as a messenger when he married Maria Bijl in The Hague on November 23, 1910. The young couple spent an early chapter in Delft — where their daughter Pieternella’s birth in September 1911 appeared in the Rotterdamsch Nieuwsblad — before Hendrik joined the Royal Netherlands Marine Corps (Korps Mariniers).\n\nFrom March 1914 onward, he served as a marine second class at Den Helder’s naval fortress of Willemsoord — the “Gibraltar of the North” — arriving just months before Europe plunged into the First World War. While the Netherlands stayed strictly neutral, its marines stood on high alert across four tense years of mobilization, guarding coastal approaches and naval bases from Den Helder to Rotterdam’s historic Oostplein Marine Barracks. Hendrik remained in Marine service well into the 1920s, later settling south in Baarle-Nassau, where he passed away on May 5, 1953 — Dutch Liberation Day (Bevrijdingsdag), eight years to the day after the country’s liberation.\n\nThe Second World War had brought hard years for his family as well. Two of his older sons born in Den Helder — Hendrik Jr. (born November 7, 1920) and Jan (born November 29, 1921) — were caught up in Germany’s wartime civilian labour draft (Arbeidsinzet) and sent to work in Essen, Cologne, and Ravensburg as civilian labourers rather than in military service.",
    "sources": [
     "kopm",
     "kopd",
     "kop_nimh",
     "kop_dh",
     "kop_arb1",
-    "kop_arb2"
+    "kop_arb2",
+    "delph_kop11",
+    "ade_kop11",
+    "nl_marines",
+    "nl_willem",
+    "nl_oostpl",
+    "nl_bevrijd"
    ],
    "born": "November 15, 1887",
    "died": "May 5, 1953",
@@ -3014,10 +3614,14 @@
    "gen": -3,
    "status": "confirmed",
    "living": false,
-   "note": "Born Maria Magdalena Bijl in Schiedam on August 2, 1887, she was earning her living as a mending seamstress when she married Hendrik Kop in The Hague on November 23, 1910 — both of them twenty-three years old. Following Hendrik’s naval posting and later moves, they raised their family across Den Helder, Rotterdam, and the border town of Baarle-Nassau.",
+   "note": "Born Maria Magdalena Bijl in Schiedam on August 2, 1887, she grew up in the smoky canal town nicknamed “Black Nazareth” (Zwart Nazareth) — a world of hundreds of jenever distilleries watched over by the tallest traditional windmills on earth, towering more than thirty metres above the rooftops to catch the North Sea wind. Earning her living as a mending seamstress, she married Hendrik Kop in The Hague on November 23, 1910, both of them twenty-three. Raised in a Dutch Reformed household, Maria crossed one of the sharpest social boundaries of her era to build a Catholic family home with Hendrik.\n\nMarriage to a Royal Netherlands Marine meant a life in motion. After an early stay in Delft near her parents — where her daughter Pieternella’s 1911 birth made the pages of the Rotterdamsch Nieuwsblad — she followed Hendrik’s postings to wartime Den Helder, back to Schiedam, and on to Rotterdam’s bustling working-class Afrikaanderwijk, where she steered the household single-handedly whenever Marine duty kept Hendrik away before they eventually settled together in Baarle-Nassau.",
    "sources": [
     "kopm",
-    "kopd"
+    "kopd",
+    "nl_schiedam",
+    "delph_kop11",
+    "ade_kop11",
+    "nl_afrika"
    ],
    "born": "August 2, 1887",
    "died": "",
@@ -3036,14 +3640,16 @@
    "gen": -4,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Leiden on July 19, 1852 to Klaas Kop and Elisabeth Bouwman, Johannes started life under his mother’s surname and took the Kop name when his parents married four years later, in July 1856. As a young man he worked on the water as a boatman before settling into life as a cigar maker, marrying Maria Wilhelmina Eeldert in Leiden on March 28, 1877.\n\nHe and Maria later moved to The Hague, where he died on February 21, 1922 at the age of sixty-nine. Behind him lay nearly two centuries of Dutch roots, with his Kop, van Tol, Bouwman, and van Zijp forebears living in Leiden and Deventer since the 1730s.",
+   "note": "Born in Leiden on July 19, 1852 to Klaas Kop and Elisabeth Bouwman, Johannes began life under his mother’s surname and took the Kop name when his parents married four years later, in July 1856. He came of age in a Leiden shaken by the terrible cholera epidemic of 1866 — which claimed some 21,000 lives across the Netherlands and finally pushed the city to fill in stagnant canals and pipe in clean dune water. Working first on the water as a boatman and then by hand as a cigar maker, Johannes made an unusually bold match for his era when he married Maria Wilhelmina Eeldert in Leiden on March 28, 1877: he was Roman Catholic and she was Dutch Reformed, bridging a religious divide that kept most Dutch neighbourhoods strictly apart.\n\nBy June 1912, the couple had moved to The Hague, making their final home at Hooftskade 34 along the canal edge between the old city centre and the Schilderswijk. Johannes stayed on there after Maria’s death in 1917 until his own passing on February 21, 1922 at sixty-nine — the heir to nearly two centuries of Kop, van Tol, Bouwman, and van Zijp forebears in Leiden and Deventer since the 1730s.",
    "sources": [
     "kopm",
     "kopd",
     "k1877",
     "k1922",
     "k1856",
-    "k1852b"
+    "k1852b",
+    "hga_kop13",
+    "nl_chol66"
    ],
    "born": "July 19, 1852",
    "died": "February 21, 1922",
@@ -3062,13 +3668,16 @@
    "gen": -4,
    "status": "confirmed",
    "living": false,
-   "note": "Maria grew up along Leiden’s Geeregracht canal, where she was born on July 22, 1848 to coachman Abraham Jacobus Eeldert and Willemina de Haan — her hometown always knew the surname as Eeldert before it softened to Eelders in later years. She worked in a factory as a young woman before marrying Johannes Kop in 1877, and later lived with him in The Hague until her death on August 18, 1917, aged sixty-nine.\n\nHer family’s story was woven deeply into old Leiden, reaching back to the 1760s through the Eeldert, de Haan, and den Hoed families as well as Walloon-Huguenot ancestors named du Cler.",
+   "note": "Maria grew up along Leiden’s Geregracht canal, where she was born on July 22, 1848 to coachman Abraham Jacobus Eeldert and Willemina de Haan — her hometown always knew the surname as Eeldert before it softened to Eelders in later years. The Geregracht ran right through the historic heart of Leiden’s cloth-making quarter, and as a young factory worker in the 1860s and 1870s, Maria witnessed the city’s transition from hand looms to steam-powered mills — as well as the fierce 1866 cholera outbreak that spurred Leiden to build clean dune-water pipes in 1877, the very year she married cigar maker Johannes Kop.\n\nHer family’s story was woven deeply into old Leiden, reaching back to the 1760s through the Eeldert, de Haan, and den Hoed families as well as Walloon-Huguenot Protestant refugees named du Cler who had helped build Leiden’s famed textile trade. True to those roots, Maria remained Dutch Reformed throughout forty years of marriage to her Catholic husband — a quiet testament to devotion in an era of strict religious lines — spending her final years beside him on The Hague’s Hooftskade 34 until her death on August 18, 1917 at sixty-nine.",
    "sources": [
     "kopm",
     "kopd",
     "k1877",
     "e1848",
-    "e1917"
+    "e1917",
+    "hga_kop13",
+    "nl_geregr",
+    "nl_chol66"
    ],
    "born": "July 22, 1848",
    "died": "August 18, 1917",
@@ -3087,17 +3696,30 @@
    "gen": -4,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Schiedam on August 9, 1859 to Simon Bijl and Wijntje Prins, Pieter married Pieternella Cornelia Gijsen in his hometown on February 21, 1883. He spent his working life doing heavy labour and hauling cargo along the busy wharves as a Rotterdam dock worker (bootwerker).\n\nAfter fifty-eight years together, Pieter and Pieternella died in Rotterdam on the very same day — May 15, 1941, when he was eighty-one. His family’s South Holland roots, through the Bijl, den Ouden, Prins, and de Bruijn lines, stretch all the way back to the 1730s.",
+   "note": "Born in Schiedam on August 9, 1859 to Simon Bijl and Wijntje Prins, Pieter grew up in the smoky jenever capital known as “Black Nazareth,” beneath the sails of the tallest stone windmills in the world. After marrying Rotterdam-born Pieternella Cornelia Gijsen in Schiedam on February 21, 1883, he stepped straight into the greatest port boom in Dutch history. The opening of the Nieuwe Waterweg (New Waterway) ship canal in 1872 had linked Rotterdam directly to the North Sea, turning the city into a powerhouse for ocean-going steamships — and Pieter earned his bread as a Rotterdam dock worker (bootwerker), hauling heavy grain, coal, and cargo along the wharves in every kind of weather.\n\nOver the decades the family made homes in Schiedam, Delft, and Rotterdam’s seafaring Delfshaven quarter — including on Stuurmansstraat, literally “Steersman Street.” After fifty-eight years together, Pieter and Pieternella’s long partnership ended in a remarkable closing chapter: on May 15, 1941 — exactly one year after the Dutch surrender following the bombing of Rotterdam — the Rotterdamsch Nieuwsblad recorded both their deaths on the very same day, eighty-one-year-old Pieter passing first and seventy-eight-year-old Pieternella following him hours later as his widow, entered back-to-back in the city death register. Behind him lay South Holland roots — Bijl, den Ouden, Prins, and de Bruijn — stretching back to the 1730s.",
    "sources": [
     "kopm",
     "b1883",
     "b1859",
-    "b1941"
+    "b1941",
+    "delph_bijl41",
+    "srt_bijlgk",
+    "ade_bijlgk",
+    "nl_nww",
+    "nl_schiedam",
+    "nl_delfsh"
    ],
    "born": "August 9, 1859",
    "died": "May 15, 1941",
    "countries": [
     "NL"
+   ],
+   "images": [
+    {
+     "url": "/family-tree/media/schiedam-de-noord-windmill.jpg",
+     "caption": "The towering 1803 brick windmill De Noord overlooking the canals of Schiedam, the historic South Holland mill town where Pieter Bijl and his daughter Maria were both born.",
+     "credit": "Johan Bakker, Wikimedia Commons (2015, CC BY-SA 4.0)"
+    }
    ]
   },
   {
@@ -3111,12 +3733,17 @@
    "gen": -4,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Rotterdam on August 17, 1862 to Hermanus Gijsen and Pieternella Cornelia Schipper, she married Schiedam labourer Pieter Johannes Bijl in 1883 and built a long life beside him in Rotterdam’s bustling port neighbourhoods. After nearly six decades of marriage, she died in Rotterdam on May 15, 1941 at seventy-eight — the very same day as Pieter.\n\nHer roots ran deep through Rotterdam and neighbouring Hillegersberg, where her Gijsen (earlier Gijze and Gijsbers), Beekmeijer, Ivens, and Schipper forebears had lived since the 1760s.",
+   "note": "Born in Rotterdam on August 17, 1862 to Hermanus Gijsen and Pieternella Cornelia Schipper, Pieternella was just four years old when the devastating cholera epidemic of 1866 swept through Rotterdam’s crowded canals, claiming more than twelve hundred lives and forcing the city to build its first clean municipal waterworks eight years later. In February 1883 she married Schiedam dock worker Pieter Johannes Bijl, raising their family across Schiedam’s Prinsensteeg, Delft, and Rotterdam’s maritime Delfshaven district — living on Stuurmansstraat (“Steersman Street”) amid streets named for steersmen, sailmakers, and boatmen.\n\nAfter fifty-eight years at Pieter’s side, Pieternella could not bear to stay behind for long. On May 15, 1941 — one year to the day after the Dutch capitulation following the Rotterdam Blitz — she died at seventy-eight on the exact same day as Pieter, listed in the Rotterdamsch Nieuwsblad as his newly widowed wife and entered right beside him in the city death register. Her roots ran deep through Rotterdam and neighbouring Hillegersberg, where her Gijsen (earlier Gijze and Gijsbers), Beekmeijer, Ivens, and Schipper forebears had lived since the 1760s.",
    "sources": [
     "kopm",
     "b1883",
     "gi1862",
-    "gi1941"
+    "gi1941",
+    "delph_bijl41",
+    "srt_bijlgk",
+    "ade_bijlgk",
+    "nl_delfsh",
+    "nl_chol66"
    ],
    "born": "August 17, 1862",
    "died": "May 15, 1941",
@@ -3135,10 +3762,14 @@
    "gen": -2,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Breda on October 29, 1918, Jacobus was the second of at least four children of Alphonsus Geerts and Petronella van Oers. On May 20, 1944, he married Johanna in the border town of Baarle-Nassau while the Netherlands was still under German occupation — five months before the town was finally liberated that October.\n\nAfter the war, the family crossed the Atlantic to build a new life in Canada, keeping his father’s name alive through a son named Alphonse.",
+   "note": "Born in Breda on October 29, 1918 — just thirteen days before the guns fell silent at the end of the First World War — Jacobus was the second of at least four children of Alphonsus Geerts and Petronella van Oers, growing up near the bustle of Breda’s railway station and the landmark Three Horseshoes brewery on Ceresstraat. On May 20, 1944, he married Johanna in the border town of Baarle-Nassau while the Netherlands was still under German occupation.\n\nLiberation arrived in dramatic fashion that autumn. General Stanisław Maczek’s Polish 1st Armoured Division fought through Baarle-Nassau on October 3, 1944, and then outmanoeuvred the German defenders to liberate Breda without shelling the historic city on October 29, 1944 — Jacobus’s twenty-sixth birthday. In the years after the war, like nearly a hundred thousand other Dutch men and women seeking a fresh horizon, the family crossed the Atlantic to build a new life in Canada, keeping his father’s name alive through a son named Alphonse.",
    "sources": [
     "g1918",
-    "g1917"
+    "g1917",
+    "nl_maczek",
+    "nl_lib_br",
+    "nl_lib_bn",
+    "nl_can"
    ],
    "born": "October 29, 1918",
    "died": "",
@@ -3158,17 +3789,28 @@
    "gen": -3,
    "status": "confirmed",
    "living": false,
-   "note": "Born on August 28, 1893 in Baarle-Nassau — the famously quirky Brabant town woven through with Belgian enclaves — Alphonsus was working as a labourer when he married Petronella van Oers there at twenty-three in February 1917. By the time their first child arrived that August in Oudenbosch, he had become a customs officer (kommies).\n\nIn May 1918 he took a new post as a police officer in Breda, moving the young family to Ceresstraat 20 just months before Jacobus was born that October, and building a steady life in the city over the next two decades. Generations later, his grandson in Canada was named Alphonse in his honour.",
+   "note": "Born on August 28, 1893 in Baarle-Nassau, Alphonsus grew up along one of the strangest borders on earth — a Brabant town stitched through with twenty-two tiny Belgian exclaves where international boundary crosses literally cut across streets and front doors. When he married Petronella van Oers there in February 1917, the First World War had turned his quiet border town into a surreal flashpoint: just kilometres away, Germany’s lethal 2,000-volt electric “Wire of Death” (Dodendraad) sealed off occupied Belgium, while Belgian Baarle-Hertog remained the only scrap of unoccupied Belgian soil behind German lines — home to refugees, smugglers, and a secret forty-metre Allied radio mast smuggled in piece by piece under loads of vegetables.\n\nWithin months of his wedding, Alphonsus stepped directly onto that frontline as a Dutch customs officer (kommies). A local newspaper notice from August 1917 places the newlyweds in Roosendaal — the great wartime border railway junction where refugee trains and cross-border freight passed under tight Dutch watch — when their first son arrived in neighbouring Oudenbosch, famed for its miniature replica of Rome’s St. Peter’s Basilica. In May 1918, Alphonsus took a steady post as a police officer in Breda, moving the family to Ceresstraat 20 — steps from the railway station, leafy Valkenberg Park, and Brabant’s landmark Three Horseshoes (De Drie Hoefijzers) brewery — just months before Jacobus was born that October. Generations later, his grandson in Canada was named Alphonse in his honour.",
    "sources": [
     "g1893",
     "g1917",
     "o1917c",
     "g1918",
-    "g1918b"
+    "g1918b",
+    "delph_ag17",
+    "nl_baarle",
+    "nl_doden",
+    "nl_roos",
+    "nl_oudenb",
+    "nl_drie"
    ],
    "born": "August 28, 1893",
    "died": "",
    "images": [
+    {
+     "url": "/family-tree/media/dodendraad-border-1915.jpg",
+     "caption": "The electrified “Wire of Death” fence along the Belgian–Dutch border in 1915, where young customs officer Alphonsus Geerts kept watch during the First World War.",
+     "credit": "Nationaal Archief / Spaarnestad Photo (1915, Public Domain)"
+    },
     {
      "url": "/family-tree/media/baarle-nassau-1910.jpg",
      "caption": "Baarle-Nassau and Baarle-Hertog along the Alphenseweg, c. 1910 — Alphonsus Geerts’s birthplace and childhood village.",
@@ -3190,10 +3832,13 @@
    "gen": -3,
    "status": "confirmed",
    "living": false,
-   "note": "Born in the Brabant village of Rucphen on November 20, 1890 to Jacobus van Oers and Dimphina Vergouwen, Petronella carried the name of an older sister who had died as a baby the year before. She married Alphonsus Geerts in Baarle-Nassau in February 1917 before making a home with him in Oudenbosch and Breda.\n\nHer mother’s and father’s families — van Oers, Vergouwen, and Oonincx — had lived in Rucphen and neighbouring Etten-Leur since at least the 1760s, a world so close-knit that her parents were second cousins whose family lines looped back to the same village couple.",
+   "note": "Born in the Brabant village of Rucphen on November 20, 1890 to Jacobus van Oers and Dimphina Vergouwen, Petronella carried the name of an older sister who had died as a baby the year before. Nineteenth-century Rucphen sat amid vast, windswept sandy heathlands near the Belgian frontier — countryside famous in local memory for nighttime “poverty smuggling” (armoedesmokkel) of coffee, sugar, and tobacco across dark heath tracks. There was a touch of borderland irony, then, when Petronella married Baarle-Nassau customs officer and future Breda policeman Alphonsus Geerts in February 1917, right in the tense middle of the First World War.\n\nA local newspaper announcement from August 1917 places the young couple in the border railway town of Roosendaal when their first child was born nearby in Oudenbosch — under the soaring dome of the town’s miniature St. Peter’s Basilica — before they settled into a long city life on Ceresstraat in Breda. Behind Petronella stood generations of deeply rooted village life: her van Oers, Vergouwen, and Oonincx families had lived in Rucphen and neighbouring Etten-Leur since at least the 1760s, a world so close-knit that her parents were second cousins whose family lines looped back to the same village couple.",
    "sources": [
     "g1917",
-    "o1890"
+    "o1890",
+    "delph_ag17",
+    "nl_rucphen",
+    "nl_oudenb"
    ],
    "born": "November 20, 1890",
    "died": "",
@@ -3212,11 +3857,15 @@
    "gen": -4,
    "status": "confirmed",
    "living": false,
-   "note": "Born in the village of Alphen en Riel on April 25, 1866, Adriaan was a compact young man standing 1.65 metres tall (about five foot five) with an oval face, brown hair, and grey-blue eyes when he was called up at twenty. He spent seven years serving in the Dutch 3rd Infantry Regiment at the Bergen op Zoom barracks (1886–1893), and while still in uniform had to get his commanding officer’s written permission to marry Adriana Cornelia Jansen in 1891.\n\nAfter his military service, he settled down as a labourer in Baarle-Nassau, where he became the first person in this branch of the Geerts family able to sign his own name. Widowed in 1927, he lived on in Baarle-Nassau until December 6, 1946, reaching the age of eighty.",
+   "note": "Born in the village of Alphen en Riel on April 25, 1866, Adriaan was a compact young man standing 1.65 metres tall (about five foot five) with an oval face, brown hair, and grey-blue eyes when he was called up at twenty. For seven years (1886–1893) he served in the Dutch 3rd Infantry Regiment at Bergen op Zoom, quartered in the extraordinary Markiezenhof — Europe’s oldest late-Gothic city palace, built for feudal marquises centuries earlier and repurposed as the town’s military barracks. Still in uniform in 1891, he had to obtain his commanding officer’s written permission to marry Adriana Cornelia Jansen.\n\nAfter leaving the barracks, Adriaan settled as a labourer in Baarle-Nassau along the route of the cross-border Bels Lijntje railway, becoming the first person in this branch of the Geerts family able to sign his own name. In the spring of 1917 — with the First World War’s electric border fence humming nearby — he walked both of his children down the aisle in Baarle-Nassau just three months apart (Alphonsus in February, Maria Louisa in May). Widowed in 1927, he lived to eighty, witnessing Baarle-Nassau’s liberation by Polish armoured troops in October 1944 before passing away on December 6, 1946.",
    "sources": [
     "g1891",
     "g1946",
-    "g1886m"
+    "g1886m",
+    "nl_markiez",
+    "bhi_mlg17",
+    "nl_bels",
+    "nl_lib_bn"
    ],
    "born": "April 25, 1866",
    "died": "December 6, 1946",
@@ -3242,10 +3891,13 @@
    "gen": -4,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Baarle-Nassau around 1850 to Johannes Baptist Jansen and Petronella Stoops, Adriana married Adriaan Cornelis Geerts in 1891 at about forty — sixteen years older than her young soldier husband. In quick succession they welcomed a daughter, Maria Louisa, in 1892 and son Alphonsus when Adriana was forty-two, before she passed away on August 3, 1927 at the age of seventy-six.\n\nHer family had deep Brabant roots: her Jansen, Verharen, and Stoops ancestors had lived in Baarle-Nassau and neighbouring Alphen since at least 1738.",
+   "note": "Born in Baarle-Nassau around 1850 to Johannes Baptist Jansen and Petronella Stoops, Adriana spent her entire life in the famously tangled border town where twenty-two Belgian enclaves weave through Dutch streets — and where, from 1867 onward, the international Bels Lijntje (“Belgian Line”) steam railway zigzagged across the Dutch–Belgian frontier nine times right through her village. At about forty, she married twenty-four-year-old soldier Adriaan Cornelis Geerts in 1891, welcoming daughter Maria Louisa in 1892 and son Alphonsus when Adriana was forty-two.\n\nIn her later years she watched the First World War turn quiet Baarle into a world of border guards, smugglers, and Belgium’s secret radio mast — yet spring 1917 still brought a season of joy when both of her children married in Baarle-Nassau just three months apart. She passed away on August 3, 1927 at seventy-six, backed by deep Brabant roots: her Jansen, Verharen, and Stoops ancestors had lived in Baarle-Nassau and neighbouring Alphen since at least 1738.",
    "sources": [
     "g1891",
-    "g1927"
+    "g1927",
+    "bhi_mlg17",
+    "nl_baarle",
+    "nl_bels"
    ],
    "born": "About 1850",
    "died": "August 3, 1927",
@@ -3264,10 +3916,11 @@
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Alphen en Riel on July 28, 1835 to an unmarried twenty-two-year-old mother, Elisabeth Geerts, Henricus never had a father’s name entered for him — even at his wedding thirty years later, the line for his father was left blank. Because he grew up with his mother’s surname, the Geerts name came down to Eric through Elisabeth’s side of the family.\n\nAs a teenager Henricus worked as a farmhand for a local shopkeeper in Alphen, and he spent his adult life as a village labourer. He married Petronella Verheijen in June 1865, but his life was cut short when he died on June 17, 1878 at just forty-two.",
+   "note": "Born in Alphen en Riel on July 28, 1835 to an unmarried twenty-two-year-old mother, Elisabeth Geerts, Henricus never had a father’s name entered for him — even at his wedding thirty years later, the line for his father was left blank. Because he grew up with his mother’s surname, the Geerts name came down to Eric through Elisabeth’s side of the family.\n\nGrowing up in quiet rural Brabant just as the modern Dutch–Belgian border was being drawn (1839–1843), Henricus worked as a teenager as a farmhand for an Alphen shopkeeper and spent his adult life as a village labourer. He married Petronella Verheijen in June 1865 — and just two years later watched the steam age arrive right on Alphen’s doorstep when the Bels Lijntje international railway from Tilburg to Turnhout opened through the village in October 1867. His life was cut short when he died on June 17, 1878 at just forty-two.",
    "sources": [
     "g1835",
-    "g1865"
+    "g1865",
+    "nl_bels"
    ],
    "born": "July 28, 1835",
    "died": "June 17, 1878",
@@ -3286,12 +3939,14 @@
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Alphen en Riel on September 19, 1832 to Adriaan Verheijen and Belgian-born Adriana Maria Verhoeven of nearby Baarle-Hertog, Petronella married Henricus Geerts on June 8, 1865. Widowed at forty-five when Henricus died young, she lived out the rest of her days in Alphen en Riel, passing away on December 14, 1901 at sixty-nine.\n\nHer family story reflects how effortlessly life moved across the Brabant–Antwerp border, with her Verheijen, van Tilborg, and Verhoeven ancestors living between Alphen and Baarle-Hertog since 1748.",
+   "note": "Born in Alphen en Riel on September 19, 1832 to Adriaan Verheijen and Belgian-born Adriana Maria Verhoeven of nearby Baarle-Hertog, Petronella arrived in the middle of the Belgian Revolution of the 1830s — the very upheaval that turned what had been a simple country walk between her parents’ villages into a formal international frontier. She married Henricus Geerts on June 8, 1865, and two years later saw the new Bels Lijntje steam railway link Alphen directly southward into Belgium.\n\nWidowed at forty-five when Henricus died young, Petronella lived out the rest of her days in Alphen en Riel under the shadow of the village’s medieval church tower, passing away on December 14, 1901 at sixty-nine. Her family story reflects how effortlessly life moved across the Brabant–Antwerp border, with her Verheijen, van Tilborg, and Verhoeven ancestors living between Alphen and Baarle-Hertog since 1748.",
    "sources": [
     "g1865",
     "g1891",
     "v1832",
-    "v1901"
+    "v1901",
+    "nl_bels",
+    "nl_alphenk"
    ],
    "born": "September 19, 1832",
    "died": "December 14, 1901",
@@ -3310,13 +3965,14 @@
    "gen": -6,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Alphen en Riel on June 24, 1813 to village tailor Peeter Geerts and Elisabeth Lamijn, Elisabeth grew up in the family home right beside the village church. At twenty-two, while working as a labourer, she gave birth to her son Henricus on July 28, 1835 “in the house of her parents, here by the church” — and by raising him under her own surname, she became the reason the Geerts name carried on.\n\nShe later married Christiaan Bierens, welcoming more children between 1839 and 1849, and lived a long life in Alphen before passing away on February 9, 1898 at eighty-four.",
+   "note": "Born in Alphen en Riel on June 24, 1813 to village tailor Peeter Geerts and Elisabeth Lamijn, Elisabeth arrived in the final months of Napoleon’s French Empire — just five months before French rule collapsed and the modern Dutch monarchy was born. That timing made her the very first generation of this Geerts branch recorded in the new secular civil registry (Burgerlijke Stand) Napoleon had introduced in 1811, preserving the exact words of her life on paper.\n\nGrowing up in the family cottage right beside the village church, she was working as a twenty-two-year-old labourer when she gave birth to her son Henricus on July 28, 1835 “in the house of her parents, here by the church” — and by raising him under her own surname, she became the reason the Geerts name endured all the way to Canada. She later married Christiaan Bierens, welcoming more children between 1839 and 1849, and lived a full life in Alphen before passing away on February 9, 1898 at eighty-four.",
    "sources": [
     "g1898",
     "g1835",
     "g1826",
     "g1813",
-    "g1835r"
+    "g1835r",
+    "nl_burgst"
    ],
    "born": "June 24, 1813",
    "died": "February 9, 1898",
@@ -3335,12 +3991,14 @@
    "gen": -7,
    "status": "confirmed",
    "living": false,
-   "note": "Baptised in Alphen on April 4, 1781, Peeter was the son of Antonius Geerts and Eva van Riel. Following in his father’s footsteps as a village tailor, he made his home beside the Alphen church, marrying Elisabeth Lamijn in January 1803 and raising a lively household of eight children.\n\nPeeter died in Alphen on March 28, 1839 at fifty-seven, leaving Elisabeth — who was then working as a day labourer — to carry the family forward.",
+   "note": "Baptised in Alphen on April 4, 1781, Peeter was the son of Antonius Geerts and Eva van Riel. He was born into the world of Staats-Brabant, when the Protestant Dutch Republic barred Catholics from their historic village churches and forced congregations to gather quietly inside discreet “barn churches” (schuurkerken). That history explains the striking double ceremony of his wedding day: when he married Elisabeth Lamijn on January 30, 1803 under the Batavian Republic, the couple had to take their vows twice in a single day — first before the local civil court (schepenbank) to make the union legal, and then before the Catholic priest for the sacrament.\n\nFollowing in his father’s footsteps as a village tailor, Peeter made his home right beside the Alphen church and raised a lively household of eight children. He died in Alphen on March 28, 1839 at fifty-seven, leaving Elisabeth — who was then working as a day labourer — to carry the family forward.",
    "sources": [
     "g1781",
     "g1803",
     "g1826",
-    "g1839"
+    "g1839",
+    "nl_staats",
+    "nl_schuil"
    ],
    "born": "April 4, 1781",
    "died": "March 28, 1839",
@@ -3366,7 +4024,7 @@
    "gen": -7,
    "status": "confirmed",
    "living": false,
-   "note": "Baptised Maria Elisabeth Laming in the Brabant village of Hulsel on January 2, 1781, she was the daughter of Petrus Laming — who died when she was just two — and Elisabeth van der Aa, whose own parents were Dirk van der Aa and Helena de Kort. On January 30, 1803, she married tailor Peeter Geerts in Alphen, taking her vows both before the local court and in the Catholic church on the very same day.\n\nShe and Peeter raised eight children beside the Alphen church, where she worked as a day labourer in later years. Outliving her husband by nearly twenty-five years, she died in Alphen on January 21, 1864 in her early eighties.",
+   "note": "Baptised Maria Elisabeth Laming on January 2, 1781 in Hulsel — one of the storied “Eight Beatitudes” (Acht Zaligheden), a cluster of ancient sandy-heathland villages in the Brabant Kempen first recorded in the year 710 — she was the daughter of Petrus Laming, who died when she was just two, and Elisabeth van der Aa, whose own parents were Dirk van der Aa and Helena de Kort. Leaving the quiet Kempen heaths as a young woman, she married tailor Peeter Geerts in Alphen on January 30, 1803, taking her vows both before the local civil court and in the Catholic church on the very same day, as Brabant law still required of Catholic couples.\n\nShe and Peeter raised eight children beside the Alphen church, where she worked as a day labourer in later years. Outliving her husband by nearly twenty-five years, she died in Alphen on January 21, 1864 in her early eighties.",
    "sources": [
     "g1803",
     "g1826",
@@ -3375,7 +4033,10 @@
     "l1822",
     "l1803c",
     "l1803b",
-    "l1805b"
+    "l1805b",
+    "nl_hulsel",
+    "nl_staats",
+    "nl_schuil"
    ],
    "born": "Baptized January 2, 1781",
    "died": "January 21, 1864",
@@ -3394,11 +4055,15 @@
    "gen": -8,
    "status": "confirmed",
    "living": false,
-   "note": "Born on February 10, 1740 in Wortel — a quiet village just over today’s Belgian border — Antonius worked as a tailor, passing his trade down to his son Peeter. On November 10, 1769, he married Eva van Riel in the nearby Dutch village of Alphen, where they welcomed eight children between 1771 and 1785 and planted the Geerts family for generations to come.\n\nThough his own parents’ names have not survived, Antonius lived a remarkably long life. Outliving Eva by almost forty years, he spent his final chapter beside the Alphen church in the home of his daughter Adriana and her family, passing away on August 8, 1828 at eighty-eight.",
+   "note": "Born on February 10, 1740 in Wortel — a quiet village just across today’s Belgian border — Antonius worked as a tailor, passing his trade down to his son Peeter. On November 10, 1769, he married Eva van Riel in the nearby Dutch village of Alphen, where they welcomed eight children between 1771 and 1785 and planted the Geerts family for generations to come.\n\nThough his own parents’ names have not survived, Antonius’s remarkable eighty-eight-year lifespan bridged an era of staggering upheaval. He lived through the 1794 French Revolutionary invasion of Brabant, Napoleon’s annexation of the Netherlands (1810–1813) — which created the very civil death registry that preserves his passing — and the union of Belgium and the Netherlands in 1815. In 1822, when Antonius was eighty-two, King William I even transformed the moorlands of his birthplace into Wortel-Kolonie, a pioneering agricultural community for the urban poor that is today a UNESCO World Heritage site (Colonies of Benevolence). Outliving Eva by almost forty years, Antonius spent his final chapter beside Alphen’s Sint-Willibrorduskerk — whose Gothic tower from 1500 still stands today, having survived even the October 1944 fighting that shattered the church nave — in the home of his daughter Adriana, passing away on August 8, 1828.",
    "sources": [
     "g1769",
     "g1826a",
-    "g1828"
+    "g1828",
+    "nl_wortel",
+    "nl_alphenk",
+    "nl_staats",
+    "nl_burgst"
    ],
    "born": "February 10, 1740",
    "died": "August 8, 1828",
@@ -3430,11 +4095,14 @@
    "gen": -8,
    "status": "confirmed",
    "living": false,
-   "note": "Baptised in Alphen on December 16, 1745, Eva was the daughter of Petrus van Riel and Adriana Pijnenborg — parents who stayed close enough to stand as godparents for her first two children in 1771 and 1773. She married Belgian-born tailor Antonius Geerts in Alphen on November 10, 1769, and was laid to rest in her home village on September 10, 1789, at forty-three.\n\nThrough Eva, this branch of the family reaches its deepest known roots in Brabant: her van Riel and Pijnenborgh forebears lived in Alphen as far back as June 12, 1708, when Paulus Pijnenborgh married Anna Cornelis Stoops.",
+   "note": "Baptised in Alphen on December 16, 1745, Eva was the daughter of Petrus van Riel and Adriana Pijnenborg — parents who stayed close enough to stand as godparents for her first two children in 1771 and 1773. She lived her whole life in the old world of Staats-Brabant, when local Catholics worshipped quietly in discreet barn churches while the village’s medieval stone church belonged to the small Reformed congregation. She married Belgian-born tailor Antonius Geerts in Alphen on November 10, 1769, and was laid to rest in her home village on September 10, 1789, at forty-three — just two months after the storming of the Bastille in Paris, and five years before French Revolutionary armies swept into Brabant and ended the old order forever.\n\nThrough Eva, this branch of the family reaches its deepest known roots in Brabant: her van Riel and Pijnenborgh forebears lived in Alphen as far back as June 12, 1708, when Paulus Pijnenborgh married Anna Cornelis Stoops.",
    "sources": [
     "g1769",
     "r1745",
-    "r1789d"
+    "r1789d",
+    "nl_staats",
+    "nl_schuil",
+    "nl_alphenk"
    ],
    "born": "Baptized December 16, 1745",
    "died": "Buried September 10, 1789",
@@ -3584,12 +4252,14 @@
     "IE",
     "EN"
    ],
-   "note": "Born in Ireland around 1834, Mary Jane grew up in Liverpool’s Vauxhall Irish quarter as the daughter of porter Patrick Muldoon and his wife Bridget of Cavendish Street. She married hairdresser Hugh Malone (then spelled Maloney) at St. Peter’s in Liverpool on January 20, 1851, with Thomas and Sarah Gardiner standing as witnesses, and baptised their daughter Margaret at St. Anthony’s Roman Catholic Church the following March. Still living with Hugh at 21 Blackstone Street in 1861, she passed her maiden name down in family memory — explaining why later family trees remembered Margaret as a Muldoon.",
+   "note": "Born in Ireland around 1834, Mary Jane grew up on Cavendish Street in Liverpool’s Vauxhall Irish quarter as the daughter of porter Patrick Muldoon and his wife Bridget. Still teenagers under twenty-one, she and Gay Street hairdresser Hugh Malone (then spelled Maloney) married on January 20, 1851 at St. Peter’s Church on Church Street — Liverpool’s old 1704 parish pro-cathedral where countless Irish Catholic couples held legally recognized weddings before baptising their children at St. Anthony’s on Scotland Road. That is where Mary Jane brought baby Margaret in March 1852.\n\nBy 1861 she and Hugh were raising three Liverpool-born daughters — schoolgirls Margaret (nine) and Mary Ann (four), and baby Ellen (one) — at 21 Blackstone Street, a lively dockside tradesmen’s street right beside Bramley-Moore Dock where a bookkeeper lived next door at number 23 alongside stevedores, joiners, a blacksmith, and a corner chemist. Mary Jane passed her maiden name down so strongly in family memory that later generations remembered Margaret as a Muldoon.",
    "sources": [
     "lan_1851m",
     "lan_1852b",
     "fc_liv61",
-    "sp_mm_d"
+    "sp_mm_d",
+    "liv_stpet",
+    "gore60_bl"
    ],
    "born": "About 1834",
    "died": ""
@@ -3632,10 +4302,13 @@
    "countries": [
     "IE"
    ],
-   "note": "A stonemason of Irish roots and the father of Liverpool hairdresser Hugh Malone, who married Mary Jane Muldoon at St. Peter’s in Liverpool on January 20, 1851. Edward stands at the head of this Liverpool-and-Belfast Malone line whose granddaughter Margaret later settled in Glasgow.",
+   "note": "A stonemason of Irish roots, Edward stands at the head of the Malone family whose story ran from Liverpool and Belfast to Glasgow and Toronto. In January 1851, his teenaged son Hugh — a young hairdresser on Gay Street — married Mary Jane Muldoon at St. Peter’s Church in Liverpool.\n\nEdward practised his craft during the greatest stonework boom in Liverpool’s history: right below his family’s Vauxhall neighbourhood, dock engineer Jesse Hartley (himself a former stonemason) was opening the massive granite-and-sandstone Stanley and Bramley-Moore Docks in 1848, while uphill from Scotland Road teams of masons were dressing pale Darley Dale sandstone for the monumental neoclassical columns of St. George’s Hall. Almost a decade later, a Bernard Malone was still cutting hair at 4 Gay Street, hinting at how tightly the family held to that corner of Liverpool.",
    "sources": [
     "lan_1851m",
-    "sp_mm_d"
+    "sp_mm_d",
+    "gore60_m",
+    "liv_stgh",
+    "liv_stpet"
    ],
    "born": "",
    "died": ""
@@ -3655,11 +4328,14 @@
     "IE",
     "EN"
    ],
-   "note": "Patrick worked as a porter in Liverpool’s Vauxhall district, living with his wife Bridget on Cavendish Street in the heart of the city’s Irish quarter. In January 1851 he saw his daughter Mary Jane marry hairdresser Hugh Malone at St. Peter’s, and by December that same year his new son-in-law was standing as godfather at St. Anthony’s Roman Catholic Church for Patrick and Bridget’s baby daughter, Sarah.",
+   "note": "Patrick worked as a porter in Liverpool’s Vauxhall district, living with his wife Bridget on Cavendish Street in the heart of the city’s Irish quarter. Only a ten-minute walk west lay Clarence Dock — the steamship landing where roughly 300,000 Irish Famine refugees stepped ashore in 1847 — and the bustling northern quays where porters weighed, marked, and hauled heavy cotton bales and cargo off the ships for precarious daily wages.\n\nPublic-health pioneer Dr. William Henry Duncan, appointed Britain’s first Medical Officer of Health in January 1847, noted that over half of Vauxhall’s families lived in crowded courts or cellars and roughly one in every twenty-seven caught fever each year. Amid those hard times, Patrick gave away his teenaged daughter Mary Jane to young hairdresser Hugh Malone in January 1851 — a trade shared nearby on Great Crosshall Street by a fellow Muldoon — and that December watched Hugh stand as godfather to Patrick and Bridget’s newborn daughter, Sarah, at St. Anthony’s Roman Catholic Church.",
    "sources": [
     "lan_1851m",
     "lan_1851s",
-    "sp_mm_d"
+    "sp_mm_d",
+    "liv_clar",
+    "duncan43_v",
+    "gore60_mu"
    ],
    "born": "",
    "died": ""
@@ -3679,10 +4355,12 @@
     "IE",
     "EN"
    ],
-   "note": "Wife of porter Patrick Muldoon, Bridget made her home on Cavendish Street in Liverpool’s Vauxhall Irish quarter. In December 1851, she and Patrick brought their baby daughter Sarah to St. Anthony’s Roman Catholic Church to be baptised, with their son-in-law Hugh Malone standing as godfather.",
+   "note": "Wife of Vauxhall porter Patrick Muldoon, Bridget kept house on Cavendish Street during the turbulent years right after the 1847 Irish Famine flooded Liverpool’s north end. Just uphill stood St. Anthony’s Roman Catholic Church on Scotland Road, whose priests had risked — and ten across Liverpool lost — their lives tending fever-stricken Irish families during “Black ’47.”\n\nIn January 1851 Bridget saw her teenaged daughter Mary Jane wed hairdresser Hugh Malone, and that December she and Patrick carried their own newborn daughter Sarah to St. Anthony’s font with son-in-law Hugh standing as godfather. Three months later Mary Jane’s baby Margaret was baptised in the very same church, making grandmother Bridget’s baby Sarah just three months older than her niece.",
    "sources": [
     "lan_1851s",
-    "sp_mm_d"
+    "sp_mm_d",
+    "liv_clar",
+    "duncan43_v"
    ],
    "born": "",
    "died": ""
@@ -3701,11 +4379,17 @@
    "countries": [
     "SC"
    ],
-   "note": "Born in Glasgow around 1850 to George Logan and Agnes Robb, Charles worked as a carter along Green Street and Bell Street in the city’s busy East End. On May 19, 1871, at twenty-one, he married eighteen-year-old seamstress Rose Ann Quigley in Glasgow. Four months later they welcomed their daughter Alice in the High Church district, going on to raise Alice alongside younger children Charles, Mary, Hugh, and Sarah in neighbouring Calton.",
+   "note": "Born in Glasgow around 1850 to George Logan and Agnes Robb, Charles spent his early childhood at 7 Vinegar Hill Street in Camlachie with his mother and older siblings James, Martha, and George. In the 1870s he worked as a carter along Green Street and Bell Street in Glasgow’s bustling East End — right in the heart of Calton, a proud old weavers’ burgh famous for its 1787 weavers’ strike and packed tenements. Even as railways laced across the city, Glasgow’s factories, timber yards, coal depots, and Clyde docks still ran on horsepower; by the turn of the century, the city centre was ringed with huge stables housing hundreds of draught horses to haul heavy loads down narrow cobbled lanes.\n\nOn May 19, 1871, at twenty-one, Charles married eighteen-year-old seamstress Rose Ann Quigley in Glasgow. Four months later they welcomed their daughter Alice in the High Church district, going on to raise Alice alongside younger children Charles, Mary, Hugh, and Sarah in neighbouring Calton.",
    "sources": [
     "fs_clm",
     "fs_alb",
-    "sp_cl_81c"
+    "sp_cl_81c",
+    "sp_al_51c",
+    "fc_cl51",
+    "si_cl73",
+    "si_cl78",
+    "gla_calton",
+    "gla_roads"
    ],
    "born": "About 1850, Glasgow, Scotland",
    "died": ""
@@ -3715,7 +4399,7 @@
    "name": "Rose Ann Quigley",
    "relation": "3x great-grandmother",
    "tag": "Glasgow seamstress",
-   "dates": "c. 1853–?",
+   "dates": "c. 1853–1927",
    "line": "connelly",
    "x": 1034,
    "gen": -5,
@@ -3724,17 +4408,19 @@
    "countries": [
     "SC"
    ],
-   "note": "Born in Glasgow around 1853 to Daniel Quigley and Mary Robertson, Rose Ann worked as a seamstress on Portland Street before marrying twenty-one-year-old carter Charles Logan on May 19, 1871 at the age of eighteen. Together they raised their daughter Alice and younger children Charles, Mary, Hugh, and Sarah in Glasgow’s High Church and Calton districts. Decades later, a widowed Mrs. Rose Logan was living on Crown Street — quite possibly the same Rose Ann, still close to her old Glasgow neighbourhood.",
+   "note": "Born in Glasgow around 1853 to Daniel Quigley and Mary Robertson, Rose Ann worked as a seamstress on Portland Street before marrying twenty-one-year-old carter Charles Logan on May 19, 1871 at the age of eighteen. Her trade was transforming right beside her: just two years earlier, in 1869, the Singer Manufacturing Company had opened its very first overseas sewing-machine factory just blocks away on James Street in Bridgeton, drawn by Glasgow’s deep pool of skilled textile workers.\n\nWorking-class mothers like Rose Ann raised large families in compact one- and two-room sandstone tenement flats with shared stairs and wash-houses — homes kept fiercely clean through sheer pride and grit. Together she and Charles raised Alice, Charles, Mary, Hugh, and Sarah across High Church and Calton. Outliving her daughter Alice by fourteen years, Rose Ann spent her final years in Springburn — Glasgow’s booming locomotive district and the very neighbourhood where Alice had died — passing away there in 1927 at seventy-one.",
    "sources": [
     "fs_clm",
     "fs_alb",
     "sp_cl_81c",
     "sp_al_d",
+    "sp_raq_d",
     "si_rq76",
-    "vr13_470"
+    "gla_singer",
+    "gla_spring"
    ],
    "born": "About 1853, Glasgow, Scotland",
-   "died": ""
+   "died": "1927, Springburn, Glasgow, Scotland"
   },
   {
    "id": "george-logan",
@@ -3750,9 +4436,16 @@
    "countries": [
     "SC"
    ],
-   "note": "The father of Glasgow carter Charles Logan and husband of Agnes Robb, George is remembered through his son’s May 1871 wedding in Glasgow, anchoring this branch of the Logan family in nineteenth-century Scotland.",
+   "note": "Husband of Agnes Robb and father of Glasgow carter Charles Logan, George anchored this branch of the Logan family in Glasgow’s industrial East End before he was already absent or gone by 1851, when Agnes was raising their young family at 7 Vinegar Hill Street in Camlachie.\n\nCamlachie had begun as a quiet weaving village before coal pits, iron foundries, and chemical plants turned it into a smoky corridor along the Gallowgate. Vinegar Hill itself took its quirky name from D. King & Co.’s vinegar and chemical works operating right there in 1851 alongside William Steven’s Vinegar Hill Brickworks supplying red brick for Glasgow’s booming tenements. Two decades later, after the city banned travelling fairs from Glasgow Green, Vinegarhill became famous across Scotland as the winter quarters of the Glasgow Fair showpeople — complete with George Green’s fairground “Scenic Railway” and a Mission to Caravan Dwellers right beside the old lane.",
    "sources": [
-    "fs_clm"
+    "fs_clm",
+    "sp_al_51c",
+    "fc_cl51",
+    "gla_caml",
+    "gla_dir51",
+    "gla_vhbrick",
+    "gla_vhill",
+    "vr13_vh"
    ],
    "born": "",
    "died": ""
@@ -3762,7 +4455,7 @@
    "name": "Agnes Robb",
    "relation": "4x great-grandmother",
    "tag": "Mother of Charles Logan",
-   "dates": "",
+   "dates": "c. 1821–1864",
    "line": "connelly",
    "x": 722,
    "gen": -6,
@@ -3771,19 +4464,25 @@
    "countries": [
     "SC"
    ],
-   "note": "The mother of Glasgow carter Charles Logan and wife of George Logan, Agnes is remembered through her son’s May 1871 wedding in Glasgow, carrying the Scottish Robb name into Eric’s Connelly line.",
+   "note": "Born around 1821 to a Robb father and a mother whose maiden name was Johnston, Agnes married George Logan and raised a lively East End family — James, Martha, George, and youngest son Charles. By 1851 she was heading the household on her own at 7 Vinegar Hill Street in Camlachie, surrounded by the smoke of local coal pits, iron foundries, D. King & Co.’s vinegar works, and the Vinegar Hill Brickworks turning out red brick for Glasgow’s booming tenements.\n\nShe passed away in Glasgow’s High Church district in 1864 at just forty-three, seven years before her son Charles married Rose Ann Quigley and carried the Robb name forward into Eric’s Connelly line.",
    "sources": [
-    "fs_clm"
+    "fs_clm",
+    "sp_ar_d",
+    "sp_al_51c",
+    "fc_cl51",
+    "gla_caml",
+    "gla_dir51",
+    "gla_vhbrick"
    ],
-   "born": "",
-   "died": ""
+   "born": "About 1821",
+   "died": "1864, High Church, Glasgow, Scotland"
   },
   {
    "id": "daniel-quigley",
    "name": "Daniel Quigley",
    "relation": "4x great-grandfather",
    "tag": "Father of Rose Ann Quigley",
-   "dates": "",
+   "dates": "c. 1821–1875",
    "line": "connelly",
    "x": 930,
    "gen": -6,
@@ -3792,19 +4491,26 @@
    "countries": [
     "SC"
    ],
-   "note": "The father of Glasgow seamstress Rose Ann Quigley and husband of Mary Robertson, Daniel is remembered through his daughter’s May 1871 wedding to Charles Logan in Glasgow.",
+   "note": "Born around 1821 to a Quigley father and a mother whose maiden name was Ramsay, Daniel married Mary Robertson on May 8, 1846 at St. Andrew’s Catholic Church in Glasgow — the historic cathedral parish beside the Clyde. Together they raised Rose Ann and at least six younger children (Andrew, Daniel, twins Daniel and Mary, John Wilson, and Amelia) across Calton and High Church.\n\nIn the year of his wedding, a twenty-one-year-old labourer named Daniel Quigley was living on Old Wynd off the Trongate — one of the oldest and most overcrowded medieval lanes in Glasgow, running south to the Bridgegate and crammed with towering stone tenements, soap and candle works, rag dealers, and narrow sunless courtyards. Conditions in the Wynds grew so dire that in 1866 the city won sweeping powers to clear the entire district, commissioning photographer Thomas Annan (1868–1871) to capture the doomed closes on glass plates before demolition crews swept every dwelling away. Daniel outlived Mary by eight years, dying in Blackfriars in 1875 at fifty-four.",
    "sources": [
-    "fs_clm"
+    "fs_clm",
+    "sp_dq_mr_m",
+    "sp_dq_61c",
+    "sp_dq_71c",
+    "sp_dq_d",
+    "si_dq46",
+    "annan_gla",
+    "vr13_ow"
    ],
-   "born": "",
-   "died": ""
+   "born": "About 1821",
+   "died": "1875, Blackfriars, Glasgow, Scotland"
   },
   {
    "id": "mary-robertson",
    "name": "Mary Robertson",
    "relation": "4x great-grandmother",
    "tag": "Mother of Rose Ann Quigley",
-   "dates": "",
+   "dates": "c. 1825–1867",
    "line": "connelly",
    "x": 1138,
    "gen": -6,
@@ -3813,12 +4519,18 @@
    "countries": [
     "SC"
    ],
-   "note": "The mother of Glasgow seamstress Rose Ann Quigley and wife of Daniel Quigley, Mary is remembered through her daughter’s May 1871 wedding to Charles Logan in Glasgow.",
+   "note": "Born around 1825 to a Robertson father and a mother whose maiden name was Ogilvie, Mary married Daniel Quigley on May 8, 1846 at St. Andrew’s Catholic Church in Glasgow. Working hard as a washerwoman in central Glasgow’s packed tenement closes around Old Wynd, Calton, and High Church, she raised seamstress Rose Ann alongside six younger children — Andrew, Daniel, twins Daniel and Mary, John Wilson, and Amelia.\n\nHer neighbourhood of steep medieval lanes and shared stone courtyards was the very world Thomas Annan photographed on glass plates just as demolition began in the late 1860s. Mary passed away in High Church in 1867 at forty-two — the very same year her youngest daughter Amelia was born — four years before Rose Ann married Charles Logan.",
    "sources": [
-    "fs_clm"
+    "fs_clm",
+    "sp_dq_mr_m",
+    "sp_dq_61c",
+    "sp_mr_d",
+    "si_mq60",
+    "annan_gla",
+    "vr13_ow"
    ],
-   "born": "",
-   "died": ""
+   "born": "About 1825",
+   "died": "1867, High Church, Glasgow, Scotland"
   }
  ],
  "unions": [
@@ -4042,19 +4754,14 @@
   {
    "partners": [
     "john-connelly-sr",
-    "rose-marne"
+    "bridget-connelly"
    ],
    "children": [
     "francis-connelly"
    ],
    "line": "connelly",
    "others": [
-    "Elisabeth (1862–1863)",
-    "Thomas (born 1864)",
-    "John (born 1867)",
-    "James (born 1869)",
-    "Mary (1872–1873)",
-    "Peter (born 1874)"
+    "Ellen (born 1880)"
    ]
   },
   {
@@ -4106,10 +4813,9 @@
     "Jeremiah (1869–1892)",
     "Mary Watt (1870–1925)",
     "Benjamin (1873–1886)",
-    "Josiah (1875–1928)",
+    "Joshua (1875–1928)",
     "Elisha (1878–1947)",
-    "Annie Watt (1881–1938)",
-    "Annie Elizabeth (1885–1956)"
+    "Annie (1881–1938)"
    ]
   },
   {
@@ -4452,7 +5158,12 @@
    "children": [
     "charles-logan"
    ],
-   "line": "connelly"
+   "line": "connelly",
+   "others": [
+    "James (born c. 1838)",
+    "Martha (born c. 1840)",
+    "George (born c. 1846)"
+   ]
   },
   {
    "partners": [
@@ -4462,7 +5173,15 @@
    "children": [
     "rose-ann-quigley"
    ],
-   "line": "connelly"
+   "line": "connelly",
+   "others": [
+    "Andrew (born 1855)",
+    "Daniel (born 1857)",
+    "Daniel (born 1862)",
+    "Mary (born 1862)",
+    "John Wilson (born 1865)",
+    "Amelia (born 1867)"
+   ]
   }
  ]
 }

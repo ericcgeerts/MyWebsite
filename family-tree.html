@@ -1343,23 +1343,23 @@ a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
 const CW=168,CH=96,ROW=196,SQ=1.0,PX=80,TOP=84,END=140,NS='http://www.w3.org/2000/svg',$=s=>document.querySelector(s);
 const NEAR=.82,FAR=.58,FEATURED=[
   ['william-lemee','Killed on Maynard St in the 1917 Halifax Explosion'],
-  ['john-connelly','Clyde riveter · SS Saturnia · built D-Day minesweepers'],
+  ['john-connelly','Raised by grandmother · SS Saturnia · D-Day minesweepers'],
+  ['bridget-connelly','Widowed grandmother raising 12-year-old John in Blackfriars'],
+  ['jacobus-geerts','Liberated in Breda on his exact 26th birthday (Oct 29, 1944)'],
+  ['alphonsus-geerts','WWI 2,000-volt “Wire of Death” border · Roosendaal & Breda'],
   ['larry','EM Plastic board with Plexiglas® heirs · 300-year Red Oak'],
+  ['pieter-bijl','Schiedam windmills · died the exact same day as his wife (1941)'],
   ['nikolaus-batz','Hessian at Fort Washington · 25-day HMS Delaware storm'],
+  ['emma-bates','Same North End doctor tended her (1910) & William (1917)'],
+  ['elijah-rowntree','Age 66 at York Arsenals WWII munitions plant · 4 brickworks'],
   ['david-rowntree','Famed Clydesdale “Cumberland” · Dundas St landmarks'],
-  ['edward-malone','Belfast’s 1864 & 1872 riot streets · Glasgow rag storeman'],
+  ['sophia-malone','War of 1812 regimental wedding · double sibling marriage'],
   ['john-e-lemee','Sewed sails for Canada’s biggest ship · 1904 midnight fire'],
   ['joseph-rowntree','Humber River mills · Hurricane Hazel · Rowntree Mills Park'],
-  ['margaret-malone','Glasgow mother of 8 · Spadina strikes · wartime Toronto'],
-  ['lavinia-lemee','1835 NYC milliner · 1850 Hague St blast · 1862 Halifax shop'],
-  ['john-rowntree','1832 cholera arrival · sailed back to Lanercost Priory'],
-  ['john-green','Legendary Point Verde cod catch · 1856 gale · Cook’s chart'],
-  ['hendrik-kop','Royal Netherlands Marine · Den Helder naval garrison'],
-  ['william-fisher','Prize-winning Halifax carriage forge · 1901 Royal Tour'],
-  ['abraham-brown','1838 pioneer · Victoria Railway · 57-lb lock-blast boulder'],
-  ['alice-logan','Married at 17, widowed at 21 in Blackfriars, remarried'],
-  ['hugh-malone','Liverpool hairdresser above St. Anthony’s Famine crypt'],
-  ['alphonse-lemee','42 years at the TTC · Toronto streetcars shipped to Halifax']
+  ['edward-malone','Belfast’s 1864 & 1872 riot streets · Glasgow rag storeman'],
+  ['alice-logan','Married at 17, widowed at 21 · Springburn locomotive works'],
+  ['elizabeth-armstrong','Hadrian’s Wall moorland · Elizabethan Border Reivers'],
+  ['hendrik-kop','Royal Netherlands Marine · died on Dutch Liberation Day']
 ];
 const GEN=['Eric’s generation','Parents, aunts and uncles','Grandparents','Great-grandparents'];
 const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e};
@@ -1450,11 +1450,21 @@ const splitProse=text=>{
 const sourceBadge=s=>{
   const u=(s.url||'').toLowerCase(),t=(s.title||'').toLowerCase();
   if(!u)return /census|register|record|baptis|archive/.test(t)?'Archival Record':'Family Record';
-  if(u.includes('openarchieven.nl'))return'OpenArchives';
+  if(u.includes('openarchieven.nl')||u.includes('api.openarch.nl'))return'OpenArchives';
+  if(u.includes('delpher.nl'))return'Delpher';
+  if(u.includes('hdl.handle.net/21.12133'))return'Rotterdam Archives';
   if(u.includes('regionaalarchieftilburg.nl'))return'Tilburg Archives';
   if(u.includes('familysearch.org'))return'FamilySearch';
   if(u.includes('scotlandspeople.gov.uk'))return'ScotlandsPeople';
+  if(u.includes('theglasgowstory.com'))return'Glasgow Story';
+  if(u.includes('scottishindexes.com'))return'Scottish Indexes';
   if(u.includes('novascotia.ca'))return'Nova Scotia Archives';
+  if(u.includes('memoryns.ca'))return'MemoryNS';
+  if(u.includes('parkscanadahistory.com'))return'Parks Canada';
+  if(u.includes('collections.mun.ca')||u.includes('dai.mun.ca'))return'MUN Archives';
+  if(u.includes('maryboro.ca'))return'Maryboro Lodge';
+  if(u.includes('cumbriacountyhistory.org.uk'))return'Cumbria VCH';
+  if(u.includes('english-heritage.org.uk'))return'English Heritage';
   if(u.includes('findagrave.com'))return'Find a Grave';
   if(u.includes('archive.org'))return'Internet Archive';
   if(u.includes('ancestry.'))return'Ancestry';
@@ -1475,7 +1485,7 @@ const sourceBadge=s=>{
 const calm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
 const small=()=>innerWidth<=820;
 
-fetch('/family-tree/people.json?v=41',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
+fetch('/family-tree/people.json?v=42',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
   const by=Object.fromEntries(d.people.map(p=>[p.id,p]));
   const box=$('#scroll'),tree=$('#tree'),panel=$('#panel'),map=$('#map'),mapWrap=$('#mapWrap'),scrim=$('#scrim');
   const gens=d.people.map(p=>p.gen);
