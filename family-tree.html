@@ -789,11 +789,31 @@ a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
 }
 
 /* Intro / Overview State */
+.roots-strip{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:7px;
+  margin:14px 0 0;
+}
+.root-pill{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:6px 10px;
+  border:1px solid var(--line);
+  border-radius:8px;
+  background:var(--bg);
+  font-size:12.5px;
+  font-weight:500;
+  color:var(--ink);
+  min-width:0;
+}
+.root-pill span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .stats-ledger{
   display:grid;
   grid-template-columns:repeat(4,1fr);
-  margin:18px 0 16px;
-  padding:14px 0;
+  margin:14px 0 12px;
+  padding:11px 0;
   border-top:1px solid var(--line);
   border-bottom:1px solid var(--line);
   gap:10px;
@@ -1982,6 +2002,27 @@ fetch('/family-tree/people.json?v=44',{cache:'no-cache'}).then(r=>{if(!r.ok)thro
       out.push(el('p','eyebrow','Archival Chronicle'));
     }
     out.push(el('h2','',`${rows} Generations Across ${allCountries.size} Countries`));
+
+    const bgCounts={};
+    for(const p of d.people){
+      if(p.living)continue;
+      for(const c of countriesOf(p)){
+        if(c==='CA')continue;
+        bgCounts[c]=(bgCounts[c]||0)+1;
+      }
+    }
+    const topRoots=Object.entries(bgCounts).sort((a,b)=>b[1]-a[1]).slice(0,4);
+    if(topRoots.length){
+      const strip=el('div','roots-strip');
+      strip.setAttribute('aria-label','Primary ancestral backgrounds');
+      for(const [code,cnt] of topRoots){
+        const pill=el('div','root-pill');
+        pill.title=`${FLAGS[code].n} (${cnt} recorded ancestors)`;
+        pill.append(flagSvg(code,'flag-lg'),el('span','',FLAGS[code].n));
+        strip.append(pill);
+      }
+      out.push(strip);
+    }
 
     const ledger=el('div','stats-ledger');
     const addStat=(val,lbl)=>{const c=el('div','stat-cell');c.append(el('span','stat-val',String(val)),el('span','stat-lbl',lbl));ledger.append(c)};
