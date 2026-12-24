@@ -148,6 +148,14 @@
    "title": "The Rowntree Book (1985), Ontario Genealogical Society catalogue",
    "url": "https://vitacollections.ca/ogscollections/2734362/data"
   },
+  "hetrina": {
+   "title": "Nikolaus Baetz of Niederaula in HETRINA, the index of Hessian soldiers in America (Hessisches Institut für Landesgeschichte)",
+   "url": "https://lagis.hessen.de/resolve/de/hetrina/38075"
+  },
+  "ndutch": {
+   "title": "The Little Dutch Church, Halifax",
+   "url": "https://en.wikipedia.org/wiki/Little_Dutch_(Deutsch)_Church"
+  },
   "heg_g": {
    "title": "Mary Ellen Malone Hegarty’s headstone, Mount Peace Cemetery (FamilySearch, free sign-in)",
    "url": "https://www.familysearch.org/ark:/61903/1:1:W9SW-DVMM"
@@ -1458,16 +1466,18 @@
    "id": "nikolaus-batz",
    "name": "Nikolaus Batz",
    "relation": "5x great-grandfather",
-   "tag": "Hessian soldier, 1776",
+   "tag": "Hessian soldier from Niederaula",
    "dates": "1754–1811",
    "line": "lemee",
    "x": 684,
    "gen": -7,
    "status": "likely",
    "living": false,
-   "note": "Full name Johann Nikolaus Batz. Born in Hesse, in what is now Germany. He came to New York in 1776 with the German troops hired to fight for Britain in the American Revolution, and served in Halifax from 1778 to 1783. After the war he stayed, became Nicholas Bates, and was granted 100 acres at Harrietsfield, outside Halifax.",
+   "note": "Full name Johann Nikolaus Batz. The Hessian army’s own muster rolls place a Nikolaus Baetz, born about 1753 in the village of Niederaula in Hesse, as a private in the second company of the garrison regiment von Stein, later called Seitz and then von Porbeck. That regiment had been raised from the militia of the Fulda valley, his own corner of the country, and it garrisoned Halifax from September 1778. The rolls record him leaving the army there in July 1783, listed as a deserter, in the regiment’s last month before it sailed home. He stayed in Nova Scotia, became Nicholas Bates, and was granted 100 acres at Harrietsfield outside Halifax. He is said to lie in an unmarked grave at the Little Dutch Church in Halifax, the German congregation that moved to St. George’s Round Church in 1800, where his granddaughter Emma was baptised in 1839.",
    "sources": [
+    "hetrina",
     "bates_a",
+    "ndutch",
     "fs_bates"
    ],
    "born": "September 20, 1754",
