@@ -188,6 +188,14 @@
    "title": "The Little Dutch Church, Halifax",
    "url": "https://en.wikipedia.org/wiki/Little_Dutch_(Deutsch)_Church"
   },
+  "c1891": {
+   "title": "Edward Malone household, 1891 census, Calton, Glasgow (FamilySearch, free sign-in)",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:KS66-F64"
+  },
+  "c1881": {
+   "title": "Edward Malone household, 1881 census, Camlachie, Glasgow (FamilySearch, free sign-in)",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:KMNW-Z4H"
+  },
   "lac31h": {
    "title": "Mary Hegarty, 1931 census, York Township (Library and Archives Canada)",
    "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=82864126&ST=SCTB"
@@ -657,17 +665,19 @@
    "id": "edward-malone",
    "name": "Edward Malone",
    "relation": "2x great-grandfather",
-   "tag": "Named on Ancestry only",
+   "tag": "Irish rag merchant in Glasgow",
    "dates": "",
    "line": "connelly",
    "x": 804,
    "gen": -4,
-   "status": "unverified",
+   "status": "likely",
    "living": false,
-   "note": "Ancestry names him as Margaret’s father, and no record has been found. The name fits: she had a brother called Edward, and she and John called their second son Edward, which is where Scottish families usually used the mother’s father’s name. Her sister’s 1931 census entry says their father was born in Ireland.",
+   "note": "Born in Ireland about 1852. By 1881 he was a paper store labourer at 38 Fordneuk Street in Camlachie, Glasgow, with his wife Margaret and three children; by 1891 a rag storeman in two rooms on East Rose Street in Calton, with six. Both censuses give his birthplace as Ireland, which matches what his daughter Mary Ellen later told the Canadian census. The 1891 household holds a Mary aged 6 and a Margaret aged 2, the right ages for the two sisters who later went to Toronto, and a son Edward, the brother-in-law John Connelly named on his arrival form. A shared tree has him dying on October 6, 1917 and buried at Dalbeth, the Catholic cemetery in Glasgow’s east end, though that has not been checked against a record.",
    "sources": [
-    "a_marg",
-    "lac31h"
+    "c1891",
+    "c1881",
+    "lac31h",
+    "a_marg"
    ],
    "born": "",
    "died": ""
@@ -676,17 +686,18 @@
    "id": "margaret-muldoon",
    "name": "Margaret Muldoon",
    "relation": "2x great-grandmother",
-   "tag": "Named on Ancestry only",
+   "tag": "Maiden name unproven",
    "dates": "",
    "line": "connelly",
    "x": 1012,
    "gen": -4,
    "status": "unverified",
    "living": false,
-   "note": "Ancestry names her as Margaret’s mother, and no record has been found. Both daughters’ 1931 census entries say their mother was born in Scotland. Muldoon is an Irish surname.",
+   "note": "Edward’s wife Margaret appears in both censuses, the same age as him and born in England. Her maiden name is the guess here, not her existence: Ancestry calls her Muldoon, a shared FamilySearch tree calls her Maloney, and neither cites a record. England is a puzzle too, because both her daughters later told the Canadian census that their mother was born in Scotland. Her own death entry would settle the maiden name and name her parents.",
    "sources": [
+    "c1891",
+    "c1881",
     "a_marg",
-    "lac31h",
     "muldoon"
    ],
    "born": "",
@@ -815,7 +826,7 @@
    "gen": -3,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Glasgow. The 1931 census lists her ancestry as Irish. She came to Canada with John and three sons in August 1920, and outlived him by 22 years. On John’s arrival form the nearest relative back home is Edward Malone, described as John’s brother-in-law, so Edward was almost certainly Margaret’s brother. A Mary Ellen Malone, born in Scotland in 1884, married Hugh Hegarty, the brother-in-law John was heading to in Toronto, so she was probably Margaret’s sister too. Her parents are named only on Ancestry, with no record behind them. Her grave gives 1888 as her birth year, and Ancestry gives September 28, 1889.",
+   "note": "Born in Glasgow. The 1931 census lists her ancestry as Irish. She came to Canada with John and three sons in August 1920, and outlived him by 22 years. On John’s arrival form the nearest relative back home is Edward Malone, described as John’s brother-in-law, so Edward was almost certainly Margaret’s brother. A Mary Ellen Malone, born in Scotland in 1884, married Hugh Hegarty, the brother-in-law John was heading to in Toronto, so she was probably Margaret’s sister too. Her parents were Edward Malone, an Irish-born rag storeman of Camlachie and Calton, and his wife Margaret. She was 2 years old in the 1891 census of Calton, which agrees with her grave and with a birth on September 28, 1888; Ancestry gives the same day and month but 1889.",
    "sources": [
     "margaret",
     "a_marg",
@@ -2057,7 +2068,14 @@
    "children": [
     "margaret-malone"
    ],
-   "line": "connelly"
+   "line": "connelly",
+   "others": [
+    "Catherine (born c. 1873, in Ireland)",
+    "Hugh (born c. 1875)",
+    "Patrick (born c. 1880)",
+    "Edward (born c. 1883)",
+    "Mary Ellen (1884–1963), who married Hugh Hegarty"
+   ]
   },
   {
    "partners": [
