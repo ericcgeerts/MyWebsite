@@ -165,6 +165,17 @@ Eric has a free FamilySearch account. These come from its record indexes, so the
 - The [Nova Scotia Archives entry](https://archives.novascotia.ca/remembrance/list/?ID=941) adds his address, 49 Maynard Street, and children Blanche, Emma and George. Blanche is also on the family headstone at Camp Hill, which ties the two records together. The Halifax Relief Commission has a claim file, number 744.
 - Occupations and French ancestry come from the 1881 and 1901 censuses, transcribed on WikiTree. John E. was a sailmaker and William a shoemaker.
 
+### Round 6 on Larry's two wives
+
+- **Alphonse LeMee's first marriage is now a record, not a tree note.** "Alphonso Lemee" married **Olive Irene Goheen** at Toronto on **January 23, 1924**. The groom's parents are given as John Edward Lemee and Margaret Fisher, which ties him to the LeMee family already on the tree; the bride's as Thomas Goheen and Jennie Maud Mascoe, with her birth at Morrison Township, Muskoka, on April 2, 1903, confirmed by her own birth record and two censuses. [Search]({F})
+- **That matters for Eleanor.** Alphonse married twice, so a half-sister in the family's memory is exactly what two marriages would produce — which supports Eleanor being a daughter of Alphonse and Ila Rowntree rather than of the first marriage. It is reasoning, not proof, and it still sits against the fact that neither parent's grave page lists Eleanor and her brother Ronald's obituary doesn't mention her.
+- **Eleanor's death on June 7, 1988 cannot be found at all.** No Ontario death record, no grave, no obituary, nothing in any index searched. 
+- **Violet is structurally out of reach until 2028.** Ontario opens death registrations 70 years after the event, so her 1958 death opens in **2028**, and marriages open after 80 years, so a marriage of 1950 to 1956 opens in the 2030s. Her maiden name will not come from an index this decade. A 1958 Toronto death notice is the only route, and that needs a Toronto library card.
+- **The city directories can't help with wives either.** Might's Toronto directories name a wife only when she is a widow; a married man is listed alone. Checked in the 1957 volume, which does carry one "Lawrence Connelly, stock selector, Canadian Westinghouse, 64 Waringstown Drive, Scarborough" — possibly Larry, ten years before the plastics company, but nothing proves it is him.
+- **Holy Cross Cemetery, Thornhill has only four indexed Connelly memorials**, and **Larry is not among them**, so no public index can show who shares his grave. The cemetery office remains the only way.
+- **Prospect Cemetery**, where Alphonse and Ila are buried, is run by the Mount Pleasant Group, which has no online index and charges **$35 a name** for a [genealogy search](https://www.mountpleasantgroup.com/en-CA/Resources/genealogy-requests.aspx).
+- A trap worth recording: FamilySearch's collection "Toronto Trust Cemeteries, 1826 to 1989" is effectively 19th and early 20th century despite its title, so a blank result there means nothing for a modern burial.
+
 ### Kop and Bijl line (the Netherlands)
 
 - Added December 23, 2026, at Eric's request. The whole line is `likely`.
