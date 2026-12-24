@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "about": "Data for /family-tree.html. The page draws itself from this file. x is the card centre in px and gen is the row (0 is Eric, negative is older). Read sources.md before editing.",
  "lines": {
   "connelly": "Connelly and Malone",
@@ -451,6 +451,214 @@
   "others": {
    "title": "Two other members' Ancestry trees (sign-in needed)",
    "url": null
+  },
+  "g1813": {
+   "title": "Elisabeth Geerts, 1813 birth, Alphen en Riel (Open Archives)",
+   "url": "https://www.openarchieven.nl/bhi:6fd340bd-9afe-7c1a-efa0-c1fdcdaf5fea/en"
+  },
+  "g1835r": {
+   "title": "Henricus Geerts, 1835 birth register entry with image (Regionaal Archief Tilburg)",
+   "url": "https://www.regionaalarchieftilburg.nl/zoek-een-persoon/deeds/4565a2fc-385f-11e0-bcd1-8edf61960649"
+  },
+  "g1826a": {
+   "title": "Antonij Geerts, Alphen en Riel population register 1826-30 (Regionaal Archief Tilburg)",
+   "url": "https://www.regionaalarchieftilburg.nl/zoek-een-persoon/deeds/ab7f215c-3865-11e0-bcd1-8edf61960649"
+  },
+  "g1828": {
+   "title": "Antonij Geerts, 1828 death, Alphen en Riel (Open Archives)",
+   "url": "https://www.openarchieven.nl/bhi:e4832323-67f8-c8e3-742e-857569a3cd2b/en"
+  },
+  "g1839": {
+   "title": "Peeter Geerts, 1839 death, Alphen en Riel (Open Archives)",
+   "url": "https://www.openarchieven.nl/bhi:c3f49d07-2a6c-ada1-5590-95d0a87dd1cf/en"
+  },
+  "l1864": {
+   "title": "Elisabeth Lamming, 1864 death, Alphen en Riel (Open Archives)",
+   "url": "https://www.openarchieven.nl/bhi:10d59979-2294-4de6-b49c-f5e0ea26063d/en"
+  },
+  "l1781": {
+   "title": "Maria Elisabeth Laming, 1781 baptism, Hulsel (Open Archives)",
+   "url": "https://www.openarchieven.nl/rhe:9CC846F8-B8B2-4A42-8400-5AE4D1DCE7B2/en"
+  },
+  "l1822": {
+   "title": "Thomas Lamming, 1822 marriage, Alphen en Riel (Open Archives)",
+   "url": "https://www.openarchieven.nl/bhi:a3bbb65b-94be-9c18-caba-4662f1e37b22/en"
+  },
+  "r1745": {
+   "title": "Eva van Riel, 1745 baptism, Alphen (Open Archives)",
+   "url": "https://www.openarchieven.nl/bhi:4d2ff215-8974-0c4a-c2d6-cd694e2734a3/en"
+  },
+  "v1832": {
+   "title": "Pitronella Verheijen, 1832 birth, Alphen en Riel (Open Archives)",
+   "url": "https://www.openarchieven.nl/bhi:86f71583-befa-5fe8-281c-b956a3686900/en"
+  },
+  "v1901": {
+   "title": "Pitronella Verheijen, 1901 death, Alphen en Riel (Open Archives)",
+   "url": "https://www.openarchieven.nl/rat:b63a4262-385f-11e0-bcd1-8edf61960649/en"
+  },
+  "o1890": {
+   "title": "Petronella van Oers, 1890 birth, Rucphen (Open Archives)",
+   "url": "https://www.openarchieven.nl/bhi:8088b056-929b-786a-90b2-eb4149be34fa/en"
+  },
+  "o1872": {
+   "title": "Jacobus van Oers and Dimphna Vergouwen, 1872 marriage, Rucphen (Open Archives)",
+   "url": "https://www.openarchieven.nl/wba:fda998ba-f2bf-9fe1-142c-c0493111e7ca/en"
+  },
+  "o1917c": {
+   "title": "The Geerts family card, Oudenbosch, 1917 (Open Archives)",
+   "url": "https://www.openarchieven.nl/wba:fc72cf39-85d8-5e0d-bb42-d04fba7b172d/en"
+  },
+  "j1842": {
+   "title": "Jan Baptist Jansen and Pitronella Stoops, 1842 marriage, Alphen en Riel (Open Archives)",
+   "url": "https://www.openarchieven.nl/bhi:ec1be952-68c1-ae2f-a3f0-8cae71684446/en"
+  },
+  "k1877": {
+   "title": "Johannes Kop and Maria Wilhelmina Eeldert, 1877 marriage, Leiden (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:68712a0c-0b70-155b-f926-2af5b5dd7c2b/en"
+  },
+  "k1922": {
+   "title": "Johannes Kop, 1922 death, The Hague (Open Archives)",
+   "url": "https://www.openarchieven.nl/hga:0D96D7C9-C902-4EA2-8F34-B9EF9AB96D41/en"
+  },
+  "k1856": {
+   "title": "Klaas Kop and Elisabeth Bouwman, 1856 marriage, Leiden (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:7832c807-373f-cf8d-e238-252e35c5eabd/en"
+  },
+  "e1848": {
+   "title": "Maria Wilhelmina Eeldert, 1848 birth, Leiden (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:67c51104-bbc7-5682-73f3-acdb669c5452/en"
+  },
+  "e1917": {
+   "title": "Maria Wilhelmina Eeldert, 1917 death, The Hague (Open Archives)",
+   "url": "https://www.openarchieven.nl/hga:62AD8CE5-559A-4724-99D8-6FE7247FBF48/en"
+  },
+  "e1846": {
+   "title": "Abraham Jacobus Eeldert and Willemina de Haan, 1846 marriage, Leiden (Open Archives)",
+   "url": "https://www.openarchieven.nl/elo:246a7c1f-3e02-d5fe-521a-521d8e11323a/en"
+  },
+  "b1883": {
+   "title": "Pieter Johannes Bijl and Pieternella Cornelia Gijsen, 1883 marriage, Schiedam (Open Archives)",
+   "url": "https://www.openarchieven.nl/rzh:0d5e12d0-0f31-4b13-982c-703d6e06c53b/en"
+  },
+  "b1859": {
+   "title": "Pieter Johannes Bijl, 1859 birth, Schiedam (Open Archives)",
+   "url": "https://www.openarchieven.nl/rzh:c688a131-3013-4d78-9721-daede30b4b28/en"
+  },
+  "b1941": {
+   "title": "Pieter Johannes Bijl, 1941 death, Rotterdam (Open Archives)",
+   "url": "https://www.openarchieven.nl/srt:04076a9d-6ca3-a9e1-924d-6ee7206c4fd7/en"
+  },
+  "b1849": {
+   "title": "Simon Bijl and Wijntje Prins, 1849 marriage, Schiedam (Open Archives)",
+   "url": "https://www.openarchieven.nl/sch:09d0ee56-3908-1d91-9abd-979a0371baba/en"
+  },
+  "gi1862": {
+   "title": "Pieternella Cornelia Gijsen, 1862 birth, Rotterdam (Open Archives)",
+   "url": "https://www.openarchieven.nl/srt:A1E1E5D8-9BF2-472D-97FD-D9121B6584AA/en"
+  },
+  "gi1941": {
+   "title": "Pieternella Cornelia Gijsen, 1941 death, Rotterdam (Open Archives)",
+   "url": "https://www.openarchieven.nl/srt:0306FFA9-1240-4575-856B-CBB929999C19/en"
+  },
+  "gi1846": {
+   "title": "Hermanus Gijsen and Pieternella Cornelia Schipper, 1846 marriage, Rotterdam (Open Archives)",
+   "url": "https://www.openarchieven.nl/srt:70122278-78C4-495A-9D05-C8A5243D4634/en"
+  },
+  "nsa_land84": {
+   "title": "Crown land grant to Henry Henzelman and 32 other Hessian soldiers, Nicholas Batz among them, 1784 (Nova Scotia Archives)",
+   "url": "https://archives.novascotia.ca/land-papers/archives/?ID=329"
+  },
+  "nsa_poll92": {
+   "title": "Nicholas Bates, Sackville Road, 1792 poll tax (Nova Scotia Archives)",
+   "url": "https://archives.novascotia.ca/census/polltax/returns/?ID=6290"
+  },
+  "nsa_jvb": {
+   "title": "John V. Bates, 1870 death, Middle Musquodoboit, naming his parents Nicholas and Hannah (Nova Scotia Archives)",
+   "url": "https://archives.novascotia.ca/vital-statistics/death/?ID=22574"
+  },
+  "nsa_gbm": {
+   "title": "George Bates and Sophia Malone, 1832 marriage bond (Nova Scotia Archives)",
+   "url": "https://archives.novascotia.ca/vital-statistics/marriage/?ID=5890"
+  },
+  "nsa_ed": {
+   "title": "Emma Lemee, 1910 death, indexed as Emma Leymae (Nova Scotia Archives)",
+   "url": "https://archives.novascotia.ca/vital-statistics/death/?ID=87956"
+  },
+  "nsa_wnd": {
+   "title": "William N. Lemee, aged 7 and born in New York, 1872 death, indexed as William M. (Nova Scotia Archives)",
+   "url": "https://archives.novascotia.ca/vital-statistics/death/?ID=24231"
+  },
+  "nsa_gwm": {
+   "title": "George Welsford Lemee and Mary Ellen Cameron, 1926 marriage (Nova Scotia Archives)",
+   "url": "https://archives.novascotia.ca/vital-statistics/marriage/?ID=190278"
+  },
+  "nsa_flb": {
+   "title": "Florence Lavinia Lemee, 1871 birth (Nova Scotia Archives)",
+   "url": "https://archives.novascotia.ca/vital-statistics/birth/?ID=45207"
+  },
+  "nsa_jem": {
+   "title": "John E. LeMee and Margaret Fisher, 1887 civil marriage (Nova Scotia Archives)",
+   "url": "https://archives.novascotia.ca/vital-statistics/marriage/?ID=72478"
+  },
+  "nsa_nm": {
+   "title": "Nellie Lemée and Bernard Alfred Hechler, 1918 marriage (Nova Scotia Archives)",
+   "url": "https://archives.novascotia.ca/vital-statistics/marriage/?ID=159618"
+  },
+  "nsa_ab": {
+   "title": "Alphonso Lemee, delayed registration of his 1906 birth, made 1929 (Nova Scotia Archives)",
+   "url": "https://archives.novascotia.ca/vital-statistics/birth/?ID=200357"
+  },
+  "nsa_wfd": {
+   "title": "William Fisher, 1926 death (Nova Scotia Archives)",
+   "url": "https://archives.novascotia.ca/vital-statistics/death/?ID=208777"
+  },
+  "nsa_mfb": {
+   "title": "Margaret Fisher, 1869 birth (Nova Scotia Archives)",
+   "url": "https://archives.novascotia.ca/vital-statistics/birth/?ID=41996"
+  },
+  "nsa_fgm": {
+   "title": "William Fisher and Sarah Green, 1865 civil marriage register (Nova Scotia Archives)",
+   "url": "https://archives.novascotia.ca/vital-statistics/marriage/?ID=16693"
+  },
+  "nsa_jfm": {
+   "title": "Joseph Alexander Fisher and Johanna Meagher, 1879 marriage (Nova Scotia Archives)",
+   "url": "https://archives.novascotia.ca/vital-statistics/marriage/?ID=53392"
+  },
+  "nsa_mmd": {
+   "title": "Margaret McCready, born Green, 1950 death (Nova Scotia Archives)",
+   "url": "https://archives.novascotia.ca/vital-statistics/death/?ID=368117"
+  },
+  "nsa_jgm": {
+   "title": "Jane Green and William Morris, 1879 marriage (Nova Scotia Archives)",
+   "url": "https://archives.novascotia.ca/vital-statistics/marriage/?ID=53430"
+  },
+  "nyc48": {
+   "title": "Doggett’s New-York City Directory, 1848-49, page 262 (Internet Archive)",
+   "url": "https://archive.org/details/doggettsnewyorkc1848dogg/page/262/mode/2up"
+  },
+  "dir54": {
+   "title": "Might’s Toronto City Directory, 1954 (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1954"
+  },
+  "dir56": {
+   "title": "Might’s Toronto City Directory, 1956 (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1956"
+  },
+  "dir60": {
+   "title": "Might’s Toronto City Directory, 1960 (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1960"
+  },
+  "dir66": {
+   "title": "Might’s Toronto City Directory, 1966 (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1966"
+  },
+  "dir71": {
+   "title": "Might’s Greater Toronto City Directory, 1971 (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydir1971"
+  },
+  "dir70": {
+   "title": "Might’s Greater Toronto City Directory, 1970 (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydir1970"
   }
  },
  "people": [
@@ -465,13 +673,15 @@
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Halifax. He was baptized a Catholic at St. Mary’s on November 5, 1865, the same day he married Sarah there. He was 22. Census records list him as a blacksmith.",
+   "note": "Born in Halifax. He was baptized a Catholic at St. Mary’s on November 5, 1865, the same day he married Sarah there. He was 22. Census records list him as a blacksmith, and his death registration as a carriage blacksmith. He died at the Victoria General Hospital on February 18, 1926 and was buried at Camp Hill. That registration gives his birth as October 16, 1841, two years earlier than the baptism.",
    "sources": [
     "fishmar",
     "wjohne",
     "sarahg",
     "fs_marg87",
-    "fs_wfish"
+    "fs_wfish",
+    "nsa_wfd",
+    "nsa_fgm"
    ],
    "born": "October 16, 1843",
    "died": "February 18, 1926"
@@ -567,13 +777,17 @@
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "Born in New York, and a musician before he was a shoemaker: at his marriage in Halifax in January 1863, aged about nineteen, the record calls him a musician, and he signed his name “William Lemée”. In the late 1880s his shop was at 446 Upper Water Street, on the Halifax waterfront, and the family lived next door. His death registration gives his age as 73, his religion as Church of England, his address as 59 Maynard Street, and the cause as injuries from the explosion of December 6, 1917, which he survived for 23 days. Nova Scotia’s official Remembrance Book counts him among the dead. His parents are not named on the registration: the form asked for them only when the dead person was unmarried, and by then he was a widower.",
+   "note": "Born in New York City, and a musician before he was a shoemaker: at his marriage in Halifax in January 1863, aged about nineteen, the record calls him a musician, and he signed his name “William Lemée”. His bondsman was Thomas Forhan, a Halifax sailmaker, which may be how his son John E. came to the trade. The couple then went back to New York, where their son William was born about 1864; by December 1871 they were in Halifax again. In 1874 he was a porter on Gottingen Street. In the late 1880s his shop was at 446 Upper Water Street, on the Halifax waterfront, and the family lived next door. His death registration gives his age as 73, his religion as Church of England, his address as 59 Maynard Street, and the cause as injuries from the explosion of December 6, 1917, which he survived for 23 days. Nova Scotia’s official Remembrance Book counts him among the dead. One son’s 1926 marriage gives his name as William N. Lemee, born in New York, N.Y.; no other record has the initial. His parents are not named on the registration, because the form asked for them only when the dead person was unmarried.",
    "sources": [
     "nsa_wd",
     "nsa_wm",
     "book",
     "will",
-    "french"
+    "french",
+    "nsa_gwm",
+    "nsa_wnd",
+    "nsa_flb",
+    "nyc48"
    ],
    "born": "About September 1844",
    "died": "December 29, 1917"
@@ -589,12 +803,13 @@
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "Baptized at St. George’s Anglican Church in Halifax on November 3, 1839. The bond for her marriage to William is dated January 29, 1863, and licensed the Reverend John Knox of the Tabernacle congregation to marry them. They are named together on a headstone at Camp Hill Cemetery, which gives her birth year as 1842. Her death record also makes her about three years younger than the baptism does.",
+   "note": "Baptized at St. George’s Anglican Church in Halifax on November 3, 1839. The bond for her marriage to William is dated January 29, 1863, and licensed the Reverend John Knox of the Tabernacle congregation to marry them. They are named together on a headstone at Camp Hill Cemetery, which gives her birth year as 1842. Her death record, which gives her address as 59 Maynard Street, where William died seven years later, also makes her about three years younger than the baptism does.",
    "sources": [
     "will",
     "emma_g",
     "fs_emmad",
-    "fs_bates"
+    "fs_bates",
+    "nsa_ed"
    ],
    "born": "August 11, 1839",
    "died": "May 12, 1910"
@@ -615,7 +830,8 @@
     "sarahg",
     "fishmar",
     "fs_marg87",
-    "nsa_sd"
+    "nsa_sd",
+    "nsa_fgm"
    ],
    "born": "March 1842",
    "died": "September 9, 1927"
@@ -781,7 +997,8 @@
     "dir87",
     "dir00",
     "fs_je21",
-    "fs_je31"
+    "fs_je31",
+    "nsa_jem"
    ],
    "born": "October 12, 1865",
    "died": "August 2, 1942"
@@ -797,12 +1014,15 @@
    "gen": -4,
    "status": "confirmed",
    "living": false,
-   "note": "Married John in Halifax on July 14, 1887, at 18, and raised a large family there before the move to Toronto. Her daughter Nellie married in Halifax on January 2, 1918, four days after William died from the Explosion.",
+   "note": "Born in Halifax on March 12, 1869, according to her civil birth registration. Married John in Halifax on July 14, 1887, at 18, and raised a large family there before the move to Toronto. Her daughter Nellie married in Halifax on January 2, 1918, four days after William died from the Explosion.",
    "sources": [
     "margf",
     "wjohne",
     "fs_marg87",
-    "fs_nellie"
+    "fs_nellie",
+    "nsa_mfb",
+    "nsa_jem",
+    "nsa_nm"
    ],
    "born": "March 12, 1869",
    "died": "August 9, 1945"
@@ -912,13 +1132,15 @@
    "gen": -3,
    "status": "confirmed",
    "living": false,
-   "note": "Baptized in Halifax on March 5, 1906. He moved to Toronto as a boy with much of his family. Lemée is a Breton-area surname, most common in Côtes-d’Armor and Ille-et-Vilaine, and comes from an old word for a country house.",
+   "note": "Born in Halifax on February 28, 1906, at home on Cornwallis Street, and baptized on March 5; his birth was only registered in 1929, by which time the family was in Toronto. He worked for the Toronto Transit Commission for most of his life, first as a clerk and later as an office supervisor. The 1945 directory lists him as on active service. From the 1950s he owned 37 Hanson Road, and Ila was listed there as his widow in 1970. Lemée is a Breton-area surname, most common in Côtes-d’Armor and Ille-et-Vilaine, and comes from an old word for a country house.",
    "sources": [
     "alph",
     "a_alph",
     "others",
     "french",
-    "lemeen"
+    "lemeen",
+    "nsa_ab",
+    "dir70"
    ],
    "born": "February 28, 1906",
    "died": "October 1969"
@@ -973,7 +1195,7 @@
    "gen": -2,
    "status": "confirmed",
    "living": false,
-   "note": "His full first name was Lawrence, but he went by Larry. He was the youngest of eight, raised at 49 Cameron Street, near Queen and Spadina in Toronto. Most of that street was later cleared for the Alexandra Park housing project. He was President of EM Plastics & Electric Products in Downsview, Toronto. The company dates from 1967 or earlier, and Laird Plastics bought it in 2013. One former employee called him “a boss, a mentor, a friend.” He later lived in Bolton, Ontario. The Toronto directories follow him: in 1955, aged 24, he was renting apartment 2 at 3851 Bathurst Street, in the new Bathurst Manor district of North York; by 1968 he owned 78 Coral Gable Drive, off Weston Road near Sheppard, with his own telephone line, and he was still there in 1976. That year the directory lists him as vice-president of the firm rather than president, so the title on his business card came later.",
+   "note": "His full first name was Lawrence, but he went by Larry. He was the youngest of eight, raised at 49 Cameron Street, near Queen and Spadina in Toronto. Most of that street was later cleared for the Alexandra Park housing project. He was President of EM Plastics & Electric Products in Downsview, Toronto. The company dates from 1967 or earlier, and Laird Plastics bought it in 2013. One former employee called him “a boss, a mentor, a friend.” He later lived in Bolton, Ontario. The Toronto directories follow him. In 1954, aged 22, he was driving a taxi. In 1955 he rented apartment 2 at 3851 Bathurst Street, in the new Bathurst Manor district of North York. From 1956 to 1960 he lived at 64 Waringstown Drive in Scarborough, first driving a truck and selecting stock for Canadian Westinghouse and then working in the office of Acme Electric Supply. By 1966 he was general manager of Acme Electric and owned 78 Coral Gable Drive, off Weston Road near Sheppard, where he stayed into the late 1970s. From 1971 the directories list him as vice-president of EM Plastic & Electric Products, then at 34 Millwick Drive, so the president’s title on his business card came later.",
    "sources": [
     "egan",
     "card",
@@ -983,7 +1205,12 @@
     "cameron",
     "dir68",
     "dir76",
-    "family"
+    "family",
+    "dir54",
+    "dir56",
+    "dir60",
+    "dir66",
+    "dir71"
    ],
    "born": "August 15, 1931",
    "died": "September 20, 2012"
@@ -1036,7 +1263,7 @@
    "tag": "Dutch",
    "dates": "",
    "line": "geerts",
-   "x": 3242,
+   "x": 4300,
    "gen": -2,
    "status": "likely",
    "living": true,
@@ -1324,7 +1551,10 @@
    "living": false,
    "note": "Named as William’s father when William married in Halifax in 1865. A Joseph Fisher, shoemaker, married a widow named Elizabeth in Halifax on May 20, 1841, which fits William’s birth in 1843.",
    "sources": [
-    "nsa_fm"
+    "nsa_fm",
+    "fishmar",
+    "nsa_fgm",
+    "nsa_jfm"
    ],
    "born": "",
    "died": ""
@@ -1343,7 +1573,9 @@
    "note": "Named as William’s mother in his 1865 marriage record. She may be the Elizabeth Mary Linzie who married Philip Pellier, a mariner, in Halifax in January 1838. A widow named Elizabeth Mary Pillin, probably the same woman, married Joseph Fisher in May 1841.",
    "sources": [
     "nsa_pm",
-    "nsa_fm"
+    "nsa_fm",
+    "fishmar",
+    "nsa_fgm"
    ],
    "born": "",
    "died": ""
@@ -1352,17 +1584,20 @@
    "id": "john-green",
    "name": "John Green",
    "relation": "4x great-grandfather",
-   "tag": "Placentia, Newfoundland",
+   "tag": "Newfoundland fisherman",
    "dates": "",
    "line": "lemee",
    "x": 1636,
    "gen": -6,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
-   "note": "Named as Sarah’s father in her 1865 marriage record. A Quaker family of Greens with American Loyalist roots bought Point Verde, just outside Placentia, in 1803. He may have been one of them. Sarah’s death record calls her father Patrick instead.",
+   "note": "Named as the father in the Halifax marriage records of three daughters, in 1865, 1878 and 1879. One of them gives his trade as fisherman. His daughter Margaret’s 1950 death record says he and his wife were both born in Newfoundland. A Quaker family of Greens with American Loyalist roots bought Point Verde, just outside Placentia, in 1803, and the 1829 will of John Green senior there leaves a house at Point Verde to a son John. He may be that son, but no record yet joins them. Sarah’s death record calls her father Patrick instead.",
    "sources": [
     "fishmar",
-    "verde"
+    "verde",
+    "nsa_fgm",
+    "nsa_mmd",
+    "nsa_jgm"
    ],
    "born": "",
    "died": ""
@@ -1378,9 +1613,12 @@
    "gen": -6,
    "status": "confirmed",
    "living": false,
-   "note": "Named as Mary, or Mary Ann, Miller of Placentia in the Halifax marriage records of three of her daughters, in 1865, 1878 and 1885. Sarah’s 1927 death record also gives her mother’s surname as Miller.",
+   "note": "Named as Mary, or Mary Ann, Miller of Placentia in the Halifax marriage records of her daughters, in 1865, 1878, 1879 and 1885. Her daughter Margaret’s 1950 death record says she was born in Newfoundland. Sarah’s 1927 death record also gives her mother’s surname as Miller.",
    "sources": [
-    "fishmar"
+    "fishmar",
+    "nsa_sd",
+    "nsa_mmd",
+    "nsa_jgm"
    ],
    "born": "",
    "died": ""
@@ -1435,7 +1673,8 @@
    "living": false,
    "note": "Named as Eliza’s father when she married in 1866. The 1881 census of Fenelon gives him as 74, born in Ireland, Irish, Church of England, a farmer, so born about 1807. His 1871 entry, confusingly, says born in Ontario and Quaker. She was born in Cartwright, Ontario, so the family likely lived there in the 1840s. She named a son Joseph Abraham, which matches both of his grandfathers.",
    "sources": [
-    "fs_eliza"
+    "fs_eliza",
+    "lac81b"
    ],
    "born": "",
    "died": ""
@@ -1575,7 +1814,7 @@
   },
   {
    "id": "john-linzie",
-   "name": "John Linzie",
+   "name": "John Lindsay",
    "relation": "5x great-grandfather",
    "tag": "",
    "dates": "",
@@ -1584,7 +1823,7 @@
    "gen": -7,
    "status": "unverified",
    "living": false,
-   "note": "A Halifax mariner who signed the 1838 marriage bond of an Elizabeth Mary Linzie. He may have been her father, but the bond doesn’t say how they were related.",
+   "note": "A Halifax mariner who stood bond for the 1838 marriage of Elizabeth Mary Linzie. The clerk wrote his name as Linzie, but he signed it John Lindsay. He may have been her father or a brother; the bond doesn’t say.",
    "sources": [
     "nsa_pm"
    ],
@@ -1602,11 +1841,12 @@
    "gen": -6,
    "status": "likely",
    "living": false,
-   "note": "Full name George William Bates. Son of a German soldier who settled in Nova Scotia. He married Sophia Malone in Halifax on October 14, 1832. Emma’s 1839 baptism calls him a carpenter.",
+   "note": "Full name George William Bates. Son of a German soldier who settled in Nova Scotia. He married Sophia Malone in Halifax on October 14, 1832; the marriage bond calls him a carpenter, and its bondsman, the grocer Richard Marshall, also stood for his brother Henry and married his sister Elizabeth. Emma’s 1839 baptism calls him a carpenter too.",
    "sources": [
     "emma_g",
     "bates_a",
-    "fs_bates"
+    "fs_bates",
+    "nsa_gbm"
    ],
    "born": "January 3, 1797",
    "died": "July 14, 1864"
@@ -1625,7 +1865,8 @@
    "note": "Named as Emma’s mother in the 1839 baptism. She and George had eleven children, and at least four died young. She has the same surname as Larry’s mother, Margaret Malone, but no family link is known.",
    "sources": [
     "emma_g",
-    "fs_bates"
+    "fs_bates",
+    "nsa_gbm"
    ],
    "born": "1810",
    "died": "1891"
@@ -1641,12 +1882,15 @@
    "gen": -7,
    "status": "likely",
    "living": false,
-   "note": "Full name Johann Nikolaus Batz. The Hessian army’s own muster rolls place a Nikolaus Baetz, born about 1753 in the village of Niederaula in Hesse, as a private in the second company of the garrison regiment von Stein, later called Seitz and then von Porbeck. That regiment had been raised from the militia of the Fulda valley, his own corner of the country, and it garrisoned Halifax from September 1778. The rolls record him leaving the army there in July 1783, listed as a deserter, in the regiment’s last month before it sailed home. He stayed in Nova Scotia, became Nicholas Bates, and was granted 100 acres at Harrietsfield outside Halifax. He is said to lie in an unmarked grave at the Little Dutch Church in Halifax, the German congregation that moved to St. George’s Round Church in 1800, where his granddaughter Emma was baptised in 1839.",
+   "note": "Full name Johann Nikolaus Batz. The Hessian army’s own muster rolls place a Nikolaus Baetz, born about 1753 in the village of Niederaula in Hesse, as a private in the second company of the garrison regiment von Stein, later called Seitz and then von Porbeck. That regiment had been raised from the militia of the Fulda valley, his own corner of the country, and it garrisoned Halifax from September 1778. The rolls record him leaving the army there in July 1783, listed as a deserter, in the regiment’s last month before it sailed home. He stayed in Nova Scotia, became Nicholas Bates, and in 1784 was one of 33 Hessian privates named in a Crown grant of 100 acres each in Halifax County, signed by Governor John Parr. By 1792 and 1793 he was paying poll tax as Nicholas Bates on the Sackville Road. His son John Valentine’s 1870 death record names his parents as Nicholas and Hannah Bates, a farmer. He is said to lie in an unmarked grave at the Little Dutch Church in Halifax, the German congregation that moved to St. George’s Round Church in 1800, where his granddaughter Emma was baptised in 1839.",
    "sources": [
     "hetrina",
     "bates_a",
     "ndutch",
-    "fs_bates"
+    "fs_bates",
+    "nsa_land84",
+    "nsa_poll92",
+    "nsa_jvb"
    ],
    "born": "September 20, 1754",
    "died": "March 7, 1811"
@@ -1662,10 +1906,11 @@
    "gen": -7,
    "status": "likely",
    "living": false,
-   "note": "Also recorded as Elizabeth Sophia and Hannah. She married Nikolaus at Halifax’s Little Dutch Church on December 9, 1787, and outlived him by almost 47 years. She died at her son John Valentine’s home in Middle Musquodoboit.",
+   "note": "Also recorded as Elizabeth Sophia and Hannah; her son John Valentine’s 1870 death record calls her Hannah. She married Nikolaus at Halifax’s Little Dutch Church on December 9, 1787, and outlived him by almost 47 years. She died at John Valentine’s home in Middle Musquodoboit. Her maiden name rests on a family newsletter and a shared tree, not yet on a record.",
    "sources": [
     "bates_a",
-    "fs_bates"
+    "fs_bates",
+    "nsa_jvb"
    ],
    "born": "About 1770",
    "died": "January 6, 1858"
@@ -1681,7 +1926,7 @@
    "gen": -7,
    "status": "likely",
    "living": false,
-   "note": "Married Elizabeth Armstrong at Lanercost on June 4, 1783. Their other children’s baptisms leave a gap exactly where John belongs, in early 1790, and John told the 1851 census he was born in Lanercost. His own baptism hasn’t been found. One thing argues the other way: John’s eldest son was Joseph, and in Cumberland the first son was usually named for his father’s father, which would make John the son of a Joseph. A Joseph Rowntree witnessed this very marriage.",
+   "note": "A yeoman of Palmerhill in Lanercost parish. His marriage bond, dated May 17, 1783, names his bride as Elizabeth Armstrong of Crosset, and they married at Lanercost on June 4. Their other children’s baptisms leave a gap exactly where John belongs, in early 1790, and John told the 1851 census he was born in Lanercost. His own baptism hasn’t been found. One thing argued the other way: John’s eldest son was Joseph, and in Cumberland the first son was usually named for his father’s father. But no Joseph Rowntree married at Lanercost between 1754 and 1806, and the Joseph who witnessed this marriage is said to have died in 1788. The birth year needs care: shared trees attach this man’s 1838 death both to a James baptised in 1751 and to a half-brother James born in 1756.",
    "sources": [
     "fs_jrow",
     "fs_jrowt",
@@ -1716,7 +1961,7 @@
    "tag": "Hague messenger",
    "dates": "1887–1953",
    "line": "geerts",
-   "x": 3034,
+   "x": 3312,
    "gen": -3,
    "status": "likely",
    "living": false,
@@ -1735,7 +1980,7 @@
    "tag": "Mending seamstress",
    "dates": "Born 1887",
    "line": "geerts",
-   "x": 3450,
+   "x": 4144,
    "gen": -3,
    "status": "likely",
    "living": false,
@@ -1752,74 +1997,86 @@
    "name": "Johannes Kop",
    "relation": "2x great-grandfather",
    "tag": "Cigar maker",
-   "dates": "",
+   "dates": "1852–1922",
    "line": "geerts",
-   "x": 2930,
+   "x": 3104,
    "gen": -4,
    "status": "likely",
    "living": false,
-   "note": "His son’s 1910 marriage record gives his trade as cigar maker. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "note": "Born in Leiden on July 19, 1852, son of Klaas Kop and Elisabeth Bouwman, and made legitimate when they married in 1856. He was first a boatman and later a cigar maker. He married Maria Wilhelmina Eeldert in Leiden on March 28, 1877, and died in The Hague on February 21, 1922. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
    "sources": [
     "kopm",
-    "kopd"
+    "kopd",
+    "k1877",
+    "k1922",
+    "k1856"
    ],
-   "born": "",
-   "died": ""
+   "born": "July 19, 1852",
+   "died": "February 21, 1922"
   },
   {
    "id": "maria-eelders",
    "name": "Maria Eelders",
    "relation": "2x great-grandmother",
    "tag": "Dutch",
-   "dates": "",
+   "dates": "1848–1917",
    "line": "geerts",
-   "x": 3138,
+   "x": 3520,
    "gen": -4,
    "status": "likely",
    "living": false,
-   "note": "Full name Maria Wilhelmina Eelders. Named as Hendrik’s mother in his 1910 marriage and 1953 death records. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "note": "Born in Leiden on July 22, 1848, daughter of Abraham Jacobus Eeldert, a coachman, and Willemina de Haan. Leiden’s records spell the name Eeldert. She married Johannes in 1877 and died in The Hague on August 18, 1917. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
    "sources": [
     "kopm",
-    "kopd"
+    "kopd",
+    "k1877",
+    "e1848",
+    "e1917"
    ],
-   "born": "",
-   "died": ""
+   "born": "July 22, 1848",
+   "died": "August 18, 1917"
   },
   {
    "id": "pieter-bijl",
    "name": "Pieter Bijl",
    "relation": "2x great-grandfather",
-   "tag": "Dutch laborer",
-   "dates": "",
+   "tag": "Dock worker",
+   "dates": "1859–1941",
    "line": "geerts",
-   "x": 3346,
+   "x": 3936,
    "gen": -4,
    "status": "likely",
    "living": false,
-   "note": "Full name Pieter Johannes Bijl. His daughter’s 1910 marriage record lists him as a laborer. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "note": "Born in Schiedam on August 9, 1859, son of Simon Bijl and Wijntje Prins. He married Pieternella Gijsen in Schiedam on February 21, 1883, and worked as a labourer and dock worker. He and Pieternella died in Rotterdam on the same day, May 15, 1941, and their deaths were registered one after the other. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
    "sources": [
-    "kopm"
+    "kopm",
+    "b1883",
+    "b1859",
+    "b1941"
    ],
-   "born": "",
-   "died": ""
+   "born": "August 9, 1859",
+   "died": "May 15, 1941"
   },
   {
    "id": "pieternella-gijsen",
    "name": "Pieternella Gijsen",
    "relation": "2x great-grandmother",
    "tag": "Dutch",
-   "dates": "",
+   "dates": "1862–1941",
    "line": "geerts",
-   "x": 3554,
+   "x": 4352,
    "gen": -4,
    "status": "likely",
    "living": false,
-   "note": "Full name Pieternella Cornelia Gijsen. Named as Maria’s mother in the 1910 marriage record. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "note": "Born in Rotterdam on August 17, 1862, daughter of Hermanus Gijsen and Pieternella Cornelia Schipper. She married Pieter in 1883, and died in Rotterdam on the same day he did, May 15, 1941. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
    "sources": [
-    "kopm"
+    "kopm",
+    "b1883",
+    "gi1862",
+    "gi1941"
    ],
-   "born": "",
-   "died": ""
+   "born": "August 17, 1862",
+   "died": "May 15, 1941"
   },
   {
    "id": "jacobus-geerts",
@@ -1828,7 +2085,7 @@
    "tag": "",
    "dates": "Born 1918",
    "line": "geerts",
-   "x": 3450,
+   "x": 4508,
    "gen": -2,
    "status": "confirmed",
    "living": false,
@@ -1844,17 +2101,19 @@
    "id": "alphonsus-geerts",
    "name": "Alphonsus Geerts",
    "relation": "Great-grandfather",
-   "tag": "",
+   "tag": "Customs officer, then policeman",
    "dates": "Born 1893",
    "line": "geerts",
-   "x": 3700,
+   "x": 4976,
    "gen": -3,
    "status": "confirmed",
    "living": false,
-   "note": "Born at Baarle-Nassau on August 28, 1893. He married at 23, in February 1917, and his first child was born six months later at Oudenbosch. The family then moved to Breda, where Jacobus was born. His grandson in Canada was named after him.",
+   "note": "Born at Baarle-Nassau on August 28, 1893. He was a workman when he married at 23, in February 1917. That August his first child was born at Oudenbosch, where the family card lists him as a customs officer. By October 1918, when Jacobus was born in Breda, he was a police officer there. His grandson in Canada was named after him.",
    "sources": [
     "g1893",
-    "g1917"
+    "g1917",
+    "o1917c",
+    "g1918"
    ],
    "born": "August 28, 1893",
    "died": ""
@@ -1864,31 +2123,32 @@
    "name": "Petronella van Oers",
    "relation": "Great-grandmother",
    "tag": "",
-   "dates": "",
+   "dates": "Born 1890",
    "line": "geerts",
-   "x": 3908,
+   "x": 5496,
    "gen": -3,
    "status": "confirmed",
    "living": false,
-   "note": "From Rucphen, daughter of Jacobus van Oers and Dimphina Vergouwen. She married Alphonsus at Baarle-Nassau in February 1917.",
+   "note": "Born at Rucphen on November 20, 1890, daughter of Jacobus van Oers and Dimphina Vergouwen; an older sister of the same name had died as a baby the year before. She married Alphonsus at Baarle-Nassau in February 1917.",
    "sources": [
-    "g1917"
+    "g1917",
+    "o1890"
    ],
-   "born": "",
+   "born": "November 20, 1890",
    "died": ""
   },
   {
    "id": "adriaan-geerts",
    "name": "Adriaan Cornelis Geerts",
    "relation": "2x great-grandfather",
-   "tag": "",
+   "tag": "Labourer, Baarle-Nassau",
    "dates": "1866–1946",
    "line": "geerts",
-   "x": 3804,
+   "x": 4768,
    "gen": -4,
    "status": "confirmed",
    "living": false,
-   "note": "Born at Alphen en Riel on April 25, 1866 and died at Baarle-Nassau on December 6, 1946, aged 80, by then a widower. He was about 24 when he married, and his wife about 40.",
+   "note": "Born at Alphen en Riel on April 25, 1866 and died at Baarle-Nassau on December 6, 1946, aged 80, by then a widower. He was about 24 when he married, and his wife about 40. He was then a soldier, and needed written permission to marry from the commander of the 3rd Infantry Regiment at Bergen op Zoom. Afterwards he worked as a labourer. He was the first of this line known to sign his own name.",
    "sources": [
     "g1891",
     "g1946"
@@ -1903,11 +2163,11 @@
    "tag": "",
    "dates": "c. 1850–1927",
    "line": "geerts",
-   "x": 4012,
+   "x": 5184,
    "gen": -4,
    "status": "confirmed",
    "living": false,
-   "note": "Born at Baarle-Nassau about 1850, daughter of Johannes Baptist Jansen and Petronella Stoops. She married Adriaan in 1891 at about 40, sixteen years older than her husband, and had Alphonsus at 42. She died on August 3, 1927, aged 76.",
+   "note": "Born at Baarle-Nassau about 1850, daughter of Johannes Baptist Jansen and Petronella Stoops. She married Adriaan in 1891 at about 40, sixteen years older than her husband, and had Alphonsus at 42. She also had a daughter, Maria Louisa, in 1892. She died on August 3, 1927, aged 76.",
    "sources": [
     "g1891",
     "g1927"
@@ -1922,11 +2182,11 @@
    "tag": "",
    "dates": "1835–1878",
    "line": "geerts",
-   "x": 3908,
+   "x": 4664,
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "Born at Alphen en Riel on July 28, 1835 and registered as an onwettig kind, an illegitimate child, with no father named. When he married in 1865 the register entered his father as “N.N.”, nobody. He died on June 17, 1878, aged 42. The Geerts name reaches Eric through him, and so through his mother rather than any Geerts father.",
+   "note": "Born at Alphen en Riel on July 28, 1835 and registered as an onwettig kind, an illegitimate child, with no father named. When he married in 1865 the register entered his father as “N.N.”, nobody. He died on June 17, 1878, aged 42. The Geerts name reaches Eric through him, and so through his mother rather than any Geerts father. As a teenager he worked as a farmhand in a shopkeeper’s household in Alphen, and later as a labourer.",
    "sources": [
     "g1835",
     "g1865"
@@ -1939,96 +2199,106 @@
    "name": "Petronella Verheijen",
    "relation": "3x great-grandmother",
    "tag": "",
-   "dates": "",
+   "dates": "1832–1901",
    "line": "geerts",
-   "x": 4116,
+   "x": 4872,
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "Married Henricus at Alphen en Riel on June 28, 1865. Dutch clerks spell her Petronella and Pitronella in different records.",
+   "note": "Born at Alphen en Riel on September 19, 1832, daughter of Adriaan Verheijen and Adriana Maria Verhoeven. She married Henricus there on June 8, 1865, and both marriage records give her trade as labourer. She could not write. She died at Alphen en Riel on December 14, 1901. Dutch clerks spell her Petronella and Pitronella.",
    "sources": [
     "g1865",
-    "g1891"
+    "g1891",
+    "v1832",
+    "v1901"
    ],
-   "born": "",
-   "died": ""
+   "born": "September 19, 1832",
+   "died": "December 14, 1901"
   },
   {
    "id": "elisabeth-geerts",
    "name": "Elisabeth Geerts",
    "relation": "4x great-grandmother",
    "tag": "",
-   "dates": "c. 1813–1898",
+   "dates": "1813–1898",
    "line": "geerts",
-   "x": 4012,
+   "x": 4664,
    "gen": -6,
-   "status": "likely",
+   "status": "confirmed",
    "living": false,
-   "note": "Born at Alphen en Riel about 1813, daughter of Petrus Geerts and Elisabeth Lamijn. She had Henricus at twenty-one or twenty-two and raised him under her own surname, which is how the name carried on. She later married Christiaan Bierens and had more children between 1839 and 1849, and died on February 9, 1898, aged 84. That she is the same Elisabeth who bore Henricus is almost certain but not stated in any single record.",
+   "note": "Born at Alphen en Riel on June 24, 1813, daughter of Peeter Geerts and Elisabeth Lamijn, and the only Elisabeth Geerts born there between 1811 and 1833. On July 28, 1835 the village midwife registered that Elizabeth Geerts, a labourer aged 22, had given birth to a son, Henricus, “in the house of her parents, here by the church”; the 1826 village register puts her father’s household on that very street. She raised Henricus under her own surname, which is how the name carried on. She later married Christiaan Bierens, had more children between 1839 and 1849, and died on February 9, 1898, aged 84.",
    "sources": [
     "g1898",
     "g1835",
-    "g1826"
+    "g1826",
+    "g1813",
+    "g1835r"
    ],
-   "born": "About 1813",
+   "born": "June 24, 1813",
    "died": "February 9, 1898"
   },
   {
    "id": "petrus-geerts",
    "name": "Peeter Geerts",
    "relation": "5x great-grandfather",
-   "tag": "",
-   "dates": "Born 1781",
+   "tag": "Village tailor",
+   "dates": "1781–1839",
    "line": "geerts",
-   "x": 3916,
+   "x": 4560,
    "gen": -7,
    "status": "confirmed",
    "living": false,
-   "note": "Baptised in the Catholic parish of Alphen on April 4, 1781, son of Antonius Geerts and Eva van Riel. He married in January 1803 and had eight children. The village register of 1826 lists the whole household.",
+   "note": "Baptised in the Catholic parish of Alphen on April 4, 1781, son of Antonius Geerts and Eva van Riel. Like his father he was a tailor, and the family lived by the church in Alphen. He married in January 1803 and had eight children. He died there on March 28, 1839, aged 57; his wife was then working as a day labourer.",
    "sources": [
     "g1781",
     "g1803",
-    "g1826"
+    "g1826",
+    "g1839"
    ],
    "born": "April 4, 1781",
-   "died": ""
+   "died": "March 28, 1839"
   },
   {
    "id": "elisabeth-lamijn",
    "name": "Elisabeth Lamijn",
    "relation": "5x great-grandmother",
    "tag": "",
-   "dates": "",
+   "dates": "c. 1781–1864",
    "line": "geerts",
-   "x": 4124,
+   "x": 4768,
    "gen": -7,
    "status": "confirmed",
    "living": false,
-   "note": "From Hulsel. She married Peeter at Alphen on January 30, 1803, before the local court rather than in church, which was the ordinary way for Catholics in this region then. Her surname is rare: only seven records of it exist in the Dutch indexes.",
+   "note": "From Hulsel. She married Peeter at Alphen on January 30, 1803, before the local court rather than in church, which was the ordinary way for Catholics in this region then. Alphen’s clerks usually spelled her Lamming, and only seven records of any spelling exist in the Dutch indexes. She is very probably the Maria Elisabeth Laming baptised at Hulsel on January 2, 1781: her brother Thomas Lamming, also from that parish, named their parents when he married at Alphen in 1822. She died at Alphen on January 21, 1864, aged 81.",
    "sources": [
     "g1803",
-    "g1826"
+    "g1826",
+    "l1864",
+    "l1781",
+    "l1822"
    ],
-   "born": "",
-   "died": ""
+   "born": "Probably baptized January 2, 1781",
+   "died": "January 21, 1864"
   },
   {
    "id": "antonius-geerts",
    "name": "Antonius Geerts",
    "relation": "6x great-grandfather",
-   "tag": "",
-   "dates": "",
+   "tag": "Tailor from Wortel, Belgium",
+   "dates": "1740–1828",
    "line": "geerts",
-   "x": 4020,
+   "x": 4352,
    "gen": -8,
    "status": "confirmed",
    "living": false,
-   "note": "Married Eva van Riel in the Catholic parish of Alphen on November 10, 1769, and had at least eight children baptised there between 1771 and 1784. The line stops with him: the marriage names no parents, as these registers rarely did. Geerts baptisms at Alphen run back to 1651, so the family had been in that village for a century already, but nothing on paper joins the two stretches.",
+   "note": "Born on February 10, 1740 at Wortel, just over the border in what is now Belgium, which is why no baptism for him exists at Alphen. He was a tailor, as his son would be. He married Eva van Riel in the Catholic parish of Alphen on November 10, 1769 and had eight children baptised there between 1771 and 1785. In his last years he lived by the church with his daughter Adriana and her family, and he died there on August 8, 1828, aged 88. His death record gives his parents as unknown. Wortel’s own parish registers are the place to find them.",
    "sources": [
-    "g1769"
+    "g1769",
+    "g1826a",
+    "g1828"
    ],
-   "born": "",
-   "died": ""
+   "born": "February 10, 1740",
+   "died": "August 8, 1828"
   },
   {
    "id": "eva-van-riel",
@@ -2037,15 +2307,360 @@
    "tag": "",
    "dates": "",
    "line": "geerts",
-   "x": 4228,
+   "x": 4560,
    "gen": -8,
    "status": "confirmed",
    "living": false,
-   "note": "Married Antonius at Alphen on November 10, 1769.",
+   "note": "Baptised at Alphen on December 16, 1745, daughter of Petrus van Riel and Adriana Pijnenborg; the first two of her own children had a Petrus van Riel and an Adriana Pijnenburg as godparents, which ties that baptism to her. She married Antonius at Alphen on November 10, 1769. She died before him, sometime before 1828.",
    "sources": [
+    "g1769",
+    "r1745"
+   ],
+   "born": "Baptized December 16, 1745",
+   "died": ""
+  },
+  {
+   "id": "jacobus-van-oers",
+   "name": "Jacobus van Oers",
+   "relation": "2x great-grandfather",
+   "tag": "Rucphen",
+   "dates": "1846–1915",
+   "line": "geerts",
+   "x": 5392,
+   "gen": -4,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born on September 26, 1846, son of Adrianus van Oers and Antonia van Beek. He married Dimphina Vergouwen at Rucphen on April 22, 1872, and died there on June 5, 1915. His daughter’s 1917 marriage names him.",
+   "sources": [
+    "o1872",
+    "g1917"
+   ],
+   "born": "September 26, 1846",
+   "died": "June 5, 1915"
+  },
+  {
+   "id": "dimphina-vergouwen",
+   "name": "Dimphina Vergouwen",
+   "relation": "2x great-grandmother",
+   "tag": "Rucphen",
+   "dates": "Born 1851",
+   "line": "geerts",
+   "x": 5600,
+   "gen": -4,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born on August 26, 1851, daughter of Marijnus Vergouwen and Maria Oonincx. She married Jacobus at Rucphen in 1872. Clerks wrote her name Dimphina, Dimphna and Dijmphna, and her granddaughters were named after her.",
+   "sources": [
+    "o1872",
+    "g1917"
+   ],
+   "born": "August 26, 1851",
+   "died": ""
+  },
+  {
+   "id": "jan-baptist-jansen",
+   "name": "Jan Baptist Jansen",
+   "relation": "3x great-grandfather",
+   "tag": "Baarle-Nassau",
+   "dates": "1813–1891",
+   "line": "geerts",
+   "x": 5080,
+   "gen": -5,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born at Baarle-Nassau on July 29, 1813. His mother was Cornelia Verharen, and his father is not named. He married Pitronella Stoops at Alphen en Riel on April 2, 1842, and died at Baarle-Nassau on July 14, 1891. His daughter’s 1891 marriage and 1927 death both name him.",
+   "sources": [
+    "j1842",
+    "g1891",
+    "g1927"
+   ],
+   "born": "July 29, 1813",
+   "died": "July 14, 1891"
+  },
+  {
+   "id": "pitronella-stoops",
+   "name": "Pitronella Stoops",
+   "relation": "3x great-grandmother",
+   "tag": "Alphen en Riel",
+   "dates": "1817–1856",
+   "line": "geerts",
+   "x": 5288,
+   "gen": -5,
+   "status": "confirmed",
+   "living": false,
+   "note": "Born at Alphen en Riel on January 10, 1817, daughter of Johannes Stoops and Cornelia Verhulst. She married Jan Baptist in 1842 and died on February 7, 1856, when her daughter Adriana was about six.",
+   "sources": [
+    "j1842",
+    "g1891",
+    "g1927"
+   ],
+   "born": "January 10, 1817",
+   "died": "February 7, 1856"
+  },
+  {
+   "id": "adriaan-verheijen",
+   "name": "Adriaan Verheijen",
+   "relation": "4x great-grandfather",
+   "tag": "Alphen en Riel",
+   "dates": "Died 1863",
+   "line": "geerts",
+   "x": 4872,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "note": "Petronella’s father, named in her 1865 marriage. He was the son of Mathijs Verheijen and Johanna van Tilborg, and died on September 11, 1863.",
+   "sources": [
+    "g1865",
+    "v1832"
+   ],
+   "born": "",
+   "died": "September 11, 1863"
+  },
+  {
+   "id": "adriana-verhoeven",
+   "name": "Adriana Maria Verhoeven",
+   "relation": "4x great-grandmother",
+   "tag": "Alphen en Riel",
+   "dates": "Died 1865",
+   "line": "geerts",
+   "x": 5080,
+   "gen": -6,
+   "status": "confirmed",
+   "living": false,
+   "note": "Petronella’s mother, daughter of Peter Verhoeven and Petronella Segers. She died on February 14, 1865, four months before her daughter married.",
+   "sources": [
+    "g1865",
+    "v1832"
+   ],
+   "born": "",
+   "died": "February 14, 1865"
+  },
+  {
+   "id": "petrus-laming",
+   "name": "Petrus Laming",
+   "relation": "6x great-grandfather",
+   "tag": "Hulsel",
+   "dates": "",
+   "line": "geerts",
+   "x": 4768,
+   "gen": -8,
+   "status": "likely",
+   "living": false,
+   "note": "Named as the father in the 1781 Hulsel baptism of Maria Elisabeth Laming and in the 1822 Alphen marriage of his son Thomas Lamming. That Elisabeth Lamijn of Alphen is this baptised daughter is very probable but not stated in one record.",
+   "sources": [
+    "l1781",
+    "l1822"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "elisabeth-van-der-aa",
+   "name": "Elisabeth van der Aa",
+   "relation": "6x great-grandmother",
+   "tag": "Hulsel",
+   "dates": "",
+   "line": "geerts",
+   "x": 4976,
+   "gen": -8,
+   "status": "likely",
+   "living": false,
+   "note": "Named as the mother in the same 1781 baptism and 1822 marriage. She and Petrus had children baptised at Hulsel from 1771 to 1781.",
+   "sources": [
+    "l1781",
+    "l1822"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "petrus-van-riel",
+   "name": "Petrus van Riel",
+   "relation": "7x great-grandfather",
+   "tag": "Alphen",
+   "dates": "",
+   "line": "geerts",
+   "x": 4456,
+   "gen": -9,
+   "status": "likely",
+   "living": false,
+   "note": "Named as Eva’s father in her 1745 baptism at Alphen, and godfather to her first child in 1771.",
+   "sources": [
+    "r1745",
     "g1769"
    ],
    "born": "",
+   "died": ""
+  },
+  {
+   "id": "adriana-pijnenborg",
+   "name": "Adriana Pijnenborg",
+   "relation": "7x great-grandmother",
+   "tag": "Alphen",
+   "dates": "",
+   "line": "geerts",
+   "x": 4664,
+   "gen": -9,
+   "status": "likely",
+   "living": false,
+   "note": "Named as Eva’s mother in her 1745 baptism, and godmother to Eva’s second child in 1773.",
+   "sources": [
+    "r1745",
+    "g1769"
+   ],
+   "born": "",
+   "died": ""
+  },
+  {
+   "id": "klaas-kop",
+   "name": "Klaas Kop",
+   "relation": "3x great-grandfather",
+   "tag": "Leiden porter",
+   "dates": "Born 1823",
+   "line": "geerts",
+   "x": 3000,
+   "gen": -5,
+   "status": "likely",
+   "living": false,
+   "note": "Born in Leiden on November 5, 1823, son of Klaas Kop and Cornelia van Tol. He worked as a porter. He married Elisabeth Bouwman in Leiden in 1856, which made their son Johannes legitimate. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "sources": [
+    "k1856",
+    "k1877"
+   ],
+   "born": "November 5, 1823",
+   "died": ""
+  },
+  {
+   "id": "elisabeth-bouwman",
+   "name": "Elisabeth Bouwman",
+   "relation": "3x great-grandmother",
+   "tag": "Leiden cloth worker",
+   "dates": "Born 1832",
+   "line": "geerts",
+   "x": 3208,
+   "gen": -5,
+   "status": "likely",
+   "living": false,
+   "note": "Born in Leiden on January 11, 1832, daughter of Johannes Bouwman and Catharina van Zyp. She worked in Leiden’s cloth trade, picking knots from woollen cloth. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "sources": [
+    "k1856",
+    "k1877"
+   ],
+   "born": "January 11, 1832",
+   "died": ""
+  },
+  {
+   "id": "abraham-eeldert",
+   "name": "Abraham Jacobus Eeldert",
+   "relation": "3x great-grandfather",
+   "tag": "Leiden coachman",
+   "dates": "Born 1820",
+   "line": "geerts",
+   "x": 3416,
+   "gen": -5,
+   "status": "likely",
+   "living": false,
+   "note": "Born on July 23, 1820, son of Johannes Pieter Eeldert and Pieternella de Kler. A coachman, he married Willemina de Haan in Leiden on August 6, 1846. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "sources": [
+    "e1846",
+    "e1848"
+   ],
+   "born": "July 23, 1820",
+   "died": ""
+  },
+  {
+   "id": "willemina-de-haan",
+   "name": "Willemina de Haan",
+   "relation": "3x great-grandmother",
+   "tag": "Domestic servant",
+   "dates": "Born 1824",
+   "line": "geerts",
+   "x": 3624,
+   "gen": -5,
+   "status": "likely",
+   "living": false,
+   "note": "Born on December 31, 1824, daughter of Hendrik de Haan and Maria van den Hoed. She was a domestic servant when she married Abraham in 1846. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "sources": [
+    "e1846",
+    "e1848"
+   ],
+   "born": "December 31, 1824",
+   "died": ""
+  },
+  {
+   "id": "simon-bijl",
+   "name": "Simon Bijl",
+   "relation": "3x great-grandfather",
+   "tag": "",
+   "dates": "Born 1826",
+   "line": "geerts",
+   "x": 3832,
+   "gen": -5,
+   "status": "likely",
+   "living": false,
+   "note": "Born at ’s-Gravenambacht, near Rotterdam, on June 29, 1826, son of Willem Bijl and Pietertje den Ouden. He married Wijntje Prins in Schiedam on September 27, 1849. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "sources": [
+    "b1849",
+    "b1859"
+   ],
+   "born": "June 29, 1826",
+   "died": ""
+  },
+  {
+   "id": "wijntje-prins",
+   "name": "Wijntje Prins",
+   "relation": "3x great-grandmother",
+   "tag": "",
+   "dates": "Born 1827",
+   "line": "geerts",
+   "x": 4040,
+   "gen": -5,
+   "status": "likely",
+   "living": false,
+   "note": "Born at Gouderak on December 27, 1827, daughter of Jan Janse Prins and Hendrikje de Bruin. She married Simon in Schiedam in 1849. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "sources": [
+    "b1849",
+    "b1859"
+   ],
+   "born": "December 27, 1827",
+   "died": ""
+  },
+  {
+   "id": "hermanus-gijsen",
+   "name": "Hermanus Gijsen",
+   "relation": "3x great-grandfather",
+   "tag": "",
+   "dates": "c. 1819–1874",
+   "line": "geerts",
+   "x": 4248,
+   "gen": -5,
+   "status": "likely",
+   "living": false,
+   "note": "Born in Rotterdam about 1819, son of Ary Gijsen and Johanna Catharina Beekmeijer. He married Pieternella Cornelia Schipper in Rotterdam on December 23, 1846, and died in Schiedam on October 4, 1874. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "sources": [
+    "gi1846",
+    "gi1862"
+   ],
+   "born": "About 1819",
+   "died": "October 4, 1874"
+  },
+  {
+   "id": "pieternella-schipper",
+   "name": "Pieternella Cornelia Schipper",
+   "relation": "3x great-grandmother",
+   "tag": "",
+   "dates": "Born c. 1824",
+   "line": "geerts",
+   "x": 4456,
+   "gen": -5,
+   "status": "likely",
+   "living": false,
+   "note": "Born in Rotterdam about 1824, daughter of Jan Schipper and Leentje van Tiggelen. She married Hermanus in 1846. The names in a Dutch marriage record fit Johanna and her sons, but nothing yet ties this family to Canada.",
+   "sources": [
+    "gi1846",
+    "gi1862"
+   ],
+   "born": "About 1824",
    "died": ""
   }
  ],
@@ -2295,10 +2910,10 @@
    ],
    "line": "lemee",
    "others": [
-    "William Napoleon",
-    "Florence Lavinia",
-    "George Welsford",
-    "Blanche Emma",
+    "William Napoleon (c. 1864–1872)",
+    "Florence Lavinia (born 1871)",
+    "George Welsford (1874–1952)",
+    "Blanche Emma (1870–1937)",
     "Laura M."
    ]
   },
@@ -2313,6 +2928,7 @@
    "line": "lemee",
    "others": [
     "William H. (1866–1926)",
+    "Joseph A. (1871–1876)",
     "Annie Moody (1877–1944)",
     "Ellen (1879–1948)",
     "Emma Cash (1881–1967)"
@@ -2376,13 +2992,16 @@
    ],
    "line": "lemee",
    "others": [
-    "Nellie Heckles",
+    "Nellie Hechler",
     "George (1887–1951)",
     "Emma Bragdon (1889–1968)",
     "Florence Marks (1891–1988)",
+    "Margaret (1894)",
+    "Clarence E. (1895)",
     "Joseph (1899–1947)",
     "Leo (1907–1974)",
-    "Frederick (1909–1965)"
+    "Frederick (1909–1965)",
+    "Edna Marie (1911)"
    ]
   },
   {
@@ -2487,7 +3106,10 @@
    "children": [
     "alphonsus-geerts"
    ],
-   "line": "geerts"
+   "line": "geerts",
+   "others": [
+    "Maria Louisa (born 1892)"
+   ]
   },
   {
    "partners": [
@@ -2532,7 +3154,16 @@
    "children": [
     "petrus-geerts"
    ],
-   "line": "geerts"
+   "line": "geerts",
+   "others": [
+    "Maria Catharina (born 1771)",
+    "Adriana (born 1773)",
+    "Cornelius (born 1775)",
+    "Cornelius (born 1777)",
+    "Anna Cornelia (born 1778)",
+    "Cornelius (born 1784)",
+    "Wilhelmus (born 1785)"
+   ]
   },
   {
    "partners": [
@@ -2574,6 +3205,102 @@
     "katie"
    ],
    "line": "connelly"
+  },
+  {
+   "partners": [
+    "jacobus-van-oers",
+    "dimphina-vergouwen"
+   ],
+   "children": [
+    "petronella-van-oers"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "jan-baptist-jansen",
+    "pitronella-stoops"
+   ],
+   "children": [
+    "adriana-jansen"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "adriaan-verheijen",
+    "adriana-verhoeven"
+   ],
+   "children": [
+    "petronella-verheijen"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "petrus-laming",
+    "elisabeth-van-der-aa"
+   ],
+   "children": [
+    "elisabeth-lamijn"
+   ],
+   "line": "geerts",
+   "others": [
+    "Hendrica (born 1771)",
+    "Thomas (born 1773)",
+    "Joannes (born 1775)",
+    "Wilhelmina (born 1778)"
+   ]
+  },
+  {
+   "partners": [
+    "petrus-van-riel",
+    "adriana-pijnenborg"
+   ],
+   "children": [
+    "eva-van-riel"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "klaas-kop",
+    "elisabeth-bouwman"
+   ],
+   "children": [
+    "johannes-kop"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "abraham-eeldert",
+    "willemina-de-haan"
+   ],
+   "children": [
+    "maria-eelders"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "simon-bijl",
+    "wijntje-prins"
+   ],
+   "children": [
+    "pieter-bijl"
+   ],
+   "line": "geerts"
+  },
+  {
+   "partners": [
+    "hermanus-gijsen",
+    "pieternella-schipper"
+   ],
+   "children": [
+    "pieternella-gijsen"
+   ],
+   "line": "geerts"
   }
  ]
 }
