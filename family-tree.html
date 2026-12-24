@@ -2006,18 +2006,15 @@ fetch('/family-tree/people.json?v=44',{cache:'no-cache'}).then(r=>{if(!r.ok)thro
     const bgCounts={};
     for(const p of d.people){
       if(p.living)continue;
-      for(const c of countriesOf(p)){
-        if(c==='CA')continue;
-        bgCounts[c]=(bgCounts[c]||0)+1;
-      }
+      for(const c of countriesOf(p))bgCounts[c]=(bgCounts[c]||0)+1;
     }
-    const topRoots=Object.entries(bgCounts).sort((a,b)=>b[1]-a[1]).slice(0,4);
+    const topRoots=['CA','SC','IE','NL'].filter(c=>bgCounts[c]);
     if(topRoots.length){
       const strip=el('div','roots-strip');
       strip.setAttribute('aria-label','Primary ancestral backgrounds');
-      for(const [code,cnt] of topRoots){
+      for(const code of topRoots){
         const pill=el('div','root-pill');
-        pill.title=`${FLAGS[code].n} (${cnt} recorded ancestors)`;
+        pill.title=`${FLAGS[code].n} (${bgCounts[code]} recorded ancestors)`;
         pill.append(flagSvg(code,'flag-lg'),el('span','',FLAGS[code].n));
         strip.append(pill);
       }
