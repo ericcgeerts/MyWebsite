@@ -9,315 +9,122 @@
 :root{color-scheme:light dark;--bg:#fbfaf7;--ink:#191919;--sub:#656565;--line:#dedede;--accent:#21745a}
 @media(prefers-color-scheme:dark){:root{--bg:#141414;--ink:#ececec;--sub:#a6a6a6;--line:#303030;--accent:#93cdb4}}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
-main{max-width:680px;margin:auto;padding:clamp(36px,8vw,84px) 24px;overflow-wrap:anywhere}
-a,small,time,footer{font-size:12px;color:var(--sub)}
+main{max-width:656px;margin:auto;padding:clamp(36px,8vw,84px) 24px;overflow-wrap:anywhere}
+a,small,footer{font-size:12px;color:var(--sub)}
 a{font-size:inherit;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
-a:hover,a:focus-visible{color:var(--ink);text-decoration:underline}
+a:hover,a:focus-visible{color:var(--ink)}
 nav{display:flex;gap:14px 16px;flex-wrap:wrap;align-items:center}
 nav a,footer a{font-size:13px;text-decoration:none}
-nav a:hover{color:var(--ink)}
-h1{font-size:clamp(24px,5vw,32px);font-weight:500;line-height:1.22;letter-spacing:-.75px;margin:34px 0 10px}
-h2{font-size:19px;font-weight:550;letter-spacing:-.3px;margin:36px 0 10px;padding-top:20px;border-top:1px solid var(--line);scroll-margin-top:10px}
-h3{font-size:15px;margin:20px 0 4px;font-weight:600}
-p{margin:8px 0;color:inherit}
-ul{margin:8px 0 4px;padding-left:18px}
-li{margin:5px 0;color:var(--sub)}
+h1{font-size:clamp(24px,5vw,32px);font-weight:500;line-height:1.22;letter-spacing:-.75px;margin:32px 0 8px}
+h2{font-size:19px;font-weight:550;letter-spacing:-.3px;margin:30px 0 10px;padding-top:16px;border-top:1px solid var(--line);scroll-margin-top:10px}
+h3{font-size:15px;margin:16px 0 4px;font-weight:600}
+p{margin:8px 0}ol,ul{margin:8px 0 4px;padding-left:20px}li{margin:4px 0;color:var(--sub)}
 li b,details b,td b{color:var(--ink)}
-code{font:12.5px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:color-mix(in srgb,var(--line) 45%,transparent);padding:1px 5px;border-radius:4px}
-.wrap{overflow-x:auto;margin:14px 0;-webkit-overflow-scrolling:touch}
-table{width:100%;border-collapse:collapse;font-size:13px;line-height:1.48}
-th,td{text-align:left;vertical-align:top;padding:9px 12px 9px 0;border-bottom:1px solid var(--line)}
+code{font:12.5px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:color-mix(in srgb,var(--line) 45%,transparent);padding:1px 4px;border-radius:4px}
+.wrap{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:13px;line-height:1.45}
+th,td{text-align:left;vertical-align:top;padding:7px 10px 7px 0;border-bottom:1px solid var(--line)}
 th{font-size:12px;font-weight:600;color:var(--sub);white-space:nowrap}
-td{color:var(--sub)}
-td:first-child{color:var(--ink)}
-td:last-child,th:last-child{padding-right:0}
-small,footer{display:block;margin-top:14px}
-header p,details p{color:var(--sub)}
-details{border-bottom:1px solid var(--line);padding:12px 0}
-summary{cursor:pointer;font-weight:500}
-summary::marker{color:var(--accent)}
-summary:hover{color:var(--accent)}
-label{display:flex;align-items:baseline;gap:10px;margin:12px 0;cursor:pointer}
+td{color:var(--sub)}td:first-child{color:var(--ink)}td:last-child,th:last-child{padding-right:0}
+small,footer{display:block;margin-top:14px}header p,details p{color:var(--sub)}
+details{border-bottom:1px solid var(--line);padding:10px 0}
+summary{cursor:pointer;font-weight:500}summary::marker{color:var(--accent)}summary:hover{color:var(--accent)}
+label{display:flex;align-items:baseline;gap:10px;margin:9px 0;cursor:pointer}
 input{flex:none;accent-color:var(--accent);width:16px;height:16px;margin:0;transform:translateY(2px)}
-input:checked+span{color:var(--sub)}
-progress{width:100%;height:8px;accent-color:var(--accent)}
-aside{border-left:2px solid var(--accent);padding-left:16px;margin:21px 0}
-footer{border-top:1px solid var(--line);padding-top:16px;margin-top:35px}
+input:checked+span{color:var(--sub)}progress{width:100%;height:8px;accent-color:var(--accent)}
+aside{border-left:2px solid var(--accent);padding-left:14px;margin:16px 0}
+footer{border-top:1px solid var(--line);padding-top:14px;margin-top:30px}
 :focus-visible{outline:2px solid var(--accent);outline-offset:4px}
 @media print{details>*{display:block}nav,footer{display:none}}
 </style></head><body><main>
 <nav><a href="/cert-plan.html">← Cert plan</a><a href="/">Home</a><a href="/cks-playbook.html">Pattern playbook →</a></nav>
-<header><h1>CKS in four days</h1><p>A practice-first plan for a returning Kubernetes administrator targeting Kubernetes v1.37. Exact costs, attempt limits, 1:1 exam-to-practice matching, when to log misses and a clear decision before exam day.</p></header>
-<nav><a href="#tools">Costs &amp; limits</a><a href="#match">1:1 match</a><a href="#domains">Domains</a><a href="#days">32 hours</a><a href="#exam">Exam craft &amp; notes</a><a href="#ready">Readiness</a></nav>
-<aside><b>Start with a cold test.</b> Use <a href="https://kodekloud.com/courses/ultimate-certified-kubernetes-security-specialist-cks-mock-exam-series">KodeKloud</a> for the first timed run if you already have access; otherwise build a free diagnostic from <a href="https://killercoda.com/killer-shell-cks">Killercoda</a>. Save <a href="https://killer.sh/cks">Killer.sh</a> A for day two and B for day four—you only get two unique sessions. Watch a lesson only when a specific failure calls for one.</aside>
+<header><h1>CKS in four days</h1><p>Minimalist Golden Path for Kubernetes v1.37: Killer.sh + Killercoda + KodeKloud + official docs/local <code>--help</code>. Zero fluff—just what to run next.</p></header>
+<nav><a href="#path">Golden Path</a><a href="#tools">Costs &amp; match</a><a href="#days">4-day checklist</a><a href="#exam">Exam craft &amp; traps</a></nav>
 
-<h2 id="tools">Costs, attempts and limits</h2>
-<p>Check what you already own before paying for anything. Standard CKS registration already bundles two exam attempts and both Killer.sh sessions; most other tools are optional or free.</p>
+<h2 id="path">The Golden Path (exact order)</h2>
+<ol>
+<li><b>Buy Standard CKS (not <code>CKS-SINGLE</code>):</b> Check <a href="https://killer.sh/exam-discount">discounts</a> first—Standard bundles 2 exam attempts + both Killer.sh sessions. Launch Killer.sh via the <a href="https://training.linuxfoundation.org/">LF Training Portal</a> (never buy standalone by mistake).</li>
+<li><b>Day 1 · Cold diagnostic + cluster drills:</b> Run <a href="https://kodekloud.com/courses/ultimate-certified-kubernetes-security-specialist-cks-mock-exam-series">KodeKloud #1</a> cold (or 8 unfamiliar <a href="https://killercoda.com/killer-shell-cks">Killercoda</a> labs at 12m each), log misses before closing review, then drill cluster setup, hardening and system controls.</li>
+<li><b>Day 2 · Killer.sh A + live rebuild:</b> Activate <a href="https://killer.sh/cks">Killer.sh</a> A (starts continuous 36h clock), run 2h cold on allowed docs only, then rebuild your top misses live inside the 36h window + drill PSA, etcd, mTLS and supply chain.</li>
+<li><b>Day 3 · Runtime drills + second mock:</b> Drill Audit, Falco and immutability, revisit Killer.sh A before 36h expires, run KodeKloud #2 (or 8 unused Killercoda labs) and distill misses into a 1-page list.</li>
+<li><b>Day 4 · Cold Killer.sh B (&gt;24h before exam) → sit or reschedule:</b> Run Killer.sh B cold while <a href="https://docs.linuxfoundation.org/tc-docs/certification/lf-handbook2/scheduling-or-rescheduling-an-exam">rescheduling</a> (&gt;24h out) stays open. Fix misses, run the PSI check, then sit or move the slot.</li>
+</ol>
+<aside><b>Need exact v1.37 YAML, flags &amp; proofs?</b> Open the <a href="/cks-playbook.html">CKS v1.37 Pattern Playbook</a>—all 20 CNCF curriculum archetypes (60% of the score sits in Microservices 20%, Supply Chain 20% and Runtime 20%; Setup 15%, Hardening 15%, System 10%).</aside>
+
+<h2 id="tools">Costs, attempts &amp; exam match</h2>
 <div class="wrap"><table>
-<thead><tr><th>Platform</th><th>Cost (USD)</th><th>Attempts &amp; window</th><th>Reset &amp; solution access</th></tr></thead>
+<thead><tr><th>Platform</th><th>Cost</th><th>Attempts &amp; limits</th><th>Real-exam match</th></tr></thead>
 <tbody>
-<tr>
-<td><b><a href="https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/">Real CKS exam</a></b></td>
-<td><b>$445</b> standard (<a href="https://killer.sh/exam-discount">check discounts</a>); bundles $625–$645. <a href="https://docs.linuxfoundation.org/tc-docs/certification/faq-cka-ckad-cks">CKS-SINGLE</a> excludes retake &amp; sim.</td>
-<td><b>2 attempts</b> (1 + 1 free retake) within 12 months; 2h per sitting, 15–20 tasks, 67% pass.</td>
-<td>Score emailed within 24h with <b>no per-question breakdown</b>. Zero-tolerance no-recording rule.</td>
-</tr>
-<tr>
-<td><b><a href="https://killer.sh/cks">Killer.sh</a></b> (<a href="https://killer.sh/pricing">pricing</a>)</td>
-<td><b>$0</b> w/ standard CKS exam; <b>$39.99</b> standalone; <b>$9.99</b> single-session rebuy (within 12 mo).</td>
-<td><b>2 unique sessions</b>: CKS-A (17 tasks) + CKS-B (17 tasks) + 3 previews. Activate within 1 year; <b>36h continuous clock</b> once started.</td>
-<td>Unlimited cluster resets during the 36h window. <b>Permanent read access</b> to questions, solutions &amp; Brain feedback after expiry. Rebuying repeats the exact same A or B set.</td>
-</tr>
-<tr>
-<td><b><a href="https://kodekloud.com/courses/ultimate-certified-kubernetes-security-specialist-cks-mock-exam-series">KodeKloud Ultimate Mocks</a></b> (<a href="https://kodekloud.com/pricing">pricing</a>)</td>
-<td>Subscription only: <b>Standard</b> ~$35/mo (~$240/yr) includes mocks; <b>Pro</b> ~$70/mo (~$612/yr). Verify sale rates.</td>
-<td><b>Unlimited retakes</b> across 3 two-hour mocks (16 tasks each).</td>
-<td>Instant weighted auto-grading &amp; review at submission; <b>review resets on a new attempt</b>. Finite task set loses cold-test value after run #1.</td>
-</tr>
-<tr>
-<td><b><a href="https://killercoda.com/killer-shell-cks">Killercoda</a></b> (<a href="https://killercoda.com/membership">membership</a>)</td>
-<td><b>$0 Free tier</b> (enough for 4 days). Paid Plus/Course adds longer labs &amp; exam desktop.</td>
-<td><b>Unlimited retries</b> across 36 scenarios; free tier caps at <b>1 active lab</b> and <b>1h per tab</b> (Plus: 3 tabs, 4h).</td>
-<td>Reload tab for a fresh cluster; step-by-step solutions always visible.</td>
-</tr>
-<tr>
-<td><b><a href="https://labs.iximiuz.com/">iximiuz Labs</a></b> (<a href="https://labs.iximiuz.com/pricing">pricing</a>)</td>
-<td><b>$0 Basic</b> free tier; <b>$120/yr</b> ($10/mo) Complete Bundle.</td>
-<td>Free: <b>1 active lab</b>, <b>1h total daily playtime</b>. Paid: 5 concurrent labs, 24h runtime, 200+ challenges.</td>
-<td>Ephemeral VMs on Basic; use free daily hour strictly for Killercoda’s curriculum gaps.</td>
-</tr>
+<tr><td><b><a href="https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/">Real CKS exam</a></b></td><td><b>$445</b> standard (<a href="https://killer.sh/exam-discount">discounts</a>); skip <a href="https://docs.linuxfoundation.org/tc-docs/certification/faq-cka-ckad-cks">CKS-SINGLE</a></td><td><b>2 attempts</b> / 12 mo · 2h · 15–20 tasks · v1.37 · <b>67% pass</b></td><td>XFCE + multi-host SSH; score in 24h, no item breakdown, strict NDA.</td></tr>
+<tr><td><b><a href="https://killer.sh/cks">Killer.sh</a></b> (<a href="https://killer.sh/pricing">pricing</a>)</td><td><b>$0</b> w/ Standard CKS; <b>$39.99</b> solo; <b>$9.99</b> rebuy (same Qs)</td><td><b>2 unique sessions</b> (17+17 Qs) · <b>36h continuous</b> · unlimited resets · <b>permanent solutions</b></td><td><b>~95% UI match &amp; harder</b>—50–65% cold often clears 67% live (aim 75%+ on B).</td></tr>
+<tr><td><b><a href="https://kodekloud.com/courses/ultimate-certified-kubernetes-security-specialist-cks-mock-exam-series">KodeKloud Standard</a></b> (<a href="https://kodekloud.com/pricing">pricing</a>)</td><td><b>~$35/mo</b> (~$240/yr); optional</td><td><b>3×16 mocks</b> (2h) · unlimited retakes · <b>review wipes on retake</b></td><td><b>~80% task/pacing match</b> (near-exam difficulty; web terminal, not XFCE).</td></tr>
+<tr><td><b><a href="https://killercoda.com/killer-shell-cks">Killercoda</a></b></td><td><b>$0</b> free tier</td><td><b>36 labs</b> by Killer.sh author · unlimited retries (1 tab, 1h cap)</td><td><b>~75–80% topic match</b>; isolated drills, missing 5 modern topics.</td></tr>
+<tr><td><b><a href="https://labs.iximiuz.com/">iximiuz Labs</a></b> (optional)</td><td><b>$0</b> Basic</td><td><b>1h/day</b>, 1 active lab (ephemeral multi-node VMs)</td><td>Use strictly for Killercoda’s <b>5 missing topics</b>: PSA, Istio/Cilium mTLS, <code>bom</code>, CEL, <code>kubeadm</code> upgrade.</td></tr>
 </tbody>
 </table></div>
+<p>Skip $625–$645 bundles and full video courses (<a href="https://training.linuxfoundation.org/training/kubernetes-security-essentials-lfs260/">LFS260</a> / KodeKloud lectures) on a 4-day sprint. Ref: <a href="https://github.com/cncf/curriculum/blob/main/cks/README.md">CNCF curriculum</a> · <a href="https://github.com/killer-sh/cks-course-environment/blob/master/Scenarios.md">Killercoda index</a>.</p>
 
-<h3>How to spend smart</h3>
-<p><b>1 · Start with the <a href="https://trainingportal.linuxfoundation.org">Linux Foundation portal</a>:</b> Launch Killer.sh from <i>Preparing for the Exam</i> so you don’t accidentally buy standalone access. Skip the $625–$645 course bundles unless an employer reimburses them; skip <code>CKS-SINGLE</code> because losing both the free retake and both Killer.sh sessions is rarely worth the smaller upfront discount.</p>
-<p><b>2 · Don’t waste a Killer.sh activation:</b> Each 36-hour window runs continuously once clicked and cannot be paused (<a href="https://killer.sh/faq">FAQ</a>). Activate A only when you have a clear two-hour block on day two plus review hours on days two and three; activate B on day four while more than 24 hours remain before your exam booking.</p>
-<p><b>3 · Keep paid add-ons minimal:</b> Only pay for <a href="https://kodekloud.com/pricing">KodeKloud Standard</a> if you want two extra full-length timed mocks before Killer.sh. Otherwise combine the free <a href="https://github.com/killer-sh/cks-course-environment/blob/master/Scenarios.md">Killercoda directory</a>, free <a href="https://labs.iximiuz.com/">iximiuz Labs</a> daily hour, <a href="https://github.com/walidshaari/Certified-Kubernetes-Security-Specialist">Walid Shaari’s doc index</a> and your two included Killer.sh sessions. Skip full video passes of the <a href="https://kodekloud.com/courses/certified-kubernetes-security-specialist-cks">KodeKloud CKS course</a> or <a href="https://training.linuxfoundation.org/training/kubernetes-security-essentials-lfs260/">LFS260</a> during a 4-day sprint.</p>
-<details><summary>Before paying or booking (CKA prerequisite &amp; CARE renewal)</summary>
-<p>Check the <a href="https://killer.sh/exam-discount">current Linux Foundation discount list</a> before checkout and confirm two attempts plus simulator access appear on the product page. You must have passed CKA previously, even if it has expired—register under that exact Linux Foundation account. Under the <a href="https://training.linuxfoundation.org/blog/expanding-care-passing-cks-can-now-extend-your-cka-certification/">CARE program</a>, passing CKS on or after June 18, 2026 automatically extends or reinstates CKA to match your new two-year CKS expiration. <a href="https://docs.linuxfoundation.org/tc-docs/certification/lf-handbook2/scheduling-or-rescheduling-an-exam">Rescheduling closes 24 hours before your slot.</a></p></details>
-
-<h2 id="match">How practices match the real exam 1:1</h2>
-<p>No legitimate platform shares exact confidential exam questions—the value is matching the <b>UI friction</b>, <b>cluster topology</b>, <b>tool mix</b> and <b>task archetypes</b>. Here is how each platform actually compares on Kubernetes v1.37.</p>
-<details open><summary>Platform fidelity: UI, difficulty and score calibration</summary>
-<ul>
-<li><b><a href="https://killer.sh/cks">Killer.sh</a> (~95% UI &amp; workflow match; harder than live):</b> Runs Kubernetes v1.37 on an XFCE remote desktop with multi-host SSH that closely mirrors PSI Bridge. Scenarios are intentionally denser and tighter on time than the real exam; across recent <a href="https://www.reddit.com/r/KubernetesCerts/comments/1vezazq/cleared_cks/">candidate</a> <a href="https://www.reddit.com/r/KubernetesCerts/comments/1ypniz4/passed_cks_first_try_with_84_heres_what_i_did/">reports</a>, scoring <b>50–65% cold</b> on Killer.sh commonly clears 67% on the real test (still aim for 75%+ on fresh B for margin). <i>Only real diffs:</i> no PSI browser lockdown and no Firefox URL blocklist—enforce the allowlist yourself.</li>
-<li><b><a href="https://kodekloud.com/courses/ultimate-certified-kubernetes-security-specialist-cks-mock-exam-series">KodeKloud Ultimate Mocks</a> (~80% task &amp; pacing match; near-exam difficulty):</b> Multi-cluster SSH + 16 tasks in 2h with weighted auto-grading, matching real-exam task scope and difficulty well (<a href="https://www.reddit.com/r/KubernetesCerts/comments/1xtl4ej/completed_the_cks_with_94/">94% passer report</a>). <i>Key diffs:</i> runs in a web terminal rather than a laggy XFCE remote desktop, and occasional prompts use slightly older paths/wording—verify syntax against v1.37 docs. Scoring <b>80%+</b> confirms fundamentals, not XFCE speed.</li>
-<li><b><a href="https://killercoda.com/killer-shell-cks">Killercoda</a> (~75–80% topic match; isolated drills):</b> Built by the Killer.sh author, so command style and verification habits transfer 1:1. <i>Exact gaps to fill elsewhere:</i> no 2-hour pressure, no XFCE desktop, and no standalone scenarios for <b>Pod Security Admission</b>, <b>Istio/Cilium pod-to-pod encryption</b>, <b><code>bom</code> SBOMs</b>, <b>CEL admission</b> or <b><code>kubeadm</code> upgrades</b>.</li>
-<li><b><a href="https://labs.iximiuz.com/">iximiuz Labs</a> (gap filler, not a simulator):</b> Multi-node <code>kubeadm</code> playgrounds and break-fix challenges that directly cover Killercoda’s missing modern topics (PSA, modern eBPF Falco, Istio mTLS, etcd/KMS encryption).</li>
-</ul></details>
-
-<h3>1:1 archetype map: real exam → exact practice lab → allowed doc</h3>
-<p>Every recurring 2025–2026 CKS task pattern mapped directly to where to drill it and the exact page you can legally open inside the exam VM.</p>
-<div class="wrap"><table>
-<thead><tr><th>Real-exam task pattern</th><th>Best 1:1 practice match</th><th>Exam-allowed lookup</th></tr></thead>
-<tbody>
-<tr>
-<td><b>CIS benchmark fixes</b> (<code>kube-apiserver</code>, <code>kubelet</code>, <code>etcd</code> via <code>kube-bench</code>)</td>
-<td><a href="https://killercoda.com/killer-shell-cks/scenario/cis-benchmarks-kube-bench-fix-controlplane">Killercoda CIS fix</a> · Killer.sh A/B · KodeKloud</td>
-<td><code>kube-bench --help</code> (not allowlisted) · <a href="https://kubernetes.io/docs/">k8s.io/docs</a> · <a href="https://etcd.io/docs/">etcd.io/docs</a></td>
-</tr>
-<tr>
-<td><b>NetworkPolicies</b> (default-deny, DNS port 53, pod/ns labels, cloud metadata <code>169.254.169.254</code>)</td>
-<td><a href="https://killercoda.com/killer-shell-cks/scenario/networkpolicy-create-default-deny">Default deny</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/networkpolicy-namespace-communication">NS access</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/networkpolicy-metadata-protection">Metadata</a></td>
-<td><a href="https://kubernetes.io/docs/concepts/services-networking/network-policies/">NetworkPolicies docs</a></td>
-</tr>
-<tr>
-<td><b>Ingress TLS &amp; HTTPS redirect</b> (TLS secret + nginx annotations)</td>
-<td><a href="https://killercoda.com/killer-shell-cks/scenario/ingress-secure">Ingress secure</a> · Killer.sh · KodeKloud</td>
-<td><a href="https://kubernetes.io/docs/concepts/services-networking/ingress/#tls">Ingress TLS</a> · <a href="https://kubernetes.github.io/ingress-nginx/user-guide/nginx-configuration/">ingress-nginx docs</a></td>
-</tr>
-<tr>
-<td><b>Verify platform binaries</b> (<code>sha512sum</code> / <code>sha256sum</code>)</td>
-<td><a href="https://killercoda.com/killer-shell-cks/scenario/verify-platform-binaries-kubelet">Verify kubelet binary</a></td>
-<td><code>man sha512sum</code> (local)</td>
-</tr>
-<tr>
-<td><b>RBAC least privilege &amp; ServiceAccounts</b> (<code>automountServiceAccountToken: false</code>, projected tokens)</td>
-<td><a href="https://killercoda.com/killer-shell-cks/scenario/rbac-user-permissions">RBAC user</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/rbac-serviceaccount-permissions">RBAC SA</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/serviceaccount-token-mounting">SA tokens</a></td>
-<td><a href="https://kubernetes.io/docs/reference/access-authn-authz/rbac/">RBAC docs</a> · <a href="https://kubernetes.io/docs/tasks/configure-pod-container/configure-service-account/">ServiceAccounts</a></td>
-</tr>
-<tr>
-<td><b>API server hardening &amp; crash recovery</b> (<code>NodeRestriction</code>, anonymous auth, broken manifest)</td>
-<td><a href="https://killercoda.com/killer-shell-cks/scenario/apiserver-crash">API crash</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/apiserver-misconfigured">Misconfigured</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/apiserver-node-restriction">NodeRestriction</a></td>
-<td><a href="https://kubernetes.io/docs/reference/access-authn-authz/admission-controllers/">Admission controllers</a> · <code>crictl --help</code></td>
-</tr>
-<tr>
-<td><b>Worker / control-plane upgrade</b> (<code>kubeadm</code>, <code>kubelet</code>, drain/uncordon)</td>
-<td>Killer.sh A/B · KodeKloud · <a href="https://labs.iximiuz.com/">iximiuz kubeadm</a></td>
-<td><a href="https://kubernetes.io/docs/tasks/administer-cluster/kubeadm/kubeadm-upgrade/">kubeadm upgrade docs</a></td>
-</tr>
-<tr>
-<td><b>Host &amp; Docker socket hardening</b> (open ports, exposed <code>:2375</code>, OS packages/users)</td>
-<td><a href="https://killercoda.com/killer-shell-cks/scenario/system-hardening-close-open-ports">Open ports</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/system-hardening-manage-packages">Manage packages</a> · Killer.sh</td>
-<td><code>man ss</code> · <code>man systemctl</code> (local)</td>
-</tr>
-<tr>
-<td><b>AppArmor &amp; Seccomp</b> (load profile on worker node + native v1.37 <code>appArmorProfile</code> / <code>seccompProfile</code>)</td>
-<td><a href="https://killercoda.com/killer-shell-cks/scenario/apparmor">Killercoda AppArmor</a> (update to native v1.37 field) · <a href="https://labs.iximiuz.com/">iximiuz</a></td>
-<td><a href="https://kubernetes.io/docs/tutorials/security/apparmor/">AppArmor tutorial</a> · <a href="https://kubernetes.io/docs/tutorials/security/seccomp/">Seccomp tutorial</a></td>
-</tr>
-<tr>
-<td><b>Pod Security Admission (PSA) &amp; <code>securityContext</code></b> (namespace <code>restricted</code> labels + fix Deployment)</td>
-<td>Killer.sh A/B · KodeKloud · <a href="https://labs.iximiuz.com/">iximiuz</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/privileged-containers">Privileged pods</a></td>
-<td><a href="https://kubernetes.io/docs/concepts/security/pod-security-admission/">PSA docs</a> · <a href="https://kubernetes.io/docs/concepts/security/pod-security-standards/">PSS standards</a></td>
-</tr>
-<tr>
-<td><b>Secrets &amp; etcd encryption at rest</b> (<code>EncryptionConfiguration</code> + re-encrypt existing secrets)</td>
-<td><a href="https://killercoda.com/killer-shell-cks/scenario/secret-etcd-encryption">etcd encryption</a> · <a href="https://labs.iximiuz.com/">iximiuz</a> · Killer.sh</td>
-<td><a href="https://kubernetes.io/docs/tasks/administer-cluster/encrypt-data/">Encrypt data at rest</a> · <a href="https://etcd.io/docs/">etcd docs</a></td>
-</tr>
-<tr>
-<td><b>Sandboxed runtimes</b> (gVisor <code>runsc</code> / Kata <code>RuntimeClass</code>)</td>
-<td><a href="https://killercoda.com/killer-shell-cks/scenario/sandbox-gvisor">gVisor sandbox</a> · Killer.sh</td>
-<td><a href="https://kubernetes.io/docs/concepts/containers/runtime-class/">RuntimeClass docs</a></td>
-</tr>
-<tr>
-<td><b>Pod-to-pod encryption</b> (Istio sidecar + <code>PeerAuthentication STRICT</code>; Cilium WireGuard/IPsec)</td>
-<td>Killer.sh A/B · KodeKloud · <a href="https://labs.iximiuz.com/">iximiuz</a></td>
-<td><a href="https://istio.io/latest/docs/tasks/security/authentication/mtls-migration/">Istio mTLS docs</a> · <a href="https://docs.cilium.io/en/stable/security/network/encryption/">Cilium encryption</a></td>
-</tr>
-<tr>
-<td><b>Supply chain hardening, Trivy &amp; SBOMs</b> (Dockerfile, K8s YAML, <code>@sha256:</code> digests, <code>trivy</code>, <code>bom</code>)</td>
-<td><a href="https://killercoda.com/killer-shell-cks/scenario/image-vulnerability-scanning-trivy">Trivy</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/image-use-digest">Digests</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/static-manual-analysis-k8s">K8s</a> &amp; <a href="https://killercoda.com/killer-shell-cks/scenario/static-manual-analysis-docker">Dockerfile</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/container-hardening">Hardening</a> · Killer.sh (<code>bom</code>)</td>
-<td><a href="https://kubernetes-sigs.github.io/bom/cli-reference/">bom CLI docs</a> · <code>trivy --help</code> (not allowlisted)</td>
-</tr>
-<tr>
-<td><b>Image admission control</b> (<code>ImagePolicyWebhook</code> + hostPath mount; CEL <code>ValidatingAdmissionPolicy</code>)</td>
-<td><a href="https://killercoda.com/killer-shell-cks/scenario/image-policy-webhook-setup">ImagePolicyWebhook</a> · Killer.sh A/B · KodeKloud</td>
-<td><a href="https://kubernetes.io/docs/reference/access-authn-authz/admission-controllers/">Admission controllers</a> · <a href="https://kubernetes.io/docs/reference/access-authn-authz/validating-admission-policy/">CEL policy docs</a></td>
-</tr>
-<tr>
-<td><b>Audit logging, Falco &amp; runtime forensics</b> (<code>AuditPolicy</code>, <code>falco_rules.local.yaml</code>, scale down bad Deployment, read-only rootfs, <code>strace</code>)</td>
-<td><a href="https://killercoda.com/killer-shell-cks/scenario/auditing-enable-audit-logs">Audit logs</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/falco-change-rule">Falco</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/immutability-readonly-fs">Read-only FS</a> · <a href="https://killercoda.com/killer-shell-cks/scenario/syscall-activity-strace">strace</a></td>
-<td><a href="https://kubernetes.io/docs/tasks/debug/debug-cluster/audit/">Auditing docs</a> · <a href="https://falco.org/docs/concepts/rules/">Falco rules docs</a></td>
-</tr>
-</tbody>
-</table></div>
-
-<h2 id="domains">Domain drill notes for Kubernetes v1.37</h2>
-<p>Aligned to the <a href="https://github.com/cncf/curriculum/blob/main/cks/README.md">CNCF CKS curriculum</a>. Sixty percent of the score sits in three domains: microservice vulnerabilities, supply chain security and runtime monitoring. Expand any domain for exact file paths, modern syntax and proof checks.</p>
-<aside><b>Companion pattern playbook:</b> Open the <a href="/cks-playbook.html">CKS v1.37 Pattern Playbook &amp; Command Cheat Sheet</a> for all 20 canonical CNCF curriculum archetypes—copy-ready YAML/CLI snippets, allowlisted doc search routes, top traps, 10-second proofs, instant search, and per-pattern drill tracking.</aside>
-<details><summary>Cluster setup · 15%</summary>
-<ul>
-<li><b>NetworkPolicies:</b> Default-deny ingress/egress, namespace + pod selectors (separate YAML list items mean OR; combined keys under one item mean AND), explicit DNS egress on <code>UDP/TCP 53</code>, and cloud metadata blocking (<code>169.254.169.254/32</code> via <code>ipBlock.except</code>). Some tasks lock the policy and require fixing pod labels instead. (<a href="https://kubernetes.io/docs/concepts/services-networking/network-policies/">docs</a>)</li>
-<li><b>CIS benchmarks (<code>kube-bench</code>):</b> Run targeted checks (<code>kube-bench run --targets master</code>, <code>node</code>, <code>etcd</code>) and fix <code>/etc/kubernetes/manifests/kube-apiserver.yaml</code>, <code>/etc/kubernetes/manifests/etcd.yaml</code> or <code>/var/lib/kubelet/config.yaml</code> (restart with <code>systemctl daemon-reload &amp;&amp; systemctl restart kubelet</code>). Common flags: <code>--anonymous-auth=false</code>, <code>--authorization-mode=Node,RBAC</code>, <code>--profiling=false</code>, <code>readOnlyPort: 0</code>, <code>authorization.mode: Webhook</code>, <code>--client-cert-auth=true</code>, <code>--auto-tls=false</code>.</li>
-<li><b>Ingress TLS &amp; binary verification:</b> Create TLS secrets (<code>kubectl create secret tls</code>), configure <code>spec.tls</code> and nginx annotations (such as <code>nginx.ingress.kubernetes.io/ssl-redirect: "true"</code>), and verify platform binaries with <code>sha512sum</code> / <code>sha256sum</code>.</li>
-<li><b>Proof checks:</b> Test one allowed and one denied connection with <code>curl</code> or <code>nc -zv -w 2</code>; re-run <code>kube-bench --check &lt;id&gt;</code>; verify TLS with <code>curl -vk --resolve host:443:IP https://host</code>.</li>
-</ul></details>
-<details><summary>Cluster hardening · 15%</summary>
-<ul>
-<li><b>RBAC least privilege:</b> Audit overly broad <code>ClusterRole</code>/<code>ClusterRoleBinding</code> grants (wildcards <code>*</code>, <code>secrets</code>, <code>pods/exec</code>, <code>impersonate</code>) and narrow to namespace-scoped <code>Role</code>/<code>RoleBinding</code> objects. (<a href="https://kubernetes.io/docs/reference/access-authn-authz/rbac/">docs</a>)</li>
-<li><b>ServiceAccounts:</b> Disable unused mounts with <code>automountServiceAccountToken: false</code> on the ServiceAccount or Pod, move workloads off <code>default</code> and prefer short-lived bound tokens (<code>kubectl create token</code>) over static token Secrets. (<a href="https://kubernetes.io/docs/tasks/configure-pod-container/configure-service-account/">docs</a>)</li>
-<li><b>API server hardening &amp; recovery:</b> Enable <code>NodeRestriction</code>, remove insecure/anonymous/unauthenticated flags and lock down kubeconfigs. If an edit breaks <code>kube-apiserver</code>, <code>kubectl</code> will fail—inspect immediately with <code>crictl ps -a | grep apiserver</code> and <code>crictl logs &lt;id&gt;</code> (or <code>/var/log/pods/</code>).</li>
-<li><b>Node upgrades:</b> Drain with <code>--ignore-daemonsets</code>, unhold/install target <code>kubeadm</code>, run <code>kubeadm upgrade apply</code> (control plane) or <code>kubeadm upgrade node</code> (worker), upgrade <code>kubelet</code> and <code>kubectl</code>, reload/restart <code>kubelet</code> and uncordon. (<a href="https://kubernetes.io/docs/tasks/administer-cluster/kubeadm/kubeadm-upgrade/">docs</a>)</li>
-<li><b>Proof checks:</b> <code>kubectl auth can-i &lt;verb&gt; &lt;resource&gt; --as=system:serviceaccount:&lt;ns&gt;:&lt;sa&gt; -n &lt;ns&gt;</code>, <code>kubectl get nodes</code> and clean <code>crictl ps</code>.</li>
-</ul></details>
-<details><summary>System hardening · 10%</summary>
-<ul>
-<li><b>OS footprint &amp; network surface:</b> Find listening sockets with <code>ss -tulpn</code>, check for exposed Docker sockets (<code>0.0.0.0:2375</code>), trace owning units with <code>systemctl status</code>, stop and disable unnecessary services (<code>systemctl disable --now</code>), purge disallowed packages (<code>apt purge</code>) and check file ownership/modes on PKI and manifests.</li>
-<li><b>AppArmor (v1.37 syntax):</b> Load the profile on the <b>node where the pod runs</b> using <code>apparmor_parser -q /etc/apparmor.d/&lt;file&gt;</code> and confirm with <code>aa-status</code>. Use the GA <code>securityContext.appArmorProfile</code> field (<code>type: Localhost</code>, <code>localhostProfile: &lt;profile-name&gt;</code> with no <code>localhost/</code> prefix)—do not use deprecated beta annotations. (<a href="https://kubernetes.io/docs/tutorials/security/apparmor/">docs</a>)</li>
-<li><b>Seccomp:</b> Place custom JSON profiles under <code>/var/lib/kubelet/seccomp/</code> on the target node and set <code>securityContext.seccompProfile</code> to <code>RuntimeDefault</code> or <code>Localhost</code> (<code>localhostProfile: profiles/&lt;file&gt;.json</code>). (<a href="https://kubernetes.io/docs/tutorials/security/seccomp/">docs</a>)</li>
-<li><b>Proof checks:</b> Confirm the pod is <code>Running</code> on the expected node, trigger a blocked action via <code>kubectl exec</code> to prove denial, and recheck <code>ss -tulpn</code> / <code>aa-status</code> on the host.</li>
-</ul></details>
-<details><summary>Minimize microservice vulnerabilities · 20%</summary>
-<ul>
-<li><b>Pod Security Admission (PSA):</b> PodSecurityPolicy is long removed. Enforce standards via namespace labels (<code>pod-security.kubernetes.io/enforce=restricted</code>, plus <code>warn</code> and <code>audit</code>). Know the <code>restricted</code> pod recipe cold: <code>runAsNonRoot: true</code>, <code>allowPrivilegeEscalation: false</code>, <code>capabilities.drop: ["ALL"]</code> and <code>seccompProfile.type: RuntimeDefault</code>. (<a href="https://kubernetes.io/docs/concepts/security/pod-security-admission/">docs</a>)</li>
-<li><b>Secrets &amp; etcd encryption at rest:</b> Prefer mounted read-only secret volumes over env vars. Write an <code>EncryptionConfiguration</code> (<code>apiserver.config.k8s.io/v1</code>) with <code>aescbc</code> (or <code>secretbox</code>/<code>kms</code>) first and <code>identity: {}</code> last, wire <code>--encryption-provider-config</code> plus a <code>hostPath</code> mount on <code>kube-apiserver.yaml</code>, then re-encrypt existing secrets with <code>kubectl get secrets -A -o json | kubectl replace -f -</code>. (<a href="https://kubernetes.io/docs/tasks/administer-cluster/encrypt-data/">docs</a>)</li>
-<li><b>Sandboxed runtimes:</b> Create a <code>RuntimeClass</code> (such as <code>handler: runsc</code> for gVisor) and reference it via <code>spec.runtimeClassName</code>. (<a href="https://kubernetes.io/docs/concepts/containers/runtime-class/">docs</a>)</li>
-<li><b>Pod-to-pod encryption (Istio &amp; Cilium):</b> For <a href="https://istio.io/latest/docs/tasks/security/authentication/mtls-migration/">Istio</a>, label the namespace <code>istio-injection=enabled</code>, restart workloads so sidecars inject (<code>2/2</code> Ready) and apply <code>PeerAuthentication</code> with <code>mtls.mode: STRICT</code>. For <a href="https://docs.cilium.io/en/stable/security/network/encryption/">Cilium</a>, verify transparent WireGuard/IPsec encryption via <code>kubectl -n kube-system exec ds/cilium -- cilium encrypt status</code> (or <code>cilium-dbg</code>) and inspect <code>CiliumNetworkPolicy</code>.</li>
-<li><b>Proof checks:</b> Inspect raw etcd bytes with <code>ETCDCTL_API=3 etcdctl get /registry/secrets/&lt;ns&gt;/&lt;name&gt; ... | hexdump -C</code> for <code>k8s:enc:</code>; verify <code>2/2</code> sidecars or <code>cilium encrypt status</code>; test creating a non-compliant pod in a <code>restricted</code> namespace.</li>
-</ul></details>
-<details><summary>Supply chain security · 20%</summary>
-<ul>
-<li><b>Image hardening &amp; digests:</b> Shrink base images (distroless, alpine, multi-stage builds), add a non-root <code>USER</code>, remove unnecessary packages/shells and pin mutable tags to immutable <code>@sha256:</code> digests. (<a href="https://killercoda.com/killer-shell-cks/scenario/container-image-footprint-user">footprint lab</a>)</li>
-<li><b>Scanning &amp; static analysis:</b> Run <code>trivy image --severity CRITICAL,HIGH &lt;image&gt;</code> (use <code>--help</code> for exact flags such as <code>--ignore-unfixed</code> or <code>--format</code>) and scan/fix Dockerfiles and YAML manifests with <code>kubesec</code>, <code>kube-linter</code>, <code>trivy config</code> or manual review.</li>
-<li><b>SBOMs:</b> Generate SPDX or CycloneDX output using <a href="https://kubernetes-sigs.github.io/bom/cli-reference/"><code>bom generate</code></a> (docs are allowlisted) or <code>trivy image --format spdx-json -o &lt;file&gt; &lt;image&gt;</code>, then locate vulnerable packages and update the affected deployment.</li>
-<li><b>Admission control:</b> Configure <code>ImagePolicyWebhook</code> with <code>AdmissionConfiguration</code>, a webhook kubeconfig, <code>defaultAllow: false</code>, <code>--enable-admission-plugins=...,ImagePolicyWebhook</code>, <code>--admission-control-config-file</code> and a <code>hostPath</code> mount in <code>kube-apiserver.yaml</code>. Also know how to inspect or adjust native CEL <a href="https://kubernetes.io/docs/reference/access-authn-authz/validating-admission-policy/"><code>ValidatingAdmissionPolicy</code></a> + <code>ValidatingAdmissionPolicyBinding</code> rules. (<a href="https://kubernetes.io/docs/reference/access-authn-authz/admission-controllers/">docs</a>)</li>
-<li><b>Proof checks:</b> Confirm exact output filename/format (<code>head</code>/<code>jq</code>), verify the running pod image/digest via <code>kubectl get pod -o jsonpath</code> and attempt to create a disallowed image pod to verify admission denial.</li>
-</ul></details>
-<details><summary>Monitoring, logging &amp; runtime security · 20%</summary>
-<ul>
-<li><b>Kubernetes audit logging:</b> Write an <code>AuditPolicy</code> (<code>audit.k8s.io/v1</code>) knowing that the <b>first matching rule wins</b>—place specific <code>RequestResponse</code>/<code>Request</code> rules before catch-all <code>Metadata</code>/<code>None</code> rules. Add <code>--audit-policy-file</code>, <code>--audit-log-path</code>, <code>--audit-log-maxage</code>, <code>--audit-log-maxbackup</code> and <code>--audit-log-maxsize</code> to <code>kube-apiserver.yaml</code> and mount both paths via <code>hostPath</code>. (<a href="https://kubernetes.io/docs/tasks/debug/debug-cluster/audit/">docs</a>)</li>
-<li><b>Falco behavioral detection:</b> Check <code>/etc/falco/falco.yaml</code> and place custom overrides in <code>/etc/falco/falco_rules.local.yaml</code> (or <code>/etc/falco/rules.d/</code>). Know key output fields (<code>%evt.time</code>, <code>%user.uid</code>, <code>%container.id</code>, <code>%container.name</code>, <code>%k8s.pod.name</code>, <code>%k8s.ns.name</code>, <code>%proc.cmdline</code>), restart the Falco unit (<code>systemctl restart falco*</code>) and inspect <code>journalctl -u falco*</code> or <code>falco -M 30</code>. (<a href="https://falco.org/docs/concepts/rules/">docs</a>)</li>
-<li><b>Incident investigation &amp; immutability:</b> Trace offending workloads with <code>crictl ps</code>, <code>crictl inspect</code>, <code>ps auxf</code>, <code>strace -p &lt;pid&gt;</code> and <code>/proc/&lt;pid&gt;/</code>. Neutralize compromised workloads by scaling their parent Deployment/DaemonSet to <code>0</code> (not just deleting a Pod), and enforce <code>readOnlyRootFilesystem: true</code> with <code>emptyDir</code> mounts for scratch directories.</li>
-<li><b>Proof checks:</b> Trigger a harmless test event and <code>grep</code> the audit log to verify exact level and fields; confirm Falco restarts cleanly and emits the exact requested output format.</li>
-</ul></details>
-
-<h2 id="days">Four days, eight focused hours each</h2>
-<p>Each day includes review. Take breaks outside these blocks. Put the real exam on a separate day. The times below are study targets; if a mock exposes a whole weak domain, swap one drill block rather than skipping verification.</p>
+<h2 id="days">Four days, 32 hours</h2>
 <small><output aria-live="polite"></output> · Checks stay in this browser when storage is available.</small><progress aria-label="Checklist completion" value="0" max="1"></progress>
-<h3>Day 1 · Baseline and cluster controls</h3>
-<label><input type="checkbox"><span><b>2h</b> · Run <a href="https://kodekloud.com/courses/ultimate-certified-kubernetes-security-specialist-cks-mock-exam-series">KodeKloud #1</a> cold. Free alternative — eight unfamiliar labs from the <a href="https://github.com/killer-sh/cks-course-environment/blob/master/Scenarios.md">directory</a>, 12 minutes each plus 24 minutes to verify: <a href="https://killercoda.com/killer-shell-cks/scenario/networkpolicy-create-default-deny">default deny</a>, <a href="https://killercoda.com/killer-shell-cks/scenario/networkpolicy-namespace-communication">namespace access</a>, <a href="https://killercoda.com/killer-shell-cks/scenario/rbac-user-permissions">RBAC</a>, <a href="https://killercoda.com/killer-shell-cks/scenario/apiserver-crash">API recovery</a>, <a href="https://killercoda.com/killer-shell-cks/scenario/apparmor">AppArmor</a>, <a href="https://killercoda.com/killer-shell-cks/scenario/image-vulnerability-scanning-trivy">image scanning</a>, <a href="https://killercoda.com/killer-shell-cks/scenario/falco-change-rule">Falco</a> and <a href="https://killercoda.com/killer-shell-cks/scenario/auditing-enable-audit-logs">audit logging</a>.</span></label>
-<label><input type="checkbox"><span><b>1h</b> · Before closing KodeKloud’s review screen (which resets on retake), log each miss as knowledge, slow lookup, wrong host/ns or unverified result. Record elapsed minutes, the exact allowed doc URL and the verification command that would have caught it.</span></label>
-<label><input type="checkbox"><span><b>3h</b> · Drill cluster setup and hardening: <a href="https://killercoda.com/killer-shell-cks/scenario/cis-benchmarks-kube-bench-fix-controlplane">CIS kube-bench</a>, <a href="https://killercoda.com/killer-shell-cks/scenario/ingress-secure">Ingress TLS</a>, <a href="https://killercoda.com/killer-shell-cks/scenario/networkpolicy-metadata-protection">metadata protection</a>, <a href="https://killercoda.com/killer-shell-cks/scenario/verify-platform-binaries-kubelet">binary checksums</a>, <a href="https://killercoda.com/killer-shell-cks/scenario/serviceaccount-token-mounting">ServiceAccount tokens</a>, <a href="https://killercoda.com/killer-shell-cks/scenario/apiserver-node-restriction">NodeRestriction</a> and a <a href="https://kubernetes.io/docs/tasks/administer-cluster/kubeadm/kubeadm-upgrade/"><code>kubeadm</code> upgrade</a> sequence. Test both allowed and denied paths.</span></label>
-<label><input type="checkbox"><span><b>2h</b> · Drill system hardening: load AppArmor on a worker node using native <a href="https://kubernetes.io/docs/tutorials/security/apparmor/"><code>appArmorProfile</code></a>, apply a <code>Localhost</code> <a href="https://kubernetes.io/docs/tutorials/security/seccomp/">seccomp</a> profile, and run <a href="https://killercoda.com/killer-shell-cks/scenario/system-hardening-close-open-ports">open ports</a> and <a href="https://killercoda.com/killer-shell-cks/scenario/system-hardening-manage-packages">package reduction</a>. Confirm the pod stays <code>Running</code> while blocked actions fail.</span></label>
-<h3>Day 2 · First simulation and workload security</h3>
-<label><input type="checkbox"><span><b>2h</b> · Activate <a href="https://killer.sh/cks">Killer.sh A</a> from the <a href="https://trainingportal.linuxfoundation.org">LF portal</a> (starts the 36h clock). Use only the <a href="https://docs.linuxfoundation.org/tc-docs/certification/certification-resources-allowed">permitted documentation</a> inside XFCE Firefox plus local <code>--help</code>. Stop at 120 minutes and log your score, domain split and slow tasks—don’t waste time copying prompts (they stay permanently readable).</span></label>
-<label><input type="checkbox"><span><b>2h</b> · Rebuild the three most expensive Killer.sh A misses from scratch without viewing solutions again. Confirm the intended resource changed and unrelated workloads still behave normally.</span></label>
-<label><input type="checkbox"><span><b>2h</b> · Practice <a href="https://kubernetes.io/docs/concepts/security/pod-security-admission/">Pod Security Admission</a> (<code>restricted</code>), <a href="https://killercoda.com/killer-shell-cks/scenario/secret-etcd-encryption">etcd encryption at rest</a> (including re-encrypting existing secrets and checking raw etcd output), <a href="https://killercoda.com/killer-shell-cks/scenario/sandbox-gvisor">gVisor RuntimeClass</a> and pod-to-pod encryption verification in <a href="https://istio.io/latest/docs/tasks/security/authentication/mtls-migration/">Istio</a> and <a href="https://docs.cilium.io/en/stable/security/network/encryption/">Cilium</a> (use <a href="https://labs.iximiuz.com/">iximiuz Labs</a> free daily hour if needed).</span></label>
-<label><input type="checkbox"><span><b>2h</b> · Practice supply chain controls: Trivy scans, <a href="https://killercoda.com/killer-shell-cks/scenario/image-use-digest">image digests</a>, minimal non-root Dockerfiles (<a href="https://killercoda.com/killer-shell-cks/scenario/container-image-footprint-user">footprint</a>, <a href="https://killercoda.com/killer-shell-cks/scenario/container-hardening">hardening</a>), <a href="https://killercoda.com/killer-shell-cks/scenario/static-manual-analysis-k8s">K8s</a> and <a href="https://killercoda.com/killer-shell-cks/scenario/static-manual-analysis-docker">Dockerfile static review</a>, <a href="https://kubernetes-sigs.github.io/bom/cli-reference/"><code>bom generate</code></a> SBOMs and <a href="https://killercoda.com/killer-shell-cks/scenario/image-policy-webhook-setup">ImagePolicyWebhook</a>. Verify the deployed image and output path.</span></label>
-<h3>Day 3 · Detection and a second diagnostic</h3>
-<label><input type="checkbox"><span><b>2h</b> · Configure <a href="https://kubernetes.io/docs/tasks/debug/debug-cluster/audit/">audit logging</a> with <code>hostPath</code> mounts, trigger a harmless test event and locate it in the log. Then edit <code>falco_rules.local.yaml</code>, restart Falco, verify the alert format and drill <a href="https://killercoda.com/killer-shell-cks/scenario/immutability-readonly-fs">read-only rootfs</a> and <a href="https://killercoda.com/killer-shell-cks/scenario/syscall-activity-strace">strace</a>.</span></label>
-<label><input type="checkbox"><span><b>2h</b> · Revisit Killer.sh A before its 36-hour window closes. Reset or mutate a namespace, service account or policy selector and explain aloud why a superficially similar fix fails.</span></label>
-<label><input type="checkbox"><span><b>2h</b> · Run <a href="https://kodekloud.com/courses/ultimate-certified-kubernetes-security-specialist-cks-mock-exam-series">KodeKloud #2</a> (logging misses before closing review) or eight unused <a href="https://killercoda.com/killer-shell-cks">Killercoda</a> tasks under the same two-hour limit, covering at least one task from each of the six domains.</span></label>
-<label><input type="checkbox"><span><b>2h</b> · Repeat your slowest tasks purely from allowed docs and <code>--help</code> / <code>kubectl explain</code>. Consolidate your miss log into a one-page list of mistakes to avoid tomorrow.</span></label>
-<h3>Day 4 · Fresh benchmark and decision</h3>
-<label><input type="checkbox"><span><b>2h</b> · Start <a href="https://killer.sh/cks">Killer.sh B</a> cold with no previews. Complete it while more than 24 hours remain before the real booking so <a href="https://docs.linuxfoundation.org/tc-docs/certification/lf-handbook2/scheduling-or-rescheduling-an-exam">rescheduling</a> is still open.</span></label>
-<label><input type="checkbox"><span><b>2h</b> · Score only independently finished work. Compare against solutions and Brain feedback, update your miss log and redo failed tasks from scratch in the live cluster.</span></label>
-<label><input type="checkbox"><span><b>2h</b> · Run six changed variants across weak domains (15 minutes each, 30 minutes reserved for live proof). State each verification check aloud before running it.</span></label>
-<label><input type="checkbox"><span><b>1h</b> · Rehearse SSH host hops, returning to <code>base</code>, static manifest backups to <code>/tmp</code>, XFCE copy/paste and fast doc search. Review the <a href="https://docs.linuxfoundation.org/tc-docs/certification/important-instructions-cks">official CKS instructions</a>.</span></label>
-<label><input type="checkbox"><span><b>1h</b> · Run the <a href="https://syscheck.bridge.psiexams.com/">PSI system check</a>, verify physical ID against your portal name, clear your desk and walls, review your one-page miss list and stop early if ready.</span></label>
+<h3>Day 1 · Cold baseline &amp; cluster/system controls</h3>
+<label><input type="checkbox"><span><b>2h</b> · Run <a href="https://kodekloud.com/courses/ultimate-certified-kubernetes-security-specialist-cks-mock-exam-series">KodeKloud #1</a> cold. Free alt — 8 <a href="https://killercoda.com/killer-shell-cks">Killercoda</a> labs (12m each + 24m verify): <a href="https://killercoda.com/killer-shell-cks/scenario/networkpolicy-create-default-deny">default deny</a>, <a href="https://killercoda.com/killer-shell-cks/scenario/networkpolicy-namespace-communication">ns access</a>, <a href="https://killercoda.com/killer-shell-cks/scenario/rbac-user-permissions">RBAC</a>, <a href="https://killercoda.com/killer-shell-cks/scenario/apiserver-crash">API crash</a>, <a href="https://killercoda.com/killer-shell-cks/scenario/apparmor">AppArmor</a>, <a href="https://killercoda.com/killer-shell-cks/scenario/image-vulnerability-scanning-trivy">Trivy</a>, <a href="https://killercoda.com/killer-shell-cks/scenario/falco-change-rule">Falco</a>, <a href="https://killercoda.com/killer-shell-cks/scenario/auditing-enable-audit-logs">audit</a>.</span></label>
+<label><input type="checkbox"><span><b>1h</b> · Before closing KodeKloud’s review (wipes on retake), log each miss: root cause (knowledge / slow lookup / wrong host-ns / unverified), allowed doc URL &amp; proof cmd.</span></label>
+<label><input type="checkbox"><span><b>3h</b> · Drill D1–D2 (<a href="/cks-playbook.html#a1">playbook #1–8</a>): <a href="https://killercoda.com/killer-shell-cks/scenario/cis-benchmarks-kube-bench-fix-controlplane">CIS kube-bench</a>, <a href="https://killercoda.com/killer-shell-cks/scenario/ingress-secure">Ingress TLS</a>, <a href="https://killercoda.com/killer-shell-cks/scenario/networkpolicy-metadata-protection">metadata block</a>, <a href="https://killercoda.com/killer-shell-cks/scenario/verify-platform-binaries-kubelet">binary hash</a>, <a href="https://killercoda.com/killer-shell-cks/scenario/serviceaccount-token-mounting">SA tokens</a>, <a href="https://killercoda.com/killer-shell-cks/scenario/apiserver-node-restriction">NodeRestriction</a> &amp; <a href="https://kubernetes.io/docs/tasks/administer-cluster/kubeadm/kubeadm-upgrade/"><code>kubeadm</code> upgrade</a>.</span></label>
+<label><input type="checkbox"><span><b>2h</b> · Drill D3 (<a href="/cks-playbook.html#a9">playbook #9–10</a>): worker AppArmor via GA <a href="https://kubernetes.io/docs/tutorials/security/apparmor/"><code>appArmorProfile</code></a>, <code>Localhost</code> <a href="https://kubernetes.io/docs/tutorials/security/seccomp/">seccomp</a>, <a href="https://killercoda.com/killer-shell-cks/scenario/system-hardening-close-open-ports">open ports</a> &amp; <a href="https://killercoda.com/killer-shell-cks/scenario/system-hardening-manage-packages">package purge</a>.</span></label>
+<h3>Day 2 · Killer.sh A &amp; high-weight workloads</h3>
+<label><input type="checkbox"><span><b>2h</b> · Launch <a href="https://killer.sh/cks">Killer.sh A</a> via the <a href="https://training.linuxfoundation.org/">LF portal</a> (starts 36h clock). Use only <a href="https://docs.linuxfoundation.org/tc-docs/certification/certification-resources-allowed">allowlisted docs</a> + local <code>--help</code>. Stop at 120m; log score &amp; slow domains (skip copying prompts—access is permanent).</span></label>
+<label><input type="checkbox"><span><b>2h</b> · Rebuild your 3 most expensive Killer.sh A misses from scratch in the live cluster without peeking; verify target state and side effects.</span></label>
+<label><input type="checkbox"><span><b>2h</b> · Drill D4 (<a href="/cks-playbook.html#a11">playbook #11–14</a>): <a href="https://kubernetes.io/docs/concepts/security/pod-security-admission/">PSA <code>restricted</code></a>, <a href="https://killercoda.com/killer-shell-cks/scenario/secret-etcd-encryption">etcd encryption</a> (+ re-encrypt &amp; <code>hexdump</code>), <a href="https://killercoda.com/killer-shell-cks/scenario/sandbox-gvisor">gVisor</a>, <a href="https://istio.io/latest/docs/tasks/security/authentication/mtls-migration/">Istio mTLS</a> &amp; <a href="https://docs.cilium.io/en/stable/security/network/encryption/">Cilium</a> (<a href="https://labs.iximiuz.com/">iximiuz</a> free hour if needed).</span></label>
+<label><input type="checkbox"><span><b>2h</b> · Drill D5 (<a href="/cks-playbook.html#a15">playbook #15–17</a>): Trivy, <a href="https://killercoda.com/killer-shell-cks/scenario/image-use-digest">digests</a>, <a href="https://killercoda.com/killer-shell-cks/scenario/container-image-footprint-user">footprint</a>, <a href="https://killercoda.com/killer-shell-cks/scenario/container-hardening">hardening</a>, <a href="https://killercoda.com/killer-shell-cks/scenario/static-manual-analysis-k8s">K8s</a>/<a href="https://killercoda.com/killer-shell-cks/scenario/static-manual-analysis-docker">Dockerfile review</a>, <a href="https://kubernetes-sigs.github.io/bom/cli-reference/"><code>bom generate</code></a>, <a href="https://killercoda.com/killer-shell-cks/scenario/image-policy-webhook-setup">ImagePolicyWebhook</a> &amp; CEL.</span></label>
+<h3>Day 3 · Runtime detection &amp; second mock</h3>
+<label><input type="checkbox"><span><b>2h</b> · Drill D6 (<a href="/cks-playbook.html#a18">playbook #18–20</a>): <a href="https://kubernetes.io/docs/tasks/debug/debug-cluster/audit/">audit logging</a> (+ <code>hostPath</code> + test event), <code>falco_rules.local.yaml</code> + restart, <a href="https://killercoda.com/killer-shell-cks/scenario/immutability-readonly-fs">read-only rootfs</a> &amp; <a href="https://killercoda.com/killer-shell-cks/scenario/syscall-activity-strace">strace</a>.</span></label>
+<label><input type="checkbox"><span><b>2h</b> · Revisit Killer.sh A before 36h expires: mutate a namespace, SA or selector and prove why a near-miss fix fails.</span></label>
+<label><input type="checkbox"><span><b>2h</b> · Run <a href="https://kodekloud.com/courses/ultimate-certified-kubernetes-security-specialist-cks-mock-exam-series">KodeKloud #2</a> (log misses before closing) or 8 unused <a href="https://killercoda.com/killer-shell-cks">Killercoda</a> labs timed 2h across all 6 domains.</span></label>
+<label><input type="checkbox"><span><b>2h</b> · Re-run slowest patterns strictly from allowed docs + <code>--help</code> / <code>kubectl explain</code>; distill misses into a 1-page avoid list.</span></label>
+<h3>Day 4 · Cold Killer.sh B &amp; go/no-go</h3>
+<label><input type="checkbox"><span><b>2h</b> · Run <a href="https://killer.sh/cks">Killer.sh B</a> cold (&gt;24h before exam so <a href="https://docs.linuxfoundation.org/tc-docs/certification/lf-handbook2/scheduling-or-rescheduling-an-exam">rescheduling</a> stays open).</span></label>
+<label><input type="checkbox"><span><b>2h</b> · Score strictly on independent fixes; review solutions/Brain feedback and redo every miss live in the cluster.</span></label>
+<label><input type="checkbox"><span><b>2h</b> · Run 6 mutated weak-domain drills (15m each + 30m proof); state each verification check before running it.</span></label>
+<label><input type="checkbox"><span><b>1h</b> · Rehearse SSH hops, returning to <code>base</code>, <code>/tmp/</code> backups, XFCE copy/paste &amp; <a href="https://docs.linuxfoundation.org/tc-docs/certification/important-instructions-cks">official CKS instructions</a>.</span></label>
+<label><input type="checkbox"><span><b>1h</b> · Run <a href="https://syscheck.bridge.psiexams.com/">PSI system check</a>, verify physical ID name match, clear desk/walls, skim your 1-page list and stop early.</span></label>
 
-<h2 id="exam">Exam craft, note-taking and traps</h2>
-<p>CKS runs on Kubernetes v1.37 inside a remote XFCE desktop via PSI Secure Browser. Every task names a target SSH host in an infobox. All SSH hosts come pre-configured with <code>kubectl</code> (aliased to <code>k</code> with Bash completion), <code>yq</code>, <code>curl</code>, <code>wget</code> and <code>man</code>; the <code>base</code> node has none of these tools.</p>
-<details open><summary>When to record questions and misses (and when never to)</summary>
+<h2 id="exam">Exam craft, note-taking &amp; traps</h2>
+<details open><summary>When to log misses (and never record the real exam)</summary>
 <ul>
-<li><b>During any 2h timed mock (minutes 0–120):</b> Never pause to copy prompts. Write only a 1-line scratch tag for slow or skipped tasks (<code>Q7 · node01 · 4m · audit hostPath</code>) so you keep momentum.</li>
-<li><b>Right after <a href="https://kodekloud.com/courses/ultimate-certified-kubernetes-security-specialist-cks-mock-exam-series">KodeKloud mocks</a> (before closing or retaking):</b> Record missed task patterns immediately—a fresh retake wipes the prior review view. Log 4 fields: root cause (<code>knowledge</code>, <code>slow lookup</code>, <code>wrong host/ns</code>, <code>unverified</code>), broken flag/YAML key, exact allowed doc URL and 1-line proof command.</li>
-<li><b>After <a href="https://killer.sh/cks">Killer.sh A &amp; B</a>:</b> Do <b>not</b> waste your 36-hour live cluster transcribing prompts—Killer.sh preserves <b>permanent read access</b> to all 17+17 questions, full solutions and Brain feedback after the cluster shuts down. Spend the remaining 34 hours re-running misses in the cluster, and log only your raw score, domain split, tasks over 10 min and verification checks.</li>
-<li><b>On <a href="https://killercoda.com/killer-shell-cks">Killercoda</a> / <a href="https://labs.iximiuz.com/">iximiuz Labs</a>:</b> Only add a task to your miss log if you fail it twice or exceed 15 minutes, noting the mutated constraint you used to prove mastery.</li>
-<li><b>On the real CKS exam (strict zero-tolerance rule):</b> <b>Never screenshot, photograph, transcribe or share real exam items.</b> Under the Linux Foundation <a href="https://docs.linuxfoundation.org/tc-docs/certification/lf-cert-agreement#exam-misconduct-policy">Exam Misconduct Policy</a>, session recordings are audited and violations revoke passing scores or trigger bans. After closing PSI Secure Browser, note only broad curriculum domains that felt slow in case you use your included retake.</li>
+<li><b>During 2h mocks:</b> Never pause to copy prompts—jot only a 1-line scratch tag (<code>Q7 · node01 · 4m · audit hostPath</code>).</li>
+<li><b>Right after KodeKloud:</b> Log misses <i>before</i> closing/retaking (a retake wipes review)—capture root cause, allowed doc URL &amp; proof cmd.</li>
+<li><b>After Killer.sh A/B:</b> Don’t transcribe prompts (solutions &amp; Brain stay <b>permanently readable</b>); spend the remaining 34h redoing misses live.</li>
+<li><b>Real CKS exam (zero-tolerance NDA):</b> Never screenshot, photograph, transcribe or share exam items (<a href="https://docs.linuxfoundation.org/tc-docs/certification/lf-cert-agreement#exam-misconduct-policy">LF Misconduct Policy</a>—audited recordings revoke scores/ban).</li>
 </ul></details>
-<details open><summary>What documentation is actually allowed (and what is not)</summary>
-<p>Per the <a href="https://docs.linuxfoundation.org/tc-docs/certification/certification-resources-allowed#certified-kubernetes-security-specialist-cks">official CKS allowlist</a>, the VM browser permits: <a href="https://kubernetes.io/docs/">kubernetes.io/docs</a>, <a href="https://kubernetes.io/blog/">kubernetes.io/blog</a>, <a href="https://falco.org/docs/">falco.org/docs</a>, <a href="https://kubernetes-sigs.github.io/bom/cli-reference/">bom CLI reference</a>, <a href="https://etcd.io/docs/">etcd.io/docs</a>, <a href="https://kubernetes.github.io/ingress-nginx/user-guide/nginx-configuration/">ingress-nginx docs</a>, <a href="https://docs.cilium.io/">docs.cilium.io</a> and <a href="https://istio.io/latest/docs/">istio.io/latest/docs</a>—plus any task-specific <b>Quick Reference</b> links, local <code>man</code> pages and <code>/usr/share</code>.</p>
-<p><b>Critical gap:</b> Trivy, <code>kube-bench</code>, AppArmor, <code>kubesec</code> and <code>crictl</code> are <b>not</b> on the permanent global allowlist unless linked in a task’s Quick Reference box. Never click external search results from site search. Practice relying on <code>trivy image --help</code>, <code>kube-bench --help</code>, <code>crictl --help</code> and <code>kubectl explain</code>.</p></details>
-<details><summary>Host workflow and PSI remote desktop shortcuts</summary>
+<details open><summary>Exact LF browser allowlist &amp; the huge gap</summary>
+<p><b>Permitted (<a href="https://docs.linuxfoundation.org/tc-docs/certification/certification-resources-allowed#certified-kubernetes-security-specialist-cks">official allowlist</a>):</b> <a href="https://kubernetes.io/docs/">kubernetes.io/docs</a>, <a href="https://kubernetes.io/blog/">kubernetes.io/blog</a>, <a href="https://falco.org/docs/">falco.org/docs</a>, <a href="https://kubernetes-sigs.github.io/bom/cli-reference/">bom CLI</a>, <a href="https://etcd.io/docs/">etcd.io/docs</a>, <a href="https://kubernetes.github.io/ingress-nginx/user-guide/nginx-configuration/">ingress-nginx</a>, <a href="https://docs.cilium.io/">docs.cilium.io</a>, <a href="https://istio.io/latest/docs/">istio.io/latest/docs</a>, task Quick Reference links, and local <code>man</code>/<code>/usr/share</code>.</p>
+<p><b>Huge gap:</b> <code>trivy</code>, <code>kube-bench</code>, <code>crictl</code>, <code>kubesec</code>, <code>kube-linter</code> and AppArmor are <b>NOT</b> globally allowlisted—drill <code>--help</code>, <code>man</code> and <code>kubectl explain</code>. Never click external search results.</p></details>
+<details><summary>XFCE desktop &amp; SSH host rules</summary>
 <ul>
-<li><b>Host discipline:</b> Always <code>ssh &lt;nodename&gt;</code> shown in the task infobox, escalate with <code>sudo -i</code> when editing system/control-plane files, and <code>exit</code> back to <code>base</code> after each task. Nested SSH is unsupported and you must never reboot <code>base</code>.</li>
-<li><b>Clipboard &amp; keys:</b> Terminal uses <code>Ctrl+Shift+C</code> / <code>Ctrl+Shift+V</code>; Firefox uses <code>Ctrl+C</code> / <code>Ctrl+V</code> (right-click always works). Use <code>Ctrl+Alt+W</code> instead of <code>Ctrl+W</code> (which closes Chrome). The <code>Insert</code> key is blocked (use <code>i</code> / <code>Esc</code> in vim). <code>Ctrl+Alt+K</code> locates the cursor.</li>
-<li><b>Fast setup:</b> Since <code>k</code> and Bash completion are already set on SSH hosts, only add what saves real keystrokes on a YAML-heavy host: <code>export do="--dry-run=client -o yaml"</code> and <code>echo "set et ts=2 sw=2" &gt;&gt; ~/.vimrc</code>.</li>
+<li><b>Hosts:</b> Always <code>ssh &lt;host&gt;</code> from the task infobox (<code>sudo -i</code> for host/control-plane edits) and <code>exit</code> back to <code>base</code> between tasks. No nested SSH; never reboot <code>base</code>.</li>
+<li><b>Pre-installed on SSH hosts (not <code>base</code>):</b> <code>k</code> + Bash completion, <code>yq</code>, <code>curl</code>, <code>wget</code>, <code>man</code>. Fast boost: <code>export do="--dry-run=client -o yaml"</code> &amp; <code>echo "set et ts=2 sw=2" &gt;&gt; ~/.vimrc</code>.</li>
+<li><b>Shortcuts:</b> Term <code>Ctrl+Shift+C</code>/<code>V</code> · Firefox <code>Ctrl+C</code>/<code>V</code> · Close tab <code>Ctrl+Alt+W</code> (never <code>Ctrl+W</code>) · Cursor <code>Ctrl+Alt+K</code> · <code>Insert</code> blocked.</li>
 </ul></details>
-<details><summary>Six traps that cost easy points</summary>
+<details><summary>Top 6 traps that cost easy points</summary>
+<ol>
+<li><b>Manifest backups in <code>/etc/kubernetes/manifests/</code>:</b> Kubelet runs every file there—always back up to <code>/tmp/</code>.</li>
+<li><b>Missing <code>hostPath</code> mounts on <code>kube-apiserver.yaml</code>:</b> Audit, encryption &amp; <code>ImagePolicyWebhook</code> flags crash the API server without mounts.</li>
+<li><b>Deleting a Pod instead of scaling to <code>0</code>:</b> Compromised Deployment/RS pods respawn—scale the controller to <code>0</code>.</li>
+<li><b>Removed/deprecated v1.37 syntax:</b> No PSP or beta AppArmor annotations—use namespace PSA labels &amp; GA <code>securityContext.appArmorProfile</code>.</li>
+<li><b>Skipping follow-through:</b> Re-encrypt Secrets after etcd config, restart pods after <code>istio-injection=enabled</code>, load AppArmor on worker node, restart <code>kubelet</code>/<code>falco*</code>.</li>
+<li><b>NetworkPolicy DNS &amp; selector logic:</b> Blocking egress without UDP+TCP 53 breaks DNS; two dashes = OR, one dash = AND.</li>
+</ol></details>
+<details><summary>Readiness decision, PSI check-in &amp; CARE CKA extension</summary>
 <ul>
-<li><b>Backing up manifests inside <code>/etc/kubernetes/manifests/</code>:</b> Kubelet tries to start every file in that directory. Always copy backups to <code>/tmp/</code> first (<code>cp /etc/kubernetes/manifests/kube-apiserver.yaml /tmp/</code>).</li>
-<li><b>Missing <code>hostPath</code> mounts on <code>kube-apiserver.yaml</code>:</b> Adding flags for audit policies, encryption configs or <code>ImagePolicyWebhook</code> crashes the API server unless both the config file/dir and log dir are mounted into the static pod.</li>
-<li><b>Deleting a Pod instead of scaling its controller:</b> When neutralizing a compromised workload (e.g., from a Falco alert), scale its parent Deployment or ReplicaSet to <code>0</code> or it immediately respawns.</li>
-<li><b>Using removed or deprecated v1.37 syntax:</b> Do not reach for PodSecurityPolicy or legacy <code>container.apparmor.security.beta.kubernetes.io/*</code> annotations; use namespace PSA labels and native <code>securityContext.appArmorProfile</code>.</li>
-<li><b>Forgetting the follow-through step:</b> Re-encrypting existing Secrets after configuring etcd encryption, restarting pods after labeling <code>istio-injection=enabled</code>, loading AppArmor on the scheduled worker node (not control plane), and restarting <code>kubelet</code> or <code>falco</code> after config edits.</li>
-<li><b>NetworkPolicy selector and DNS traps:</b> Blocking egress without permitting <code>UDP/TCP 53</code> breaks name resolution; putting <code>namespaceSelector</code> and <code>podSelector</code> as two separate dashed items matches <i>either</i> instead of <i>both</i>.</li>
+<li><b>Go / no-go:</b> Target <b>75%+ on fresh Killer.sh B</b> under time with live proofs (50–65% cold often clears 67% live; 75% adds margin). Reschedule (&gt;24h out) if multiple domains still need walkthroughs. Pacing: 75m first pass, 30m flagged, 15m verify (flag after 3m stuck).</li>
+<li><b>PSI check-in:</b> Personal machine (no VPN/proxy/VM/AV), 1 active monitor (15″+ 1080p), wired internet (<code>*.s3.amazonaws.com</code>), movable webcam, closed door, clear desk/walls, unexpired physical ID matching portal name, day-before <a href="https://syscheck.bridge.psiexams.com/">PSI system check</a>.</li>
+<li><b>CKA prereq &amp; CARE renewal:</b> Prior CKA pass required (even expired) on the same LF account. Under <a href="https://training.linuxfoundation.org/blog/expanding-care-passing-cks-can-now-extend-your-cka-certification/">CARE</a>, passing CKS on or after June 18, 2026 automatically extends or reinstates CKA to match your new 2-year CKS expiration.</li>
 </ul></details>
 
-<h2 id="ready">How to decide whether to sit</h2>
-<p>The exam has <a href="https://docs.linuxfoundation.org/tc-docs/certification/important-instructions-cks">15–20 tasks in two hours</a> and a <a href="https://docs.linuxfoundation.org/tc-docs/certification/faq-cka-ckad-cks">67% pass mark</a>, with results emailed within 24 hours. My practice target is 75% or higher on fresh <a href="https://killer.sh/cks">Killer.sh B</a> under time, with live evidence that the final state is correct. This is a buffer, not a prediction; any lower score warrants checking what actually failed.</p>
-<details open><summary>Read the misses before deciding</summary>
-<p><b>Proceed</b> if unfamiliar variants work, you can verify them and you finish within time. <b>Repair one gap</b> if most lost points share one root cause—repeat three mutated tasks before deciding. <b>Allow more days</b> if multiple domains require walkthroughs or mistakes repeatedly break API server access. <a href="https://docs.linuxfoundation.org/tc-docs/certification/lf-handbook2/scheduling-or-rescheduling-an-exam">Booking changes close 24 hours before the exam.</a></p></details>
-<details><summary>Exam rhythm and check-in checklist</summary>
-<p><b>Pacing:</b> Aim for a 75-minute first pass, 30 minutes on flagged work and 15 minutes to verify. If you spend three minutes with no clear next step, flag the task, note the host and move on—easy points late in the exam matter just as much as hard ones early.</p>
-<p><b>Machine &amp; room:</b> Use a personal machine (no corporate VPN, proxy, firewall, VM or active antivirus scan), a single active monitor (dual monitors are unsupported; 15″+ and 1080p recommended), wired internet with HTTPS to <code>*.s3.amazonaws.com</code>, movable webcam, closed door, clear desk/walls and an unexpired physical government ID matching your verified portal name exactly. Run the <a href="https://syscheck.bridge.psiexams.com/">PSI system check</a> the day before.</p></details>
-<footer><a href="/cert-plan.html">← Cert plan</a> · <a href="/cks-playbook.html">Pattern playbook →</a> · Research checked December 2026 (Kubernetes v1.37)</footer>
+<footer><a href="/cert-plan.html">← Cert plan</a> · <a href="/cks-playbook.html">Pattern playbook →</a> · Checked December 2026 (Kubernetes v1.37)</footer>
 </main>
 <script>
 const checks=Array.from(document.querySelectorAll('input')),out=document.querySelector('output'),bar=document.querySelector('progress')
-function update(){
- const n=checks.filter(c=>c.checked).length
- bar.max=checks.length
- bar.value=n
- out.textContent=n+' of '+checks.length+' complete'
-}
-checks.forEach((c,i)=>{
- const k='cks-v1-'+i
- try{c.checked=localStorage.getItem(k)==='1'}catch{}
- c.onchange=()=>{update();try{localStorage.setItem(k,c.checked?'1':'0')}catch{}}
-})
+function update(){const n=checks.filter(c=>c.checked).length;bar.max=checks.length;bar.value=n;out.textContent=n+' of '+checks.length+' complete'}
+checks.forEach((c,i)=>{const k='cks-v1-'+i;try{c.checked=localStorage.getItem(k)==='1'}catch{};c.onchange=()=>{update();try{localStorage.setItem(k,c.checked?'1':'0')}catch{}}})
 update()
 </script></body></html>
