@@ -363,24 +363,28 @@
    "title": "Toronto city directory, 1940 (Internet Archive)",
    "url": "https://archive.org/details/torontocitydirectory1940"
   },
-  "fs_form": {
-   "title": "John Connelly’s signed arrival form, August 1920 (FamilySearch, free sign-in)",
+  "form30a_j": {
+   "title": "John Connelly, signed Canadian Immigration Form 30A (SS Saturnia, sailed Glasgow Aug 6 / arrived Quebec Aug 15, 1920, age 32; Box 17: Edward Malone, 38 Graham Sq., Glasgow; FamilySearch, free sign-in)",
    "url": "https://www.familysearch.org/ark:/61903/1:1:68DL-54BQ"
   },
-  "fs_ship": {
-   "title": "John Connelly, passenger list of the Saturnia, August 1920 (FamilySearch, free sign-in)",
+  "form30a_m": {
+   "title": "Margaret Connelly, Canadian Immigration Form 30A (SS Saturnia, arrived Quebec Aug 15, 1920, age 32; Box 17: Edward Malone, 38 Graham Sq., Glasgow; FamilySearch, free sign-in)",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:68DZ-4R8B"
+  },
+  "man20": {
+   "title": "John & Margaret Connelly with sons John (10), Edward (9) and Francis (1), SS Saturnia Quebec passenger manifest, Aug 15, 1920, p. 25 (FamilySearch, free sign-in)",
    "url": "https://www.familysearch.org/ark:/61903/1:1:2HGX-ZR7"
   },
-  "fs_c31": {
-   "title": "John and Margaret Connelly, 1931 census, Toronto (FamilySearch, free sign-in)",
+  "c1931_jc": {
+   "title": "John and Margaret Connelly household, 1931 Census of Canada, 49 Cameron St, Toronto (age 44; 7 children; FamilySearch, free sign-in)",
    "url": "https://www.familysearch.org/ark:/61903/1:1:6R3S-HF4W"
   },
   "fs_c31m": {
    "title": "Margaret Connelly, 1931 census, Toronto (FamilySearch, free sign-in)",
    "url": "https://www.familysearch.org/ark:/61903/1:1:6R3S-H7DX"
   },
-  "fs_c21": {
-   "title": "John and Margaret Connelly, 1921 census, Ontario (FamilySearch, free sign-in)",
+  "c1921_jc": {
+   "title": "John Connelly household, 1921 Census of Canada, 49 Cameron St, Ward 4, Toronto (age 33; both parents born Scotland; FamilySearch, free sign-in)",
    "url": "https://www.familysearch.org/ark:/61903/1:1:X7NJ-P9BD"
   },
   "fs_francis": {
@@ -1002,6 +1006,38 @@
   "si_rq76": {
    "title": "Rose Ann Quigley or Logan (sewer, Portland St, Glasgow, age 23), 1876 Duke St Prison register, NRS HH21/32/31 p. 20 (Scottish Indexes)",
    "url": "https://www.scottishindexes.com/prisontranscript.aspx?prisonid=323102026"
+  },
+  "dir43_jc": {
+   "title": "Might’s Toronto City Directory, 1943, p. 273 & Street p. 76, John Connelly, Toronto Shipbuilding Co., 10 Brant Pl (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1943/page/n456/mode/2up"
+  },
+  "vr13_75": {
+   "title": "1913–14 Glasgow Valuation Roll, Ward 9, p. 114 (TGSV09114), 75 Crown Street: Thomas Connelly, vanman (TheGlasgowStory)",
+   "url": "https://www.theglasgowstory.com/images/TGSV09114.jpg"
+  },
+  "vr13_66": {
+   "title": "1913–14 Glasgow Valuation Roll, Ward 9, p. 155 (TGSV09155), 66 Crown Street: James Connelly, labourer (TheGlasgowStory)",
+   "url": "https://www.theglasgowstory.com/images/TGSV09155.jpg"
+  },
+  "vr13_470": {
+   "title": "1913–14 Glasgow Valuation Roll, Ward 19, p. 31 (TGSV19031), 470 Crown Street: Mrs. Rose Logan (TheGlasgowStory)",
+   "url": "https://www.theglasgowstory.com/images/TGSV19031.jpg"
+  },
+  "gh17_em": {
+   "title": "Edward Malone death notice (died Oct 6, buried Oct 8, 1917, Dalbeth Cemetery), The Glasgow Herald, Monday, Oct 8, 1917, p. 1, col. 2 (Google News Archive)",
+   "url": "https://news.google.com/newspapers?id=DM1AAAAAIBAJ&sjid=DKYMAAAAIBAJ&pg=1248,583444"
+  },
+  "fs_clm": {
+   "title": "Charles Logan (carter, son of George Logan & Agnes Robb) and Rosan Quigley (dau. of Daniel Quigley & Mary Robertson), May 19, 1871 marriage, Glasgow (FamilySearch, free sign-in)",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:X9P8-3C57"
+  },
+  "fs_alb": {
+   "title": "Alice Logan (parents Charles Logan & Rose Ann Quigley), Sept 12, 1871 birth, High Church, Glasgow (FamilySearch, free sign-in)",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:6TFG-2JR3"
+  },
+  "snwm_fc": {
+   "title": "Private Francis Connolly (#5614, 18th Bn Highland Light Infantry, born Glasgow, 55 Young St, Gallowgate, KIA July 18, 1916), Scottish National War Memorial",
+   "url": "https://www.snwm.org/roll-search/?id=19669"
   }
  },
  "people": [
@@ -1101,7 +1137,7 @@
    "gen": -5,
    "status": "unverified",
    "living": false,
-   "note": "Confirmed by civil birth records as the father of Francis (1865) and six siblings in Central and High Church districts of Glasgow from 1862 to 1874 — the exact decade when the old High Street and Old Wynd tenements reached crisis point. Glasgow’s first Medical Officer of Health, Dr. William Tennant Gairdner, took office in 1863 “in the midst of a rising epidemic of typhus fever” (the year their 16-month-old daughter Elisabeth died), and clearances under the 1866 City Improvements Act (photographed by Thomas Annan in 1868–71) only began in earnest in 1872, a year before baby Mary died at five months. Marked unverified as Eric’s ancestor only because the link below him (whether Francis or his brother John was the father of Eric’s great-grandfather John Connelly) still rests on an unsourced Ancestry tree. A 1918 PRONI will for Bernard Connolly links Corleanamaddy in County Monaghan directly to 116 Crown Street in Glasgow, forty doors from a Francis Connelly at number 76.",
+   "note": "Confirmed by civil birth records as the father of Francis (1865) and six siblings in Central and High Church districts of Glasgow from 1862 to 1874 — the exact decade when the old High Street and Old Wynd tenements reached crisis point. Glasgow’s first Medical Officer of Health, Dr. William Tennant Gairdner, took office in 1863 “in the midst of a rising epidemic of typhus fever” (the year their 16-month-old daughter Elisabeth died), and clearances under the 1866 City Improvements Act (photographed by Thomas Annan in 1868–71) only began in earnest in 1872, a year before baby Mary died at five months.\n\nMarked unverified as Eric’s ancestor only because the link below him (whether Francis or his brother John was the father of Eric’s great-grandfather John Connelly) still rests on an unsourced Ancestry tree. Original 1913–14 Glasgow Valuation Rolls reveal a tight Crown Street brother cluster matching his Glasgow-born sons — Thomas Connelly (vanman) at 75 Crown Street directly opposite Francis (1889) at 76 Crown Street, James Connelly (labourer) at 66 Crown Street, plus 102 Mrs. Elizabeth Connelly, 113 Edward Connelly, and 116 Bernard Connolly of Corleanamaddy, Co. Monaghan (1918 PRONI will). Across all 708 Monaghan Connolly and Marron entries in Griffith’s Valuation (1858–61), the two surnames co-occur in only 16 townlands, led by two Farney/Cremorne hotspots: Cornasassonagh/Ummerafree (Magheross, Barony of Farney: sole John Connolly beside 10+ Marron holdings and Simon Marron) and Rebane (Aghnamullen, beside Corleanamaddy: 11 Connolly holdings including Francis and John alongside 3 Marrons).",
    "sources": [
     "fs_francis",
     "fs_thomas",
@@ -1110,7 +1146,9 @@
     "gla_mig",
     "russell_1905",
     "annan_gla",
-    "proni_bc18"
+    "proni_bc18",
+    "vr13_75",
+    "vr13_66"
    ],
    "born": "",
    "died": "",
@@ -1129,12 +1167,14 @@
    "gen": -5,
    "status": "unverified",
    "living": false,
-   "note": "Confirmed by Glasgow civil birth records as the mother of Francis (1865) and six siblings. Her surname is spelled Marron, Marran, Maran and Marne — an Irish sept overwhelmingly concentrated in County Monaghan’s Barony of Farney (63% of all Marrons in Griffith’s Valuation and 100% of Monaghan Marrons in the 1796 Flax Growers list), where post-Famine clearances under land agent William Steuart Trench (documenting £30,000 in unpaid rent arrears on Lord Bath’s estate alone in 1851) drove displaced families across the short-sea steamer corridor to Glasgow. Marked unverified as Eric’s ancestor until her grandson’s parentage is proved. An 1851 Glasgow High Street census entry for Simon and Elizabeth Marion with Irish-born daughter Rose (age 14) is an active candidate lead.",
+   "note": "Confirmed by Glasgow civil birth records as the mother of Francis (1865) and six siblings. Her surname is spelled Marron, Marran, Maran and Marne — an Irish sept overwhelmingly concentrated in County Monaghan’s Barony of Farney (63% of all Marrons in Griffith’s Valuation and 100% of Monaghan Marrons in the 1796 Flax Growers list), where post-Famine clearances under land agent William Steuart Trench (documenting £30,000 in unpaid rent arrears on Lord Bath’s estate alone in 1851) drove displaced families across the short-sea steamer corridor to Glasgow.\n\nComplete County Monaghan Griffith’s Valuation (1858–61) analysis narrows Connolly + Marron co-occurrence to just 16 townlands, led by two Farney/Cremorne hotspots: Cornasassonagh/Ummerafree in Magheross (10+ Marron holdings including Simon Marron — the sole Simon Marron in all of Monaghan in the 1796 Flax Growers list — beside a single John Connolly in Cornasassonagh) and Rebane in Aghnamullen (bordering Corleanamaddy, home of 116 Crown Street Bernard Connolly). Original 1913–14 Glasgow Valuation Rolls also echo her Glasgow-born sons along Crown Street (75 Thomas, 66 James, opposite 76 Francis). Marked unverified as Eric’s ancestor until her grandson’s parentage is proved; an 1851 Glasgow High Street census entry for Simon and Elizabeth Marion with Irish-born daughter Rose (age 14) remains an active candidate lead.",
    "sources": [
     "fs_francis",
     "a_francis",
     "marron",
-    "trench_1868"
+    "trench_1868",
+    "vr13_75",
+    "vr13_66"
    ],
    "born": "About 1842",
    "died": "",
@@ -1339,13 +1379,17 @@
    "gen": -4,
    "status": "unverified",
    "living": false,
-   "note": "Born in central Glasgow. His birth record names John Connolly and Rose Ann Marran as his parents. Connelly is an Irish name, and many Irish families moved to Glasgow for work in the 1800s. Active Glasgow research leads include a 1889 record of a Francis Connelly at 76 Crown Street — just 40 doors from Bernard Connolly of Corleanamaddy, Co. Monaghan (116 Crown Street) — and an 1876 register naming Rose Ann Quigley or Logan on Portland Street (mother of a Glasgow-born 1871 Alice Logan).",
+   "note": "Born July 20, 1865 in High Church, central Glasgow to John Connolly and Rose Ann Marran. Connelly is an Irish name, and many Ulster families moved to Glasgow for work in the 1800s; he stays unverified as Eric’s direct ancestor until John Connelly’s 1953 York County death record or a Scottish statutory marriage/birth settles the parentage link.\n\nOriginal 1913–14 Glasgow Valuation Rolls reveal a striking seven-anchor Crown Street convergence across Gorbals and Hutchesontown: James Connelly (labourer, father of WWI sons Gunner David Connolly and Bugler Andrew Connolly) at 66 Crown Street, Thomas Connelly (vanman) at 75 Crown Street directly opposite an 1889 Glasgow-born iron worker Francis Connelly at 76 Crown Street, Mrs. Elizabeth Connelly at 102, Edward Connelly (1889) at 113, Bernard Connolly of Corleanamaddy, Co. Monaghan (d. 1918) at 116, and Mrs. Rose Logan (prime candidate for Alice Logan’s mother) at 470 Crown Street. A separate Calton/Gallowgate lead is Private Francis Connelly (#5614, 18th Bn Highland Light Infantry, born Glasgow, killed in action July 18, 1916; Glasgow Evening Times portrait notice August 10, 1916) of 55 Young Street, Gallowgate — just 170 metres across Gallowgate from Edward Malone’s 38 Graham Square address.",
    "sources": [
     "fs_francis",
     "a_john",
     "irish",
     "proni_bc18",
-    "si_rq76"
+    "si_rq76",
+    "vr13_75",
+    "vr13_66",
+    "vr13_470",
+    "snwm_fc"
    ],
    "born": "July 20, 1865",
    "died": "",
@@ -1364,9 +1408,13 @@
    "gen": -4,
    "status": "unverified",
    "living": false,
-   "note": "Ancestry names her as John’s mother, with no record behind it. No Scottish record has been found of a Francis Connelly marrying an Alice Logan, or of any child of theirs.",
+   "note": "Ancestry names Alice Logan as John Connelly’s mother with no primary source behind it, and no open Scottish record joins a Francis Connelly and an Alice Logan. Exhaustive checks of indexed Glasgow/Lanarkshire civil births (1860–1873) find a single exact Alice Logan: born September 12, 1871 in High Church, Glasgow to carter Charles Logan (Green Street / Bell Street, son of George Logan and Agnes Robb) and Rose Ann Quigley (Portland Street, daughter of Daniel Quigley and Mary Robertson), who married on May 19, 1871.\n\nThe evidence cuts both ways and remains open: original 1913–14 Glasgow Valuation Rolls place a Mrs. Rose Logan at 470 Crown Street — the very street where six Connelly/Connolly households clustered (66, 75, 76, 102, 113, and 116 Crown Street) — yet primary 1920–31 Canadian records place John Connelly’s birth around 1887–1888, when this 1871 Alice would have been only 15 or 16 years old. Proving or refuting her link awaits John’s 1953 York County death registration or a ScotlandsPeople marriage search.",
    "sources": [
-    "a_john"
+    "a_john",
+    "fs_alb",
+    "fs_clm",
+    "vr13_470",
+    "si_rq76"
    ],
    "born": "",
    "died": "",
@@ -1383,7 +1431,7 @@
    "gen": -4,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Ireland about 1852. Six independent records tie him to Margaret and Mary Ellen: the 1881 Camlachie census (paper store labourer at 38 Fordneuk Street — steps from paper-stock merchant William Tait’s Peel Street stores, which expanded into Mile-End Mills at 91–161 Fordneuk Street in 1883 and ran a sister mill on Belfast’s Falls Road), the 1891 Calton census (rag storeman sharing a two-room “room and kitchen” flat on East Rose Street with his wife and five children, nearly twice Glasgow’s 1888 average crowding of 2.04 persons per room reported by Dr. James Burn Russell), John Connelly’s 1920 arrival form naming brother-in-law Edward Malone near Graham Square (400 metres away), Mary Ellen’s 1931 census stating her father was born in Ireland, and an Edward Malone boarding at 49 Cameron Street in Toronto in 1928.\n\nOvernight G. & J. Burns steamers linked Belfast’s Donegall Quay — near the Crumlin Road linen mills (Brookfield Linen Co., est. 1851; Edenderry Spinning Co., inc. 1864) and St. Peter’s RC parish in the Pound Loney (opened 1866) — to Glasgow’s Broomielaw in 8–10 hours. A shared tree places his death on October 6, 1917 with burial at St. Peter’s Cemetery, Dalbeth (opened 1851), and a June 23, 1873 Belfast civil marriage is a strong candidate lead awaiting full linking proof.",
+   "note": "Born in Ireland about 1852. Six independent records tie him to Margaret and Mary Ellen: the 1881 Camlachie census (paper store labourer at 38 Fordneuk Street — steps from paper-stock merchant William Tait’s Peel Street stores, which expanded into Mile-End Mills at 91–161 Fordneuk Street in 1883 alongside a sister mill on Belfast’s Falls Road, and directly across the road from The Barrowfield Ironworks at 100 and 175–179 Fordneuk Street, makers of boilers, girders, and riveted steel pipes), the 1891 Calton census (rag storeman sharing a two-room “room and kitchen” flat on East Rose Street with his wife and five children, nearly twice Glasgow’s 1888 average crowding of 2.04 persons per room reported by Dr. James Burn Russell), John and Margaret Connelly’s 1920 arrival forms naming brother-in-law Edward Malone at 38 Graham Square (confirmed by 1913–14 Valuation Rolls as a commercial/care-of address 400 metres away, with no 38 Graham Street existing in Bridgeton), Mary Ellen’s 1931 census stating her father was born in Ireland, and an Edward Malone boarding at 49 Cameron Street in Toronto in 1928.\n\nOvernight G. & J. Burns steamers linked Belfast’s Donegall Quay — near the Crumlin Road linen mills (Brookfield Linen Co., est. 1851; Edenderry Spinning Co., inc. 1864) and St. Peter’s RC parish in the Pound Loney (opened 1866) — to Glasgow’s Broomielaw in 8–10 hours. A primary death notice visually read in The Glasgow Herald (Monday, October 8, 1917, p. 1, col. 2) records an Edward Malone dying on October 6, 1917 with burial on Monday, October 8 at St. Peter’s Cemetery, Dalbeth (opened 1851), arranged through a Calton undertaker on Tobago Street; a June 23, 1873 Belfast civil marriage remains a strong candidate lead awaiting his 1917 Scottish death registration to seal the link.",
    "sources": [
     "c1891",
     "c1881",
@@ -1401,7 +1449,8 @@
     "stpeter_hist",
     "bel_1873m",
     "proni_jb70",
-    "bel_1861d"
+    "bel_1861d",
+    "gh17_em"
    ],
    "born": "About 1852",
    "died": "",
@@ -1551,22 +1600,23 @@
    "name": "John Connelly",
    "relation": "Great-grandfather",
    "tag": "Riveter from Glasgow",
-   "dates": "1889–1953",
+   "dates": "c. 1888–1953",
    "line": "connelly",
    "x": 492,
    "gen": -3,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Glasgow and worked in the Clyde shipyards’ “Black Squad,” where piecework riveting squads hammered red-hot rivets amid deafening steel hulls and the 1919 Forty Hours Strike (“Bloody Friday” in George Square). He sailed to Quebec in August 1920 aboard the twin-screw Donaldson liner SS Saturnia (250 cabin and 950 third-class berths) with Margaret and three sons under Britain’s 1919–1922 Oversea Settlement Committee Free Passage Scheme for ex-service families — carrying £30 cash, which comfortably cleared Canada’s $25-per-adult summer landing-money rule just three months before Order in Council P.C. 2930 multiplied the requirement tenfold to $250 for artisans.\n\nIn Toronto, Murray Printing Co. erected its $250,000, six-storey, 60,000-square-foot plant at 192–194 Spadina Avenue in 1920–21 backing directly onto Cameron Street; as a British subject under Ontario’s 1919 Stationary and Hoisting Engineers Act, John was immediately eligible for certification to fire and run industrial boilers above 50 boiler horsepower while living in company housing at 49 Cameron Street (St. Mary’s RC Parish) until 1940. Directories list sons John Jr. (Artistic Embroidery Co. on Breadalbane Street in 1929, Sunshine Co. Ltd. on Lightbourne Avenue in 1930–32, and Murray Printing in 1938) and Edward (a garment cutter at Doherty Mfg. Co. Ltd., 310–316 Spadina Avenue, a three-minute walk north, in 1930–36). Number 49 had vanished behind 192 Spadina by 1967, and the west side of Cameron Street was cleared in 1967–68 for Alexandra Park. He is buried at Mount Hope Cemetery.",
+   "note": "Born in Glasgow around 1887–1888 (his primary August 1920 Form 30A gives age 32, the 1921 census gives 33, and the 1931 census gives 44 — slightly earlier than his Mount Hope grave’s 1889), he worked in the Clyde shipyards’ “Black Squad,” where piecework riveting squads hammered red-hot rivets amid deafening steel hulls and the 1919 Forty Hours Strike (“Bloody Friday” in George Square). Primary Canadian immigration records (Form 30A and the SS Saturnia manifest, Ticket 3684, Railway Order 11506; fresh complexion, brown eyes, brown hair) show he sailed from Glasgow on August 6, 1920 and arrived at Quebec on August 15, 1920 — exactly eleven years to the day before his youngest son Larry was born — with Margaret and three sons (John age 10, Edward age 9, and Francis age 1, born ~1918–19, leaving a 7–8 year WWI gap after Edward) under Britain’s 1919–1922 Oversea Settlement Committee Free Passage Scheme for ex-service families. Carrying £30 cash three months before Order in Council P.C. 2930 multiplied the artisan landing-money requirement tenfold to $250, he named brother-in-law Edward Malone at 38 Graham Square, Glasgow as nearest relative in Scotland and destination brother-in-law H. Hegarty at 15 Fisken Avenue, Toronto. In the 1921 census at 49 Cameron Street (Ward 4), he explicitly reported both parents born in Scotland (Irish racial origin, Roman Catholic).\n\nIn Toronto, Murray Printing Co. erected its $250,000, six-storey, 60,000-square-foot plant at 192–194 Spadina Avenue in 1920–21 backing directly onto Cameron Street; as a British subject under Ontario’s 1919 Stationary and Hoisting Engineers Act, John was immediately eligible for certification to fire and run industrial boilers above 50 boiler horsepower while living in company housing at 49 Cameron Street (St. Mary’s RC Parish) through 1940. Directories list sons John Jr. (Artistic Embroidery Co. on Breadalbane Street in 1929, Sunshine Co. Ltd. on Lightbourne Avenue in 1930–32, and Murray Printing in 1938), Edward (a garment cutter at Doherty Mfg. Co. Ltd., 310–316 Spadina Avenue, in 1930–36), and Frank (at 49 Cameron Street in 1939). After leaving 49 Cameron in 1940–41, the 1943 Might’s Toronto Directory catches John two blocks south at 10 Brant Place working for Toronto Shipbuilding Co. — the Clyde shipyard riveter returning to wartime shipbuilding in World War II — while Margaret’s sister Mary Ellen and Hugh Hegarty owned 286 Willard Avenue (400 metres from Margaret’s later 1959–60 address at 184 Glendonwynne Road). Number 49 Cameron had vanished behind 192 Spadina by 1967, and the west side of Cameron Street was cleared in 1967–68 for Alexandra Park. He is buried at Mount Hope Cemetery.",
    "sources": [
     "john",
     "a_john",
     "tree",
-    "fs_form",
-    "fs_ship",
-    "fs_c31",
-    "fs_c21",
+    "form30a_j",
+    "man20",
+    "c1931_jc",
+    "c1921_jc",
     "dir40",
+    "dir43_jc",
     "rivet",
     "saturnia",
     "family",
@@ -1585,7 +1635,7 @@
     "dir67_cam",
     "dir68_cam"
    ],
-   "born": "About 1889",
+   "born": "c. 1887–1888, Glasgow, Scotland",
    "died": "1953",
    "countries": [
     "SC",
@@ -1603,18 +1653,22 @@
    "gen": -3,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Glasgow to Irish-born rag storeman Edward Malone and his wife Margaret, and recorded as Irish by ancestry in 1931. She was 2 in the 1891 Calton census, matching her grave’s 1888 year (Ancestry gives September 28, 1889). She sailed to Canada with John and three sons in August 1920 and outlived him by 22 years; a likely 1959–60 Toronto directory listing places widow Margaret Connelly at 184 Glendonwynne Road in High Park, within a mile of her sister Mary Ellen’s West Toronto homes.\n\nOn John’s arrival form the nearest relative back home was her brother Edward Malone near Graham Square — and the 1928 Toronto directory even lists an Edward Malone boarding at 49 Cameron Street. Her sister Mary Ellen Malone (1884–1963) worked as a publishing-company press feeder in 1931 and married County Tyrone-born Hugh Hegarty (1884–1968), who trained with Toronto’s 198th Battalion (“Canadian Buffs”) at Camp Borden and Exhibition Camp before embarking at Halifax on March 25, 1917 (its drafts reinforcing frontline Canadian battalions in France) and later shipping for Gunns Ltd. and its 1927 successor, Canada Packers, at the West Toronto Stockyards.",
+   "note": "Born in Glasgow to Irish-born rag storeman Edward Malone and his wife Margaret, and recorded as Irish by ancestry in 1931. She was 2 in the 1891 Calton census and 32 on her August 15, 1920 Canadian Immigration Form 30A, matching her grave’s 1888 year (Ancestry gives September 28, 1889). Sailing from Glasgow on August 6, 1920 with John and sons John (10), Edward (9), and baby Francis (1), her own Form 30A names brother Edward Malone at 38 Graham Square, Glasgow as nearest relative back home and brother-in-law H. Haggarty at 15 Fisken Avenue, Toronto as their destination. She outlived John by 22 years; Toronto directories place widow Margaret Connelly at 184 Glendonwynne Road in High Park in 1959–60 — just 400 metres from 286 Willard Avenue, where Hugh and Mary Ellen Hegarty owned their home from the 1940s through the 1950s, sealing the address as hers.\n\nHer brother Edward Malone also appears boarding at 49 Cameron Street in the 1928 Toronto directory. Her sister Mary Ellen Malone (1884–1963) worked as a publishing-company press feeder in 1931 and married County Tyrone-born Hugh Hegarty (1884–1968), who trained with Toronto’s 198th Battalion (“Canadian Buffs”) at Camp Borden and Exhibition Camp before embarking at Halifax on March 25, 1917 (its drafts reinforcing frontline Canadian battalions in France) and later shipping for Gunns Ltd. and its 1927 successor, Canada Packers, at the West Toronto Stockyards.",
    "sources": [
     "margaret",
     "a_marg",
     "tree",
-    "fs_form",
+    "form30a_j",
+    "form30a_m",
+    "man20",
     "fs_c31m",
-    "fs_c21",
+    "c1921_jc",
     "heg_g",
     "heg21",
     "family",
     "dir28m",
+    "dir59",
+    "dir60",
     "cef_198"
    ],
    "born": "1888",
