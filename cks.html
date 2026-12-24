@@ -46,7 +46,7 @@ footer{border-top:1px solid var(--line);padding-top:16px;margin-top:35px}
 :focus-visible{outline:2px solid var(--accent);outline-offset:4px}
 @media print{details>*{display:block}nav,footer{display:none}}
 </style></head><body><main>
-<nav><a href="/cert-plan.html">← Cert plan</a><a href="/">Home</a></nav>
+<nav><a href="/cert-plan.html">← Cert plan</a><a href="/">Home</a><a href="/cks-playbook.html">Pattern playbook →</a></nav>
 <header><h1>CKS in four days</h1><p>A practice-first plan for a returning Kubernetes administrator targeting Kubernetes v1.37. Exact costs, attempt limits, 1:1 exam-to-practice matching, when to log misses and a clear decision before exam day.</p></header>
 <nav><a href="#tools">Costs &amp; limits</a><a href="#match">1:1 match</a><a href="#domains">Domains</a><a href="#days">32 hours</a><a href="#exam">Exam craft &amp; notes</a><a href="#ready">Readiness</a></nav>
 <aside><b>Start with a cold test.</b> Use <a href="https://kodekloud.com/courses/ultimate-certified-kubernetes-security-specialist-cks-mock-exam-series">KodeKloud</a> for the first timed run if you already have access; otherwise build a free diagnostic from <a href="https://killercoda.com/killer-shell-cks">Killercoda</a>. Save <a href="https://killer.sh/cks">Killer.sh</a> A for day two and B for day four—you only get two unique sessions. Watch a lesson only when a specific failure calls for one.</aside>
@@ -196,6 +196,7 @@ footer{border-top:1px solid var(--line);padding-top:16px;margin-top:35px}
 
 <h2 id="domains">Domain drill notes for Kubernetes v1.37</h2>
 <p>Aligned to the <a href="https://github.com/cncf/curriculum/blob/main/cks/README.md">CNCF CKS curriculum</a>. Sixty percent of the score sits in three domains: microservice vulnerabilities, supply chain security and runtime monitoring. Expand any domain for exact file paths, modern syntax and proof checks.</p>
+<aside><b>Companion pattern playbook:</b> Open the <a href="/cks-playbook.html">CKS v1.37 Pattern Playbook &amp; Command Cheat Sheet</a> for all 20 canonical CNCF curriculum archetypes—copy-ready YAML/CLI snippets, allowlisted doc search routes, top traps, 10-second proofs, instant search, and per-pattern drill tracking.</aside>
 <details><summary>Cluster setup · 15%</summary>
 <ul>
 <li><b>NetworkPolicies:</b> Default-deny ingress/egress, namespace + pod selectors (separate YAML list items mean OR; combined keys under one item mean AND), explicit DNS egress on <code>UDP/TCP 53</code>, and cloud metadata blocking (<code>169.254.169.254/32</code> via <code>ipBlock.except</code>). Some tasks lock the policy and require fixing pod labels instead. (<a href="https://kubernetes.io/docs/concepts/services-networking/network-policies/">docs</a>)</li>
@@ -303,7 +304,7 @@ footer{border-top:1px solid var(--line);padding-top:16px;margin-top:35px}
 <details><summary>Exam rhythm and check-in checklist</summary>
 <p><b>Pacing:</b> Aim for a 75-minute first pass, 30 minutes on flagged work and 15 minutes to verify. If you spend three minutes with no clear next step, flag the task, note the host and move on—easy points late in the exam matter just as much as hard ones early.</p>
 <p><b>Machine &amp; room:</b> Use a personal machine (no corporate VPN, proxy, firewall, VM or active antivirus scan), a single active monitor (dual monitors are unsupported; 15″+ and 1080p recommended), wired internet with HTTPS to <code>*.s3.amazonaws.com</code>, movable webcam, closed door, clear desk/walls and an unexpired physical government ID matching your verified portal name exactly. Run the <a href="https://syscheck.bridge.psiexams.com/">PSI system check</a> the day before.</p></details>
-<footer><a href="/cert-plan.html">← Cert plan</a> · Research checked December 2026 (Kubernetes v1.37)</footer>
+<footer><a href="/cert-plan.html">← Cert plan</a> · <a href="/cks-playbook.html">Pattern playbook →</a> · Research checked December 2026 (Kubernetes v1.37)</footer>
 </main>
 <script>
 const checks=Array.from(document.querySelectorAll('input')),out=document.querySelector('output'),bar=document.querySelector('progress')
