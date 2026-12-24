@@ -1339,14 +1339,12 @@ const FLAGS={
   FR:{n:'France',s:[['rect',{width:24,height:16,fill:'#fff'}],['rect',{width:8,height:16,fill:'#002395'}],['rect',{x:16,width:8,height:16,fill:'#ed2939'}]]}
 };
 const flagSvg=(c,sz='flag-sm')=>{
+  if(!FLAGS[c])return null;
   const e=sv('svg',{class:`flag ${sz}`,viewBox:'0 0 24 16','aria-hidden':'true'});
   for(const [t,a] of FLAGS[c].s)e.append(sv(t,a));
   return e;
 };
-const countryLabel=cs=>{
-  const inN=c=>(c==='NL'||c==='US'?'the ':'')+FLAGS[c].n;
-  return cs.length===1?FLAGS[cs[0]].n:cs.length===2?`Born in ${inN(cs[0])}, lived in ${inN(cs[1])}`:cs.map(c=>FLAGS[c].n).join(' → ');
-};
+const countryLabel=cs=>cs.map(c=>FLAGS[c].n).join(' → ');
 const miniFlags=(cs,sz='flag-sm')=>{
   if(!cs.length)return null;
   const s=el('span','flags-mini');
@@ -1420,7 +1418,7 @@ const sourceBadge=s=>{
 const calm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
 const small=()=>innerWidth<=820;
 
-fetch('/family-tree/people.json?v=33',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
+fetch('/family-tree/people.json?v=34',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
   const by=Object.fromEntries(d.people.map(p=>[p.id,p]));
   const box=$('#scroll'),tree=$('#tree'),panel=$('#panel'),map=$('#map'),mapWrap=$('#mapWrap'),scrim=$('#scrim');
   const gens=d.people.map(p=>p.gen);
@@ -1440,13 +1438,13 @@ fetch('/family-tree/people.json?v=33',{cache:'no-cache'}).then(r=>{if(!r.ok)thro
   // Country & migration inference (strictly empty for living === true)
   const ownOrigin=p=>{
     const t=[p.tag,p.born,p.died,p.note].filter(Boolean).join(' '),nb=t.replace(/Anglo-Scottish/gi,'');
-    if(/(?:born|from)[^.]*\b(?:Wortel|Baarle-Hertog|Belgium)\b/i.test(t))return'BE';
-    if(/(?:born|from)[^.]*\b(?:Niederaula|Hesse|Germany)\b|\bHessian soldier\b/i.test(t))return'DE';
+    if(/(?:born|bapti[sz]ed|from)\s+(?:on\s+[^,]+,\s+)?(?:in\s+|at\s+|near\s+)?(?:Wortel|Baarle-Hertog|Hoogstraten|Minderhout|Antwerp|Belgium)\b/i.test(t))return'BE';
+    if(/(?:born|bapti[sz]ed|from)\s+(?:in\s+|at\s+|near\s+)?(?:the\s+village\s+of\s+)?(?:Niederaula|Hesse|Germany)\b|\bHessian soldier\b/i.test(t))return'DE';
     if(/(?:born|from)\s+(?:in\s+)?(?:New York|United States|USA)\b/i.test(t))return'US';
     if(/(?:born|from)\s+(?:in\s+)?(?:Ireland|Belfast|Monaghan|Tyrone)\b|\bIrish rag merchant\b/i.test(t))return'IE';
     if(/(?:born|from)\s+(?:in\s+)?(?:France|Brittany|Normandy)\b/i.test(t))return'FR';
     if(/\bEnglish(?:-born| settler)\b|\bborn in England\b|\b(?:Lanercost|Cumberland)\b/i.test(t))return'EN';
-    if(/(?:born|from)\s+(?:in\s+)?(?:central\s+)?(?:Glasgow|Scotland)\b|\bGlaswegian\b|\bfrom Glasgow\b|\bScottish\b|\bGlasgow\b/i.test(nb))return'SC';
+    if(/(?:born|bapti[sz]ed|from)\s+(?:in\s+|at\s+)?(?:central\s+)?(?:Glasgow|Lanarkshire|Motherwell|Coatbridge|Scotland)\b|\bGlaswegian\b/i.test(nb))return'SC';
     if(/\b(?:Alphen|Baarle-Nassau|Breda|Leiden|Rotterdam|Schiedam|The Hague|Rucphen|Hulsel|Gouderak|Oudenbosch|Rijsbergen|Etten-Leur|Netherlands)\b/i.test(t))return'NL';
     return null;
   };

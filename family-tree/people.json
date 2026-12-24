@@ -625,7 +625,7 @@
    "url": "https://archive.org/details/torontocitydirectory1966"
   },
   "dir71": {
-   "title": "Might’s Greater Toronto City Directory, 1971 (Internet Archive)",
+   "title": "Might’s Greater Toronto City Directory, 1971, Ila LeMee at 37 Hanson Rd & Ronald A. LeMee, Metro Police, 1741 Bayview Ave (Internet Archive)",
    "url": "https://archive.org/details/torontocitydir1971"
   },
   "dir70": {
@@ -799,6 +799,174 @@
   "k1852b": {
    "title": "Johannes Kop (born Bouwman), July 19, 1852 birth, Leiden (Open Archives)",
    "url": "https://www.openarchieven.nl/elo:eec261c3-1fb7-c424-c5a6-ffae74d626a5/en"
+  },
+  "dir29_emb": {
+   "title": "Might’s Toronto City Directory, 1929, p. 1861, Artistic Embroidery Co. at 2–8 Breadalbane (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1929/page/n1992/mode/2up"
+  },
+  "dir30_doh": {
+   "title": "Might’s Toronto City Directory, 1930, p. 450, Doherty Mfg. Co. Ltd. at 310–316 Spadina Ave (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1930/page/n431/mode/2up"
+  },
+  "dir30_sun": {
+   "title": "Might’s Toronto City Directory, 1930, p. 1500, Sunshine Co. Ltd. at 2–8 Lightbourne Ave (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1930/page/n1481/mode/2up"
+  },
+  "dir54_con": {
+   "title": "Might’s Toronto City Directory, 1954, p. 268, Laurence Connelly, Diamond Taxi, 65 Walmer Rd (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1954/page/n389/mode/2up"
+  },
+  "dir54_387": {
+   "title": "Might’s Toronto City Directory, 1954, Street p. 180, 387 Dundas St E: Acme Electric Supply Ltd. & Eugen Meth & Co. (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1954/page/n1761/mode/2up"
+  },
+  "dir59_acme": {
+   "title": "Might’s Toronto City Directory, 1959, p. 6, Acme Electric Supply Ltd., neon & lamp supplies, 187 Geary Ave (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1959/page/n121/mode/2up"
+  },
+  "dir66_acme": {
+   "title": "Might’s Toronto City Directory, 1966, p. 6, Acme Electric Corp. Ltd., L. Connelly genl mgr, 12 LePage Ct, Downsview (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1966/page/n129/mode/2up"
+  },
+  "dir67_cam": {
+   "title": "Might’s Toronto City Directory, 1967, Street p. 117, Cameron St prior to Alexandra Park clearance (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1967/page/n1650/mode/2up"
+  },
+  "dir68_cam": {
+   "title": "Might’s Toronto City Directory, 1968, Street p. 123, Cameron St west side cleared north of #12 (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydirectory1968/page/n1584/mode/2up"
+  },
+  "stmary_tcdsb": {
+   "title": "St. Mary Catholic School, est. 1854, 20 Portugal Square / McDonnell Sq (TCDSB)",
+   "url": "https://www.tcdsb.org/o/stmary/page/our-school"
+  },
+  "wexford_shs": {
+   "title": "Wexford & Precious Blood Parish history (Scarborough Historical Society)",
+   "url": "https://scarboroughhistorical.ca/local-history/communities/wexford/"
+  },
+  "ont_stat1919": {
+   "title": "Statutes of Ontario, 1919, 9 Geo. V, c. 37, The Stationary and Hoisting Engineers Act (Internet Archive)",
+   "url": "https://archive.org/details/statutesofprovin1919onta"
+  },
+  "can_printer20": {
+   "title": "Canadian Printer & Publisher, 1920, p. 40, Murray Printing Co. 192–194 Spadina Ave plant (Internet Archive)",
+   "url": "https://archive.org/details/canprinterpublish1920toro"
+  },
+  "immig_2021": {
+   "title": "Report of the Department of Immigration and Colonization, 1920–21, Order in Council P.C. 2930 (Internet Archive)",
+   "url": "https://archive.org/details/1922v58i6p18_1621"
+  },
+  "gla_dir80": {
+   "title": "Post-Office Annual Glasgow Directory, 1880–81, p. 501, William Tait paper-stock stores, Peel St (Internet Archive)",
+   "url": "https://archive.org/details/postofficeannual188081gla"
+  },
+  "gla_dir21": {
+   "title": "Post-Office Annual Glasgow Directory, 1921–22, p. 656, Wm. Tait & Co., Mile-End Mills & Falls Rd Belfast (Internet Archive)",
+   "url": "https://archive.org/details/postofficean192122glas"
+  },
+  "gla_fordneuk": {
+   "title": "Streets of Bridgeton and Dalmarnock, Fordneuk St & 1883 Wm. Tait factory (Trades House Library Glasgow)",
+   "url": "https://www.tradeshouselibrary.org/uploads/4/7/7/2/47723681/streets_of_bridgeton_and_dalmarnock_main_text.pdf"
+  },
+  "russell_1888": {
+   "title": "Dr. James Burn Russell, Life in One Room, Glasgow, 1888 (Internet Archive)",
+   "url": "https://archive.org/details/b21450912"
+  },
+  "russell_1905": {
+   "title": "Public Health Administration in Glasgow, 1905, Dr. W. T. Gairdner on 1863 typhus & 1866 Improvement Act (Internet Archive)",
+   "url": "https://archive.org/details/b21359660"
+  },
+  "annan_gla": {
+   "title": "Thomas Annan: The Old Closes and Streets of Glasgow, 1868–71 (University of Glasgow Special Collections)",
+   "url": "https://www.gla.ac.uk/myglasgow/library/files/special/exhibns/month/Mar2006.html"
+  },
+  "brookfield_gg": {
+   "title": "Brookfield Linen Co., Crumlin Road, Belfast, est. 1851 (Grace’s Guide)",
+   "url": "https://www.gracesguide.co.uk/Brookfield_Linen_Co"
+  },
+  "stpeter_hist": {
+   "title": "St. Peter’s Cathedral Belfast, opened October 14, 1866 (St. Peter’s Parish)",
+   "url": "https://www.stpetersbelfast.ie/our-history"
+  },
+  "trench_1868": {
+   "title": "William Steuart Trench, Realities of Irish Life, 1868, p. 172, Bath & Shirley Farney estates (Internet Archive)",
+   "url": "https://archive.org/details/realitiesirishl00trengoog"
+  },
+  "penny_1863": {
+   "title": "Virginia Penny, The Employments of Women, 1863, NYC millinery trade (Internet Archive)",
+   "url": "https://archive.org/details/employmentsofwom00penn"
+  },
+  "norcross_swamp": {
+   "title": "Frank W. Norcross, A History of the New York Swamp, 1901 (Internet Archive)",
+   "url": "https://archive.org/details/historyofnewyork00norc"
+  },
+  "butchart_doc": {
+   "title": "Reuben Butchart, The Disciples of Christ in Canada Since 1830, Rev. John Knox & Halifax Tabernacle (ACU Digital Commons)",
+   "url": "https://digitalcommons.acu.edu/crs_books/31/"
+  },
+  "book_maynard": {
+   "title": "Halifax Explosion Remembrance Book, Maynard Street fatalities (Nova Scotia Open Data)",
+   "url": "https://data.novascotia.ca/resource/5rdj-x7jn.json?$q=Maynard"
+  },
+  "memoryns_hrc": {
+   "title": "Halifax Relief Commission Fonds, RG/MG 36 (MemoryNS / Nova Scotia Archives)",
+   "url": "https://memoryns.ca/halifax-relief-commission-fonds"
+  },
+  "nsa_wdl": {
+   "title": "Full-rigged ship W.D. Lawrence, sails sewn by T. Forhan & Co. (Nova Scotia Archives ID=2331)",
+   "url": "https://archives.novascotia.ca/photocollection/archives/?ID=2331"
+  },
+  "dir73": {
+   "title": "Might’s Greater Toronto City Directory, 1973, Ila LeMee at 37 Hanson Rd (Internet Archive)",
+   "url": "https://archive.org/details/torontocitydir1973"
+  },
+  "prospect_tclf": {
+   "title": "Prospect Cemetery, Toronto (The Cultural Landscape Foundation)",
+   "url": "https://www.tclf.org/landscapes/prospect-cemetery"
+  },
+  "nsa_poll93": {
+   "title": "Nicholas Bates, 1793 Poll Tax, Sackville Road, Halifax County (Nova Scotia Archives ID=10761)",
+   "url": "https://archives.novascotia.ca/census/polltax/returns/?ID=10761"
+  },
+  "nsa_c38_gb": {
+   "title": "George Bates (carpenter, household of 6), 1838 Halifax Census, RG 1 vol. 448 no. 26 (Nova Scotia Archives)",
+   "url": "https://archives.novascotia.ca/census/1838/results/?Search=Bates"
+  },
+  "hfx74f": {
+   "title": "McAlpine’s Halifax City Directory, 1874–75, p. 146, William Fisher, blacksmith, 41 Blowers (Canadiana)",
+   "url": "https://www.canadiana.ca/view/oocihm.8_00225_5/143"
+  },
+  "hfx87f": {
+   "title": "McAlpine’s Halifax City Directory, 1887–88, p. 125, William Fisher, blacksmith, 30 Grafton (Canadiana)",
+   "url": "https://www.canadiana.ca/view/oocihm.8_00225_17/124"
+  },
+  "hfx00f": {
+   "title": "McAlpine’s Halifax City Directory, 1900–01, p. 230, William J. Fisher, blacksmith A. Lamphier, 126 Grafton (Canadiana)",
+   "url": "https://www.canadiana.ca/view/oocihm.8_00225_30/230"
+  },
+  "lovell71": {
+   "title": "Lovell’s Canadian Dominion Directory for 1871, Placentia, Point Verde, Cameron & Fenelon Falls (Internet Archive)",
+   "url": "https://archive.org/details/cihm_09143/page/n2168/mode/2up"
+  },
+  "york78": {
+   "title": "Illustrated Historical Atlas of the County of York, 1878, Etobicoke Con A Lot 39 & York Con 3 Lot 35 (Internet Archive)",
+   "url": "https://archive.org/details/McGillLibrary-rbsc_county-atlas-maps-york_elfG1148Y6M51878-22665/page/n90/mode/2up"
+  },
+  "york07": {
+   "title": "Commemorative Biographical Record of the County of York, 1907, pp. 751–752, Rowntree family (Internet Archive)",
+   "url": "https://archive.org/details/commemorativebio00torouoft/page/751/mode/2up"
+  },
+  "vic90": {
+   "title": "Farmers and Business Directory for Victoria County, 1890, Fenelon Twp pp. 217–218, Abraham Brown Con 5 Lot 7 & Frank Davis Con 4 Lot 6 (Internet Archive)",
+   "url": "https://archive.org/details/farmersbusinessd1890unio/page/217/mode/2up"
+  },
+  "york08": {
+   "title": "Union Publishing Co. Farmers Directory for York County, 1908, p. 414, E. Rowntree, Con 3 Lot 35 (Internet Archive)",
+   "url": "https://archive.org/details/halunionpublishi16uniouoft/page/414/mode/2up"
+  },
+  "dir17r": {
+   "title": "Might’s Toronto City Directory, 1917, p. 456, Elijah Rowntree at 681 Old Weston Rd (Internet Archive)",
+   "url": "https://archive.org/details/torontodirec191700midiuoft"
   }
  },
  "people": [
@@ -813,7 +981,7 @@
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Halifax. He was baptized a Catholic at St. Mary’s on November 5, 1865, the same day he married Sarah there. He was 22. Census records list him as a blacksmith, and his death registration as a carriage blacksmith. He died at the Victoria General Hospital on February 18, 1926 and was buried at Camp Hill. That registration gives his birth as October 16, 1841, two years earlier than the baptism.",
+   "note": "Born in Halifax on October 16, 1843 (his 1926 death gives 1841), son of shoemaker Joseph Fisher and Elizabeth Lyndsay, and baptized Catholic at St. Mary’s on November 5, 1865, his wedding day. Halifax directories trace his blacksmithing life for over thirty years along downtown Grafton and Blowers Streets (81 Grafton in 1869, 41 Blowers in 1874, 30 Grafton in 1887, and 126 Grafton in 1900), where he forged ironwork for A. Lamphier’s carriage factory while daughters Nellie (Western Union Telegraph) and Emma (Scovil & Page) lived at home. He and Sarah moved to 50 Almon Street only around 1925 — eight years after the Halifax Explosion — and he died at Victoria General Hospital on February 18, 1926 following a stay at the Halifax City Home.",
    "sources": [
     "fishmar",
     "wjohne",
@@ -821,10 +989,16 @@
     "fs_marg87",
     "fs_wfish",
     "nsa_wfd",
-    "nsa_fgm"
+    "nsa_fgm",
+    "hfx74f",
+    "hfx87f",
+    "hfx00f"
    ],
    "born": "October 16, 1843",
-   "died": "February 18, 1926"
+   "died": "February 18, 1926",
+   "countries": [
+    "CA"
+   ]
   },
   {
    "id": "john-rowntree",
@@ -852,6 +1026,11 @@
      "caption": "Lanercost Priory in Cumberland, where John Rowntree was born in 1790 and returned to be buried in 1868.",
      "credit": "Wikimedia Commons (Public Domain)"
     }
+   ],
+   "countries": [
+    "EN",
+    "CA",
+    "EN"
    ]
   },
   {
@@ -870,7 +1049,11 @@
     "maryb"
    ],
    "born": "July 28, 1791",
-   "died": "January 5, 1850"
+   "died": "January 5, 1850",
+   "countries": [
+    "EN",
+    "CA"
+   ]
   },
   {
    "id": "john-connelly-sr",
@@ -883,16 +1066,21 @@
    "gen": -5,
    "status": "unverified",
    "living": false,
-   "note": "Confirmed by civil birth records as the father of Francis (1865) and six siblings in Central and High Church districts of Glasgow from 1862 to 1874 — classic entry neighborhoods for post-Famine Ulster migrants. Marked unverified as Eric’s ancestor only because the link below him (whether Francis or his brother John was the father of Eric’s great-grandfather John Connelly) still rests on an unsourced Ancestry tree.",
+   "note": "Confirmed by civil birth records as the father of Francis (1865) and six siblings in Central and High Church districts of Glasgow from 1862 to 1874 — the exact decade when the old High Street and Old Wynd tenements reached crisis point. Glasgow’s first Medical Officer of Health, Dr. William Tennant Gairdner, took office in 1863 “in the midst of a rising epidemic of typhus fever” (the year their 16-month-old daughter Elisabeth died), and clearances under the 1866 City Improvements Act (photographed by Thomas Annan in 1868–71) only began in earnest in 1872, a year before baby Mary died at five months. Marked unverified as Eric’s ancestor only because the link below him (whether Francis or his brother John was the father of Eric’s great-grandfather John Connelly) still rests on an unsourced Ancestry tree.",
    "sources": [
     "fs_francis",
     "fs_thomas",
     "a_francis",
     "irish",
-    "gla_mig"
+    "gla_mig",
+    "russell_1905",
+    "annan_gla"
    ],
    "born": "",
-   "died": ""
+   "died": "",
+   "countries": [
+    "SC"
+   ]
   },
   {
    "id": "rose-marne",
@@ -905,14 +1093,18 @@
    "gen": -5,
    "status": "unverified",
    "living": false,
-   "note": "Confirmed by Glasgow civil birth records as the mother of Francis (1865) and six siblings. Her surname is spelled Marron, Marran, Maran and Marne — an Irish sept overwhelmingly concentrated in County Monaghan’s Barony of Farney (63% of all Marrons in Griffith’s Valuation and 100% of Monaghan Marrons in the 1796 Flax Growers list). Marked unverified as Eric’s ancestor until her grandson’s parentage is proved.",
+   "note": "Confirmed by Glasgow civil birth records as the mother of Francis (1865) and six siblings. Her surname is spelled Marron, Marran, Maran and Marne — an Irish sept overwhelmingly concentrated in County Monaghan’s Barony of Farney (63% of all Marrons in Griffith’s Valuation and 100% of Monaghan Marrons in the 1796 Flax Growers list), where post-Famine clearances under land agent William Steuart Trench (documenting £30,000 in unpaid rent arrears on Lord Bath’s estate alone in 1851) drove displaced families across the short-sea steamer corridor to Glasgow. Marked unverified as Eric’s ancestor until her grandson’s parentage is proved.",
    "sources": [
     "fs_francis",
     "a_francis",
-    "marron"
+    "marron",
+    "trench_1868"
    ],
    "born": "About 1842",
-   "died": ""
+   "died": "",
+   "countries": [
+    "SC"
+   ]
   },
   {
    "id": "william-lemee",
@@ -925,7 +1117,7 @@
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "Born in New York City about September 1844, probable son of New York hatpresser William Lemee Sr. and milliner Lavinia Lemee. At his January 1863 Halifax marriage he was a musician; three independent records confirm his middle initial “N.”, including McAlpine’s 1869–70 Halifax directory (67 Cornwallis Street — the same street where grandson Alphonse was born in 1906) and 1871–72 (“Wm N. LeMee, music teacher”). His bondsman was master sailmaker Thomas Forhan. He and Emma returned briefly to New York, where their son William was born about 1864, before returning to Halifax by 1869 and living beside his widowed mother Lavinia on Gottingen Street in 1873–75.\n\nFrom the 1880s he worked as a painter and shoemaker at 402 and 446 Upper Water Street, 81 Gerrish Street, and 59 Maynard Street. On December 6, 1917 his Maynard Street home sat roughly a mile from Pier 6 inside the Halifax Explosion’s heavy blast zone — where fourteen neighbours died, including a stevedore at number 51 — followed by a 16-inch blizzard the next morning. He died at home twenty-three days later, is recorded in Nova Scotia’s official Remembrance Book (Halifax Relief Commission Claim #744), and lies in Camp Hill Cemetery.",
+   "note": "Born in New York City about September 1844, probable son of hatpresser William Lemee Sr. and milliner Lavinia Lemee. At his January 1863 Halifax marriage (licensed to Rev. John Knox of the Tabernacle Congregation, with master sailmaker Thomas Forhan as bondsman) he signed “William Lemée” and gave his trade as musician; three independent records confirm his middle initial “N.”, including McAlpine’s 1869–70 (67 Cornwallis Street) and 1871–72 (“Wm N. LeMee, music teacher,” 14 Gottingen Street) directories. After a brief Civil War-era return to New York — where son William N. Jr. was born (~1864, dying in Halifax of heart disease at age 7 on February 10, 1872) — he settled in Halifax’s North End beside his widowed mother Lavinia on Gottingen Street.\n\nFrom the 1880s he worked as a dockside shoemaker opposite the Naval Dockyard (444–446 Upper Water Street, 81 Gerrish Street, and 59 Maynard Street). His Maynard Street home sat 1.17 miles SSW of Pier 6 inside a tight North End block of Furness Withy stevedores and foundry workers; when the SS Mont-Blanc detonated on December 6, 1917, fourteen Maynard Street neighbours died (including stevedore Harry Ditcock at number 51), followed by a 16-inch blizzard the next morning. Treated by Ward 5 physician Dr. J. R. Corston, William fought multiple blast wounds and pyaemia for 23 days before dying at home on December 29 (Halifax Relief Commission Claim #744); Maynard Street undertaker B. C. Cruikshank handled his burial at Camp Hill Cemetery.",
    "sources": [
     "nsa_wd",
     "nsa_wm",
@@ -939,7 +1131,10 @@
     "hfx69",
     "hfx71",
     "hfx73",
-    "hfx74"
+    "hfx74",
+    "butchart_doc",
+    "book_maynard",
+    "memoryns_hrc"
    ],
    "born": "About September 1844",
    "died": "December 29, 1917",
@@ -949,6 +1144,10 @@
      "caption": "Halifax Explosion Remembrance Book entry recording William LeMee, aged 73, cobbler, died December 29, 1917 from effects of the Explosion.",
      "credit": "Nova Scotia Archives"
     }
+   ],
+   "countries": [
+    "US",
+    "CA"
    ]
   },
   {
@@ -962,7 +1161,7 @@
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "Baptized at St. George’s Anglican Church in Halifax on November 3, 1839. The bond for her marriage to William is dated January 29, 1863, and licensed the Reverend John Knox of the Tabernacle congregation to marry them. They are named together on a headstone at Camp Hill Cemetery, which gives her birth year as 1842. Her death record, which gives her address as 59 Maynard Street, where William died seven years later, also makes her about three years younger than the baptism does.",
+   "note": "Born August 11, 1839 and baptized at St. George’s Round Church in Halifax — successor to her Hessian grandfather Nikolaus Batz’s Little Dutch Church — probable daughter of carpenter George Bates and Sophia Malone. She married musician William N. LeMee in January 1863, spent a brief Civil War-era stay in New York where their eldest son William N. Jr. was born (dying in Halifax of heart disease at age 7 in February 1872, two months after daughter Florence Lavinia’s December 17, 1871 birth), and lived out nearly her entire adult life within 300 metres of St. George’s across Gottingen, Upper Water, Gerrish, and 59 Maynard Streets — dying there on May 12, 1910, seven years before the Halifax Explosion struck the same house.",
    "sources": [
     "will",
     "emma_g",
@@ -971,7 +1170,10 @@
     "nsa_ed"
    ],
    "born": "August 11, 1839",
-   "died": "May 12, 1910"
+   "died": "May 12, 1910",
+   "countries": [
+    "CA"
+   ]
   },
   {
    "id": "sarah-greene",
@@ -984,7 +1186,7 @@
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "Born in March 1842 and came to Nova Scotia about 1857, as a girl of fifteen. Her marriage record says she was from Placentia, the old French capital; her death record says St. John’s. She died at 50 Almon Street, Halifax, aged 85, and was buried at Mount Olivet on September 12, 1927.",
+   "note": "Born in Placentia, Newfoundland in March 1842 to fisherman John Green and Mary Miller, arriving in Nova Scotia about 1857. She married carriage blacksmith William James Fisher at St. Mary’s in Halifax on November 5, 1865 (witnessed by J. Walsh and E. Green). Her 1927 death registration records only two years’ residence at 50 Almon Street — showing she and William moved there around 1925, well after the 1917 Explosion. She died on September 9, 1927 and is buried at Mount Olivet Cemetery.",
    "sources": [
     "sarahg",
     "fishmar",
@@ -993,7 +1195,10 @@
     "nsa_fgm"
    ],
    "born": "March 1842",
-   "died": "September 9, 1927"
+   "died": "September 9, 1927",
+   "countries": [
+    "CA"
+   ]
   },
   {
    "id": "david-rowntree",
@@ -1006,14 +1211,27 @@
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "Came to Canada at 12. He farmed near Old Weston Road in Toronto, ran a brickyard, and bred prize-winning Clydesdales. One won best Canadian yearling draft colt in 1878. He was elected a school trustee in 1874. When he turned 80 he had 60 grandchildren and 13 great-grandchildren. Rowntree Avenue runs through the old farm.",
+   "note": "Born in Cumberland, England on December 4, 1819 and came to Canada with his parents in 1832. He farmed, bred Clydesdale horses, ran a brickyard, and operated a butchery on his York Township homestead (Concession 3 from the Bay, Lot 35 — right in the Carleton Village / Davenport brickmaking belt shown in the 1878 York County Atlas), building the 1887 brick farmhouse at 681 Old Weston Road. His sons included Weston councillor David Jr. and Davenport postmaster William Rowntree (1853–1926), founder of William Rowntree & Co. He married Sarah Lee (died 1864) and then Sarah Rossiter, and is the earliest of four generations buried in Prospect Cemetery’s Section 8, Lot 391.",
    "sources": [
     "david",
     "mpg",
-    "h1885"
+    "h1885",
+    "york78",
+    "york07"
    ],
    "born": "December 4, 1819",
-   "died": "March 30, 1904"
+   "died": "March 30, 1904",
+   "images": [
+    {
+     "url": "/family-tree/media/william-rowntree-1935.jpg",
+     "caption": "William Rowntree (1853–1926), son of David Rowntree and Sarah Rossiter, from Spadunk (1935), p. 233.",
+     "credit": "WikiTree (Rowntree-15, Public Domain)"
+    }
+   ],
+   "countries": [
+    "EN",
+    "CA"
+   ]
   },
   {
    "id": "sarah-rossiter",
@@ -1034,7 +1252,11 @@
     "h1885"
    ],
    "born": "June 18, 1840",
-   "died": "May 20, 1918"
+   "died": "May 20, 1918",
+   "countries": [
+    "EN",
+    "CA"
+   ]
   },
   {
    "id": "joseph-rowntree",
@@ -1047,16 +1269,28 @@
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "English-born miller who built a sawmill and a grist mill on Toronto’s Humber River in the 1840s. Rowntree Mills Park is named after him. He is an uncle several generations back, not a direct ancestor.",
+   "note": "Born in Cumberland, England about July 1816 and settled in Etobicoke with his parents in 1832 (recorded in the 1878 York County Historical Atlas on Concession A, Lot 39, Etobicoke, across the Humber from his York North holdings on Concession 7 West). He married Ann McGhee and built Greenholme Mills on the Humber River — the mills that gave Toronto’s Rowntree Mills Park its name — dying on June 4, 1881.",
    "sources": [
     "joseph",
     "emery",
     "mills",
     "park",
-    "ehs"
+    "ehs",
+    "york78"
    ],
    "born": "About July 1816",
-   "died": "June 2, 1881"
+   "died": "June 2, 1881",
+   "images": [
+    {
+     "url": "/family-tree/media/joseph-rowntree-portrait.jpg",
+     "caption": "Joseph Rowntree (1816–1881), founder of Greenholme Mills on the Humber River (Rowntree Mills Park).",
+     "credit": "FamilySearch Memories (LHQV-214) / Find a Grave"
+    }
+   ],
+   "countries": [
+    "EN",
+    "CA"
+   ]
   },
   {
    "id": "francis-connelly",
@@ -1076,7 +1310,10 @@
     "irish"
    ],
    "born": "July 20, 1865",
-   "died": ""
+   "died": "",
+   "countries": [
+    "SC"
+   ]
   },
   {
    "id": "alice-logan",
@@ -1094,7 +1331,8 @@
     "a_john"
    ],
    "born": "",
-   "died": ""
+   "died": "",
+   "countries": []
   },
   {
    "id": "edward-malone",
@@ -1107,7 +1345,7 @@
    "gen": -4,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Ireland about 1852. Six independent records tie him to Margaret and Mary Ellen: the 1881 Camlachie census (paper store labourer at 38 Fordneuk Street, down the block from Wm. Tait & Co.’s Mile-End paper-stock mills, which also operated on Belfast’s Falls Road), the 1891 Calton census (rag storeman in two rooms on East Rose Street, home to three rag warehouses, with children Edward 8, Mary 6 and Margaret 2), John Connelly’s 1920 arrival form naming brother-in-law Edward Malone near Graham Square (400 metres away), Mary Ellen’s 1931 census stating her father was born in Ireland, and an Edward Malone boarding at 49 Cameron Street in Toronto in 1928.\n\nA shared tree places his death on October 6, 1917 with burial at St. Peter’s Cemetery, Dalbeth (opened 1851), and an uninspected 1873 Belfast civil marriage index is a candidate lead for his wedding — both await primary certificates.",
+   "note": "Born in Ireland about 1852. Six independent records tie him to Margaret and Mary Ellen: the 1881 Camlachie census (paper store labourer at 38 Fordneuk Street — steps from paper-stock merchant William Tait’s Peel Street stores, which expanded into Mile-End Mills at 91–161 Fordneuk Street in 1883 and ran a sister mill on Belfast’s Falls Road), the 1891 Calton census (rag storeman sharing a two-room “room and kitchen” flat on East Rose Street with his wife and five children, nearly twice Glasgow’s 1888 average crowding of 2.04 persons per room reported by Dr. James Burn Russell), John Connelly’s 1920 arrival form naming brother-in-law Edward Malone near Graham Square (400 metres away), Mary Ellen’s 1931 census stating her father was born in Ireland, and an Edward Malone boarding at 49 Cameron Street in Toronto in 1928.\n\nOvernight G. & J. Burns steamers linked Belfast’s Donegall Quay — near the Crumlin Road linen mills (Brookfield Linen Co., est. 1851; Edenderry Spinning Co., inc. 1864) and St. Peter’s RC parish in the Pound Loney (opened 1866) — to Glasgow’s Broomielaw in 8–10 hours. A shared tree places his death on October 6, 1917 with burial at St. Peter’s Cemetery, Dalbeth (opened 1851), and a June 23, 1873 Belfast civil marriage is a strong candidate lead awaiting full linking proof.",
    "sources": [
     "c1891",
     "c1881",
@@ -1116,10 +1354,20 @@
     "gla_mig",
     "gla_dal",
     "gla_dir90",
-    "dir28m"
+    "dir28m",
+    "gla_dir80",
+    "gla_dir21",
+    "gla_fordneuk",
+    "russell_1888",
+    "brookfield_gg",
+    "stpeter_hist"
    ],
    "born": "About 1852",
-   "died": ""
+   "died": "",
+   "countries": [
+    "IE",
+    "SC"
+   ]
   },
   {
    "id": "margaret-muldoon",
@@ -1140,7 +1388,11 @@
     "muldoon"
    ],
    "born": "",
-   "died": ""
+   "died": "",
+   "countries": [
+    "EN",
+    "SC"
+   ]
   },
   {
    "id": "john-e-lemee",
@@ -1153,7 +1405,7 @@
    "gen": -4,
    "status": "confirmed",
    "living": false,
-   "note": "Halifax directories trace his sailmaking career from 1886 to 1920 — including working in 1899–1900 for T. Forhan & Co., the sail loft of his father’s 1863 wedding bondsman Thomas Forhan, later Mitchell, Shaffer & Co., and H.M.C. Dockyard after the Halifax Explosion. He moved to Toronto between 1920 and June 1921, working as a porter and shipper for the Grand Trunk Railway and Canadian National Railways while living at 536 Front Street West, 130 Benson Avenue, 47 McFarland Avenue, 181 Earlsdale Avenue, and 24 O’Leary Avenue.",
+   "note": "Raised in Halifax’s dockside world, he spent over three decades as a sailmaker during the twilight of wooden sail (1886–1920) — working in 1899–1900 at the Pickford & Black Wharf sail loft of Thomas Forhan & Co. (his father’s 1863 bondsman, who had sewn the 11,500 yards of canvas for Canada’s largest wooden ship, the W.D. Lawrence), later at Upper Water Street’s Mitchell, Shaffer & Co., briefly listed as a gardener on daughter Nellie’s January 2, 1918 marriage scan (where Nellie still signed “Lemée” with the French accent) right after the Explosion, and finishing at H.M.C. Dockyard (1918–20).\n\nStarting over in Toronto in his mid-fifties between 1920 and June 1921, he first lived at 536 Front Street West — steps from the Spadina freight yards as the Grand Trunk Railway merged into Canadian National Railways in 1923 — working as a railway porter and shipper across Wychwood (130 Benson Avenue), Earlscourt (47 McFarland Avenue), and Oakwood (181 Earlsdale Avenue and 24 O’Leary Avenue) until his death in 1942.",
    "sources": [
     "johne",
     "wjohne",
@@ -1163,10 +1415,14 @@
     "fs_je31",
     "nsa_jem",
     "hfx99",
-    "dir23"
+    "dir23",
+    "nsa_wdl"
    ],
    "born": "October 12, 1865",
-   "died": "August 2, 1942"
+   "died": "August 2, 1942",
+   "countries": [
+    "CA"
+   ]
   },
   {
    "id": "margaret-fisher",
@@ -1179,7 +1435,7 @@
    "gen": -4,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Halifax on March 12, 1869, according to her civil birth registration. Married John in Halifax on July 14, 1887, at 18, and raised a large family there before the move to Toronto. Her daughter Nellie married in Halifax on January 2, 1918, four days after William died from the Explosion.",
+   "note": "Daughter of Halifax carriage blacksmith William James Fisher and Newfoundland-born Sarah Green, born March 12, 1869. She married John E. LeMee at St. Mary’s Basilica at eighteen in 1887, lived two doors from her parents on Grafton Street in 1899–1900, and weathered the loss of three infant children in Halifax (Margaret 1894, Clarence 1895, and Edna Marie 1911). During the winter of 1917–18 at 21 Quinpool Road — a mile and a half from Pier 6 — two of her sons (George A. and Joseph H.) were away on WWI active service, her father-in-law died from Explosion wounds on December 29, and her daughter Nellie married four days later. At fifty-one she began a second life in Toronto, holding the family home at 24 O’Leary Avenue in Oakwood until her death on August 9, 1945.",
    "sources": [
     "margf",
     "wjohne",
@@ -1190,7 +1446,10 @@
     "nsa_nm"
    ],
    "born": "March 12, 1869",
-   "died": "August 9, 1945"
+   "died": "August 9, 1945",
+   "countries": [
+    "CA"
+   ]
   },
   {
    "id": "elijah-rowntree",
@@ -1203,14 +1462,20 @@
    "gen": -4,
    "status": "confirmed",
    "living": false,
-   "note": "He and Elisha were twins, among the youngest of David’s 21 children. Elijah inherited the family homestead near St. Clair Avenue and Old Weston Road.",
+   "note": "Twin brother of Elisha, born in York Township in October 1878 (censuses give 1879). The 1908 York Township directory places Elijah directly on his late father David’s homestead (Concession 3, Lot 35, West Toronto), and Toronto directories from 1917 to 1945 track him as homeowner of David’s 1887 brick farmhouse at 681 Old Weston Road — next door to neighbouring brickworks in 1917–19 before A. E. LePage subdivided the farm in 1921. Widowed when Lulu died in 1920, he lived with son Elmer in 1938 (while twin Elisha was a patient at 130 Dunn Avenue, Toronto’s Hospital for Incurables) and shared the house with daughter Ila and son-in-law Alphonse LeMee during the Second World War before moving with them to 37 Hanson Road until his death in 1957.",
    "sources": [
     "elijah",
     "mpg",
-    "a_elijah"
+    "a_elijah",
+    "york08",
+    "dir17r",
+    "york07"
    ],
    "born": "October 22, 1878",
-   "died": "August 25, 1957"
+   "died": "August 25, 1957",
+   "countries": [
+    "CA"
+   ]
   },
   {
    "id": "lulu-davis",
@@ -1223,14 +1488,18 @@
    "gen": -4,
    "status": "confirmed",
    "living": false,
-   "note": "Registered at birth as Lula Elsmith Davis, from Ontario’s Kawartha Lakes. She married Elijah on July 1, 1909. She died at 32, when Ila was ten. Her son Kenneth died as a baby.",
+   "note": "Born in Fenelon Township, Victoria County on November 15, 1887 (her grave gives 1888), daughter of Frank Davis and Mary Jane Fountain; the 1890 Farmers’ Directory places her childhood home on Concession 4, Lot 6 near Cameron, diagonally across the concession road from her great-grandfather Abraham Brown. She married Elijah Rowntree in 1909 and died young on March 6, 1920, aged 32, leaving ten-year-old Ila.",
    "sources": [
     "lulu",
     "fs_lulub",
-    "fs_lulum"
+    "fs_lulum",
+    "vic90"
    ],
    "born": "November 15, 1887",
-   "died": "March 6, 1920"
+   "died": "March 6, 1920",
+   "countries": [
+    "CA"
+   ]
   },
   {
    "id": "john-connelly",
@@ -1243,7 +1512,7 @@
    "gen": -3,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Glasgow and worked as a riveter — part of the Clyde shipyards’ “Black Squad” hammering hot rivets in four-man squads. He sailed to Quebec on the Donaldson Line’s SS Saturnia (built at Scotstoun on the Clyde in 1910, and a First World War troopship) in August 1920 with Margaret and three sons, bound for his brother-in-law Hugh Hegarty in Toronto. His declaration notes “passage paid by Government”, matching Britain’s 1919–1922 Oversea Settlement Committee Free Passage Scheme restricted to British ex-service personnel and their families.\n\nFrom at least 1921 to 1940 the family lived at 49 Cameron Street, company housing directly behind the purpose-built six-story Murray Printing Co. building at 192 Spadina Avenue (occupied by three consecutive Murray Printing engineers until 1955). Directories list him as engineer and boiler fireman at Murray Printing, with sons John Jr. (embroiderer, and at Murray Printing in 1938) and Edward (cutter at Doherty Mfg Co.) at home through 1938–40. Most of Cameron Street was cleared in the 1960s for Alexandra Park. He is buried at Mount Hope Cemetery.",
+   "note": "Born in Glasgow and worked in the Clyde shipyards’ “Black Squad,” where piecework riveting squads hammered red-hot rivets amid deafening steel hulls and the 1919 Forty Hours Strike (“Bloody Friday” in George Square). He sailed to Quebec in August 1920 aboard the twin-screw Donaldson liner SS Saturnia (250 cabin and 950 third-class berths) with Margaret and three sons under Britain’s 1919–1922 Oversea Settlement Committee Free Passage Scheme for ex-service families — carrying £30 cash, which comfortably cleared Canada’s $25-per-adult summer landing-money rule just three months before Order in Council P.C. 2930 multiplied the requirement tenfold to $250 for artisans.\n\nIn Toronto, Murray Printing Co. erected its $250,000, six-storey, 60,000-square-foot plant at 192–194 Spadina Avenue in 1920–21 backing directly onto Cameron Street; as a British subject under Ontario’s 1919 Stationary and Hoisting Engineers Act, John was immediately eligible for certification to fire and run industrial boilers above 50 boiler horsepower while living in company housing at 49 Cameron Street (St. Mary’s RC Parish) until 1940. Directories list sons John Jr. (Artistic Embroidery Co. on Breadalbane Street in 1929, Sunshine Co. Ltd. on Lightbourne Avenue in 1930–32, and Murray Printing in 1938) and Edward (a garment cutter at Doherty Mfg. Co. Ltd., 310–316 Spadina Avenue, a three-minute walk north, in 1930–36). Number 49 had vanished behind 192 Spadina by 1967, and the west side of Cameron Street was cleared in 1967–68 for Alexandra Park. He is buried at Mount Hope Cemetery.",
    "sources": [
     "john",
     "a_john",
@@ -1261,10 +1530,22 @@
     "alex_pk",
     "dir29",
     "dir30",
-    "dir38"
+    "dir38",
+    "ont_stat1919",
+    "can_printer20",
+    "immig_2021",
+    "dir29_emb",
+    "dir30_doh",
+    "dir30_sun",
+    "dir67_cam",
+    "dir68_cam"
    ],
    "born": "About 1889",
-   "died": "1953"
+   "died": "1953",
+   "countries": [
+    "SC",
+    "CA"
+   ]
   },
   {
    "id": "margaret-malone",
@@ -1277,7 +1558,7 @@
    "gen": -3,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Glasgow to Irish-born rag storeman Edward Malone and his wife Margaret, and recorded as Irish by ancestry in 1931. She was 2 in the 1891 Calton census, matching her grave’s 1888 year (Ancestry gives September 28, 1889). She sailed to Canada with John and three sons in August 1920 and outlived him by 22 years.\n\nOn John’s arrival form the nearest relative back home was her brother Edward Malone near Graham Square — and the 1928 Toronto directory even lists an Edward Malone boarding at 49 Cameron Street. Her sister Mary Ellen Malone (1884–1963) married County Tyrone-born Hugh Hegarty (1884–1968), who served in Toronto’s 198th Battalion (“Canadian Buffs”), CEF, before working for Gunns and Canada Packers.",
+   "note": "Born in Glasgow to Irish-born rag storeman Edward Malone and his wife Margaret, and recorded as Irish by ancestry in 1931. She was 2 in the 1891 Calton census, matching her grave’s 1888 year (Ancestry gives September 28, 1889). She sailed to Canada with John and three sons in August 1920 and outlived him by 22 years; a likely 1959–60 Toronto directory listing places widow Margaret Connelly at 184 Glendonwynne Road in High Park, within a mile of her sister Mary Ellen’s West Toronto homes.\n\nOn John’s arrival form the nearest relative back home was her brother Edward Malone near Graham Square — and the 1928 Toronto directory even lists an Edward Malone boarding at 49 Cameron Street. Her sister Mary Ellen Malone (1884–1963) worked as a publishing-company press feeder in 1931 and married County Tyrone-born Hugh Hegarty (1884–1968), who trained with Toronto’s 198th Battalion (“Canadian Buffs”) at Camp Borden and Exhibition Camp before embarking at Halifax on March 25, 1917 (its drafts reinforcing frontline Canadian battalions in France) and later shipping for Gunns Ltd. and its 1927 successor, Canada Packers, at the West Toronto Stockyards.",
    "sources": [
     "margaret",
     "a_marg",
@@ -1316,7 +1597,7 @@
    "gen": -3,
    "status": "confirmed",
    "living": false,
-   "note": "Born in Halifax on February 28, 1906, at home on Cornwallis Street, and baptized on March 5; his birth was registered in 1929 after the family settled in Toronto. Directories track his 42-year career with the Toronto Transit Commission from clerk (1927) to office supervisor (1958–69). From 1942 to 1945 he is listed on WWII active service while living with his father-in-law Elijah Rowntree at 681 Old Weston Road; from 1949 he owned 37 Hanson Road, where Elijah lived with them until 1957 and daughter Eleanor lived in 1957. He shares Prospect Cemetery Section 8, Lot 391 with Ila, Ronald, and Ila’s grandfather David Rowntree.",
+   "note": "Born at home on Halifax’s Cornwallis Street on February 28, 1906 and brought to Toronto as a teenager. He built a 42-year career with the Toronto Transit Commission (1927–1969), rising from clerk to traffic clerk and office supervisor across the exact decades that transformed Toronto transit — from Depression-era streetcars through the opening of Canada’s first subway on Yonge Street (1954), the TTC’s modernist McBrien Building headquarters at 1900 Yonge (1958), and the Bloor–Danforth line (1966).\n\nDuring the Second World War (1942–45), he served on active service while his wife Ila and their children lived with her father Elijah Rowntree at 681 Old Weston Road; from 1949 he owned 37 Hanson Road in Fairbank, taking Elijah in until 1957 and sharing home with daughter Eleanor in 1957. He rests with David Rowntree, Ila, and son Ronald in Prospect Cemetery’s four-generation Section 8, Lot 391.",
    "sources": [
     "alph",
     "a_alph",
@@ -1326,10 +1607,14 @@
     "nsa_ab",
     "dir70",
     "dir45",
-    "dir57"
+    "dir57",
+    "prospect_tclf"
    ],
    "born": "February 28, 1906",
-   "died": "October 1969"
+   "died": "October 1969",
+   "countries": [
+    "CA"
+   ]
   },
   {
    "id": "ila-rowntree",
@@ -1342,13 +1627,19 @@
    "gen": -3,
    "status": "confirmed",
    "living": false,
-   "note": "A Torontonian whose grandfather’s farm gave Rowntree Avenue its name. She outlived her husband by 35 years.",
+   "note": "Born in Toronto on February 7, 1910 onto the Rowntree family’s York Township corridor, she lost her mother Lulu at age ten in 1920 and an infant daughter in 1934. During Alphonse’s WWII active service (1942–45), she raised Ronald and Eleanor at her father Elijah’s house at 681 Old Weston Road — steps from her grandfather David Rowntree’s 1887 brick farmhouse — and later cared for Elijah in her own home at 37 Hanson Road in Fairbank (1950–57). Widowed in October 1969, she kept 37 Hanson Road for decades, outlived Alphonse by 35 years and Eleanor by 17, and lived to 95, resting in Prospect Cemetery’s Section 8, Lot 391.",
    "sources": [
     "ila",
-    "others"
+    "others",
+    "dir71",
+    "dir73",
+    "prospect_tclf"
    ],
    "born": "February 7, 1910",
-   "died": "April 13, 2005"
+   "died": "April 13, 2005",
+   "countries": [
+    "CA"
+   ]
   },
   {
    "id": "violet",
@@ -1361,15 +1652,19 @@
    "gen": -2,
    "status": "confirmed",
    "living": false,
-   "note": "Died in her mid-twenties. She is buried in Section 6 of Holy Cross Catholic Cemetery in Thornhill, the cemetery where Larry was later buried. Holy Cross had only opened in 1954 as the Archdiocese of Toronto’s new northern burial ground, making her 1958 interment one of its earliest burials.",
+   "note": "Died in her mid-twenties. During her years with Larry at 64 Waringstown Drive in Scarborough’s newly subdivided Wexford-Maryvale neighbourhood (1956–58), the local Catholic parish was Precious Blood on Lawrence Avenue East (rebuilt in 1954, four years before nearby Annunciation Parish opened in 1962). She is buried in Section 6 of Holy Cross Catholic Cemetery in Thornhill — the cemetery where Larry was later buried — which had itself only opened in 1954 under Cardinal McGuigan, making her 1958 interment one of its earliest burials.",
    "sources": [
     "violet",
     "egan",
     "family",
-    "hc_wiki"
+    "hc_wiki",
+    "wexford_shs"
    ],
    "born": "1932",
-   "died": "1958"
+   "died": "1958",
+   "countries": [
+    "CA"
+   ]
   },
   {
    "id": "larry",
@@ -1382,7 +1677,7 @@
    "gen": -2,
    "status": "confirmed",
    "living": false,
-   "note": "His full first name was Lawrence, but he went by Larry. He was the youngest of eight, raised at 49 Cameron Street near Queen and Spadina in Toronto. The Toronto directories trace his postwar career across the city’s electrical and sign trades: driving a Diamond Taxi in 1954 and renting apartment 2 at 3851 Bathurst Street in new Bathurst Manor in 1955; working for Canadian Westinghouse Supply while living at 64 Waringstown Drive in Scarborough from 1956 to 1958; and joining Acme Electric Supply by 1959, rising to general manager of Acme Electric Corp. Ltd. (maker of neon-sign transformers and fluorescent ballasts) by 1966.\n\nBy 1966 he owned 78 Coral Gable Drive off Weston Road near Sheppard — literally next door to Toronto’s famous 250-plus-year-old heritage red oak at number 76. EM Plastic & Electric Products Limited was federally incorporated on August 15, 1967, his 36th birthday; after serving as vice-president of Eugene Meth & Associates in 1970, he appears as vice-president, director, and general manager of EM Plastic at 34 Millwick Drive and (from 1983) 430 Norfinch Drive in Downsview, and later as president on his family-kept business card. One former employee called him “a boss, a mentor, a friend.” He later lived in Bolton, Ontario.",
+   "note": "His full first name was Lawrence, but he went by Larry. The youngest of eight, he grew up at 49 Cameron Street in St. Mary’s Roman Catholic Parish (Bathurst and Adelaide, with St. Mary’s Separate School on McDonnell Square and Ogden Public School a block away). His early addresses trace postwar Toronto’s outward boom: an Annex rooming house at 65 Walmer Road while driving for Diamond Taxi in 1954, a new Bathurst Manor walk-up apartment at 3851 Bathurst Street in 1955, and a newly subdivided Scarborough bungalow at 64 Waringstown Drive in Wexford-Maryvale from 1956 to 1960 while working for Canadian Westinghouse Supply.\n\nHis move into the sign-supply business followed a direct corporate chain: in 1959 he joined Acme Electric Supply Ltd. (neon and lamp supplies on Geary Avenue — a firm that in 1954 had shared 387 Dundas Street East with manufacturers’ agent Eugen Meth & Co.), and by 1966 the Toronto directory names “L. Connelly” as general manager of Acme Electric Corp. Ltd. (electrical supplies at 12 LePage Court in Downsview, minutes from his new home at 78 Coral Gable Drive, next door to Toronto’s 250-year-old heritage red oak at number 76). EM Plastic & Electric Products Limited was federally incorporated on August 15, 1967, his 36th birthday; after serving as vice-president of Eugene Meth & Associates in 1970, he led EM Plastic at 34 Millwick Drive and (from 1983) 430 Norfinch Drive as vice-president, general manager, and president. One former employee called him “a boss, a mentor, a friend.” He later lived in Bolton in Caledon.",
    "sources": [
     "egan",
     "card",
@@ -1403,10 +1698,18 @@
     "dir59",
     "dir70",
     "dir78",
-    "dir83"
+    "dir83",
+    "dir54_con",
+    "dir54_387",
+    "dir59_acme",
+    "dir66_acme",
+    "stmary_tcdsb"
    ],
    "born": "August 15, 1931",
-   "died": "September 20, 2012"
+   "died": "September 20, 2012",
+   "countries": [
+    "CA"
+   ]
   },
   {
    "id": "eleanor",
@@ -1419,7 +1722,7 @@
    "gen": -2,
    "status": "confirmed",
    "living": false,
-   "note": "Eleanor Deloris LeMee, Larry’s second wife and mother of Kelly and Tracey. Her father’s family was French Nova Scotian and her mother’s was English Canadian. She attended nearby George Harvey Collegiate Institute (opened 1952) and in the 1957 Toronto directory appears as a Bank of Commerce stenographer living in Alphonse and Ila LeMee’s home at 37 Hanson Road — the first contemporary public record directly linking her to her parents’ household.",
+   "note": "Eleanor Deloris LeMee, Larry’s second wife and mother of Kelly and Tracey. Her father’s family was French Nova Scotian and her mother’s was English Canadian. Growing up at 681 Old Weston Road during her father’s wartime service and then at 37 Hanson Road in Fairbank, she attended brand-new George Harvey Vocational School (1700 Keele Street) — York Township’s modernist technical and commercial high school designed by John B. Parkin, which opened in September 1952 with dedicated typing and stenography classrooms. In the 1957 Toronto directory she appears living at home at 37 Hanson Road and working as a stenographer for the Canadian Bank of Commerce — four years before its 1961 merger into CIBC, when its 34-storey King Street West head office still stood as the tallest building in the British Commonwealth.",
    "sources": [
     "others",
     "tree",
@@ -1430,7 +1733,10 @@
     "ghci"
    ],
    "born": "",
-   "died": "June 7, 1988"
+   "died": "June 7, 1988",
+   "countries": [
+    "CA"
+   ]
   },
   {
    "id": "ronald",
@@ -1443,26 +1749,38 @@
    "gen": -2,
    "status": "confirmed",
    "living": false,
-   "note": "Eleanor’s brother. He retired after 34 years as a Toronto police officer. He played tennis in Toronto and Naples, Florida, followed the Maple Leafs and enjoyed talking politics. He shares a burial plot with his mother, Ila.",
+   "note": "Eleanor’s older brother, born April 30, 1936 in Toronto and raised on Old Weston Road and Hanson Road in York Township. He devoted 34 years to the Metropolitan Toronto Police Force (amalgamated on January 1, 1957 from thirteen municipal forces including York Township under Chief John Chisholm), appearing in 1970–71 Toronto directories as a Metro Police officer living at Bay Park Apartments (1741 Bayview Avenue) in Leaside. Off duty, he played tennis in Toronto and Naples, Florida, followed the Maple Leafs, and loved talking politics. He died on June 6, 2017 and shares Prospect Cemetery’s Section 8, Lot 391 with his parents and great-grandfather David Rowntree.",
    "sources": [
     "ron",
-    "ronobit"
+    "ronobit",
+    "dir71",
+    "prospect_tclf"
    ],
    "born": "April 30, 1936",
-   "died": "June 6, 2017"
+   "died": "June 6, 2017",
+   "images": [
+    {
+     "url": "/family-tree/media/ronald-lemee-portrait.jpg",
+     "caption": "Ronald A. LeMee (1936–2017), retired 34-year Metropolitan Toronto Police officer and Eleanor’s older brother.",
+     "credit": "Humphrey Miles Funeral Home obituary (2017)"
+    }
+   ],
+   "countries": [
+    "CA"
+   ]
   },
   {
    "id": "johanna",
    "name": "Johanna",
    "relation": "Grandmother",
-   "tag": "Dutch",
+   "tag": "",
    "dates": "",
    "line": "geerts",
    "x": 3572,
    "gen": -2,
    "status": "confirmed",
    "living": true,
-   "note": "Born in the Netherlands. Her sons are Alphonse, Jake and Paul.",
+   "note": "Mother of Alphonse, Jake and Paul.",
    "sources": [
     "tree"
    ],
@@ -1598,7 +1916,10 @@
     "family"
    ],
    "born": "",
-   "died": "2012 or earlier"
+   "died": "2012 or earlier",
+   "countries": [
+    "CA"
+   ]
   },
   {
    "id": "lissa",
@@ -1744,7 +2065,7 @@
    "gen": -6,
    "status": "confirmed",
    "living": false,
-   "note": "Named as William’s father when William married in Halifax in 1865. A Joseph Fisher, shoemaker, married a widow named Elizabeth in Halifax on May 20, 1841, which fits William’s birth in 1843.",
+   "note": "Halifax shoemaker who married widow Elizabeth Mary Pillin under the Book of Common Prayer (Church of England) on May 20, 1841 — signing his marriage bond cleanly alongside painter James George — which explains why their son William James was raised Protestant before being baptized Catholic on his 1865 wedding day. Named with Elizabeth on William James’s 1865 St. Mary’s marriage and son Joseph Alexander’s 1879 marriage.",
    "sources": [
     "nsa_fm",
     "fishmar",
@@ -1752,7 +2073,10 @@
     "nsa_jfm"
    ],
    "born": "",
-   "died": ""
+   "died": "",
+   "countries": [
+    "CA"
+   ]
   },
   {
    "id": "elizabeth-lyndsay",
@@ -1773,7 +2097,10 @@
     "nsa_fgm"
    ],
    "born": "",
-   "died": ""
+   "died": "",
+   "countries": [
+    "CA"
+   ]
   },
   {
    "id": "john-green",
@@ -1786,16 +2113,20 @@
    "gen": -6,
    "status": "confirmed",
    "living": false,
-   "note": "Named as the father in the Halifax marriage records of three daughters, in 1865, 1878 and 1879. One of them gives his trade as fisherman. His daughter Margaret’s 1950 death record says he and his wife were both born in Newfoundland. A Quaker family of Greens with American Loyalist roots bought Point Verde, just outside Placentia, in 1803, and the 1829 will of John Green senior there leaves a house at Point Verde to a son John. He may be that son, but no record yet joins them. Sarah’s death record calls her father Patrick instead.",
+   "note": "Newfoundland fisherman of Placentia named with Mary (Ann) Miller on the Halifax records of four daughters (1865, 1878, 1879, and 1885). In Lovell’s 1871 Dominion Directory, Point Verde — a headland fishing settlement of 135 people two miles from Placentia’s cobble-beach harbour — had 21 listed householders, eleven of them Greens (including a “John Green, jun., fisherman”) alongside the Corbins named in John Green Sr.’s 1829 Point Verde will and the Walsh family who witnessed Sarah’s 1865 wedding. His daughters’ Nova Scotia deaths reflect that mixed English-Quaker and Irish-Catholic Placentia world — Sarah’s 1927 death records her as Irish, while sister Margaret’s 1950 death records her as English.",
    "sources": [
     "fishmar",
     "verde",
     "nsa_fgm",
     "nsa_mmd",
-    "nsa_jgm"
+    "nsa_jgm",
+    "lovell71"
    ],
    "born": "",
-   "died": ""
+   "died": "",
+   "countries": [
+    "CA"
+   ]
   },
   {
    "id": "mary-miller",
@@ -1816,7 +2147,10 @@
     "nsa_jgm"
    ],
    "born": "",
-   "died": ""
+   "died": "",
+   "countries": [
+    "CA"
+   ]
   },
   {
    "id": "joseph-fountain",
@@ -1835,7 +2169,10 @@
     "fs_eliza"
    ],
    "born": "",
-   "died": ""
+   "died": "",
+   "countries": [
+    "CA"
+   ]
   },
   {
    "id": "elizabeth-fountain",
@@ -1853,7 +2190,10 @@
     "fs_eliza"
    ],
    "born": "",
-   "died": ""
+   "died": "",
+   "countries": [
+    "CA"
+   ]
   },
   {
    "id": "abraham-brown",
@@ -1866,13 +2206,19 @@
    "gen": -7,
    "status": "confirmed",
    "living": false,
-   "note": "Named as Eliza’s father when she married in 1866. The 1881 census of Fenelon gives him as 74, born in Ireland, Irish, Church of England, a farmer, so born about 1807. His 1871 entry, confusingly, says born in Ontario and Quaker. She was born in Cartwright, Ontario, so the family likely lived there in the 1840s. She named a son Joseph Abraham, which matches both of his grandfathers.",
+   "note": "Born in Ireland about 1807 (recorded as Irish-born, Church of England, farmer in the 1881 Fenelon census). He appears on the 1861 Victoria County agricultural schedule right beside Joseph and John Fountain five years before his daughter Eliza married John Fountain. By 1890, at roughly 83 years old, the Victoria County Farmers’ Directory lists him as a freeholder on Concession 5, Lot 7 in Fenelon Township (Cameron post office — a hamlet of about 60 residents eight miles north of Lindsay), diagonally across the concession road from his granddaughter Mary Jane Fountain and Frank Davis’s farm.",
    "sources": [
     "fs_eliza",
-    "lac81b"
+    "lac81b",
+    "vic90",
+    "lovell71"
    ],
    "born": "",
-   "died": ""
+   "died": "",
+   "countries": [
+    "IE",
+    "CA"
+   ]
   },
   {
    "id": "ann-brown",
@@ -1891,7 +2237,10 @@
     "fs_eliza"
    ],
    "born": "",
-   "died": ""
+   "died": "",
+   "countries": [
+    "CA"
+   ]
   },
   {
    "id": "james-davis",
@@ -1909,7 +2258,10 @@
     "fs_mjf"
    ],
    "born": "",
-   "died": ""
+   "died": "",
+   "countries": [
+    "CA"
+   ]
   },
   {
    "id": "eliza-weigle",
@@ -1927,7 +2279,10 @@
     "fs_mjf"
    ],
    "born": "",
-   "died": ""
+   "died": "",
+   "countries": [
+    "CA"
+   ]
   },
   {
    "id": "john-fountain",
@@ -1947,7 +2302,10 @@
     "fs_mjf"
    ],
    "born": "About 1840",
-   "died": ""
+   "died": "",
+   "countries": [
+    "CA"
+   ]
   },
   {
    "id": "eliza-brown",
@@ -1967,7 +2325,10 @@
     "fs_mjf"
    ],
    "born": "About 1848",
-   "died": ""
+   "died": "",
+   "countries": [
+    "CA"
+   ]
   },
   {
    "id": "frank-davis",
@@ -1980,13 +2341,18 @@
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "Also recorded as Francis. He married Mary Jane Fountain in Fenelon Falls, Ontario, on October 21, 1885.",
+   "note": "Born about 1862, son of James Davis and Eliza Weigle. He married Mary Jane Fountain at Fenelon Falls on October 21, 1885. The 1890 Victoria County Farmers’ Directory locates him as a freeholder on Concession 4, Lot 6 in Fenelon Township (Cameron post office) — kitty-corner across the concession road from his wife’s grandfather Abraham Brown (Concession 5, Lot 7) — where two-year-old Lulu spent her early childhood.",
    "sources": [
     "fs_mjf",
-    "fs_lulum"
+    "fs_lulum",
+    "vic90",
+    "lovell71"
    ],
    "born": "About 1864",
-   "died": ""
+   "died": "",
+   "countries": [
+    "CA"
+   ]
   },
   {
    "id": "mary-jane-fountain",
@@ -2005,7 +2371,10 @@
     "fs_lulum"
    ],
    "born": "About 1867",
-   "died": ""
+   "died": "",
+   "countries": [
+    "CA"
+   ]
   },
   {
    "id": "john-linzie",
@@ -2023,7 +2392,10 @@
     "nsa_pm"
    ],
    "born": "",
-   "died": ""
+   "died": "",
+   "countries": [
+    "CA"
+   ]
   },
   {
    "id": "george-bates",
@@ -2036,17 +2408,21 @@
    "gen": -6,
    "status": "likely",
    "living": false,
-   "note": "Halifax carpenter who married Sophia Malone on October 14, 1832. An exhaustive Nova Scotia Archives marriage sweep (1800–1895) confirms Emma Bates’s 1863 marriage to William LeMee is the only pre-1898 Emma Bates marriage in Halifax County, and George’s son John Albert Bates named an 1876 daughter Emma Sophia and lived in the same North-End Ward 5 blocks (his widow Abigail at 80 Gerrish Street across from the LeMees’ 81 Gerrish). Marked likely until a primary record directly names both Emma’s parents and husband and resolves the 1839 vs. 1842 birth-year gap.",
+   "note": "Halifax carpenter who married Sophia Malone on October 14, 1832; his Anglican marriage bond carries his own crisp cursive signature alongside grocer Richard Marshall. In the 1838 Halifax census — one year before Emma’s birth — George Bates, carpenter, heads a household of six with four children under six, listed one page away from his brother Henry’s newly widowed wife Mary Ann. An exhaustive Nova Scotia Archives marriage sweep (1800–1895) confirms Emma Bates’s 1863 marriage to William LeMee is the only pre-1898 Emma Bates marriage in Halifax County, and George’s son John Albert Bates named an 1876 daughter Emma Sophia and lived in the same North-End Ward 5 blocks (his widow Abigail at 80 Gerrish Street across from the LeMees’ 81 Gerrish). Marked likely until a primary record directly names both Emma’s parents and husband and resolves the 1839 vs. 1842 birth-year gap.",
    "sources": [
     "emma_g",
     "bates_a",
     "fs_bates",
     "nsa_gbm",
     "hfx69b",
-    "bates_76"
+    "bates_76",
+    "nsa_c38_gb"
    ],
    "born": "January 3, 1797",
-   "died": "July 14, 1864"
+   "died": "July 14, 1864",
+   "countries": [
+    "CA"
+   ]
   },
   {
    "id": "sophia-malone",
@@ -2068,7 +2444,10 @@
     "bates_76"
    ],
    "born": "1810",
-   "died": "1891"
+   "died": "1891",
+   "countries": [
+    "CA"
+   ]
   },
   {
    "id": "nikolaus-batz",
@@ -2081,7 +2460,7 @@
    "gen": -7,
    "status": "likely",
    "living": false,
-   "note": "Full name Johann Nikolaus Batz. The Hessian army’s own muster rolls place a Nikolaus Baetz, born about 1753 in the village of Niederaula in Hesse, as a private in the second company of the garrison regiment von Stein, later called Seitz and then von Porbeck. That regiment had been raised from the militia of the Fulda valley, his own corner of the country, and it garrisoned Halifax from September 1778. The rolls record him leaving the army there in July 1783, listed as a deserter, in the regiment’s last month before it sailed home. He stayed in Nova Scotia, became Nicholas Bates, and in 1784 was one of 33 Hessian privates named in a Crown grant of 100 acres each in Halifax County, signed by Governor John Parr. By 1792 and 1793 he was paying poll tax as Nicholas Bates on the Sackville Road. His son John Valentine’s 1870 death record names his parents as Nicholas and Hannah Bates, a farmer. He is said to lie in an unmarked grave at the Little Dutch Church in Halifax, the German congregation that moved to St. George’s Round Church in 1800, where his granddaughter Emma was baptised in 1839.",
+   "note": "Born in Niederaula, Hesse-Kassel about 1753–54 — growing up in the Fulda valley during the devastation of the Seven Years’ War (1756–63) — he crossed the Atlantic in 1776 as a private in the Hessian Garnisons-Regiment von Stein (later von Seitz / von Porbeck, HETRINA 38075) and garrisoned Halifax from 1778 to 1783. After the war he stayed in Nova Scotia, anglicised his name to Nicholas Bates, and married Sophia Katzenbauer at Halifax’s Little Dutch Church in 1787.\n\nGovernor John Parr’s March 5, 1784 warrant to Chief Surveyor Charles Morris (surveyed July 27, 1784) granted the 5,000-acre Hessian tract — 100 acres per private — beginning 35 chains west of Conrad Bergman’s farm. On the 1792–93 Sackville Road poll-tax rolls, Nicholas appears as a labourer paying the one-shilling base tax right beside Bergman and regimental comrades William Klein, George Ey, and Jacob Lindlon, while his son John Valentine’s 1870 death record places the family in neighbouring Hammonds Plains by 1792. Marked likely because George as his son still awaits a primary baptism or will.",
    "sources": [
     "hetrina",
     "bates_a",
@@ -2089,7 +2468,8 @@
     "fs_bates",
     "nsa_land84",
     "nsa_poll92",
-    "nsa_jvb"
+    "nsa_jvb",
+    "nsa_poll93"
    ],
    "born": "September 20, 1754",
    "died": "March 7, 1811",
@@ -2104,6 +2484,10 @@
      "caption": "The Little Dutch Church (1756) in Halifax, where Nicholas Bates married in 1787 and is said to lie in an unmarked grave.",
      "credit": "Wikimedia Commons, CC BY-SA 2.0"
     }
+   ],
+   "countries": [
+    "DE",
+    "CA"
    ]
   },
   {
@@ -2124,7 +2508,10 @@
     "nsa_jvb"
    ],
    "born": "About 1770",
-   "died": "January 6, 1858"
+   "died": "January 6, 1858",
+   "countries": [
+    "CA"
+   ]
   },
   {
    "id": "james-rowntree",
@@ -2145,7 +2532,10 @@
     "lan_hm"
    ],
    "born": "Baptized March 10, 1751",
-   "died": "December 31, 1838"
+   "died": "December 31, 1838",
+   "countries": [
+    "EN"
+   ]
   },
   {
    "id": "elizabeth-armstrong",
@@ -2164,7 +2554,10 @@
     "fs_jrowt"
    ],
    "born": "About 1760",
-   "died": "1826"
+   "died": "1826",
+   "countries": [
+    "EN"
+   ]
   },
   {
    "id": "hendrik-kop",
@@ -2216,7 +2609,10 @@
     "kopd"
    ],
    "born": "August 2, 1887",
-   "died": ""
+   "died": "",
+   "countries": [
+    "NL"
+   ]
   },
   {
    "id": "johannes-kop",
@@ -2239,7 +2635,10 @@
     "k1852b"
    ],
    "born": "July 19, 1852",
-   "died": "February 21, 1922"
+   "died": "February 21, 1922",
+   "countries": [
+    "NL"
+   ]
   },
   {
    "id": "maria-eelders",
@@ -2261,7 +2660,10 @@
     "e1917"
    ],
    "born": "July 22, 1848",
-   "died": "August 18, 1917"
+   "died": "August 18, 1917",
+   "countries": [
+    "NL"
+   ]
   },
   {
    "id": "pieter-bijl",
@@ -2282,7 +2684,10 @@
     "b1941"
    ],
    "born": "August 9, 1859",
-   "died": "May 15, 1941"
+   "died": "May 15, 1941",
+   "countries": [
+    "NL"
+   ]
   },
   {
    "id": "pieternella-gijsen",
@@ -2303,7 +2708,10 @@
     "gi1941"
    ],
    "born": "August 17, 1862",
-   "died": "May 15, 1941"
+   "died": "May 15, 1941",
+   "countries": [
+    "NL"
+   ]
   },
   {
    "id": "jacobus-geerts",
@@ -2355,6 +2763,9 @@
      "caption": "Baarle-Nassau and Baarle-Hertog along the Alphenseweg, c. 1910 — Alphonsus Geerts’s birthplace and childhood village.",
      "credit": "Regionaal Archief Tilburg (065455)"
     }
+   ],
+   "countries": [
+    "NL"
    ]
   },
   {
@@ -2374,7 +2785,10 @@
     "o1890"
    ],
    "born": "November 20, 1890",
-   "died": ""
+   "died": "",
+   "countries": [
+    "NL"
+   ]
   },
   {
    "id": "adriaan-geerts",
@@ -2401,6 +2815,9 @@
      "caption": "The Markiezenhof barracks in Bergen op Zoom (late 19th century), garrison of Adriaan Cornelis Geerts’s 3rd Infantry Regiment (1886–1893).",
      "credit": "Wikimedia Commons (Public Domain)"
     }
+   ],
+   "countries": [
+    "NL"
    ]
   },
   {
@@ -2420,7 +2837,10 @@
     "g1927"
    ],
    "born": "About 1850",
-   "died": "August 3, 1927"
+   "died": "August 3, 1927",
+   "countries": [
+    "NL"
+   ]
   },
   {
    "id": "henricus-geerts",
@@ -2439,7 +2859,10 @@
     "g1865"
    ],
    "born": "July 28, 1835",
-   "died": "June 17, 1878"
+   "died": "June 17, 1878",
+   "countries": [
+    "NL"
+   ]
   },
   {
    "id": "petronella-verheijen",
@@ -2452,7 +2875,7 @@
    "gen": -5,
    "status": "confirmed",
    "living": false,
-   "note": "Born at Alphen en Riel on April 24, 1833, daughter of Adriaan Verheijen and Baarle-Hertog-born Adriana Maria Verhoeven. She married Henricus Geerts on June 8, 1865, and died on December 11, 1896, aged 63. Alphen and Baarle-Hertog records trace her Verheijen, van Tilborg, and Belgian Verhoeven ancestors back to 1748.",
+   "note": "Born at Alphen en Riel on September 19, 1832, daughter of Adriaan Verheijen and Baarle-Hertog-born Adriana Maria Verhoeven. She married Henricus Geerts on June 8, 1865, and died at Alphen en Riel on December 14, 1901, aged 69. Alphen and Baarle-Hertog records trace her Verheijen, van Tilborg, and Belgian Verhoeven ancestors back to 1748.",
    "sources": [
     "g1865",
     "g1891",
@@ -2460,7 +2883,10 @@
     "v1901"
    ],
    "born": "September 19, 1832",
-   "died": "December 14, 1901"
+   "died": "December 14, 1901",
+   "countries": [
+    "NL"
+   ]
   },
   {
    "id": "elisabeth-geerts",
@@ -2482,7 +2908,10 @@
     "g1835r"
    ],
    "born": "June 24, 1813",
-   "died": "February 9, 1898"
+   "died": "February 9, 1898",
+   "countries": [
+    "NL"
+   ]
   },
   {
    "id": "petrus-geerts",
@@ -2510,6 +2939,9 @@
      "caption": "Sint-Willibrorduskerk in Alphen, c. 1910 — both Peeter Geerts and his father Antonius lived as tailors “aan de Kerk” (by the church).",
      "credit": "Regionaal Archief Tilburg (065223)"
     }
+   ],
+   "countries": [
+    "NL"
    ]
   },
   {
@@ -2535,7 +2967,10 @@
     "l1805b"
    ],
    "born": "Baptized January 2, 1781",
-   "died": "January 21, 1864"
+   "died": "January 21, 1864",
+   "countries": [
+    "NL"
+   ]
   },
   {
    "id": "antonius-geerts",
@@ -2567,6 +3002,10 @@
      "caption": "Sint-Willibrorduskerk in Alphen, c. 1910, where Antonius married in 1769 and lived by the church until his death in 1828.",
      "credit": "Regionaal Archief Tilburg (065223)"
     }
+   ],
+   "countries": [
+    "BE",
+    "NL"
    ]
   },
   {
@@ -2587,7 +3026,10 @@
     "r1789d"
    ],
    "born": "Baptized December 16, 1745",
-   "died": "Buried September 10, 1789"
+   "died": "Buried September 10, 1789",
+   "countries": [
+    "NL"
+   ]
   },
   {
    "id": "william-lemee-sr",
@@ -2600,11 +3042,12 @@
    "gen": -6,
    "status": "likely",
    "living": false,
-   "note": "Listed continuously in New York City directories from 1848 to 1855 as a presser and hatpresser in Manhattan’s Seventh Ward (9 and 16 Monroe Street, 68 Hester Street, and 307 Madison Street — blocks from fellow French craftspeople including ship rigger Peter Leme on Cherry Street). He vanishes from New York directories after 1855, matching the William Lemee heading a household in Halifax’s Ward 5 in the 1861 census when his son William N. was only about sixteen. He died between 1861 and 1873, when Lavinia appears as his widow in Halifax.",
+   "note": "Listed in Lower Manhattan directories from 1846 to 1855 — sharing 178 William Street with tailor Andrew Lemee (1846–52) and working in the Seventh Ward (9 and 16 Monroe Street, 68 Hester Street, and 307 Madison Street) as a hatpresser shaping straw or felt hats on heated forms. He lived two blocks from French-born ship rigger Peter Lemée on Cherry Street (who signed with the acute French accent on his November 20, 1857 New York naturalization, proving French origin for the NYC cluster) and a short walk from “The Swamp” (Ferry and Hague Streets), New York’s leather and shoe-last district where fellow Leme lastmakers worked. Vanishing from New York after 1855, he matches the William Lemee heading a Ward 5 household in Halifax in 1861, dying between 1861 and 1873.",
    "sources": [
     "nyc48",
     "nyc53",
-    "hfx73"
+    "hfx73",
+    "norcross_swamp"
    ],
    "born": "",
    "died": "Between 1861 and 1873",
@@ -2624,11 +3067,12 @@
    "gen": -6,
    "status": "likely",
    "living": false,
-   "note": "Listed in Longworth’s New York City directories from 1835 to 1843 as a milliner at 399 and 375 Grand Street in Lower Manhattan — the same hat-making trade as hatpresser William Lemee Sr. blocks away. Thirty years later, the 1873–74 and 1874–75 Halifax directories list “Lemee Lavinia, wid William” at 182 Gottingen Street, sharing the house and next door with William N. LeMee, who named his December 1871 daughter Florence Lavinia after her. Marked likely until a census or vital record states the parentage directly.",
+   "note": "Between 1835 and 1843 Longworth’s New York City directories list her independently as a milliner at 399 and 375 Grand Street (near Norfolk and Clinton) — then transforming into the Lower East Side’s bustling retail and bonnet corridor, where skilled millinery workwomen could earn $6–$7 a week and run their own storefronts — working in the same hat-making trade as hatpresser William Lemee Sr. blocks away. Thirty years later, the 1873–74 and 1874–75 Halifax directories list “Lemee Lavinia, wid William” at 182 Gottingen Street in the North End, sharing the house and next door with William N. LeMee, who named his December 17, 1871 daughter Florence Lavinia after her. Marked likely until a census or vital record states the parentage directly.",
    "sources": [
     "nyc35",
     "hfx73",
-    "hfx74"
+    "hfx74",
+    "penny_1863"
    ],
    "born": "",
    "died": "After 1875",
