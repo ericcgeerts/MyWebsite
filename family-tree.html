@@ -2104,7 +2104,7 @@ const sourceBadge=s=>{
 const calm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
 const small=()=>innerWidth<=820;
 
-fetch('/family-tree/people.json?v=47',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
+fetch('/family-tree/people.json?v=48',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
   const by=Object.fromEntries(d.people.map(p=>[p.id,p]));
   const box=$('#scroll'),tree=$('#tree'),panel=$('#panel'),map=$('#map'),mapWrap=$('#mapWrap'),scrim=$('#scrim');
   const gens=d.people.map(p=>p.gen);
@@ -2412,7 +2412,7 @@ fetch('/family-tree/people.json?v=47',{cache:'no-cache'}).then(r=>{if(!r.ok)thro
       if(p.living)continue;
       for(const c of countriesOf(p))bgCounts[c]=(bgCounts[c]||0)+1;
     }
-    const topRoots=['CA','SC','IE','NL'].filter(c=>bgCounts[c]);
+    const topRoots=['CA','IE','NL','SC'].filter(c=>bgCounts[c]);
     if(topRoots.length){
       const strip=el('div','roots-strip');
       strip.setAttribute('aria-label','Primary ancestral backgrounds');
@@ -2892,7 +2892,7 @@ fetch('/family-tree/people.json?v=47',{cache:'no-cache'}).then(r=>{if(!r.ok)thro
       el('h2','',side?d.lines[side]:'The Connelly & LeMee Story'),
       el('p','story-lead',side
         ?`Every recorded story along the ${d.lines[side]} branch, arranged for quiet reading or printing as a keepsake.`
-        :'A readable keepsake of our family’s journey from Scotland, Ireland, England, the Netherlands, Halifax, and Newfoundland to Toronto — beginning with Larry, Eleanor, and their four parents.')
+        :'A readable keepsake of our family’s journey from Ireland, England, the Netherlands, Scotland, Halifax, and Newfoundland to Toronto — beginning with Larry, Eleanor, and their four parents.')
     );
     const hAct=el('div','story-actions');
     const pBtn=btn('story-print-btn','Print / Save PDF',()=>window.print());
