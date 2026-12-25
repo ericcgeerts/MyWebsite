@@ -751,6 +751,270 @@ a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
 .lr-tag{font-size:12px;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .lr-src{font-size:11px;color:var(--faint);font-variant-numeric:tabular-nums;flex:none}
 
+/* Family Story & Printable Keepsake View */
+#story{
+  position:absolute;
+  inset:0;
+  overflow:auto;
+  padding:28px 34px 96px;
+  background:var(--bg);
+  scrollbar-width:thin;
+  scrollbar-color:var(--line-strong) transparent;
+}
+.story-wrap{max-width:840px;margin:0 auto}
+.story-hero{
+  padding:22px 26px 24px;
+  border:1px solid var(--line);
+  border-radius:14px;
+  background:var(--card);
+  box-shadow:var(--shadow-card);
+  margin-bottom:26px;
+}
+.story-hero-top{
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:16px;
+  flex-wrap:wrap;
+}
+.story-hero h2{
+  margin:0;
+  font-family:var(--serif);
+  font-size:32px;
+  line-height:1.12;
+  font-weight:500;
+  letter-spacing:-.02em;
+  color:var(--ink);
+}
+.story-lead{
+  margin:10px 0 0;
+  font-size:15px;
+  line-height:1.65;
+  color:var(--sub);
+  max-width:64ch;
+}
+.story-actions{display:flex;align-items:center;gap:8px;flex:none}
+.story-print-btn{
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  height:36px;
+  padding:0 14px;
+  border:1px solid var(--line-strong);
+  border-radius:9px;
+  background:var(--ink);
+  color:var(--bg);
+  font-size:12.5px;
+  font-weight:600;
+  letter-spacing:.01em;
+  transition:opacity .15s,transform .15s;
+}
+.story-print-btn:hover{opacity:.88;transform:translateY(-1px)}
+.story-jumps{
+  display:flex;
+  flex-wrap:wrap;
+  gap:7px;
+  margin-top:16px;
+  padding-top:14px;
+  border-top:1px solid var(--line);
+}
+.story-jump{
+  display:inline-flex;
+  align-items:center;
+  height:30px;
+  padding:0 11px;
+  border:1px solid var(--line);
+  border-radius:99px;
+  background:var(--bg);
+  color:var(--sub);
+  font-size:12px;
+  font-weight:500;
+  transition:border-color .14s,color .14s,background .14s;
+}
+.story-jump:hover{border-color:var(--line-strong);color:var(--ink);background:var(--card-hover)}
+.story-chap{margin:0 0 34px}
+.story-chap-head{
+  margin:0 0 14px;
+  padding-bottom:10px;
+  border-bottom:1px solid var(--line);
+}
+.story-chap-head .eyebrow{margin-bottom:4px}
+.story-chap-head h3{
+  margin:0;
+  font-family:var(--serif);
+  font-size:24px;
+  font-weight:500;
+  letter-spacing:-.015em;
+  color:var(--ink);
+}
+.story-chap-sub{
+  margin:5px 0 0;
+  font-size:13.5px;
+  line-height:1.55;
+  color:var(--sub);
+}
+.story-pair-label{
+  margin:18px 0 10px;
+  font-size:11.5px;
+  font-weight:600;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:var(--faint);
+}
+.story-grid{
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+}
+.story-card{
+  padding:20px 22px 22px;
+  border:1px solid var(--line);
+  border-left:3px solid var(--c);
+  border-radius:12px;
+  background:var(--card);
+  box-shadow:var(--shadow-card);
+}
+.story-card-head{
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:12px;
+  flex-wrap:wrap;
+}
+.story-card-title h4{
+  margin:0;
+  font-family:var(--serif);
+  font-size:22px;
+  font-weight:500;
+  line-height:1.18;
+  letter-spacing:-.015em;
+  color:var(--ink);
+}
+.story-card-meta{
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:8px;
+  margin-top:5px;
+  font-size:12.5px;
+  color:var(--sub);
+}
+.story-role{
+  padding:2px 8px;
+  border-radius:99px;
+  background:color-mix(in srgb,var(--c) 12%,var(--bg));
+  color:var(--ink);
+  font-size:11.5px;
+  font-weight:500;
+}
+.story-dates{font-variant-numeric:tabular-nums;color:var(--sub)}
+.story-tree-btn{
+  flex:none;
+  height:30px;
+  padding:0 11px;
+  border:1px solid var(--line);
+  border-radius:99px;
+  background:var(--bg);
+  color:var(--sub);
+  font-size:12px;
+  font-weight:500;
+  transition:border-color .14s,color .14s,background .14s;
+}
+.story-tree-btn:hover{border-color:var(--c);color:var(--ink);background:var(--card-hover)}
+.story-gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:12px;
+  margin:14px 0 4px;
+}
+.story-gallery.single{grid-template-columns:minmax(0,420px)}
+.story-gallery .media-frame{margin:0}
+.story-gallery .media-frame img{max-height:240px}
+.story-prose{margin-top:12px}
+.story-prose p{
+  margin:0 0 11px;
+  font-size:14.5px;
+  line-height:1.72;
+  color:var(--ink);
+}
+.story-prose p:last-child{margin-bottom:0}
+.story-threads{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:14px;
+}
+.thread-card{
+  padding:16px 18px;
+  border:1px solid var(--line);
+  border-top:3px solid var(--c);
+  border-radius:11px;
+  background:var(--card);
+}
+.thread-card h4{
+  margin:0 0 7px;
+  font-family:var(--serif);
+  font-size:17px;
+  font-weight:500;
+  line-height:1.25;
+  color:var(--ink);
+}
+.thread-card p{
+  margin:0;
+  font-size:13.5px;
+  line-height:1.62;
+  color:var(--sub);
+}
+.story-era-head{
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  gap:10px;
+  margin:22px 0 12px;
+  padding-bottom:6px;
+  border-bottom:1px solid var(--line);
+}
+.story-era-head h4{
+  margin:0;
+  font-family:var(--serif);
+  font-size:19px;
+  font-weight:500;
+  color:var(--ink);
+}
+.story-era-cnt{
+  font-size:11.5px;
+  color:var(--faint);
+  font-variant-numeric:tabular-nums;
+}
+.intro-story-btn{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  width:100%;
+  margin-top:12px;
+  padding:10px 12px;
+  border:1px solid color-mix(in srgb,var(--accent) 40%,var(--line));
+  border-radius:10px;
+  background:color-mix(in srgb,var(--accent) 8%,var(--bg));
+  color:var(--ink);
+  font-size:12.5px;
+  font-weight:600;
+  text-align:left;
+  transition:border-color .15s,background .15s,transform .15s;
+}
+.intro-story-btn:hover{
+  border-color:var(--accent);
+  background:color-mix(in srgb,var(--accent) 14%,var(--bg));
+  transform:translateY(-1px);
+}
+.intro-story-btn small{
+  display:block;
+  margin-top:2px;
+  font-size:11.5px;
+  font-weight:400;
+  color:var(--sub);
+}
+
 /* Editorial Right Reading Panel */
 #panel{
   overflow:auto;
@@ -1408,10 +1672,12 @@ a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
 @media(max-width:820px){
   body{grid-template-columns:minmax(0,1fr)}
   .bar{flex-wrap:wrap;padding:10px 14px;gap:8px 10px}
-  .brand{order:1}
+  .brand{order:1;min-width:0}
   .home,.brand-sep{display:none}
-  .bar h1{font-size:18px}
-  .bar-right{order:2;margin-left:auto;gap:8px}
+  .bar h1{font-size:16.5px;white-space:nowrap}
+  .bar-right{order:2;margin-left:auto;gap:6px;flex:none}
+  .view button{padding:0 9px;font-size:12px;height:28px}
+  .theme-btn{width:32px;height:32px}
   .search{order:3;flex:1 0 100%;min-width:0}
   .search input{height:40px;font-size:16px}
   .kbd{display:none}
@@ -1432,6 +1698,12 @@ a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
   #openIntro{display:inline-flex;align-items:center}
   #list{padding:8px 14px 72px}
   #list h2{top:-8px;font-size:17px}
+  #story{padding:14px 14px 76px;overflow-x:hidden}
+  .story-wrap,.story-hero,.story-card{min-width:0;max-width:100%}
+  .story-hero{padding:16px 16px 18px}
+  .story-hero h2{font-size:24px}
+  .story-card{padding:16px 16px 18px}
+  .story-gallery,.story-gallery.single{grid-template-columns:minmax(0,1fr)}
   #scrim{
     position:fixed;
     inset:0;
@@ -1486,6 +1758,19 @@ a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
 @media(prefers-reduced-motion:reduce){
   *{transition:none!important;animation:none!important}
 }
+@media print{
+  :root{--bg:#fff;--card:#fff;--ink:#141311;--sub:#46423c;--faint:#6e6961;--line:#d8d2c7;--line-strong:#bfb7a8}
+  html,body{height:auto!important;overflow:visible!important;background:#fff!important;color:#141311!important;display:block!important}
+  .bar,#panel,#scrim,#tools,#mapWrap,#scroll,#list,#lightbox,.story-actions,.story-jumps,.story-tree-btn,.media-expand{display:none!important}
+  #stage{position:static!important;overflow:visible!important;height:auto!important;display:block!important}
+  #story{display:block!important;position:static!important;overflow:visible!important;padding:0!important;background:#fff!important}
+  .story-wrap{max-width:none}
+  .story-hero,.story-card,.thread-card{box-shadow:none!important;break-inside:avoid;page-break-inside:avoid;border-color:#d8d2c7!important}
+  .story-chap-head{break-after:avoid;page-break-after:avoid}
+  .story-gallery{grid-template-columns:repeat(2,1fr)!important}
+  .story-gallery.single{grid-template-columns:minmax(0,340px)!important}
+  .story-gallery .media-frame img{max-height:200px!important}
+}
 </style>
 </head>
 <body>
@@ -1506,6 +1791,7 @@ a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
     <div class="view" role="group" aria-label="View mode">
       <button type="button" id="asTree" aria-pressed="true">Tree</button>
       <button type="button" id="asList" aria-pressed="false">List</button>
+      <button type="button" id="asStory" aria-pressed="false">Story</button>
     </div>
     <button type="button" class="theme-btn" id="themeBtn" aria-label="Toggle color theme" title="Switch light / dark theme">
       <svg class="ic-moon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.5 9.8A5.7 5.7 0 0 1 6.2 2.5a5.8 5.8 0 1 0 7.3 7.3Z"/></svg>
@@ -1531,6 +1817,7 @@ a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
     <button type="button" id="openIntro">Overview</button>
   </div>
   <div id="list" hidden></div>
+  <article id="story" hidden aria-label="Family story keepsake"></article>
 </main>
 
 <div id="scrim" aria-hidden="true"></div>
@@ -2032,6 +2319,12 @@ fetch('/family-tree/people.json?v=46',{cache:'no-cache'}).then(r=>{if(!r.ok)thro
 
     out.push(el('p','intro-guide','Older generations rise toward the top of the tree. Select any person to read their biography, archival citations, and connection to Eric.'));
 
+    const sCta=btn('intro-story-btn',null,()=>{mobileIntroOpen=false;setView('story')});
+    const sTxt=el('span','');
+    sTxt.append(el('span','','Read the Family Story & Print Keepsake'),el('small','','Starts with Larry, Eleanor, and their parents'));
+    sCta.append(sTxt,el('span','','→'));
+    out.push(sCta);
+
     const featItems=FEATURED.filter(([id])=>by[id]&&!by[id].living);
     if(featItems.length){
       const fHead=el('div','feat-head');
@@ -2348,11 +2641,12 @@ fetch('/family-tree/people.json?v=46',{cache:'no-cache'}).then(r=>{if(!r.ok)thro
   };
 
   const go=(id,how=calm())=>{
+    if(viewMode==='story')setView('tree',false);
     show(id);
-    if($('#list').hidden){
+    if(viewMode==='tree'){
       if(z<FAR)zoom(small()?.68:NEAR);
       look(X(by[id]),Y(by[id])+CH/2,how,small()?.22:.5);
-    }else{
+    }else if(viewMode==='list'){
       rowsOf[id]?.scrollIntoView({block:'center',behavior:calm()});
     }
   };
@@ -2368,7 +2662,8 @@ fetch('/family-tree/people.json?v=46',{cache:'no-cache'}).then(r=>{if(!r.ok)thro
       if(open)shut();
       paint();
       fillList();
-      if(side&&$('#list').hidden)frame(d.people.filter(p=>p.line===side||p.id==='eric'));
+      fillStory();
+      if(side&&viewMode==='tree')frame(d.people.filter(p=>p.line===side||p.id==='eric'));
     });
     b.dataset.id=id;
     b.style.setProperty('--c',`var(--${id})`);
@@ -2424,21 +2719,202 @@ fetch('/family-tree/people.json?v=46',{cache:'no-cache'}).then(r=>{if(!r.ok)thro
     }
   };
 
-  const setView=list=>{
-    $('#list').hidden=!list;
-    box.hidden=$('#tools').hidden=list;
-    mapWrap.toggleAttribute('hidden',list);
-    $('#asList').setAttribute('aria-pressed',list);
-    $('#asTree').setAttribute('aria-pressed',!list);
-    if(!list){
+  // Family Story & Printable Keepsake View (Heart of the Family first: Larry, Eleanor & Their Parents)
+  let viewMode='tree';
+  const storyEl=$('#story');
+  const birthYearOf=p=>{
+    const m=(p.born||p.dates||'').match(/\b(1[6-9]\d{2}|20[0-2]\d)\b/);
+    return m?+m[1]:(p.died?(+(p.died.match(/\b(1[6-9]\d{2}|20[0-2]\d)\b/)?.[1]||0)-60):0);
+  };
+  const makeStoryCard=(p,customRole=null,maxImgs=2)=>{
+    const card=el('article','story-card');
+    card.style.setProperty('--c',col(p));
+    const head=el('div','story-card-head');
+    const titleBox=el('div','story-card-title');
+    titleBox.append(el('h4','',p.name));
+    const meta=el('div','story-card-meta');
+    const roleText=customRole||p.relation||'';
+    if(roleText)meta.append(el('span','story-role',roleText));
+    if(p.dates)meta.append(el('span','story-dates',p.dates));
+    const mf=miniFlags(countriesOf(p),'flag-md');
+    if(mf)meta.append(mf);
+    titleBox.append(meta);
+    head.append(titleBox);
+    const treeBtn=btn('story-tree-btn','View on tree →',()=>go(p.id));
+    head.append(treeBtn);
+    card.append(head);
+
+    const figs=buildMedia(p);
+    if(figs.length){
+      const shown=figs.slice(0,maxImgs);
+      const gal=el('div','story-gallery'+(shown.length===1?' single':''));
+      shown.forEach(f=>gal.append(f));
+      card.append(gal);
+    }
+
+    if(p.note){
+      const prose=el('div','story-prose');
+      for(const para of splitProse(p.note))prose.append(el('p','',para));
+      card.append(prose);
+    }
+    return card;
+  };
+
+  const fillStory=()=>{
+    const wrap=el('div','story-wrap');
+    const hero=el('header','story-hero');
+    const hTop=el('div','story-hero-top');
+    const hLeft=el('div','');
+    hLeft.append(
+      el('p','eyebrow','Family Keepsake Chronicle'),
+      el('h2','',side?d.lines[side]:'The Connelly & LeMee Story'),
+      el('p','story-lead',side
+        ?`Every recorded story along the ${d.lines[side]} branch, arranged for quiet reading or printing as a keepsake.`
+        :'A readable keepsake of our family’s journey from Scotland, Ireland, England, the Netherlands, Halifax, and Newfoundland to Toronto — beginning with Larry, Eleanor, and their four parents.')
+    );
+    const hAct=el('div','story-actions');
+    const pBtn=btn('story-print-btn','Print / Save PDF',()=>window.print());
+    hAct.append(pBtn);
+    hTop.append(hLeft,hAct);
+    hero.append(hTop);
+
+    const jumps=el('nav','story-jumps');
+    jumps.setAttribute('aria-label','Story chapters');
+    const addJump=(lbl,targetId)=>jumps.append(btn('story-jump',lbl,()=>{
+      const t=storyEl.querySelector('#'+targetId);
+      if(t)t.scrollIntoView({behavior:calm(),block:'start'});
+    }));
+    if(!side){
+      addJump('Larry & Eleanor','ch-parents');
+      addJump('Their Parents','ch-grandparents');
+      addJump('Shared Threads','ch-threads');
+    }
+    addJump('Earlier Generations','ch-chronicle');
+    hero.append(jumps);
+    wrap.append(hero);
+
+    const coreIds=new Set(['larry','eleanor','john-connelly','margaret-malone','alphonse-lemee','ila-rowntree']);
+
+    if(!side){
+      // Chapter 1: Larry & Eleanor
+      const c1=el('section','story-chap');c1.id='ch-parents';
+      const c1h=el('div','story-chap-head');
+      c1h.append(
+        el('p','eyebrow','Chapter One'),
+        el('h3','','Larry & Eleanor'),
+        el('p','story-chap-sub','Where the Connelly and LeMee families came together in postwar Toronto.')
+      );
+      c1.append(c1h);
+      const g1=el('div','story-grid');
+      if(by['larry'])g1.append(makeStoryCard(by['larry'],'Grandfather · Born in Toronto',2));
+      if(by['eleanor'])g1.append(makeStoryCard(by['eleanor'],'Grandmother · Born in Toronto',2));
+      c1.append(g1);
+      wrap.append(c1);
+
+      // Chapter 2: Their Parents (John & Margaret; Alphonse & Ila)
+      const c2=el('section','story-chap');c2.id='ch-grandparents';
+      const c2h=el('div','story-chap-head');
+      c2h.append(
+        el('p','eyebrow','Chapter Two'),
+        el('h3','','Their Parents'),
+        el('p','story-chap-sub','Four lives that bridged Glasgow tenements, Halifax’s North End, Old Weston Road, and downtown Toronto.')
+      );
+      c2.append(c2h);
+
+      c2.append(el('p','story-pair-label','Larry’s Parents — From Glasgow to Cameron Street'));
+      const g2a=el('div','story-grid');
+      if(by['john-connelly'])g2a.append(makeStoryCard(by['john-connelly'],'Larry’s father · Great-grandfather',2));
+      if(by['margaret-malone'])g2a.append(makeStoryCard(by['margaret-malone'],'Larry’s mother · Great-grandmother',2));
+      c2.append(g2a);
+
+      c2.append(el('p','story-pair-label','Eleanor’s Parents — From Halifax & Old Weston Road to Fairbank'));
+      const g2b=el('div','story-grid');
+      if(by['alphonse-lemee'])g2b.append(makeStoryCard(by['alphonse-lemee'],'Eleanor’s father · Great-grandfather',2));
+      if(by['ila-rowntree'])g2b.append(makeStoryCard(by['ila-rowntree'],'Eleanor’s mother · Great-grandmother',2));
+      c2.append(g2b);
+      wrap.append(c2);
+
+      // Chapter 3: Shared Threads & Coincidences
+      const c3=el('section','story-chap');c3.id='ch-threads';
+      const c3h=el('div','story-chap-head');
+      c3h.append(
+        el('p','eyebrow','Chapter Three'),
+        el('h3','','Shared Threads Across Their Lives'),
+        el('p','story-chap-sub','Remarkable moments where dates, streets, and trades quietly crossed before Larry and Eleanor ever met.')
+      );
+      c3.append(c3h);
+      const tGrid=el('div','story-threads');
+      const threads=[
+        ['var(--connelly)','August 15, Three Times Over','John and Margaret Connelly stepped ashore in Quebec on August 15, 1920. Eleven years to the day later — August 15, 1931 — their youngest son Larry was born in Toronto. Thirty-six years after that, on August 15, 1967, EM Plastic was incorporated on Larry’s birthday.'],
+        ['var(--lemee)','Toronto, 1943–1945','While Alphonse LeMee served overseas, Ila raised Eleanor and Ronald at 681 Old Weston Road as sixty-six-year-old Elijah Rowntree walked up the block to work at York Arsenals. Downtown at 10 Brant Place, John Connelly riveted D-Day minesweepers in 1943 and printed silk-screen displays at Holland & Neil in 1944 — foreshadowing Larry’s career in signs and plastics.'],
+        ['var(--geerts)','From Old Weston Road to Weston','Long before Larry and Eleanor married, Ila’s grandfather David Rowntree farmed ninety acres along Old Weston Road and helped shape Weston — the very neighbourhood where Larry later spent twenty-seven years at 78 Coral Gable Drive right beside Toronto’s 300-year-old Heritage Red Oak.']
+      ];
+      for(const [cVar,title,body] of threads){
+        const tc=el('div','thread-card');
+        tc.style.setProperty('--c',cVar);
+        tc.append(el('h4','',title),el('p','',body));
+        tGrid.append(tc);
+      }
+      c3.append(tGrid);
+      wrap.append(c3);
+    }
+
+    // Chapter 4: Earlier Generations (Chronological Deceased Chronicle)
+    const c4=el('section','story-chap');c4.id='ch-chronicle';
+    const c4h=el('div','story-chap-head');
+    c4h.append(
+      el('p','eyebrow',side?'Family Chronicle':'Chapter Four'),
+      el('h3','',side?`${d.lines[side]} — Full Chronicle`:'The Generations Before Them'),
+      el('p','story-chap-sub','Every earlier ancestor in the archive, arranged by era from the twentieth century back to the 1700s.')
+    );
+    c4.append(c4h);
+
+    const rest=d.people.filter(p=>!p.living&&p.note&&(!side||p.line===side)&&(side||!coreIds.has(p.id)));
+    const eras=[
+      ['1900–1960 · Modern Roots & Wartime Generations',p=>birthYearOf(p)>=1895||p.gen>=-3],
+      ['1840–1899 · Voyages, Shipyards & Victorian Cities',p=>birthYearOf(p)>=1840&&birthYearOf(p)<1895&&p.gen<-3],
+      ['1740–1839 · Old-World Villages & Pioneers',p=>birthYearOf(p)<1840&&p.gen<-3]
+    ];
+    const used=new Set();
+    for(const [eraTitle,pred] of eras){
+      const group=rest.filter(p=>!used.has(p.id)&&pred(p)).sort((a,b)=>b.gen-a.gen||birthYearOf(b)-birthYearOf(a));
+      if(!group.length)continue;
+      group.forEach(p=>used.add(p.id));
+      const eh=el('div','story-era-head');
+      eh.append(el('h4','',eraTitle),el('span','story-era-cnt',`${group.length} ${group.length===1?'story':'stories'}`));
+      c4.append(eh);
+      const eg=el('div','story-grid');
+      group.forEach(p=>eg.append(makeStoryCard(p,null,1)));
+      c4.append(eg);
+    }
+    wrap.append(c4);
+    storyEl.replaceChildren(wrap);
+  };
+
+  const setView=(mode,syncCanvas=true)=>{
+    if(mode===true)mode='list';
+    if(mode===false)mode='tree';
+    viewMode=mode;
+    const isTree=mode==='tree',isList=mode==='list',isStory=mode==='story';
+    $('#list').hidden=!isList;
+    storyEl.hidden=!isStory;
+    box.hidden=$('#tools').hidden=!isTree;
+    mapWrap.toggleAttribute('hidden',!isTree);
+    $('#asTree').setAttribute('aria-pressed',isTree);
+    $('#asList').setAttribute('aria-pressed',isList);
+    $('#asStory').setAttribute('aria-pressed',isStory);
+    if(isTree&&syncCanvas){
       draw();
       open?go(open):home('auto');
-    }else if(open){
+    }else if(isList&&open){
       rowsOf[open]?.scrollIntoView({block:'center'});
+    }else if(isStory){
+      storyEl.scrollTop=0;
     }
   };
-  $('#asList').onclick=()=>setView(true);
-  $('#asTree').onclick=()=>setView(false);
+  $('#asTree').onclick=()=>setView('tree');
+  $('#asList').onclick=()=>setView('list');
+  $('#asStory').onclick=()=>setView('story');
 
   // Instant Keyboard-First Search
   const q=$('#q'),hits=$('#hits'),searchBox=$('#searchBox');
@@ -2509,6 +2985,7 @@ fetch('/family-tree/people.json?v=46',{cache:'no-cache'}).then(r=>{if(!r.ok)thro
   });
 
   fillList();
+  fillStory();
   intro();
   let sizeKey='';
   new ResizeObserver(()=>{
@@ -2520,6 +2997,7 @@ fetch('/family-tree/people.json?v=46',{cache:'no-cache'}).then(r=>{if(!r.ok)thro
 
   const want=()=>by[decodeURIComponent(location.hash.slice(1))]?.id;
   home('auto');
+  if(new URLSearchParams(location.search).get('view')==='story'&&!want())setView('story',false);
   if(want())go(want(),'auto');
   addEventListener('hashchange',()=>want()&&want()!==open&&go(want()));
 }).catch(e=>{
