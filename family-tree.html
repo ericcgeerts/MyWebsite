@@ -881,6 +881,7 @@ a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
   gap:12px;
   flex-wrap:wrap;
 }
+.story-card-title{min-width:0;flex:1}
 .story-card-title h4{
   margin:0;
   font-family:var(--serif);
@@ -895,12 +896,12 @@ a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
   align-items:center;
   flex-wrap:wrap;
   gap:8px;
-  margin-top:5px;
+  margin-top:6px;
   font-size:12.5px;
   color:var(--sub);
 }
 .story-role{
-  padding:2px 8px;
+  padding:2px 9px;
   border-radius:99px;
   background:color-mix(in srgb,var(--c) 12%,var(--bg));
   color:var(--ink);
@@ -910,8 +911,8 @@ a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
 .story-dates{font-variant-numeric:tabular-nums;color:var(--sub)}
 .story-tree-btn{
   flex:none;
-  height:30px;
-  padding:0 11px;
+  height:32px;
+  padding:0 12px;
   border:1px solid var(--line);
   border-radius:99px;
   background:var(--bg);
@@ -921,6 +922,61 @@ a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
   transition:border-color .14s,color .14s,background .14s;
 }
 .story-tree-btn:hover{border-color:var(--c);color:var(--ink);background:var(--card-hover)}
+.story-card-foot{
+  display:none;
+  margin-top:14px;
+  padding-top:12px;
+  border-top:1px solid color-mix(in srgb,var(--line) 70%,transparent);
+}
+.story-top-fab{
+  position:fixed;
+  right:16px;
+  bottom:calc(18px + env(safe-area-inset-bottom));
+  z-index:9;
+  display:none;
+  align-items:center;
+  gap:5px;
+  height:40px;
+  padding:0 14px;
+  border:1px solid var(--line-strong);
+  border-radius:99px;
+  background:color-mix(in srgb,var(--card) 92%,transparent);
+  backdrop-filter:blur(10px);
+  color:var(--ink);
+  font-size:12.5px;
+  font-weight:600;
+  box-shadow:var(--shadow-pop);
+}
+.story-top-fab.show{display:inline-flex}
+.story-branches{
+  display:none;
+  flex-wrap:nowrap;
+  overflow-x:auto;
+  gap:6px;
+  margin:12px -4px 0;
+  padding:2px 4px;
+  scrollbar-width:none;
+}
+.story-branches::-webkit-scrollbar{display:none}
+.story-br-btn{
+  flex:none;
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  height:34px;
+  padding:0 11px;
+  border:1px solid var(--line);
+  border-radius:99px;
+  background:var(--bg);
+  color:var(--sub);
+  font-size:12px;
+  font-weight:500;
+}
+.story-br-btn[aria-pressed="true"]{
+  border-color:var(--c,var(--ink));
+  background:color-mix(in srgb,var(--c,var(--ink)) 14%,var(--bg));
+  color:var(--ink);
+}
 .story-gallery{
   display:grid;
   grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
@@ -930,6 +986,12 @@ a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
 .story-gallery.single{grid-template-columns:minmax(0,420px)}
 .story-gallery .media-frame{margin:0}
 .story-gallery .media-frame img{max-height:240px}
+.story-gallery-hint{
+  display:none;
+  margin:6px 0 0;
+  font-size:11.5px;
+  color:var(--faint);
+}
 .story-prose{margin-top:12px}
 .story-prose p{
   margin:0 0 11px;
@@ -1671,13 +1733,14 @@ a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
 /* Mobile Layout (<= 820px) */
 @media(max-width:820px){
   body{grid-template-columns:minmax(0,1fr)}
-  .bar{flex-wrap:wrap;padding:10px 14px;gap:8px 10px}
+  .bar{flex-wrap:wrap;padding:9px 12px;gap:8px}
   .brand{order:1;min-width:0}
   .home,.brand-sep{display:none}
-  .bar h1{font-size:16.5px;white-space:nowrap}
-  .bar-right{order:2;margin-left:auto;gap:6px;flex:none}
-  .view button{padding:0 9px;font-size:12px;height:28px}
-  .theme-btn{width:32px;height:32px}
+  .bar h1{font-size:16px;white-space:nowrap}
+  .bar-right{order:2;margin-left:auto;gap:5px;flex:none}
+  .view{padding:2px}
+  .view button{padding:0 9px;font-size:12px;height:30px}
+  .theme-btn{width:34px;height:34px}
   .search{order:3;flex:1 0 100%;min-width:0}
   .search input{height:40px;font-size:16px}
   .kbd{display:none}
@@ -1686,24 +1749,77 @@ a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
     flex:1 0 100%;
     flex-wrap:nowrap;
     overflow-x:auto;
-    margin:0 -14px;
-    padding:2px 14px 1px;
+    margin:0 -12px;
+    padding:2px 12px 1px;
     scrollbar-width:none;
   }
   .lines::-webkit-scrollbar{display:none}
   .lines button{flex:none;height:34px}
+  body.mode-story .bar .search,
+  body.mode-story .bar .lines{display:none}
+  body.mode-story .bar{padding:8px 12px;gap:6px}
+  body.mode-story .story-branches{display:flex}
   #mapWrap{display:none}
   #tools{right:12px;bottom:12px}
   #tools #zpct{display:none}
   #openIntro{display:inline-flex;align-items:center}
   #list{padding:8px 14px 72px}
   #list h2{top:-8px;font-size:17px}
-  #story{padding:14px 14px 76px;overflow-x:hidden}
+  #story{padding:14px 12px calc(88px + env(safe-area-inset-bottom));overflow-x:hidden;-webkit-overflow-scrolling:touch}
   .story-wrap,.story-hero,.story-card{min-width:0;max-width:100%}
-  .story-hero{padding:16px 16px 18px}
-  .story-hero h2{font-size:24px}
-  .story-card{padding:16px 16px 18px}
-  .story-gallery,.story-gallery.single{grid-template-columns:minmax(0,1fr)}
+  .story-hero{padding:15px 15px 15px;margin-bottom:20px;border-radius:14px}
+  .story-hero h2{font-size:25px;line-height:1.15}
+  .story-lead{font-size:14.5px;line-height:1.62;margin-top:8px}
+  .story-actions{width:100%;margin-top:4px}
+  .story-print-btn{width:100%;justify-content:center;height:42px;font-size:13.5px}
+  .story-jumps{
+    flex-wrap:nowrap;
+    overflow-x:auto;
+    margin:12px -15px 0;
+    padding:10px 24px 2px 15px;
+    scrollbar-width:none;
+    -webkit-overflow-scrolling:touch;
+    -webkit-mask-image:linear-gradient(to right,#000 0%,#000 88%,transparent 100%);
+    mask-image:linear-gradient(to right,#000 0%,#000 88%,transparent 100%);
+  }
+  .story-branches{
+    margin:10px -15px 0;
+    padding:2px 24px 2px 15px;
+    -webkit-mask-image:linear-gradient(to right,#000 0%,#000 88%,transparent 100%);
+    mask-image:linear-gradient(to right,#000 0%,#000 88%,transparent 100%);
+  }
+  .story-jumps::-webkit-scrollbar{display:none}
+  .story-jump{flex:none;height:36px;padding:0 13px;font-size:12.5px}
+  .story-chap{margin-bottom:28px}
+  .story-chap-head h3{font-size:22px}
+  .story-chap-sub{font-size:14px}
+  .story-card{padding:18px 16px 18px;border-radius:14px}
+  .story-card-head .story-tree-btn{display:none}
+  .story-card-foot{display:flex}
+  .story-card-foot .story-tree-btn{width:100%;height:40px;font-size:13px;justify-content:center;display:inline-flex;align-items:center}
+  .story-card-title h4{font-size:23px}
+  .story-prose p{font-size:15.5px;line-height:1.74;margin-bottom:13px}
+  .story-gallery{
+    display:flex;
+    flex-wrap:nowrap;
+    overflow-x:auto;
+    scroll-snap-type:x mandatory;
+    gap:10px;
+    margin:14px -16px 4px;
+    padding:0 16px 4px;
+    scrollbar-width:none;
+    -webkit-overflow-scrolling:touch;
+  }
+  .story-gallery::-webkit-scrollbar{display:none}
+  .story-gallery .media-frame{flex:0 0 88%;scroll-snap-align:center}
+  .story-gallery.single{display:block;overflow:visible;margin:14px 0 4px;padding:0}
+  .story-gallery.single .media-frame{flex:none;width:100%}
+  .story-gallery .media-frame img{max-height:260px}
+  .story-gallery-hint{display:block}
+  .story-threads{grid-template-columns:1fr;gap:12px}
+  .thread-card{padding:16px}
+  .thread-card h4{font-size:18px}
+  .thread-card p{font-size:14.5px;line-height:1.65}
   #scrim{
     position:fixed;
     inset:0;
@@ -1761,7 +1877,7 @@ a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
 @media print{
   :root{--bg:#fff;--card:#fff;--ink:#141311;--sub:#46423c;--faint:#6e6961;--line:#d8d2c7;--line-strong:#bfb7a8}
   html,body{height:auto!important;overflow:visible!important;background:#fff!important;color:#141311!important;display:block!important}
-  .bar,#panel,#scrim,#tools,#mapWrap,#scroll,#list,#lightbox,.story-actions,.story-jumps,.story-tree-btn,.media-expand{display:none!important}
+  .bar,#panel,#scrim,#tools,#mapWrap,#scroll,#list,#lightbox,.story-actions,.story-jumps,.story-branches,.story-tree-btn,.story-card-foot,.story-top-fab,.story-gallery-hint,.media-expand{display:none!important}
   #stage{position:static!important;overflow:visible!important;height:auto!important;display:block!important}
   #story{display:block!important;position:static!important;overflow:visible!important;padding:0!important;background:#fff!important}
   .story-wrap{max-width:none}
@@ -1818,6 +1934,7 @@ a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
   </div>
   <div id="list" hidden></div>
   <article id="story" hidden aria-label="Family story keepsake"></article>
+  <button type="button" id="storyTop" class="story-top-fab" aria-label="Back to top">↑ Top</button>
 </main>
 
 <div id="scrim" aria-hidden="true"></div>
@@ -2750,6 +2867,8 @@ fetch('/family-tree/people.json?v=46',{cache:'no-cache'}).then(r=>{if(!r.ok)thro
       const gal=el('div','story-gallery'+(shown.length===1?' single':''));
       shown.forEach(f=>gal.append(f));
       card.append(gal);
+      const hint=el('p','story-gallery-hint',shown.length>1?'Swipe photos · tap any photo to enlarge':'Tap photo to enlarge');
+      card.append(hint);
     }
 
     if(p.note){
@@ -2757,6 +2876,9 @@ fetch('/family-tree/people.json?v=46',{cache:'no-cache'}).then(r=>{if(!r.ok)thro
       for(const para of splitProse(p.note))prose.append(el('p','',para));
       card.append(prose);
     }
+    const foot=el('div','story-card-foot');
+    foot.append(btn('story-tree-btn',`See ${p.name.split(' ')[0]} on the tree →`,()=>go(p.id)));
+    card.append(foot);
     return card;
   };
 
@@ -2791,6 +2913,28 @@ fetch('/family-tree/people.json?v=46',{cache:'no-cache'}).then(r=>{if(!r.ok)thro
     }
     addJump('Earlier Generations','ch-chronicle');
     hero.append(jumps);
+
+    const brBar=el('div','story-branches');
+    brBar.setAttribute('role','group');
+    brBar.setAttribute('aria-label','Filter story by family side');
+    const mkBr=(id,lbl)=>{
+      const b=btn('story-br-btn',null,()=>{
+        side=id;
+        if(open)shut();
+        paint();
+        fillList();
+        fillStory();
+      });
+      if(id)b.style.setProperty('--c',`var(--${id})`);
+      b.setAttribute('aria-pressed',side===id);
+      if(id)b.append(el('span','dot'));
+      b.append(el('span','',lbl));
+      brBar.append(b);
+    };
+    mkBr(null,'Full Story');
+    for(const [id,lbl] of Object.entries(d.lines))mkBr(id,lbl);
+    hero.append(brBar);
+
     wrap.append(hero);
 
     const coreIds=new Set(['larry','eleanor','john-connelly','margaret-malone','alphonse-lemee','ila-rowntree']);
@@ -2891,11 +3035,17 @@ fetch('/family-tree/people.json?v=46',{cache:'no-cache'}).then(r=>{if(!r.ok)thro
     storyEl.replaceChildren(wrap);
   };
 
+  const storyTop=$('#storyTop');
+  const syncStoryTop=()=>storyTop.classList.toggle('show',viewMode==='story'&&storyEl.scrollTop>380);
+  storyEl.addEventListener('scroll',syncStoryTop,{passive:true});
+  storyTop.onclick=()=>storyEl.scrollTo({top:0,behavior:calm()});
+
   const setView=(mode,syncCanvas=true)=>{
     if(mode===true)mode='list';
     if(mode===false)mode='tree';
     viewMode=mode;
     const isTree=mode==='tree',isList=mode==='list',isStory=mode==='story';
+    document.body.classList.toggle('mode-story',isStory);
     $('#list').hidden=!isList;
     storyEl.hidden=!isStory;
     box.hidden=$('#tools').hidden=!isTree;
@@ -2911,6 +3061,7 @@ fetch('/family-tree/people.json?v=46',{cache:'no-cache'}).then(r=>{if(!r.ok)thro
     }else if(isStory){
       storyEl.scrollTop=0;
     }
+    syncStoryTop();
   };
   $('#asTree').onclick=()=>setView('tree');
   $('#asList').onclick=()=>setView('list');
