@@ -3,8 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
   <title>Recipes — Eric Connelly</title>
-  <meta name="description" content="Christmas dinner for one oven, plus a collection of home recipes with grocery checklists, timings and cooking notes.">
+  <meta name="description" content="Home recipes with favourites, multi-recipe Walmart+ and Whole Foods grocery lists, timings, and cooking notes.">
   <link rel="canonical" href="https://ericconnelly.me/recipes.html">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/css/minimal.css?v=6">
@@ -65,16 +66,45 @@
     .shopping li[data-store=whole] label span::after { content:" · Whole Foods"; font-size:.8rem; color:var(--accent); }
     .shopping li[data-store=home] label span::after { content:" · Check first"; font-size:.8rem; color:var(--muted); }
     .shopping[data-filter=whole] li label span::after, .shopping[data-filter=home] li label span::after { content:none; }
-    .fav-line { display:flex; align-items:center; border-top:1px solid var(--line); }
+    .fav-line { display:flex; align-items:center; gap:.25rem; border-top:1px solid var(--line); }
     .fav-line .entry { flex:1; border:0; }
     .fav-line:has(.entry[hidden]) { display:none; }
-    .fav-star { width:44px; min-height:44px; flex:none; font-size:1.3rem; color:var(--muted); }
+    .fav-star { width:40px; min-height:44px; flex:none; font-size:1.25rem; color:var(--muted); }
     .fav-star[aria-pressed=true] { color:var(--accent); }
-    .fav-choice { padding:.45rem .7rem; font-size:.9rem; border-radius:1.4rem; border:1px solid var(--line); min-height:42px; }
-    .fav-choice[aria-pressed=true] { background:var(--accent); border-color:var(--accent); color:var(--bg); }
-    .result-tools { display:flex; align-items:center; gap:.6rem; flex-wrap:wrap; margin-top:.65rem; }
+    .pick-btn { width:28px; height:28px; margin-right:.35rem; flex:none; display:inline-flex; align-items:center; justify-content:center; border-radius:6px; border:1.5px solid var(--line); background:var(--bg); color:var(--muted); font-size:.88rem; font-weight:700; line-height:1; padding:0; transition:background .15s,border-color .15s,color .15s; }
+    .pick-btn:hover { border-color:var(--accent); color:var(--accent); }
+    .pick-btn[aria-pressed=true] { background:var(--accent); border-color:var(--accent); color:var(--bg); }
+    .fav-choice { padding:.45rem .8rem; font-size:.88rem; border-radius:1.4rem; border:1px solid var(--line); min-height:40px; display:inline-flex; align-items:center; gap:.35rem; text-decoration:none; }
+    .fav-choice[aria-pressed=true], .fav-choice.primary { background:var(--accent); border-color:var(--accent); color:var(--bg); }
+    .fav-choice.primary:hover { text-decoration:none; opacity:.92; }
+    .recipe-actions { display:flex; align-items:center; gap:.5rem; flex-wrap:wrap; margin:.6rem 0 .25rem; }
+    .recipe-actions .view-list-link { font-size:.86rem; color:var(--accent); margin-left:.25rem; }
+    .result-tools { display:flex; align-items:center; gap:.5rem; flex-wrap:wrap; margin-top:.65rem; }
     .result-tools .count { margin:0; }
-    .result-tools #reset { margin-left:auto; font-size:.85rem; }
+    .result-tools .tools-right { margin-left:auto; display:flex; align-items:center; gap:.75rem; font-size:.85rem; }
+    .basket-bar { position:sticky; bottom:.75rem; z-index:20; margin-top:1.75rem; padding:.75rem 1rem; border-radius:10px; background:var(--bg); border:1px solid var(--line); box-shadow:0 8px 24px rgba(0,0,0,.12); display:flex; align-items:center; justify-content:space-between; gap:.75rem; flex-wrap:wrap; }
+    .basket-bar .basket-summary { font-size:.9rem; color:var(--ink); }
+    .basket-bar .basket-summary small { display:block; font-size:.8rem; color:var(--muted); }
+    .basket-bar .basket-actions { display:flex; align-items:center; gap:.65rem; }
+    .basket-chips { display:flex; flex-wrap:wrap; gap:.45rem; margin:1rem 0 1.25rem; }
+    .basket-chip { display:inline-flex; align-items:center; gap:.35rem; padding:.3rem .35rem .3rem .75rem; border-radius:999px; background:var(--wash); border:1px solid var(--line); font-size:.85rem; }
+    .basket-chip a { text-decoration:none; color:var(--ink); }
+    .basket-chip a:hover { text-decoration:underline; }
+    .basket-chip button { padding:.1rem .4rem; font-size:.95rem; line-height:1; color:var(--muted); border-radius:999px; }
+    .basket-chip button:hover { color:var(--accent); }
+    .basket-toolbar { display:flex; align-items:center; gap:.5rem; flex-wrap:wrap; margin:.5rem 0 1.25rem; }
+    .basket-empty { margin:1.5rem 0; padding:1.5rem; background:var(--wash); border-radius:8px; }
+    .basket-empty p { margin:0 0 1rem; }
+    #grocery-list .check label { align-items:flex-start; padding:.45rem 0; }
+    #grocery-list .check input { margin-top:.25rem; }
+    #grocery-list .item-body { display:flex; flex-direction:column; gap:.1rem; }
+    #grocery-list .item-from { font-size:.78rem; color:var(--muted); line-height:1.3; }
+    #grocery-list input:checked + .item-body .item-text { color:var(--muted); text-decoration:line-through; }
+    #grocery-list input:checked + .item-body .item-from { opacity:.65; }
+    #grocery-list .store-head { display:flex; align-items:baseline; justify-content:space-between; gap:.5rem; margin:1.6rem 0 .5rem; padding-bottom:.35rem; border-bottom:1px solid var(--line); }
+    #grocery-list .store-head h3 { margin:0; font-size:1.02rem; color:var(--accent); }
+    #grocery-list .store-head button { font-size:.8rem; padding:.2rem 0; }
+    .bar-actions { display:flex; align-items:center; gap:.9rem; }
     .feature small { padding-right:2rem; display:block; }
     .featured-row { position:relative; }
     .featured-row .fav-star { position:absolute; top:.6rem; right:.6rem; }
@@ -108,9 +138,8 @@
   <main class="page">
     <header class="intro-top"><h1>Recipes</h1><nav><a href="/">← Eric Connelly</a></nav></header>
 <div id="library">
-<a class="feature" data-key="christmas-dinner" data-category="Holiday" data-speed="long" href="#christmas-dinner"><small>Christmas Eve · December 24</small><strong>Christmas dinner</strong><span>Garlic and herb roast chicken, smoked ham with cracked pepper butter, brown butter stuffing and crispy olive oil roast potatoes.</span><em>Grocery list &amp; 6 pm timetable →</em></a>
 <div class="filters" hidden><input id="search" type="search" placeholder="Search recipes or ingredients" aria-label="Search recipes or ingredients"><select id="group" aria-label="Category"><option value="">All categories</option><option>Brazilian</option><option>Comfort food</option><option>Holiday</option><option>Mild meal kits</option><option>Noodles &amp; pasta</option><option>Sandwiches</option><option>Seafood</option><option>Slow cooking</option><option>Steakhouse</option></select><select id="time" aria-label="Total time"><option value="">Any time</option><option value="fast">Up to 1 hour</option><option value="mid">Over 1 to 2 hr</option><option value="long">Over 2 hours</option></select></div>
-<div class="result-tools"><button class="fav-choice" id="fav-filter" aria-pressed="false" hidden>★ Favourites</button><span class="count" id="count" role="status"></span><button hidden id="reset">Clear filters</button></div>
+<div class="result-tools"><button class="fav-choice" id="fav-filter" aria-pressed="false" hidden>★ Favourites</button><a class="fav-choice" id="open-basket" href="#grocery-list" hidden>Grocery list</a><span class="count" id="count" role="status"></span><span class="tools-right"><button hidden id="select-visible">Select shown</button><button hidden id="reset">Clear filters</button></span></div>
 <section class="group"><h3>Brazilian</h3>
 <a class="entry" data-key="chicken-stroganoff" data-category="Brazilian" data-speed="fast" href="#chicken-stroganoff"><span>Brazilian Chicken Stroganoff</span><small>30 min</small></a>
 <a class="entry" data-key="picanha" data-category="Brazilian" data-speed="fast" href="#picanha"><span>Brazilian Picanha with Garlic Farofa</span><small>50 min</small></a>
@@ -132,6 +161,8 @@
 <a class="entry" data-key="swedish-meatballs" data-category="Comfort food" data-speed="fast" href="#swedish-meatballs"><span>Swedish Meatballs with Cream Gravy</span><small>55 min</small></a>
 <a class="entry" data-key="fried-chicken" data-category="Comfort food" data-speed="long" href="#fried-chicken"><span>Southern Buttermilk Fried Chicken</span><small>1 hr 15 min + 8–18 hr brine</small></a>
 <a class="entry" data-key="chicken-pot-pie" data-category="Comfort food" data-speed="long" href="#chicken-pot-pie"><span>Chicken Pot Pie with Homemade Puff Pastry</span><small>4 hr 30 min</small></a></section>
+<section class="group"><h3>Holiday</h3>
+<a class="entry" data-key="christmas-dinner" data-category="Holiday" data-speed="long" href="#christmas-dinner"><span>Christmas dinner (2026)</span><small>Dec 24 · full menu</small></a></section>
 <section class="group" id="mild-kits"><h3>Mild meal kits</h3>
 <a class="entry" data-key="firecracker-meatballs" data-category="Mild meal kits" data-speed="fast" href="#firecracker-meatballs"><span>Firecracker Meatballs with Sesame Rice</span><small>35 min</small></a>
 <a class="entry" data-key="cornbread-mahi" data-category="Mild meal kits" data-speed="fast" href="#cornbread-mahi"><span>Cornbread-Crusted Mahi-Mahi with Honey BBQ Aioli</span><small>45 min</small></a>
@@ -178,7 +209,39 @@
 <a class="entry" data-key="ribeye" data-category="Steakhouse" data-speed="mid" href="#ribeye"><span>Reverse-Seared Ribeye with Bone Marrow Butter</span><small>1 hr 45 min</small></a>
 <a class="entry" data-key="steak-au-poivre" data-category="Steakhouse" data-speed="fast" href="#steak-au-poivre"><span>Steak au Poivre with Cognac Cream Sauce</span><small>40 min</small></a>
 <a class="entry" data-key="porcini-tenderloin" data-category="Steakhouse" data-speed="mid" href="#porcini-tenderloin"><span>Beef Tenderloin with Porcini Mushroom Cognac Sauce</span><small>1 hr 40 min</small></a></section>
+<div class="basket-bar no-print" id="basket-bar" hidden>
+  <div class="basket-summary" id="basket-summary"></div>
+  <div class="basket-actions">
+    <button type="button" id="basket-clear-bar">Clear</button>
+    <a class="fav-choice primary" href="#grocery-list" id="basket-go">Generate grocery list →</a>
+  </div>
 </div>
+</div>
+<article id="grocery-list" hidden>
+<div class="bar"><a href="#library">← All recipes</a><div class="bar-actions"><button type="button" id="copy-basket">Copy list</button><button type="button" id="print-basket">Print list</button></div></div>
+<h2>Grocery list</h2>
+<p class="meta" id="basket-meta">Combined Walmart+ and Whole Foods list from your selected recipes.</p>
+<div class="basket-chips no-print" id="basket-chips"></div>
+<div class="basket-toolbar no-print" id="basket-toolbar">
+  <a class="fav-choice" href="#library">+ Pick recipes</a>
+  <button type="button" class="fav-choice" id="basket-add-favs">★ Add favourites</button>
+  <button type="button" id="basket-clear-all">Clear selection</button>
+</div>
+<div class="basket-empty" id="basket-empty" hidden>
+  <p>Select one or more recipes from the library to auto-generate a combined grocery list split by Walmart+, Whole Foods, specialty stores, and pantry items.</p>
+  <div class="basket-toolbar">
+    <a class="fav-choice primary" href="#library">Browse recipes</a>
+    <button type="button" class="fav-choice" id="basket-load-favs-empty">★ Start with favourites</button>
+  </div>
+</div>
+<div id="basket-content" hidden>
+  <div class="stores no-print" id="basket-stores" role="group" aria-label="Filter grocery list by store"></div>
+  <div class="intro-top no-print" style="margin:.75rem 0 .25rem"><span class="meta" id="basket-status" role="status"></span><button type="button" id="basket-reset-checks">Reset checks</button></div>
+  <div id="basket-sections"></div>
+  <p class="meta" id="basket-links" style="margin-top:1.5rem"></p>
+</div>
+<div class="bar" style="margin-top:2rem"><a href="#library">← All recipes</a><a href="#grocery-list">Back to top ↑</a></div>
+</article>
 <article id="christmas-dinner">
 <div class="bar"><a href="#library">← All recipes</a></div>
 <h2>Christmas dinner</h2>
@@ -1693,16 +1756,26 @@
 <script>
 (() => {
   const library = document.querySelector('#library');
+  const groceryArticle = document.querySelector('#grocery-list');
   const articles = [...document.querySelectorAll('article')];
+  const recipeArticles = articles.filter(a => a !== groceryArticle);
   const items = [...library.querySelectorAll('[data-key]')];
+  const recipeTitle = id => document.getElementById(id)?.querySelector('h2')?.textContent || id;
   const search = document.querySelector('#search');
   const group = document.querySelector('#group');
   const time = document.querySelector('#time');
   const normalize = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[-’]/g,' ');
   const words = items.map(el => normalize(document.getElementById(el.dataset.key).textContent + ' ' + el.dataset.category));
   const storageKey = 'recipes:favourites:v1';
+  const basketKey = 'recipes:basket:v1';
+  const basketCheckKey = 'recipes:basket-checks:v1';
+  const validIds = new Set(items.map(el => el.dataset.key));
   const defaults = ['macarona-bechamel', 'hibachi-steak', 'short-ribs', 'blackened-salmon', 'blackened-chicken-alfredo', 'marry-me-chicken'];
   const favFilter = document.querySelector('#fav-filter');
+  const openBasket = document.querySelector('#open-basket');
+  const selectVisibleBtn = document.querySelector('#select-visible');
+  const basketBar = document.querySelector('#basket-bar');
+  const basketSummary = document.querySelector('#basket-summary');
   let onlyFavourites = false;
   function readFavourites() {
     try {
@@ -1721,21 +1794,95 @@
     } catch {}
     return new Set(defaults);
   }
+  function readBasket() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(basketKey));
+      if (Array.isArray(saved)) return new Set(saved.filter(id => validIds.has(id)));
+    } catch {}
+    return new Set();
+  }
   let favourites = readFavourites();
+  let basket = readBasket();
+  function saveBasket() {
+    try { localStorage.setItem(basketKey, JSON.stringify([...basket])); } catch {}
+  }
   function refreshStars() {
     document.querySelectorAll('[data-favourite]').forEach(button => {
       const id = button.dataset.favourite;
       const on = favourites.has(id);
-      const name = document.getElementById(id).querySelector('h2').textContent;
+      const name = recipeTitle(id);
       button.setAttribute('aria-pressed', String(on));
       button.setAttribute('aria-label', 'Favourite: ' + name);
       button.title = on ? 'Remove from favourites' : 'Add to favourites';
       button.textContent = (on ? '★' : '☆') + (button.classList.contains('fav-star') ? '' : on ? ' Favourite' : ' Add to favourites');
     });
-    favFilter.textContent = '★ Favourites (' + items.filter(el => favourites.has(el.dataset.key)).length + ')';
+    const favCount = items.filter(el => favourites.has(el.dataset.key)).length;
+    favFilter.textContent = '★ Favourites (' + favCount + ')';
+    const emptyFavBtn = document.querySelector('#basket-load-favs-empty');
+    if (emptyFavBtn) emptyFavBtn.textContent = '★ Start with favourites (' + favCount + ')';
+  }
+  function refreshBasketUI() {
+    const count = basket.size;
+    document.querySelectorAll('[data-pick]').forEach(button => {
+      const id = button.dataset.pick;
+      const on = basket.has(id);
+      const name = recipeTitle(id);
+      button.setAttribute('aria-pressed', String(on));
+      button.setAttribute('aria-label', (on ? 'Remove from grocery list: ' : 'Add to grocery list: ') + name);
+      button.title = on ? 'Remove from grocery list' : 'Add to grocery list';
+      if (button.classList.contains('pick-btn')) {
+        button.textContent = on ? '✓' : '+';
+      } else {
+        button.textContent = on ? '✓ In grocery list' : '+ Add to grocery list';
+      }
+    });
+    document.querySelectorAll('.view-list-link').forEach(link => {
+      link.hidden = count === 0;
+      link.textContent = 'View grocery list (' + count + ') →';
+    });
+    openBasket.hidden = false;
+    openBasket.classList.toggle('primary', count > 0);
+    openBasket.textContent = count ? 'Grocery list (' + count + ')' : 'Grocery list';
+    basketBar.hidden = count === 0;
+    if (count > 0) {
+      const names = [...basket].map(recipeTitle);
+      const preview = names.length <= 2 ? names.join(' · ') : names.slice(0, 2).join(' · ') + ' + ' + (names.length - 2) + ' more';
+      basketSummary.innerHTML = '';
+      const strong = document.createElement('strong');
+      strong.textContent = count + (count === 1 ? ' recipe selected' : ' recipes selected');
+      const small = document.createElement('small');
+      small.textContent = preview;
+      basketSummary.append(strong, small);
+    }
+    updateSelectVisible();
+  }
+  function updateSelectVisible() {
+    const visible = items.filter(el => !el.hidden).map(el => el.dataset.key);
+    const filtered = onlyFavourites || search.value || group.value || time.value;
+    selectVisibleBtn.hidden = !visible.length || (!filtered && visible.length > 15);
+    if (!selectVisibleBtn.hidden) {
+      const allSelected = visible.every(id => basket.has(id));
+      selectVisibleBtn.textContent = allSelected ? 'Unselect shown' : 'Select shown (' + visible.length + ')';
+    }
+  }
+  function toggleBasket(id) {
+    if (basket.has(id)) basket.delete(id);
+    else basket.add(id);
+    saveBasket();
+    refreshBasketUI();
+    if (!groceryArticle.hidden && typeof renderGroceryList === 'function') renderGroceryList();
+  }
+  function pickButton(id, className) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = className;
+    button.dataset.pick = id;
+    button.onclick = () => toggleBasket(id);
+    return button;
   }
   function favouriteButton(id, className) {
     const button = document.createElement('button');
+    button.type = 'button';
     button.className = className;
     button.dataset.favourite = id;
     button.onclick = () => {
@@ -1756,20 +1903,46 @@
     const row = document.createElement('div');
     row.className = link.classList.contains('feature') ? 'featured-row' : 'fav-line';
     link.before(row);
-    row.append(link, favouriteButton(link.dataset.key, 'fav-star'));
+    row.append(pickButton(link.dataset.key, 'pick-btn'), link, favouriteButton(link.dataset.key, 'fav-star'));
   });
-  articles.forEach(article => {
-    article.querySelector('.meta').after(favouriteButton(article.id, 'fav-choice'));
+  recipeArticles.forEach(article => {
+    const actions = document.createElement('div');
+    actions.className = 'recipe-actions no-print';
+    const viewLink = document.createElement('a');
+    viewLink.href = '#grocery-list';
+    viewLink.className = 'view-list-link';
+    viewLink.hidden = true;
+    actions.append(favouriteButton(article.id, 'fav-choice'), pickButton(article.id, 'fav-choice'), viewLink);
+    article.querySelector('.meta').after(actions);
   });
   window.addEventListener('storage', e => {
-    if (e.key !== storageKey && e.key !== null) return;
-    favourites = readFavourites();
-    refreshStars();
-    filter();
+    if (e.key === storageKey || e.key === null) {
+      favourites = readFavourites();
+      refreshStars();
+      filter();
+    }
+    if (e.key === basketKey || e.key === null) {
+      basket = readBasket();
+      refreshBasketUI();
+      if (!groceryArticle.hidden && typeof renderGroceryList === 'function') renderGroceryList();
+    }
   });
   favFilter.hidden = false;
   favFilter.onclick = () => { onlyFavourites = !onlyFavourites; filter(); };
+  selectVisibleBtn.onclick = () => {
+    const visible = items.filter(el => !el.hidden).map(el => el.dataset.key);
+    const allSelected = visible.every(id => basket.has(id));
+    visible.forEach(id => allSelected ? basket.delete(id) : basket.add(id));
+    saveBasket();
+    refreshBasketUI();
+  };
+  document.querySelector('#basket-clear-bar').onclick = () => {
+    basket.clear();
+    saveBasket();
+    refreshBasketUI();
+  };
   refreshStars();
+  refreshBasketUI();
   function filter() {
     favFilter.setAttribute('aria-pressed', String(onlyFavourites));
     const terms = normalize(search.value).trim().split(/\s+/);
@@ -1783,6 +1956,7 @@
     library.querySelectorAll('.group').forEach(el => el.hidden = !el.querySelector('.entry:not([hidden])'));
     document.querySelector('#count').textContent = n ? n + (n === 1 ? ' recipe' : ' recipes') : onlyFavourites && !favourites.size ? 'No favourites yet. Clear filters and tap a star to add one.' : 'No matches. Try another ingredient or clear the filters.';
     document.querySelector('#reset').hidden = !(onlyFavourites || search.value || group.value || time.value);
+    updateSelectVisible();
   }
   document.querySelector('.filters').hidden = false;
   search.oninput = group.onchange = time.onchange = filter;
@@ -3134,9 +3308,553 @@
   }
 };
   const shopGroups = {
-    walmart: 'Walmart', whole: 'Whole Foods', costco: 'Costco', wegmans: 'Wegmans',
-    home: 'At home', abc: 'Virginia ABC', order: 'Order ahead', brazil: 'Brazilian market',
-    asian: 'Asian market', braise: 'Fresh braise'
+    walmart: 'Walmart+', whole: 'Whole Foods', costco: 'Costco', wegmans: 'Wegmans',
+    brazil: 'Brazilian market', asian: 'Asian market', abc: 'Virginia ABC',
+    order: 'Order ahead', braise: 'Fresh braise', home: 'At home'
+  };
+  const storeOrder = ['walmart', 'whole', 'costco', 'wegmans', 'brazil', 'asian', 'abc', 'order', 'braise', 'home'];
+  function getRecipePlan(id) {
+    if (shoppingPlans[id]) return shoppingPlans[id];
+    const art = document.getElementById(id);
+    if (!art) return null;
+    const shop = art.querySelector('.shopping');
+    if (!shop) return null;
+    const plan = {};
+    shop.querySelectorAll('li[data-store]').forEach(li => {
+      const store = li.dataset.store;
+      if (!shopGroups[store]) return;
+      const text = (li.querySelector('span')?.textContent || li.textContent).trim();
+      if (!text) return;
+      (plan[store] = plan[store] || []).push(text);
+    });
+    return plan;
+  }
+  const fracMap = { '¼': 0.25, '½': 0.5, '¾': 0.75, '⅓': 1/3, '⅔': 2/3, '⅛': 0.125, '⅜': 0.375, '⅝': 0.625, '⅞': 0.875 };
+  function parseNum(str) {
+    if (!str) return null;
+    const s = str.trim();
+    if (fracMap[s]) return fracMap[s];
+    const m = s.match(/^(\d+(?:\.\d+)?)\s*([¼½¾⅓⅔⅛⅜⅝⅞])?$/);
+    if (!m) return null;
+    return parseFloat(m[1]) + (m[2] ? fracMap[m[2]] : 0);
+  }
+  function formatNum(n) {
+    if (!Number.isFinite(n)) return '';
+    const whole = Math.floor(n + 1e-6);
+    const rem = n - whole;
+    const table = [[0,''],[1/8,'⅛'],[1/4,'¼'],[1/3,'⅓'],[3/8,'⅜'],[1/2,'½'],[5/8,'⅝'],[2/3,'⅔'],[3/4,'¾'],[7/8,'⅞'],[1,'1']];
+    for (const [val, sym] of table) {
+      if (Math.abs(rem - val) < 0.03) {
+        if (val === 1) return String(whole + 1);
+        return (whole ? String(whole) : '') + sym || '0';
+      }
+    }
+    return String(Math.round(n * 10) / 10);
+  }
+  const unitAliases = {
+    lb: 'lb', lbs: 'lb', pound: 'lb', pounds: 'lb',
+    oz: 'oz', 'fl oz': 'fl oz', g: 'g', kg: 'kg', ml: 'ml',
+    cup: 'cup', cups: 'cup', tbsp: 'tbsp', tsp: 'tsp',
+    stick: 'stick', sticks: 'stick', clove: 'clove', cloves: 'clove',
+    bunch: 'bunch', bunches: 'bunch', sprig: 'sprig', sprigs: 'sprig',
+    can: 'can', cans: 'can', quart: 'quart', quarts: 'quart',
+    pint: 'pint', pints: 'pint', head: 'head', heads: 'head',
+    bulb: 'bulb', bulbs: 'bulb', slice: 'slice', slices: 'slice',
+    sheet: 'sheet', sheets: 'sheet', pack: 'pack', packs: 'pack',
+    jar: 'jar', jars: 'jar', bottle: 'bottle', bottles: 'bottle',
+    handful: 'handful', handfuls: 'handful'
+  };
+  const unitPlural = {
+    cup: 'cups', stick: 'sticks', clove: 'cloves', bunch: 'bunches', sprig: 'sprigs',
+    can: 'cans', quart: 'quarts', pint: 'pints', head: 'heads', bulb: 'bulbs',
+    slice: 'slices', sheet: 'sheets', pack: 'packs', jar: 'jars', bottle: 'bottles',
+    handful: 'handfuls'
+  };
+  const canonRules = [
+    [/^(garlic cloves?|cloves? garlic)$/, 'garlic-clove', 'garlic clove', 'garlic cloves'],
+    [/^(garlic bulbs?|whole garlic bulbs?)$/, 'garlic-bulb', 'garlic bulb', 'garlic bulbs'],
+    [/^(unsalted butter|butter|softened butter|plain unsalted butter|unsalted european butter|great value or other unsalted butter)$/, 'unsalted-butter', 'unsalted butter', 'unsalted butter'],
+    [/^(heavy cream|heavy whipping cream)$/, 'heavy-cream', 'heavy cream', 'heavy cream'],
+    [/^whole milk$/, 'whole-milk', 'whole milk', 'whole milk'],
+    [/^(parmesan|parmesan wedge|parmigiano reggiano|grated parmesan|freshly grated parmesan)$/, 'parmesan', 'Parmesan', 'Parmesan'],
+    [/^lemons?$/, 'lemon', 'lemon', 'lemons'],
+    [/^limes?$/, 'lime', 'lime', 'limes'],
+    [/^(yellow onions?|onions?)$/, 'yellow-onion', 'yellow onion', 'yellow onions'],
+    [/^red onions?$/, 'red-onion', 'red onion', 'red onions'],
+    [/^shallots?$/, 'shallot', 'shallot', 'shallots'],
+    [/^scallions?$/, 'scallion', 'scallion', 'scallions'],
+    [/^carrots?$/, 'carrot', 'carrot', 'carrots'],
+    [/^celery (stalks?|ribs?)$/, 'celery-stalk', 'celery stalk', 'celery stalks'],
+    [/^roma tomato(es)?$/, 'roma-tomato', 'Roma tomato', 'Roma tomatoes'],
+    [/^(cremini|cremini mushrooms?|baby bella mushrooms?|cremini or baby bella mushrooms?)$/, 'cremini', 'cremini mushrooms', 'cremini mushrooms'],
+    [/^(flat leaf parsley|italian parsley|parsley)$/, 'parsley', 'flat-leaf parsley', 'flat-leaf parsley'],
+    [/^(thyme|fresh thyme|thyme leaves|thyme sprigs?)$/, 'fresh-thyme', 'fresh thyme', 'fresh thyme'],
+    [/^(rosemary|fresh rosemary|rosemary sprigs?)$/, 'fresh-rosemary', 'fresh rosemary', 'fresh rosemary'],
+    [/^(eggs?|large eggs?)$/, 'egg', 'egg', 'eggs'],
+    [/^chicken breast cutlets?$/, 'chicken-breast-cutlets', 'chicken breast cutlets', 'chicken breast cutlets'],
+    [/^boneless skinless chicken thighs?$/, 'chicken-thighs', 'boneless skinless chicken thighs', 'boneless skinless chicken thighs'],
+    [/^low sodium chicken (stock|broth)$/, 'low-sodium-chicken-stock', 'low-sodium chicken stock', 'low-sodium chicken stock'],
+    [/^(unsalted chicken stock|premium unsalted chicken stock)$/, 'unsalted-chicken-stock', 'unsalted chicken stock', 'unsalted chicken stock'],
+    [/^unsalted beef stock$/, 'unsalted-beef-stock', 'unsalted beef stock', 'unsalted beef stock'],
+    [/^(tomato paste|double concentrated tomato paste)$/, 'tomato-paste', 'tomato paste', 'tomato paste'],
+    [/^(dijon|dijon mustard)$/, 'dijon', 'Dijon mustard', 'Dijon mustard'],
+    [/^dry white wine$/, 'dry-white-wine', 'dry white wine', 'dry white wine'],
+    [/^dry red wine$/, 'dry-red-wine', 'dry red wine', 'dry red wine'],
+    [/^(olive oil|extra virgin olive oil)$/, 'olive-oil', 'olive oil', 'olive oil'],
+    [/^(neutral oil|oil)$/, 'neutral-oil', 'neutral oil', 'neutral oil'],
+    [/^avocado oil$/, 'avocado-oil', 'avocado oil', 'avocado oil'],
+    [/^(fine salt|fine sea salt)$/, 'fine-salt', 'fine salt', 'fine salt'],
+    [/^kosher salt$/, 'kosher-salt', 'kosher salt', 'kosher salt'],
+    [/^(black pepper|black peppercorns)$/, 'black-pepper', 'black pepper', 'black pepper'],
+    [/^smoked paprika$/, 'smoked-paprika', 'smoked paprika', 'smoked paprika'],
+    [/^(sweet paprika|paprika)$/, 'sweet-paprika', 'sweet paprika', 'sweet paprika'],
+    [/^garlic powder$/, 'garlic-powder', 'garlic powder', 'garlic powder'],
+    [/^onion powder$/, 'onion-powder', 'onion powder', 'onion powder'],
+    [/^dried thyme$/, 'dried-thyme', 'dried thyme', 'dried thyme'],
+    [/^dried oregano$/, 'dried-oregano', 'dried oregano', 'dried oregano'],
+    [/^cayenne$/, 'cayenne', 'cayenne', 'cayenne'],
+    [/^all purpose flour$/, 'ap-flour', 'all-purpose flour', 'all-purpose flour'],
+    [/^cornstarch$/, 'cornstarch', 'cornstarch', 'cornstarch'],
+    [/^sour cream$/, 'sour-cream', 'sour cream', 'sour cream'],
+    [/^red bell peppers?$/, 'red-bell-pepper', 'red bell pepper', 'red bell peppers'],
+    [/^(yukon gold potatoes|yukon gold or yellow potatoes)$/, 'yukon-gold', 'Yukon Gold potatoes', 'Yukon Gold potatoes'],
+    [/^gruyere$/, 'gruyere', 'Gruyère', 'Gruyère'],
+    [/^dried porcini$/, 'dried-porcini', 'dried porcini', 'dried porcini'],
+    [/^(panko|japanese panko|plain japanese panko)$/, 'panko', 'Japanese panko', 'Japanese panko'],
+    [/^bay lea(f|ves)$/, 'bay-leaf', 'bay leaf', 'bay leaves'],
+    [/^white pepper$/, 'white-pepper', 'white pepper', 'white pepper'],
+    [/^rice vinegar$/, 'rice-vinegar', 'rice vinegar', 'rice vinegar'],
+    [/^red wine vinegar$/, 'red-wine-vinegar', 'red wine vinegar', 'red wine vinegar'],
+    [/^worcestershire sauce$/, 'worcestershire', 'Worcestershire sauce', 'Worcestershire sauce'],
+    [/^cognac$/, 'cognac', 'Cognac', 'Cognac']
+  ];
+  function canonicalizeName(raw) {
+    let s = raw.replace(/\([^)]*\)/g, '').replace(/·.*$/, '').replace(/—.*$/, '').replace(/\.\s.*$/, '');
+    s = s.replace(/,\s*(ideally|for|about|finely|chopped|minced|grated|softened|divided|optional|thawed|trimmed|peeled|drained|plus|use|skip|if needed|including).*$/i, '');
+    s = s.replace(/\b(plus\s+(extra|more|pasta\b.*|a\s+pinch.*)$)/i, '');
+    s = normalize(s).replace(/[^\w\s]/g, ' ').replace(/\s+/g, ' ').trim();
+    s = s.replace(/^(large|medium|small|fresh|raw|plain|packed|softened|finely grated|chopped|minced|whole(?!\s+(milk|chicken|beef|black|clove)))\s+/g, '');
+    s = s.replace(/^(large|medium|small|fresh|raw|plain)\s+/g, '').trim();
+    for (const [re, key, sg, pl] of canonRules) {
+      if (re.test(s)) return { key, singular: sg, plural: pl };
+    }
+    const cleanDisplay = raw.replace(/\([^)]*\)/g, '').replace(/·.*$/, '').trim();
+    return { key: s || normalize(raw), singular: cleanDisplay, plural: cleanDisplay };
+  }
+  const numPat = '(\\d+(?:\\.\\d+)?(?:\\s*[¼½¾⅓⅔⅛⅜⅝⅞])?|[¼½¾⅓⅔⅛⅜⅝⅞])';
+  const unitPat = '(fl\\s+oz|lbs?|pounds?|oz|kg|g|ml|cups?|tbsp|tsp|sticks?|cloves?|bunche?s?|sprigs?|cans?|quarts?|pints?|heads?|bulbs?|slices?|sheets?|packs?|jars?|bottles?|handfuls?)';
+  const leadQtyRe = new RegExp('^' + numPat + '(?:\\s*[–-]\\s*' + numPat + ')?\\s*(?:' + unitPat + '\\b)?\\s*(.+)$', 'i');
+  const qtyChunkRe = new RegExp('^' + numPat + '(?:\\s*[–-]\\s*' + numPat + ')?\\s*(?:' + unitPat + '\\b)?(.*)$', 'i');
+  function parseIngredient(raw) {
+    const text = raw.trim();
+    let min = null, max = null, unit = '', rest = text, extraParts = [];
+    const m = text.match(leadQtyRe);
+    if (m) {
+      min = parseNum(m[1]);
+      max = m[2] ? parseNum(m[2]) : min;
+      unit = m[3] ? (unitAliases[m[3].toLowerCase().replace(/\s+/g, ' ')] || m[3].toLowerCase()) : '';
+      rest = m[4].trim();
+      if (/^×\s*/.test(rest)) {
+        min = max = null; unit = ''; rest = text;
+      }
+    } else {
+      const comma = text.match(/^([^,]+),\s*(.+)$/);
+      if (comma) {
+        const right = comma[2].trim();
+        const qm = right.match(qtyChunkRe);
+        if (qm && parseNum(qm[1]) !== null) {
+          min = parseNum(qm[1]);
+          max = qm[2] ? parseNum(qm[2]) : min;
+          unit = qm[3] ? (unitAliases[qm[3].toLowerCase().replace(/\s+/g, ' ')] || qm[3].toLowerCase()) : '';
+          rest = comma[1].trim();
+          const tail = (qm[4] || '').trim();
+          const plusM = tail.match(/^plus\s+(.+)$/i);
+          if (plusM) {
+            const pm = plusM[1].match(qtyChunkRe);
+            if (pm && parseNum(pm[1]) !== null) {
+              const pMin = parseNum(pm[1]);
+              const pMax = pm[2] ? parseNum(pm[2]) : pMin;
+              const pUnit = pm[3] ? (unitAliases[pm[3].toLowerCase().replace(/\s+/g, ' ')] || pm[3].toLowerCase()) : '';
+              extraParts.push({ min: pMin, max: pMax, unit: pUnit });
+            }
+          }
+        }
+      }
+    }
+    const canon = canonicalizeName(rest);
+    if (canon.key === 'garlic-clove' && !unit && min !== null) unit = 'clove';
+    if (canon.key === 'fresh-thyme' && unit === 'sprig') {
+      return { raw: text, min, max, unit: 'sprig', extraParts, canon };
+    }
+    return { raw: text, min, max, unit, extraParts, canon };
+  }
+  function formatQtyRange(min, max, unit, canon) {
+    const q = Math.abs(min - max) < 1e-6 ? formatNum(min) : formatNum(min) + '–' + formatNum(max);
+    if (!unit) return q;
+    const isPlural = max > 1.001;
+    const u = isPlural && unitPlural[unit] ? unitPlural[unit] : unit;
+    if (canon?.key === 'garlic-clove' && unit === 'clove') return q;
+    return q + ' ' + u;
+  }
+  function combineGroup(entries) {
+    if (entries.length === 1) {
+      return { text: entries[0].raw, recipes: [entries[0].recipe] };
+    }
+    const recipes = [...new Set(entries.map(e => e.recipe))];
+    const canon = entries[0].canon;
+    const buckets = new Map();
+    const unparsed = [];
+    const addAmount = (u, mn, mx) => {
+      const cur = buckets.get(u) || { min: 0, max: 0 };
+      cur.min += mn; cur.max += mx;
+      buckets.set(u, cur);
+    };
+    for (const e of entries) {
+      if (e.min === null) {
+        unparsed.push(e.raw);
+      } else {
+        addAmount(e.unit, e.min, e.max);
+        for (const ep of e.extraParts || []) addAmount(ep.unit, ep.min, ep.max);
+      }
+    }
+    // Convert tsp <-> tbsp when combined
+    if (buckets.has('tsp') && buckets.has('tbsp')) {
+      const t = buckets.get('tsp');
+      const tb = buckets.get('tbsp');
+      const totalTspMin = tb.min * 3 + t.min;
+      const totalTspMax = tb.max * 3 + t.max;
+      buckets.delete('tsp');
+      buckets.set('tbsp', { min: totalTspMin / 3, max: totalTspMax / 3 });
+    }
+    // Convert stick <-> tbsp for butter
+    if (canon.key === 'unsalted-butter' && buckets.has('stick') && buckets.has('tbsp')) {
+      const st = buckets.get('stick');
+      const tb = buckets.get('tbsp');
+      buckets.delete('stick');
+      buckets.set('tbsp', { min: tb.min + st.min * 8, max: tb.max + st.max * 8 });
+    }
+    // Convert tbsp <-> cup when combined (except butter which reads nicer in tbsp/sticks)
+    if (canon.key !== 'unsalted-butter' && buckets.has('tbsp') && buckets.has('cup')) {
+      const tb = buckets.get('tbsp');
+      const cp = buckets.get('cup');
+      buckets.delete('tbsp');
+      buckets.set('cup', { min: cp.min + tb.min / 16, max: cp.max + tb.max / 16 });
+    }
+    // Convert oz <-> lb when combined
+    if (buckets.has('oz') && buckets.has('lb')) {
+      const oz = buckets.get('oz');
+      const lb = buckets.get('lb');
+      buckets.delete('oz');
+      buckets.set('lb', { min: lb.min + oz.min / 16, max: lb.max + oz.max / 16 });
+    }
+    // Promote >= 16 oz to lb
+    if (buckets.has('oz')) {
+      const oz = buckets.get('oz');
+      if (oz.min >= 16) {
+        buckets.delete('oz');
+        buckets.set('lb', { min: oz.min / 16, max: oz.max / 16 });
+      }
+    }
+    // Promote >= 3 tsp to tbsp
+    if (buckets.has('tsp')) {
+      const t = buckets.get('tsp');
+      if (t.min >= 3) {
+        buckets.delete('tsp');
+        buckets.set('tbsp', { min: t.min / 3, max: t.max / 3 });
+      }
+    }
+    const formatTbsp = (min, max) => {
+      if (Math.abs(min - max) < 1e-6 && Math.abs((min * 3) - Math.round(min * 3)) < 0.05 && (Math.round(min * 3) % 3) !== 0 && Math.abs((min * 4) - Math.round(min * 4)) > 0.05) {
+        const wholeTbsp = Math.floor(min + 1e-6);
+        const remTsp = Math.round((min - wholeTbsp) * 3);
+        return (wholeTbsp ? wholeTbsp + ' tbsp + ' : '') + remTsp + ' tsp';
+      }
+      return formatQtyRange(min, max, 'tbsp', canon);
+    };
+    const parts = [];
+    let maxVal = 0;
+    let onlyUnitless = buckets.size === 1 && buckets.has('');
+    for (const [u, { min, max }] of buckets) {
+      maxVal = Math.max(maxVal, max);
+      if (u === 'tbsp' && canon.key === 'unsalted-butter' && min >= 8) {
+        const roundedSticksMin = Math.round((min / 8) * 4) / 4;
+        const roundedSticksMax = Math.round((max / 8) * 4) / 4;
+        const sticks = formatNum(roundedSticksMin) + (Math.abs(roundedSticksMin - roundedSticksMax) > 1e-6 ? '–' + formatNum(roundedSticksMax) : '');
+        const stickWord = roundedSticksMax > 1.001 ? 'sticks' : 'stick';
+        const approx = Math.abs(min / 8 - roundedSticksMin) > 0.03 ? 'about ' : '';
+        parts.push(formatTbsp(min, max) + ' (' + approx + sticks + ' ' + stickWord + ')');
+      } else if (u === 'tbsp') {
+        parts.push(formatTbsp(min, max));
+      } else {
+        parts.push(formatQtyRange(min, max, u, canon));
+      }
+    }
+    const label = (onlyUnitless || canon.key === 'garlic-clove') && maxVal <= 1.001 ? canon.singular : (maxVal > 1.001 ? canon.plural : canon.singular);
+    let combined = '';
+    if (parts.length) combined = parts.join(' + ') + ' ' + label;
+    if (unparsed.length) {
+      const uniq = [...new Set(unparsed)];
+      combined = combined ? combined + ' (+ ' + uniq.join('; ') + ')' : uniq.join(' + ');
+    }
+    return { text: combined, recipes };
+  }
+  function aggregateBasket(ids) {
+    const byStore = new Map();
+    const linksMap = new Map();
+    for (const id of ids) {
+      const plan = getRecipePlan(id);
+      if (!plan) continue;
+      const name = recipeTitle(id);
+      for (const store of storeOrder) {
+        if (!Array.isArray(plan[store])) continue;
+        if (!byStore.has(store)) byStore.set(store, new Map());
+        const map = byStore.get(store);
+        for (const raw of plan[store]) {
+          const parsed = parseIngredient(raw);
+          parsed.recipe = name;
+          const key = parsed.canon.key;
+          if (!map.has(key)) map.set(key, []);
+          map.get(key).push(parsed);
+        }
+      }
+      for (const [lname, url] of plan.links || []) {
+        if (!linksMap.has(url)) linksMap.set(url, lname);
+      }
+    }
+    const result = [];
+    for (const store of storeOrder) {
+      const map = byStore.get(store);
+      if (!map || !map.size) continue;
+      const merged = [];
+      for (const [key, entries] of map) {
+        const item = combineGroup(entries);
+        item.key = store + ':' + key;
+        item.store = store;
+        merged.push(item);
+      }
+      result.push({ store, label: shopGroups[store], items: merged });
+    }
+    return { stores: result, links: [...linksMap.entries()].map(([url, name]) => [name, url]) };
+  }
+  let basketView = 'all';
+  let lastAggregated = { stores: [], links: [] };
+  function readBasketChecks() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(basketCheckKey) || '[]');
+      return new Set(Array.isArray(saved) ? saved : []);
+    } catch { return new Set(); }
+  }
+  function saveBasketChecks(set) {
+    try { localStorage.setItem(basketCheckKey, JSON.stringify([...set])); return true; }
+    catch { return false; }
+  }
+  function copyText(text, button, defaultLabel) {
+    const done = () => {
+      button.textContent = 'Copied!';
+      setTimeout(() => { button.textContent = defaultLabel; }, 1600);
+    };
+    if (navigator.clipboard?.writeText) {
+      navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done));
+    } else {
+      fallbackCopy(text, done);
+    }
+  }
+  function fallbackCopy(text, done) {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.append(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch {}
+    ta.remove();
+    done();
+  }
+  function formatCopyText(filterStore) {
+    const checks = readBasketChecks();
+    const names = [...basket].map(recipeTitle);
+    const lines = ['Grocery list (' + names.length + (names.length === 1 ? ' recipe' : ' recipes') + ')', 'Recipes: ' + names.join(', '), ''];
+    let added = 0;
+    for (const group of lastAggregated.stores) {
+      if (filterStore !== 'all' && group.store !== filterStore) continue;
+      const unchecked = group.items.filter(it => !checks.has(it.key));
+      if (!unchecked.length) continue;
+      lines.push(group.store === 'home' ? 'Check at home first' : group.label);
+      for (const it of unchecked) {
+        lines.push('- [ ] ' + it.text);
+        added++;
+      }
+      lines.push('');
+    }
+    if (!added) return 'All items in this view are checked off.';
+    return lines.join('\n').trim();
+  }
+  function renderGroceryList() {
+    const ids = [...basket];
+    const chips = document.querySelector('#basket-chips');
+    const empty = document.querySelector('#basket-empty');
+    const content = document.querySelector('#basket-content');
+    const toolbar = document.querySelector('#basket-toolbar');
+    const meta = document.querySelector('#basket-meta');
+    const copyBtn = document.querySelector('#copy-basket');
+    const printBtn = document.querySelector('#print-basket');
+    chips.innerHTML = '';
+    if (!ids.length) {
+      empty.hidden = false;
+      content.hidden = true;
+      toolbar.hidden = true;
+      copyBtn.disabled = true;
+      printBtn.disabled = true;
+      meta.textContent = 'No recipes selected yet.';
+      return;
+    }
+    empty.hidden = true;
+    content.hidden = false;
+    toolbar.hidden = false;
+    copyBtn.disabled = false;
+    printBtn.disabled = false;
+    meta.textContent = ids.length + (ids.length === 1 ? ' recipe selected' : ' recipes selected') + ' · Quantities are automatically combined across recipes.';
+    for (const id of ids) {
+      const chip = document.createElement('span');
+      chip.className = 'basket-chip';
+      const a = document.createElement('a');
+      a.href = '#' + id;
+      a.textContent = recipeTitle(id);
+      const rm = document.createElement('button');
+      rm.type = 'button';
+      rm.setAttribute('aria-label', 'Remove ' + recipeTitle(id));
+      rm.textContent = '×';
+      rm.onclick = () => toggleBasket(id);
+      chip.append(a, rm);
+      chips.append(chip);
+    }
+    lastAggregated = aggregateBasket(ids);
+    const availableStores = lastAggregated.stores.map(s => s.store);
+    if (basketView !== 'all' && !availableStores.includes(basketView)) basketView = 'all';
+    const storesBar = document.querySelector('#basket-stores');
+    storesBar.innerHTML = '';
+    const totalCount = lastAggregated.stores.reduce((sum, s) => sum + s.items.length, 0);
+    const allBtn = document.createElement('button');
+    allBtn.type = 'button';
+    allBtn.dataset.view = 'all';
+    allBtn.textContent = 'All (' + totalCount + ')';
+    allBtn.setAttribute('aria-pressed', String(basketView === 'all'));
+    storesBar.append(allBtn);
+    for (const sg of lastAggregated.stores) {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.dataset.view = sg.store;
+      b.textContent = sg.label + ' (' + sg.items.length + ')';
+      b.setAttribute('aria-pressed', String(basketView === sg.store));
+      storesBar.append(b);
+    }
+    const checks = readBasketChecks();
+    const sections = document.querySelector('#basket-sections');
+    sections.innerHTML = '';
+    for (const sg of lastAggregated.stores) {
+      const sec = document.createElement('section');
+      sec.dataset.store = sg.store;
+      sec.hidden = basketView !== 'all' && basketView !== sg.store;
+      const head = document.createElement('div');
+      head.className = 'store-head';
+      const h3 = document.createElement('h3');
+      h3.textContent = (sg.store === 'home' ? 'Check at home first' : sg.label) + ' (' + sg.items.length + ')';
+      const copyStoreBtn = document.createElement('button');
+      copyStoreBtn.type = 'button';
+      copyStoreBtn.className = 'no-print';
+      const copyStoreLabel = 'Copy ' + sg.label;
+      copyStoreBtn.textContent = copyStoreLabel;
+      copyStoreBtn.onclick = () => copyText(formatCopyText(sg.store), copyStoreBtn, copyStoreLabel);
+      head.append(h3, copyStoreBtn);
+      const ul = document.createElement('ul');
+      ul.className = 'check';
+      for (const item of sg.items) {
+        const li = document.createElement('li');
+        li.dataset.store = sg.store;
+        const label = document.createElement('label');
+        const box = document.createElement('input');
+        box.type = 'checkbox';
+        box.dataset.itemKey = item.key;
+        box.checked = checks.has(item.key);
+        const body = document.createElement('span');
+        body.className = 'item-body';
+        const txt = document.createElement('span');
+        txt.className = 'item-text';
+        txt.textContent = item.text;
+        body.append(txt);
+        if (ids.length > 1 || item.recipes.length > 1) {
+          const from = document.createElement('small');
+          from.className = 'item-from';
+          from.textContent = item.recipes.join(' · ');
+          body.append(from);
+        }
+        label.append(box, body);
+        li.append(label);
+        ul.append(li);
+      }
+      sec.append(head, ul);
+      sections.append(sec);
+    }
+    const linksEl = document.querySelector('#basket-links');
+    linksEl.innerHTML = '';
+    if (lastAggregated.links.length) {
+      linksEl.textContent = 'Helpful product links';
+      for (const [name, url] of lastAggregated.links) {
+        const a = document.createElement('a');
+        a.href = url;
+        a.textContent = name;
+        linksEl.append(' · ', a);
+      }
+    }
+    updateBasketStatus();
+  }
+  function updateBasketStatus() {
+    const boxes = [...document.querySelectorAll('#basket-sections input[type=checkbox]')];
+    const visible = boxes.filter(b => !b.closest('section').hidden);
+    const checkedVisible = visible.filter(b => b.checked).length;
+    const anyChecked = boxes.some(b => b.checked);
+    const checks = readBasketChecks();
+    boxes.forEach(b => {
+      if (b.checked) checks.add(b.dataset.itemKey);
+      else checks.delete(b.dataset.itemKey);
+    });
+    const saved = saveBasketChecks(checks);
+    const status = document.querySelector('#basket-status');
+    status.textContent = checkedVisible + ' of ' + visible.length + ' checked · ' + (saved ? 'Saved here' : 'This visit only');
+    document.querySelector('#basket-reset-checks').disabled = !anyChecked;
+  }
+  document.querySelector('#basket-stores').addEventListener('click', e => {
+    const btn = e.target.closest('button');
+    if (!btn) return;
+    basketView = btn.dataset.view;
+    document.querySelectorAll('#basket-stores button').forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+    document.querySelectorAll('#basket-sections section').forEach(sec => {
+      sec.hidden = basketView !== 'all' && sec.dataset.store !== basketView;
+    });
+    updateBasketStatus();
+  });
+  document.querySelector('#basket-sections').addEventListener('change', updateBasketStatus);
+  document.querySelector('#basket-reset-checks').onclick = () => {
+    if (confirm('Clear all grocery checks for your combined list on this device?')) {
+      document.querySelectorAll('#basket-sections input[type=checkbox]').forEach(b => b.checked = false);
+      updateBasketStatus();
+    }
+  };
+  document.querySelector('#copy-basket').onclick = e => copyText(formatCopyText(basketView), e.currentTarget, 'Copy list');
+  document.querySelector('#print-basket').onclick = () => window.print();
+  const addFavsToBasket = () => {
+    items.filter(el => favourites.has(el.dataset.key)).forEach(el => basket.add(el.dataset.key));
+    saveBasket();
+    refreshBasketUI();
+    renderGroceryList();
+  };
+  document.querySelector('#basket-add-favs').onclick = addFavsToBasket;
+  document.querySelector('#basket-load-favs-empty').onclick = addFavsToBasket;
+  document.querySelector('#basket-clear-all').onclick = () => {
+    basket.clear();
+    saveBasket();
+    refreshBasketUI();
+    renderGroceryList();
   };
   function buildList(article, plan) {
     const panel = document.createElement('details');
@@ -3150,7 +3868,7 @@
     stores.className = 'stores no-print';
     stores.setAttribute('role', 'group');
     stores.setAttribute('aria-label', 'Filter grocery checklist');
-    const groups = Object.keys(plan).filter(id => shopGroups[id]);
+    const groups = storeOrder.filter(id => Array.isArray(plan[id]) && plan[id].length);
     for (const id of ['all', ...groups]) {
       const button = document.createElement('button');
       button.dataset.view = id;
@@ -3181,7 +3899,7 @@
       foot.append(' · ',link);
     }
     panel.append(foot);
-    article.querySelector('.fav-choice').after(panel);
+    (article.querySelector('.recipe-actions') || article.querySelector('.fav-choice')).after(panel);
   }
   document.querySelectorAll('#eve-prep input, .cook-steps input, #dinner-check input').forEach(box => {
     const key = (box.closest('.cook-steps, #dinner-check') ? 'recipes:2026:dec24:' : 'recipes:2026:dec23:') + box.dataset.prep;
@@ -3197,6 +3915,11 @@
     library.hidden = !!active;
     articles.forEach(a => a.hidden = a !== active);
     document.title = (active ? active.querySelector('h2').textContent : 'Recipes') + ' — Eric Connelly';
+    if (active === groceryArticle) {
+      renderGroceryList();
+      window.scrollTo(0, 0);
+      return;
+    }
     if (active && !active.dataset.ready) {
       active.dataset.ready = 'true';
       const plan = shoppingPlans[active.id];
