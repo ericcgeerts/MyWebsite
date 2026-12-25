@@ -2104,7 +2104,7 @@ const sourceBadge=s=>{
 const calm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
 const small=()=>innerWidth<=820;
 
-fetch('/family-tree/people.json?v=46',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
+fetch('/family-tree/people.json?v=47',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
   const by=Object.fromEntries(d.people.map(p=>[p.id,p]));
   const box=$('#scroll'),tree=$('#tree'),panel=$('#panel'),map=$('#map'),mapWrap=$('#mapWrap'),scrim=$('#scrim');
   const gens=d.people.map(p=>p.gen);
@@ -2989,7 +2989,7 @@ fetch('/family-tree/people.json?v=46',{cache:'no-cache'}).then(r=>{if(!r.ok)thro
       c3.append(c3h);
       const tGrid=el('div','story-threads');
       const threads=[
-        ['var(--connelly)','August 15, Three Times Over','John and Margaret Connelly stepped ashore in Quebec on August 15, 1920. Eleven years to the day later — August 15, 1931 — their youngest son Larry was born in Toronto. Thirty-six years after that, on August 15, 1967, EM Plastic was incorporated on Larry’s birthday.'],
+        ['var(--connelly)','August 15, Three Times Over','John and Margaret Connelly stepped ashore in Quebec on August 15, 1920. Eleven years to the day later — August 15, 1931 — their son Larry was born in Toronto. Thirty-six years after that, on August 15, 1967, EM Plastic was incorporated on Larry’s birthday.'],
         ['var(--lemee)','Toronto, 1943–1945','While Alphonse LeMee served overseas, Ila raised Eleanor and Ronald at 681 Old Weston Road as sixty-six-year-old Elijah Rowntree walked up the block to work at York Arsenals. Downtown at 10 Brant Place, John Connelly riveted D-Day minesweepers in 1943 and printed silk-screen displays at Holland & Neil in 1944 — foreshadowing Larry’s career in signs and plastics.'],
         ['var(--geerts)','From Old Weston Road to Weston','Long before Larry and Eleanor married, Ila’s grandfather David Rowntree farmed ninety acres along Old Weston Road and helped shape Weston — the very neighbourhood where Larry later spent twenty-seven years at 78 Coral Gable Drive right beside Toronto’s 300-year-old Heritage Red Oak.']
       ];
