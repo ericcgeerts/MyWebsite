@@ -2151,7 +2151,7 @@
       "id": "john-connelly-sr",
       "name": "John Connelly",
       "relation": "3x great-grandfather",
-      "tag": "Blackfriars, Glasgow",
+      "tag": "Irish roots · Glasgow",
       "dates": "Born c. 1847",
       "line": "connelly",
       "x": 202,
@@ -2174,6 +2174,7 @@
       "born": "c. 1847",
       "died": "",
       "countries": [
+        "IE",
         "SC"
       ],
       "images": [
@@ -2188,14 +2189,14 @@
       "id": "bridget-connelly",
       "name": "Bridget Connelly",
       "relation": "3x great-grandmother",
-      "tag": "Raised grandson John",
+      "tag": "Irish roots · raised John",
       "dates": "Born c. 1845",
       "line": "connelly",
       "x": 410,
       "gen": -5,
       "status": "confirmed",
       "living": false,
-      "note": "Born around 1845 to 1847, Bridget raised her children Francis and Ellen alongside her husband John in Glasgow — living first on South Wellington Street and Urie’s Row in South Side Hutchesontown in 1881 before moving north of the Clyde to a compact Blackfriars block along Gallowgate, Graeme Street, and McFarlane Street, one block south of the busy College Goods Station. There, in 1891, she and John shared their home with eleven-year-old Ellen, twenty-four-year-old Francis, Francis’s nineteen-year-old bride Alice Logan, and their two-year-old grandson John.\n\nWhen tragedy struck again and again — losing Francis at twenty-six in 1893, losing her husband John, and seeing young widow Alice remarry in 1897 — Bridget stepped forward with quiet devotion. In 1901, at fifty-six, she headed a household on the Moir Street and London Street block just around the corner from St. Alphonsus’ Catholic Church and School, living with her twenty-one-year-old daughter Ellen while raising twelve-year-old grandson John and eight-year-old Rose Ann Connelly through the hardest years of John’s childhood.\n\nRemarkably, Glasgow’s 1911 census and 1913–14 Valuation Roll trace Bridget into her late sixties still anchored at the heart of the old city: renting a £7 5s flat at 79 Bell Street right beside the bustling Glasgow Fruit Bazaar, surrounded by bazaar hawkers, carters, and porters — and literally a two-minute walk across Trongate from newly married grandson John, Margaret, and baby John. In 1913, young Rose Ann — who had grown up beside John under Bridget’s roof — married John Quin Whitelaw, a hawker living two doors away on the very same 79 Bell Street stair.",
+      "note": "Born around 1845 to 1847, Bridget arrived in Glasgow with her husband John between 1871 and 1880 — part of the Irish Catholic migration to the Clyde — raising their children Francis and Ellen — living first on South Wellington Street and Urie’s Row in South Side Hutchesontown in 1881 before moving north of the Clyde to a compact Blackfriars block along Gallowgate, Graeme Street, and McFarlane Street, one block south of the busy College Goods Station. There, in 1891, she and John shared their home with eleven-year-old Ellen, twenty-four-year-old Francis, Francis’s nineteen-year-old bride Alice Logan, and their two-year-old grandson John.\n\nWhen tragedy struck again and again — losing Francis at twenty-six in 1893, losing her husband John, and seeing young widow Alice remarry in 1897 — Bridget stepped forward with quiet devotion. In 1901, at fifty-six, she headed a household on the Moir Street and London Street block just around the corner from St. Alphonsus’ Catholic Church and School, living with her twenty-one-year-old daughter Ellen while raising twelve-year-old grandson John and eight-year-old Rose Ann Connelly through the hardest years of John’s childhood.\n\nRemarkably, Glasgow’s 1911 census and 1913–14 Valuation Roll trace Bridget into her late sixties still anchored at the heart of the old city: renting a £7 5s flat at 79 Bell Street right beside the bustling Glasgow Fruit Bazaar, surrounded by bazaar hawkers, carters, and porters — and literally a two-minute walk across Trongate from newly married grandson John, Margaret, and baby John. In 1913, young Rose Ann — who had grown up beside John under Bridget’s roof — married John Quin Whitelaw, a hawker living two doors away on the very same 79 Bell Street stair.",
       "sources": [
         "sp_jcsr_81h",
         "sp_ec_80b",
@@ -2222,6 +2223,7 @@
         }
       ],
       "countries": [
+        "IE",
         "SC"
       ]
     },
@@ -2489,14 +2491,14 @@
       "id": "francis-connelly",
       "name": "Francis Connelly",
       "relation": "2x great-grandfather",
-      "tag": "Blackfriars, Glasgow",
+      "tag": "Irish-Glasgow · Blackfriars",
       "dates": "c. 1866–1893",
       "line": "connelly",
       "x": 306,
       "gen": -4,
       "status": "confirmed",
       "living": false,
-      "note": "Born around 1866 or 1867 to John and Bridget Connelly, Francis grew up in Glasgow alongside his much younger sister Ellen, living on South Wellington Street and Urie’s Row in South Side Hutchesontown as a teenager in 1881 before the family settled north of the Clyde on the Gallowgate, Graeme Street, and McFarlane Street block in Blackfriars — one block south of College Goods Station and just around the corner from St. Alphonsus’ Catholic Church. In 1888 he married seventeen-year-old Alice Logan in Calton, and the next year they welcomed their son John in Blackfriars — where, in 1891, young Francis, Alice, and two-year-old John all lived right under his parents’ roof with John, Bridget, and eleven-year-old Ellen.\n\nThe very year Francis and Alice wed, Glasgow’s chief medical officer delivered a famous lecture titled Life in One Room, warning that overcrowding in the city’s oldest tenements was cutting working lives terribly short. Blackfriars was one of the hardest-hit wards in Glasgow: many flats were “ticketed houses,” with small tin plates nailed to their doors fixing the legal number of sleepers and letting inspectors knock at any hour of the night. City health figures from the era show Blackfriars carried more than triple the death rate of wealthy Kelvinside, with lung illnesses claiming nearly a third of all lives, infectious fevers running seven times higher, and fewer than one in five residents living past sixty. Francis paid that steep price himself, dying in Blackfriars in 1893 at just twenty-six — leaving twenty-one-year-old Alice widowed and four-year-old John to grow up without his father.",
+      "note": "Born around 1866 or 1867 to John and Bridget Connelly before the family settled in Scotland, Francis grew up in Glasgow’s Irish Catholic working-class East End alongside his much younger sister Ellen, living on South Wellington Street and Urie’s Row in South Side Hutchesontown as a teenager in 1881 before the family settled north of the Clyde on the Gallowgate, Graeme Street, and McFarlane Street block in Blackfriars — one block south of College Goods Station and just around the corner from St. Alphonsus’ Catholic Church. In 1888 he married seventeen-year-old Alice Logan in Calton, and the next year they welcomed their son John in Blackfriars — where, in 1891, young Francis, Alice, and two-year-old John all lived right under his parents’ roof with John, Bridget, and eleven-year-old Ellen.\n\nThe very year Francis and Alice wed, Glasgow’s chief medical officer delivered a famous lecture titled Life in One Room, warning that overcrowding in the city’s oldest tenements was cutting working lives terribly short. Blackfriars was one of the hardest-hit wards in Glasgow: many flats were “ticketed houses,” with small tin plates nailed to their doors fixing the legal number of sleepers and letting inspectors knock at any hour of the night. City health figures from the era show Blackfriars carried more than triple the death rate of wealthy Kelvinside, with lung illnesses claiming nearly a third of all lives, infectious fevers running seven times higher, and fewer than one in five residents living past sixty. Francis paid that steep price himself, dying in Blackfriars in 1893 at just twenty-six — leaving twenty-one-year-old Alice widowed and four-year-old John to grow up without his father.",
       "sources": [
         "sp_jcsr_81h",
         "sp_fc_al_m",
@@ -2515,6 +2517,7 @@
       "born": "c. 1866–1867",
       "died": "1893, Blackfriars, Glasgow, Scotland",
       "countries": [
+        "IE",
         "SC"
       ],
       "images": [
@@ -2536,7 +2539,7 @@
       "gen": -4,
       "status": "confirmed",
       "living": false,
-      "note": "Born on September 12, 1871 in Glasgow’s High Church district to carter Charles Logan and seamstress Rose Ann Quigley, Alice grew up in Calton surrounded by her younger brothers and sisters Charles, Mary, Hugh, and Sarah. At just seventeen, she married Francis Connelly in Calton in 1888, and the following year welcomed their son John in Blackfriars, where the young couple lived under Francis’s parents’ roof in 1891.\n\nHeartbreak arrived barely two years later: Francis died in Blackfriars in 1893 at twenty-six, leaving Alice widowed at twenty-one with a four-year-old son. Showing quiet resilience, she rebuilt her life and married James Clegg in Dennistoun in 1897 (while young John was lovingly raised nearby in Blackfriars by his grandmother Bridget Connelly and aunt Ellen). Alice and James welcomed two sons in Calton — Hugh Hackett Clegg in 1905 and baby James Thomas Clegg in 1907, who sadly died in infancy that same year — and were raising six-year-old Hugh together in Calton in 1911. Even after Alice’s early passing, Hugh stayed rooted in central Glasgow — living in Blythswood at age sixteen in 1921, the very same downtown district where his older half-brother John Connelly had started his own young family ten years earlier.\n\nAlice spent her final chapter in Springburn, where she died in 1913 at forty. By then, Springburn had grown from a small weaving hamlet into Scotland’s roaring “railway metropolis” — home to four colossal locomotive complexes: the Caledonian Railway’s St Rollox works, the North British Railway’s Cowlairs works at the top of the steep cable-hauled incline out of Queen Street, and the giant Hyde Park and Atlas plants. After Glasgow’s private engine-makers merged in 1903 into the North British Locomotive Company — the largest locomotive builder in Europe and the British Empire, employing 8,000 workers — newly built steam engines bound for India, Africa, Australia, and South America rumbled slowly down Springburn’s cobbled streets behind heavy traction engines on their way to the Clyde docks, a thunderous backdrop to Alice’s final years.",
+      "note": "Born on September 12, 1871 in Glasgow’s High Church district to carter Charles Logan and seamstress Rose Ann Quigley — bringing genuine multi-generation Scottish Glasgow roots through her Logan, Robb, Robertson, and Ogilvie forebears alongside the Irish Catholic Quigleys, Alice grew up in Calton surrounded by her younger brothers and sisters Charles, Mary, Hugh, and Sarah. At just seventeen, she married Francis Connelly in Calton in 1888, and the following year welcomed their son John in Blackfriars, where the young couple lived under Francis’s parents’ roof in 1891.\n\nHeartbreak arrived barely two years later: Francis died in Blackfriars in 1893 at twenty-six, leaving Alice widowed at twenty-one with a four-year-old son. Showing quiet resilience, she rebuilt her life and married James Clegg in Dennistoun in 1897 (while young John was lovingly raised nearby in Blackfriars by his grandmother Bridget Connelly and aunt Ellen). Alice and James welcomed two sons in Calton — Hugh Hackett Clegg in 1905 and baby James Thomas Clegg in 1907, who sadly died in infancy that same year — and were raising six-year-old Hugh together in Calton in 1911. Even after Alice’s early passing, Hugh stayed rooted in central Glasgow — living in Blythswood at age sixteen in 1921, the very same downtown district where his older half-brother John Connelly had started his own young family ten years earlier.\n\nAlice spent her final chapter in Springburn, where she died in 1913 at forty. By then, Springburn had grown from a small weaving hamlet into Scotland’s roaring “railway metropolis” — home to four colossal locomotive complexes: the Caledonian Railway’s St Rollox works, the North British Railway’s Cowlairs works at the top of the steep cable-hauled incline out of Queen Street, and the giant Hyde Park and Atlas plants. After Glasgow’s private engine-makers merged in 1903 into the North British Locomotive Company — the largest locomotive builder in Europe and the British Empire, employing 8,000 workers — newly built steam engines bound for India, Africa, Australia, and South America rumbled slowly down Springburn’s cobbled streets behind heavy traction engines on their way to the Clyde docks, a thunderous backdrop to Alice’s final years.",
       "sources": [
         "fs_alb",
         "fs_clm",
@@ -2624,7 +2627,7 @@
       "id": "margaret-muldoon",
       "name": "Margaret Malone",
       "relation": "2x great-grandmother",
-      "tag": "Born in Liverpool",
+      "tag": "Irish family · Liverpool & Belfast",
       "dates": "1852–1906",
       "line": "connelly",
       "x": 1812,
@@ -2647,8 +2650,8 @@
       "born": "March 1, 1852, Liverpool, England",
       "died": "1906, Blackfriars, Glasgow, Scotland",
       "countries": [
-        "EN",
         "IE",
+        "EN",
         "SC"
       ],
       "images": [
@@ -2838,7 +2841,7 @@
       "id": "john-connelly",
       "name": "John Connelly",
       "relation": "Great-grandfather",
-      "tag": "Riveter from Glasgow",
+      "tag": "Irish-Glasgow riveter",
       "dates": "1889–1953",
       "line": "connelly",
       "x": 566,
@@ -2915,6 +2918,7 @@
       "born": "1889, Blackfriars, Glasgow, Scotland",
       "died": "1953",
       "countries": [
+        "IE",
         "SC",
         "CA"
       ],
@@ -2945,7 +2949,7 @@
       "id": "margaret-malone",
       "name": "Margaret Malone",
       "relation": "Great-grandmother",
-      "tag": "Glaswegian, Irish roots",
+      "tag": "Irish roots · Glasgow to Toronto",
       "dates": "1888–1975",
       "line": "connelly",
       "x": 1578,
@@ -2997,6 +3001,7 @@
       "born": "1888",
       "died": "1975",
       "countries": [
+        "IE",
         "SC",
         "CA"
       ],
@@ -5367,7 +5372,7 @@
       "id": "daniel-quigley",
       "name": "Daniel Quigley",
       "relation": "4x great-grandfather",
-      "tag": "Father of Rose Ann Quigley",
+      "tag": "Irish Catholic · Glasgow",
       "dates": "c. 1821–1875",
       "line": "connelly",
       "x": 930,
@@ -5375,9 +5380,10 @@
       "status": "confirmed",
       "living": false,
       "countries": [
+        "IE",
         "SC"
       ],
-      "note": "Born around 1821 to a Quigley father and a mother whose maiden name was Ramsay, Daniel married Mary Robertson on May 8, 1846 at St. Andrew’s Catholic Church in Glasgow — the historic cathedral parish beside the Clyde. Together they raised Rose Ann and at least six younger children (Andrew, Daniel, twins Daniel and Mary, John Wilson, and Amelia) across Calton and High Church.\n\nIn the year of his wedding, a twenty-one-year-old labourer named Daniel Quigley was living on Old Wynd off the Trongate — one of the oldest and most overcrowded medieval lanes in Glasgow, running south to the Bridgegate and crammed with towering stone tenements, soap and candle works, rag dealers, and narrow sunless courtyards. Conditions in the Wynds grew so dire that in 1866 the city won sweeping powers to clear the entire district, commissioning photographer Thomas Annan (1868–1871) to capture the doomed closes on glass plates before demolition crews swept every dwelling away. Daniel outlived Mary by eight years, dying in Blackfriars in 1875 at fifty-four.",
+      "note": "Born around 1821 into an Irish Catholic Quigley family (his mother’s maiden name was Ramsay) before settling in Scotland, Daniel married Scottish-born Mary Robertson on May 8, 1846 at St. Andrew’s Catholic Church in Glasgow — the historic cathedral parish beside the Clyde. Together they raised Rose Ann and at least six younger children (Andrew, Daniel, twins Daniel and Mary, John Wilson, and Amelia) across Calton and High Church.\n\nIn the year of his wedding, a twenty-one-year-old labourer named Daniel Quigley was living on Old Wynd off the Trongate — one of the oldest and most overcrowded medieval lanes in Glasgow, running south to the Bridgegate and crammed with towering stone tenements, soap and candle works, rag dealers, and narrow sunless courtyards. Conditions in the Wynds grew so dire that in 1866 the city won sweeping powers to clear the entire district, commissioning photographer Thomas Annan (1868–1871) to capture the doomed closes on glass plates before demolition crews swept every dwelling away. Daniel outlived Mary by eight years, dying in Blackfriars in 1875 at fifty-four.",
       "sources": [
         "fs_clm",
         "sp_dq_mr_m",
