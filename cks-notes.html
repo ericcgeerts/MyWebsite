@@ -53,11 +53,12 @@ footer{display:block;border-top:1px solid var(--line);padding-top:14px;margin-to
 <h3>2. The 1 Template (5 required keys + optional <code>tags</code>)</h3>
 <div class="cb"><button type="button" class="copy">Copy</button><pre><code>- rule: Unique Name
   desc: Short description
-  condition: spawned_process and container and proc.name in (xmrig, minerd, cpuminer)
+  condition: spawned_process and proc.name in (xmrig, minerd, cpuminer)
   output: "MINING_ALERT: %evt.time,%container.name,%proc.name"
   priority: CRITICAL
   tags: [container, crypto_mining, mitre_execution]</code></pre></div>
 <ul>
+<li>You only always need <b>2 pieces in <code>condition:</code></b> — the trigger (<code>spawned_process</code> / <code>open_read</code>) + the target (<code>proc.name</code> / <code>fd.name</code>). Only add <code>and container</code> if the prompt specifies containers-only (or host noise gets in the way).</li>
 <li>Always <b>quote <code>output:</code></b> if it contains <code>: </code> (colon + space).</li>
 <li>Use <b>spaces, not Tab</b>: <code>nano -ET2l /etc/falco/falco_rules.local.yaml</code>.</li>
 </ul>
@@ -67,7 +68,7 @@ footer{display:block;border-top:1px solid var(--line);padding-top:14px;margin-to
 <li><code>spawned_process</code> — process executed</li>
 <li><code>open_read</code> — file read <i>(e.g. <code>open_read and fd.name = /dev/mem</code>)</i></li>
 <li><code>open_write</code> — file written</li>
-<li><code>container</code> — inside a container only</li>
+<li><code>container</code> — optional: add <code>and container</code> only when you want container-only events</li>
 </ul>
 
 <h3>4. The 5 Fields <i>(add <code>%</code> in front inside <code>output:</code>)</i></h3>
