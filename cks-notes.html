@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Eric's Notes — CKS | Eric Connelly</title>
+<style>
+:root{color-scheme:light dark;--bg:#fbfaf7;--ink:#191919;--sub:#656565;--line:#dedede;--accent:#21745a;--tint:rgba(33,116,90,.08);--cbg:rgba(0,0,0,.04)}
+@media(prefers-color-scheme:dark){:root{--bg:#141414;--ink:#ececec;--sub:#a6a6a6;--line:#303030;--accent:#93cdb4;--tint:rgba(147,205,180,.1);--cbg:rgba(255,255,255,.05)}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:656px;margin:auto;padding:clamp(36px,8vw,84px) 24px;overflow-wrap:anywhere}
+small,footer{font-size:12px;color:var(--sub)}
+a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+a:hover,a:focus-visible{color:var(--ink)}
+nav{display:flex;gap:14px 16px;flex-wrap:wrap;align-items:center}
+nav a,footer a{font-size:13px;text-decoration:none}
+h1{font-size:clamp(24px,5vw,32px);font-weight:500;line-height:1.22;letter-spacing:-.75px;margin:32px 0 8px}
+h2{font-size:19px;font-weight:550;letter-spacing:-.3px;margin:30px 0 10px;padding-top:16px;border-top:1px solid var(--line);scroll-margin-top:10px}
+h3{font-size:15px;margin:18px 0 4px;font-weight:600}
+p{margin:8px 0}header p{color:var(--sub)}
+ol,ul{margin:8px 0 4px;padding-left:20px}li{margin:4px 0;color:var(--sub)}
+li b,p b{color:var(--ink)}
+code{font:12.5px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:color-mix(in srgb,var(--line) 45%,transparent);padding:1px 4px;border-radius:4px}
+pre{margin:0;padding:10px 54px 10px 12px;overflow-x:auto;font:12.5px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--cbg);border:1px solid var(--line);border-radius:6px;tab-size:2}
+pre code{background:none;padding:0;color:var(--ink)}
+.cb{position:relative;margin:8px 0}
+.copy{position:absolute;top:6px;right:6px;border:1px solid var(--line);background:var(--bg);color:var(--sub);font:500 11px/1 inherit;padding:4px 8px;border-radius:4px;cursor:pointer}
+.copy:hover,.copy:focus-visible,.copy.ok{color:var(--accent);border-color:var(--accent)}
+aside{border-left:2px solid var(--accent);padding-left:14px;margin:14px 0;color:var(--sub)}
+footer{display:block;border-top:1px solid var(--line);padding-top:14px;margin-top:30px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+@media print{nav,.copy,footer{display:none!important}pre{white-space:pre-wrap;padding:8px 10px;background:#f7f7f7;border-color:#ccc}}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="/cks.html">← CKS 4-day plan</a><a href="/cks-playbook.html">Pattern playbook</a><a href="/cert-plan.html">Cert plan</a><a href="/">Home</a></nav>
+
+<header>
+<h1>Eric's Notes — CKS</h1>
+<p>No-nonsense personal cheat cards for the CKS exam. Minimal things to actually remember, plus the exact allowlisted doc paths if you blank.</p>
+</header>
+
+<nav><a href="#falco">Falco</a></nav>
+
+<h2 id="falco">Falco — No-Nonsense Exam Card</h2>
+
+<h3>1. The 1 File</h3>
+<p><code>/etc/falco/falco_rules.local.yaml</code> — always put custom rules and overrides here, never in <code>falco_rules.yaml</code>.</p>
+
+<h3>2. The 1 Template (5 required keys + optional <code>tags</code>)</h3>
+<div class="cb"><button type="button" class="copy">Copy</button><pre><code>- rule: Unique Name
+  desc: Short description
+  condition: spawned_process and container and proc.name in (xmrig, minerd, cpuminer)
+  output: "MINING_ALERT: %evt.time,%container.name,%proc.name"
+  priority: CRITICAL
+  tags: [container, crypto_mining, mitre_execution]</code></pre></div>
+<ul>
+<li>Always <b>quote <code>output:</code></b> if it contains <code>: </code> (colon + space).</li>
+<li>Use <b>spaces, not Tab</b>: <code>nano -ET2l /etc/falco/falco_rules.local.yaml</code>.</li>
+</ul>
+
+<h3>3. The 4 Triggers (Macros)</h3>
+<ul>
+<li><code>spawned_process</code> — process executed</li>
+<li><code>open_read</code> — file read <i>(e.g. <code>open_read and fd.name = /dev/mem</code>)</i></li>
+<li><code>open_write</code> — file written</li>
+<li><code>container</code> — inside a container only</li>
+</ul>
+
+<h3>4. The 5 Fields <i>(add <code>%</code> in front inside <code>output:</code>)</i></h3>
+<ul>
+<li><code>proc.name</code> — binary name</li>
+<li><code>fd.name</code> — file path</li>
+<li><code>container.name</code> / <code>container.id</code> — which container</li>
+<li><code>evt.time</code> — timestamp</li>
+<li><code>user.name</code> / <code>user.uid</code> — user</li>
+</ul>
+<p><b>Operators:</b> <code>=</code>, <code>!=</code>, <code>in (a, b, c)</code>, <code>and</code>, <code>not</code></p>
+
+<h3>5. The 2 Commands</h3>
+<div class="cb"><button type="button" class="copy">Copy</button><pre><code>falco --dry-run                  # check for typos before restarting
+systemctl restart falco          # or: systemctl restart falco-modern-bpf
+falco -M 30                      # fallback: run manually for 30s if not a service</code></pre></div>
+
+<h3>6. If the Task Asks to Kill the Bad Pod</h3>
+<div class="cb"><button type="button" class="copy">Copy</button><pre><code>crictl ps
+crictl inspect &lt;container-id&gt;
+kubectl scale deploy &lt;name&gt; --replicas=0</code></pre></div>
+
+<h3>7. If You Blank on Anything (Allowlisted Docs)</h3>
+<aside>Open <a href="https://falco.org/docs/"><b>falco.org/docs</b></a> → <b>Reference → Falco Rules</b>:<br>
+<a href="https://falco.org/docs/reference/rules/default-macros/">Default Macros</a> · <a href="https://falco.org/docs/reference/rules/supported-fields/">Supported Fields</a> · <a href="https://falco.org/docs/reference/rules/condition-syntax/">Condition Syntax</a> · <a href="https://falco.org/docs/reference/rules/rule-fields/">Rule Fields</a></aside>
+
+<footer><a href="/cks.html">← CKS 4-day plan</a> · <a href="/cks-playbook.html">Pattern playbook</a> · <a href="/cert-plan.html">Cert plan</a> · Updated December 2026</footer>
+</main>
+<script>
+document.querySelectorAll('.cb .copy').forEach(btn=>btn.addEventListener('click',async()=>{
+ const code=btn.parentElement.querySelector('code').textContent;let ok=false
+ try{await navigator.clipboard.writeText(code);ok=true}catch{const ta=document.createElement('textarea');ta.value=code;ta.style.cssText='position:fixed;opacity:0';document.body.appendChild(ta);ta.select();try{ok=document.execCommand('copy')}catch{};document.body.removeChild(ta)}
+ if(ok){btn.textContent='Copied';btn.classList.add('ok');setTimeout(()=>{btn.textContent='Copy';btn.classList.remove('ok')},1400)}
+}))
+</script>
+</body>
+</html>
