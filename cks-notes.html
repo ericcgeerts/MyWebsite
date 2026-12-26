@@ -82,8 +82,9 @@ footer{display:block;border-top:1px solid var(--line);padding-top:14px;margin-to
 <p><b>Operators:</b> <code>=</code>, <code>!=</code>, <code>in (a, b, c)</code>, <code>and</code>, <code>not</code></p>
 
 <h3>5. The 2 Commands</h3>
-<div class="cb"><button type="button" class="copy">Copy</button><pre><code>falco --dry-run                  # check for typos before restarting
+<div class="cb"><button type="button" class="copy">Copy</button><pre><code>falco -L                         # loads all rules &amp; catches any typo/YAML error
 systemctl restart falco          # or: systemctl restart falco-modern-bpf
+systemctl status falco           # confirm active (running)
 falco -M 30                      # fallback: run manually for 30s if not a service</code></pre></div>
 
 <h3>6. If the Task Asks to Kill the Bad Pod</h3>
