@@ -129,16 +129,13 @@
       li, .amounts { break-inside:avoid; } .check label { display:block; } .check label::before { content:"□ "; }
       h2,h3,h4,.amounts { break-after:avoid; }
     }
-      .cook-steps label {line-height:1.5}
-    .cook-steps input:checked + span {color:var(--muted);text-decoration:line-through;text-decoration-thickness:1px}
-    .cook-steps li {margin-bottom:.5rem}
   </style>
 </head>
 <body>
   <main class="page">
     <header class="intro-top"><h1>Recipes</h1><nav><a href="/">← Eric Connelly</a></nav></header>
 <div id="library">
-<div class="filters" hidden><input id="search" type="search" placeholder="Search recipes or ingredients" aria-label="Search recipes or ingredients"><select id="group" aria-label="Category"><option value="">All categories</option><option>Brazilian</option><option>Comfort food</option><option>Holiday</option><option>Mild meal kits</option><option>Noodles &amp; pasta</option><option>Sandwiches</option><option>Seafood</option><option>Slow cooking</option><option>Steakhouse</option></select><select id="time" aria-label="Total time"><option value="">Any time</option><option value="fast">Up to 1 hour</option><option value="mid">Over 1 to 2 hr</option><option value="long">Over 2 hours</option></select></div>
+<div class="filters" hidden><input id="search" type="search" placeholder="Search recipes or ingredients" aria-label="Search recipes or ingredients"><select id="group" aria-label="Category"><option value="">All categories</option><option>Brazilian</option><option>Comfort food</option><option>Drinks</option><option>Mild meal kits</option><option>Noodles &amp; pasta</option><option>Sandwiches</option><option>Seafood</option><option>Slow cooking</option><option>Steakhouse</option></select><select id="time" aria-label="Total time"><option value="">Any time</option><option value="fast">Up to 1 hour</option><option value="mid">Over 1 to 2 hr</option><option value="long">Over 2 hours</option></select></div>
 <div class="result-tools"><button class="fav-choice" id="fav-filter" aria-pressed="false" hidden>★ Favourites</button><a class="fav-choice" id="open-basket" href="#grocery-list" hidden>Grocery list</a><span class="count" id="count" role="status"></span><span class="tools-right"><button hidden id="select-visible">Select shown</button><button hidden id="reset">Clear filters</button></span></div>
 <section class="group"><h3>Brazilian</h3>
 <a class="entry" data-key="chicken-stroganoff" data-category="Brazilian" data-speed="fast" href="#chicken-stroganoff"><span>Brazilian Chicken Stroganoff</span><small>30 min</small></a>
@@ -161,8 +158,8 @@
 <a class="entry" data-key="swedish-meatballs" data-category="Comfort food" data-speed="fast" href="#swedish-meatballs"><span>Swedish Meatballs with Cream Gravy</span><small>55 min</small></a>
 <a class="entry" data-key="fried-chicken" data-category="Comfort food" data-speed="long" href="#fried-chicken"><span>Southern Buttermilk Fried Chicken</span><small>1 hr 15 min + 8–18 hr brine</small></a>
 <a class="entry" data-key="chicken-pot-pie" data-category="Comfort food" data-speed="long" href="#chicken-pot-pie"><span>Chicken Pot Pie with Homemade Puff Pastry</span><small>4 hr 30 min</small></a></section>
-<section class="group"><h3>Holiday</h3>
-<a class="entry" data-key="christmas-dinner" data-category="Holiday" data-speed="long" href="#christmas-dinner"><span>Christmas dinner (2026)</span><small>Dec 24 · full menu</small></a></section>
+<section class="group"><h3>Drinks</h3>
+<a class="entry" data-key="sandbar-pina-colada" data-category="Drinks" data-speed="fast" href="#sandbar-pina-colada"><span>Sandbar-Style Frozen Piña Colada</span><small>5 min</small></a></section>
 <section class="group" id="mild-kits"><h3>Mild meal kits</h3>
 <a class="entry" data-key="firecracker-meatballs" data-category="Mild meal kits" data-speed="fast" href="#firecracker-meatballs"><span>Firecracker Meatballs with Sesame Rice</span><small>35 min</small></a>
 <a class="entry" data-key="cornbread-mahi" data-category="Mild meal kits" data-speed="fast" href="#cornbread-mahi"><span>Cornbread-Crusted Mahi-Mahi with Honey BBQ Aioli</span><small>45 min</small></a>
@@ -193,7 +190,7 @@
 <section class="group"><h3>Seafood</h3>
 <a class="entry" data-key="sandbar-coconut-shrimp" data-category="Seafood" data-speed="fast" href="#sandbar-coconut-shrimp"><span>Sandbar-Style Jumbo Coconut Shrimp</span><small>35 min</small></a>
 <a class="entry" data-key="miso-salmon" data-category="Seafood" data-speed="fast" href="#miso-salmon"><span>Miso Butter Salmon with Lo Mein Noodles</span><small>30 min</small></a>
-<a class="entry" data-key="blackened-salmon" data-category="Seafood" data-speed="fast" href="#blackened-salmon"><span>Blackened salmon with roasted butternut squash risotto</span><small>1 hr</small></a>
+<a class="entry" data-key="blackened-salmon" data-category="Seafood" data-speed="fast" href="#blackened-salmon"><span>Sandbar-Style Blackened Salmon Risotto</span><small>1 hr</small></a>
 <a class="entry" data-key="lobster-mac" data-category="Seafood" data-speed="fast" href="#lobster-mac"><span>Lobster Mac and Cheese</span><small>40 min</small></a></section>
 <section class="group"><h3>Slow cooking</h3>
 <a class="entry" data-key="short-ribs" data-category="Slow cooking" data-speed="long" href="#short-ribs"><span>French red wine–braised short ribs</span><small>36–48 hr</small></a>
@@ -242,232 +239,6 @@
 </div>
 <div class="bar" style="margin-top:2rem"><a href="#library">← All recipes</a><a href="#grocery-list">Back to top ↑</a></div>
 </article>
-<article id="christmas-dinner">
-<div class="bar"><a href="#library">← All recipes</a></div>
-<h2>Christmas dinner</h2>
-<p class="meta">December 24 · 4 generous portions · One oven · 6 pm</p>
-<p>Roast chicken with garlic and herb butter, Black Forest ham with pepper butter and plenty of brown butter stuffing. A savoury dinner for two with Christmas Day leftovers.</p>
-<nav class="jump" aria-label="Christmas dinner sections"><a href="#x-24">Start cooking</a><a href="#x-finish">5 pm finish</a><a href="#x-check">Dec 24 · Kitchen check</a><a href="#x-gravy">Gravy</a><a href="#x-23">Dec 23 · Prep record</a><a href="#x-stores">Where to shop</a><a href="#x-shopping">Grocery list</a><a href="#x-temps">Temperatures</a><a href="#x-recipes">Recipes</a></nav>
-<h3 id="x-timing">One oven · Two cooks · Dinner at 6 pm</h3>
-<h3 id="x-24">Thursday, December 24 · 10 am start, 6 pm dinner</h3>
-<p><strong>Groceries are in. Start with the stuffing filling.</strong> The chicken is already salted. Keep it refrigerated until 3:30 pm. Leave the garlic butter chilled until 3 pm. Keep the dried bread and toasted ham crumbs in their separate containers.</p>
-<p>Choose roles now. <strong>A</strong> takes the roast, stuffing and gravy. <strong>B</strong> takes the beans, potatoes, frying and ham. Tick each step on this device as you finish it. Times after noon are pm.</p>
-<nav class="jump" aria-label="Cooking stages"><a href="#stuffing-prep">10 · Stuffing</a><a href="#x-bean-time">11:15 · Beans</a><a href="#x-sauces">2 · Sauces</a><a href="#x-oven">3 · Roast</a><a href="#x-swap">4:15 · Starter and bake</a><a href="#x-finish">5 · Finish</a><a href="#x-temps">Temperatures</a></nav>
-<h4 id="stuffing-prep">10 am · Brown butter stuffing filling</h4>
-<ul class="check cook-steps">
-<li><label><input type="checkbox" data-prep="setup"><span><strong>10:00 · B sets up.</strong> Check the bolinhos package for thawing and frying directions. Confirm the open roasting pot fits on the lower rack with a sheet or the 9×13 dish above it. Set out a thermometer and shallow containers.</span></label></li>
-<li><label><input type="checkbox" data-prep="10"><span><strong>10:00 · A browns the sausage.</strong> Remove casings from 8 oz (227 g) mild Italian pork sausage. Freeze any unused portion. Brown in a wide skillet over medium-high heat, breaking it into bite-size crumbles. Cook to 160°F. Transfer to a shallow container and refrigerate promptly. Keep the rendered fat in the pan.</span></label></li>
-<li><label><input type="checkbox" data-prep="mushprep"><span><strong>10:10 · B checks the bowls.</strong> Have 8 oz sliced cremini and 4 oz sliced shiitakes ready, tough stems removed. Check the diced onion, shallot and 3 celery stalks are separate from the 4 minced garlic cloves. Reserve the other shallot for gravy.</span></label></li>
-<li><label><input type="checkbox" data-prep="11"><span><strong>10:20 · A browns the mushrooms.</strong> Use the sausage skillet. Spread half the mushrooms in one layer. Let their liquid evaporate and the edges brown, then transfer to a clean shallow dish. Repeat with the rest.</span></label></li>
-<li><label><input type="checkbox" data-prep="butter"><span><strong>10:40 · A browns butter.</strong> Measure 5 tbsp plain unsalted butter. Save 1 tsp of that for the baking dish. Lower to medium. Stir the rest until the foam gives way to golden flecks and a nutty smell.</span></label></li>
-<li><label><input type="checkbox" data-prep="12"><span><strong>10:45 · A adds the vegetables.</strong> Immediately lower the heat and add the diced onion, shallot and celery. Stir 8–10 minutes until soft. Add 4 minced cloves, 1 tbsp chopped sage, 2 tsp thyme leaves and ½ tsp pepper for the last minute.</span></label></li>
-<li><label><input type="checkbox" data-prep="cool"><span><strong>11:00 · Chill the filling.</strong> Combine vegetables and mushrooms. Taste a spoonful with cooked sausage before adding salt. Refrigerate promptly in shallow containers. Keep bread, stock, eggs and parsley separate until 4:25. Wash the skillet and clear the counter.</span></label></li>
-</ul>
-<h4 id="x-bean-time">11:15 am · Feijão-fradinho and lunch break</h4>
-<ul class="check cook-steps">
-<li><label><input type="checkbox" data-prep="dice"><span><strong>11:15 · B preps the vegetables.</strong> Drain and rinse one 15 oz can of black-eyed peas. Dice ¼ cup red onion, setting half aside for crunch. Dice ⅓ cup red bell pepper and mince 1 garlic clove. Leave the Roma tomato whole for now.</span></label></li>
-<li><label><input type="checkbox" data-prep="bacon"><span><strong>11:25 · B crisps the bacon.</strong> Start 2 oz diced bacon in a cold skillet over medium heat. Cook until crisp. Drain and refrigerate separately. Keep 1 tsp bacon fat in the skillet.</span></label></li>
-<li><label><input type="checkbox" data-prep="calabresa"><span><strong>11:35 · B browns the calabresa.</strong> Brown 3 oz diced fully cooked calabresa for 4–5 minutes. Transfer to a shallow dish. Soften the bell pepper and half the onion for 3 minutes. Stir in garlic for 30 seconds, then warm the peas for 2 minutes.</span></label></li>
-<li><label><input type="checkbox" data-prep="beans"><span><strong>11:45 · B chills the beans.</strong> Toss with the calabresa, reserved red onion, 1 tbsp olive oil and black pepper. Refrigerate promptly. Save the tomato, parsley and crisp bacon for the finish.</span></label></li>
-<li><label><input type="checkbox" data-prep="stock"><span><strong>Noon · A portions the unsalted stock.</strong> Label and chill four containers. Allow 2½ cups for gravy, 2 cups for stuffing, ½ cup for chicken and ½ cup for ham. Only the gravy gets gelatin.</span></label></li>
-<li><label><input type="checkbox" data-prep="pause"><span><strong>12:10 · Both take a break.</strong> Set the table, clear the sink and check serving dishes. Have lunch. Resume at 2 pm.</span></label></li>
-</ul>
-<h4 id="x-sauces">2 pm · Gravy base and pepper butter reduction</h4>
-<ul class="check cook-steps">
-<li><label><input type="checkbox" data-prep="bloom"><span><strong>2:00 · A blooms the gelatin.</strong> Sprinkle 1½ tsp plain powdered gelatin over ¼ cup cold stock from the gravy portion. Wait 5 minutes. Set aside ½ cup plain stock for thinning and 1 tbsp cold butter for the finish.</span></label></li>
-<li><label><input type="checkbox" data-prep="pepper"><span><strong>2:00 · B makes the ham reduction.</strong> In a separate small saucepan simmer ½ cup ham stock with ¾ tsp cracked pepper until about 2 tbsp remain, roughly 8–12 minutes. Watch closely near the end. Cover and chill promptly.</span></label></li>
-<li><label><input type="checkbox" data-prep="roux"><span><strong>2:05 · A makes the roux.</strong> Soften the remaining minced shallot in 3 tbsp unsalted butter over medium-low heat for 4–5 minutes. Whisk in 3 tbsp all-purpose flour and cook for 3–4 minutes.</span></label></li>
-<li><label><input type="checkbox" data-prep="base"><span><strong>2:15 · A builds the gravy.</strong> Gradually whisk in the remaining 1¾ cups plain gravy stock. Bring to a boil. Add 2 thyme sprigs and simmer 10–15 minutes. Leave salt until the drippings go in.</span></label></li>
-<li><label><input type="checkbox" data-prep="strain"><span><strong>2:30 · A strains and chills.</strong> Strain the hot base. Off heat, whisk in the bloomed gelatin until dissolved. Cool rapidly in a shallow container and refrigerate. It will loosen when reheated.</span></label></li>
-<li><label><input type="checkbox" data-prep="wine"><span><strong>2:40 · A reserves the wine and parsley.</strong> Measure two ½ cups of Josh Sauvignon Blanc, one for the roast and one for gravy. Divide chopped parsley into 3 tbsp for stuffing, 2 for beans, 1 for potatoes and 1 for optional carrots. Cover and chill herbs.</span></label></li>
-<li><label><input type="checkbox" data-prep="ham"><span><strong>2:40 · B stages the ham.</strong> Slice 1–1½ lb fully cooked Black Forest ham about ⅜ inch thick. Cover and refrigerate. Set aside the paprika crumbs and reserve 1 tbsp cold butter for the pepper sauce.</span></label></li>
-</ul>
-<h4 id="x-oven">3 pm · Roast chicken and olive oil potatoes</h4>
-<ul class="check cook-steps">
-<li><label><input type="checkbox" data-prep="pot"><span><strong>3:00 · A preheats to 425°F.</strong> Soften the prepared herb butter. Put the quartered onion and 2 celery stalks in chunks in the uncovered Dutch oven. Keep the upper rack clear for the potatoes.</span></label></li>
-<li><label><input type="checkbox" data-prep="boil"><span><strong>3:00 · B starts potatoes.</strong> Bring 2 quarts salted water with ½ tsp baking soda to a boil. Peel 2 lb potatoes and cut into even 2-inch chunks.</span></label></li>
-<li><label><input type="checkbox" data-prep="infuse"><span><strong>3:15 · B flavours the oil.</strong> Gently warm 4 tbsp olive oil with 4 crushed garlic cloves, 1 rosemary sprig and 2 thyme sprigs until fragrant. Strain into a large heatproof bowl.</span></label></li>
-<li><label><input type="checkbox" data-prep="rough"><span><strong>3:25 · B parboils.</strong> Boil the potatoes about 10 minutes until a knife enters easily. Drain, steam dry briefly and shake in the pot to roughen the edges. Toss in the oil, season and spread apart on a rimmed sheet.</span></label></li>
-<li><label><input type="checkbox" data-prep="bird"><span><strong>3:30 · A butters the chicken.</strong> Spread the prepared butter under the breast and thigh skin. Rub the outside with 1 tbsp olive oil. Keep the cavity empty. Tuck the wings and place breast up on the vegetables. No more salt.</span></label></li>
-<li><label><input type="checkbox" data-prep="pan"><span><strong>3:45 · A adds liquid.</strong> Pour ½ cup stock and ½ cup wine around the bird, keeping the skin dry. Leave the lid off. Wash hands and clean poultry surfaces.</span></label></li>
-<li><label><input type="checkbox" data-prep="roast"><span><strong>3:55 · Both trays in.</strong> Chicken on the lower rack, potatoes above. Set a 20-minute timer. Butter the 9×13 dish with the reserved teaspoon and tear off foil to cover it.</span></label></li>
-</ul>
-<h4 id="x-swap">4:15 pm · Fish balls and stuffing</h4>
-<ul class="check cook-steps">
-<li><label><input type="checkbox" data-prep="lower"><span><strong>4:15 · A lowers to 375°F.</strong> Turn the potatoes if they release easily. Set a timer for 4:30. Keep the chicken roasting below.</span></label></li>
-<li><label><input type="checkbox" data-prep="fry"><span><strong>4:15–4:50 · B handles only the fryer.</strong> Cut half the lemon into wedges. Use a separate heavy pot with canola oil and keep a metal lid nearby. Follow the package for oil temperature, timing and doneness. Fry 8–12 fish balls in small batches. Stay with the oil. Drain on a rack, switch off heat and leave the pot undisturbed. Serve with lemon.</span></label></li>
-<li><label><input type="checkbox" data-prep="mix"><span><strong>4:25 · A combines the filling.</strong> Toss the dried sourdough, cooked sausage, mushrooms, vegetables and 3 tbsp parsley in a large bowl. Whisk 2 eggs with 1½ cups cold stuffing stock separately.</span></label></li>
-<li><label><input type="checkbox" data-prep="swap"><span><strong>4:30 · A takes potatoes out.</strong> Leave them uncovered on their sheet. Fold egg mixture into the bread. Add up to ½ cup more stock gradually, stopping when moist with no pooling. Spread loosely in the buttered dish and cover with foil.</span></label></li>
-<li><label><input type="checkbox" data-prep="bake"><span><strong>4:35 · A bakes immediately.</strong> Put stuffing on the upper rack at 375°F. Set a 25-minute timer for uncovering.</span></label></li>
-<li><label><input type="checkbox" data-prep="probe"><span><strong>4:55 · A checks chicken.</strong> Probe the thickest breast and innermost thigh and wing away from bone. Follow the temperature guide below. Check every 10 minutes, more often when close. Move the bird to a clean board as soon as ready.</span></label></li>
-</ul>
-<h4 id="x-finish">5 pm · Give the gravy 15–20 minutes</h4>
-<ul class="check cook-steps">
-<li><label><input type="checkbox" data-prep="uncover"><span><strong>5:00 · A uncovers stuffing.</strong> Keep baking at 375°F. B seeds and dices the Roma tomato and chills it separately. Set out the ham skillet away from the cooling oil.</span></label></li>
-<li><label><input type="checkbox" data-prep="jug"><span><strong>5:05 · A sets up gravy.</strong> Set a fine strainer over a heatproof jug. Have the reserved ½ cup wine, whisk and saucepan ready. Keep the gravy base, extra stock and finishing butter chilled until needed.</span></label></li>
-<li><label><input type="checkbox" data-prep="temp"><span><strong>5:20 · Check stuffing.</strong> Remove when golden and 165°F in the centre. If already brown but below target, cover and keep baking. Loosely cover once done.</span></label></li>
-<li><label><input type="checkbox" data-prep="rest"><span><strong>As soon as the bird is ready · A rests it.</strong> Allow 20–25 minutes before carving. Strain the pan juices into the jug, let fat rise and skim it off. Save the juices underneath.</span></label></li>
-<li><label><input type="checkbox" data-prep="crisp"><span><strong>Once both dishes are out · B crisps potatoes.</strong> Raise the oven to 425°F. Return the sheet for 15–20 minutes until deeply golden. Finish with 1 tbsp parsley, pepper and salt to taste.</span></label></li>
-<li><label><input type="checkbox" data-prep="reduce"><span><strong>During the rest · A reduces the wine.</strong> Off heat, loosen golden pan bits with the reserved ½ cup wine. Leave burnt bits behind. Transfer to a saucepan and simmer until about ¼ cup remains.</span></label></li>
-<li><label><input type="checkbox" data-prep="finishgravy"><span><strong>A finishes the gravy.</strong> Whisk chilled base into reduced wine. Bring to a boil. Add skimmed juices a spoonful at a time, boiling before tasting. Stop when the roast flavour is clear. Simmer to lightly coat a spoon or thin with reserved stock. Keep hot.</span></label></li>
-<li><label><input type="checkbox" data-prep="warm"><span><strong>5:30 · B warms the ham.</strong> Overlap slices in a wide skillet with 3 tbsp water. Cover over medium-low heat and turn once. Check after 8 minutes, probing sideways into a thick slice. Use the ham target below. Keep covered and hot.</span></label></li>
-<li><label><input type="checkbox" data-prep="shreds"><span><strong>5:45 · B makes optional carrots if time allows.</strong> Sauté 6 oz shredded carrots in 1 tbsp olive oil with a pinch of salt for 2–4 minutes. Off heat add 1 tbsp parsley, pepper and ½ tsp lemon juice. Taste before adding another ½ tsp.</span></label></li>
-<li><label><input type="checkbox" data-prep="beansfinish"><span><strong>5:50 · B finishes the beans.</strong> Fold in the diced tomato and 2 tbsp parsley. Taste with the calabresa before salting. Scatter the crisp bacon on top.</span></label></li>
-<li><label><input type="checkbox" data-prep="carve"><span><strong>After the rest · A carves.</strong> Separate legs and thighs, then lift breasts off the bone and slice across the grain. Arrange on a platter with the crisp skin facing up.</span></label></li>
-<li><label><input type="checkbox" data-prep="glaze"><span><strong>Just before serving · B finishes the ham.</strong> Bubble the pepper reduction, remove from heat and swirl in 1 tbsp cold butter. Spoon over drained slices. Add the paprika crumbs last.</span></label></li>
-<li><label><input type="checkbox" data-prep="serve"><span><strong>6:00 · A finishes gravy off heat.</strong> Whisk in 1 tbsp cold butter. Taste for salt and pepper. Serve in a warm jug alongside the chicken, ham, stuffing, potatoes, beans and optional carrots.</span></label></li>
-</ul>
-<p><strong>If the oven runs late,</strong> stay at 375°F until both chicken and stuffing are done. Push the ham and dinner back by the same delay. If only the chicken is late, return potatoes when the stuffing comes out, then raise the heat once the chicken rests. Serve when crisp. <a href="#x-recipes">Recipes and measurements ↓</a></p>
-<h3>The menu</h3>
-<ul><li><a href="#x-fish">To start · Tiny deep-fried Brazilian fish balls (bolinhos de peixe)</a></li><li><a href="#x-roast">Overnight dry-brined whole chicken with roasted garlic and fresh herb butter</a></li><li><a href="#x-ham">Smoked ham with cracked pepper butter and crisp toasted panko</a></li><li><a href="#x-stuffing">Brown butter, Italian sausage, mushroom, sage and sourdough stuffing</a></li><li><a href="#x-potatoes">Crispy olive oil roast potatoes</a></li><li><a href="#x-carrots">Optional · Shredded carrots with olive oil, parsley and lemon</a></li><li><a href="#x-beans">Feijão-fradinho with bacon, calabresa and red onion</a></li><li><a href="#x-gravy">Roast chicken pan gravy with premium unsalted stock, pan drippings and dry white wine</a></li></ul>
-<h3 id="x-check">December 24 · Kitchen check</h3>
-<p>Check these against the fridge and pantry. The shared amounts cover the whole meal. <a href="#x-24">Jump to the 10 am start →</a></p>
-<ul id="dinner-check"><li><label class="check"><input type="checkbox" data-prep="ready-0"><span>Ready from the 23rd · Salted chicken, garlic herb butter, dried sourdough, toasted paprika panko and chopped vegetables. Leave the chicken salt and butter quantities as prepared.</span></label></li>
-<li><label class="check"><input type="checkbox" data-prep="ready-1"><span>Gravy first · 1 remaining shallot, 3 tbsp all-purpose flour, 1½ tsp plain powdered gelatin, 2 thyme sprigs, pepper and the pan juices. Set aside a whisk, fine strainer, heatproof measuring jug and saucepan.</span></label></li>
-<li><label class="check"><input type="checkbox" data-prep="ready-2"><span>Shared supplies · 5½ cups unsalted chicken stock, 1 cup Sauvignon Blanc, 10 tbsp plain unsalted butter beyond the prepared butter, 7 tbsp olive oil with carrots, salt and pepper. Check canola oil separately.</span></label></li>
-<li><label class="check"><input type="checkbox" data-prep="ready-3"><span>Stuffing · 8 oz mild Italian pork sausage, 12 oz mushrooms, 1 diced yellow onion, 1 diced shallot, 3 diced celery stalks, 4 garlic cloves, 1 tbsp sage, 2 tsp thyme leaves, 3 tbsp parsley and 2 eggs.</span></label></li>
-<li><label class="check"><input type="checkbox" data-prep="ready-4"><span>Chicken and potatoes · 1 quartered onion and 2 celery stalks from the roast bowl, 2 lb potatoes, ½ tsp baking soda, 4 garlic cloves, 1 rosemary sprig, 2 thyme sprigs and 1 tbsp parsley.</span></label></li>
-<li><label class="check"><input type="checkbox" data-prep="ready-5"><span>Beans · One 15 oz can black-eyed peas, 2 oz bacon, 3 oz cooked calabresa, ¼ cup red onion, ⅓ cup red bell pepper, 1 Roma tomato, 1 garlic clove and 2 tbsp parsley.</span></label></li>
-<li><label class="check"><input type="checkbox" data-prep="ready-6"><span>Ham and starter · 1–1½ lb fully cooked Black Forest ham, ¾ tsp cracked pepper for the reduction, 8–12 fish balls, enough canola oil to fry and ½ lemon for wedges.</span></label></li>
-<li><label class="check"><input type="checkbox" data-prep="ready-7"><span>Optional carrots · 6 oz shredded carrots, 1 tbsp parsley and 1 tsp juice from the remaining lemon half.</span></label></li>
-<li><label class="check"><input type="checkbox" data-prep="ready-8"><span>Equipment · Thermometer, roasting pot, rimmed sheet, 9×13 baking dish, foil, skillets, potato pot, colander, heavy frying pot with lid, slotted spoon, carving board and shallow containers.</span></label></li></ul>
-<p><strong>Overnight check.</strong> Keep raw sausage sealed away from the chopped vegetables and the chicken on its own rimmed tray. At 40°F or below, fresh chicken and raw sausage have a <a href="https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts">1–2 day fridge window</a>. For a Tuesday evening purchase, cook sausage Thursday morning and roast chicken Thursday afternoon. Salting does not extend storage.</p>
-<h3 id="x-23">Wednesday, December 23 · Prep record</h3>
-<p>Prep finished? <a href="#x-24">Start Thursday with the stuffing filling.</a> Leave the bread dry overnight and keep the sausage and prepped vegetables separate.</p>
-<ol id="eve-prep">
-<li><label class="check"><input type="checkbox" data-prep="0"><span><strong>Start with one whole garlic bulb.</strong> Heat the oven to 400°F. Leave the bulb intact with its papery skin on. Cut about ¼ inch off the pointed end so you see the cloves. Drizzle the cut face with 1 tsp olive oil, wrap tightly in foil and set upright on a pan. Roast 40 minutes, then check every 5 minutes until completely soft, usually 40–50 minutes. Set a timer now.</span></label></li>
-<li><label class="check"><input type="checkbox" data-prep="1"><span><strong>Count out 11 more cloves.</strong> From the other bulbs, peel 2 to grate for the butter and mince 4 for stuffing. Cover and chill separately. Leave 5 whole for tomorrow (4 for potatoes and 1 for black-eyed peas). Refrigerate any peeled cloves in a sealed container.</span></label></li>
-<li><label class="check"><input type="checkbox" data-prep="2"><span><strong>Sort the herbs while the garlic roasts.</strong> Open both poultry blends and the extra thyme. Rinse the herbs and parsley, then pat dry. First save 1 rosemary sprig and 2 thyme sprigs for potatoes and 2 thyme sprigs for gravy. Wrap these in a barely damp paper towel, bag and refrigerate.</span></label></li>
-<li><label class="check"><input type="checkbox" data-prep="3"><span><strong>Make two herb piles.</strong> Strip the leaves from the woody stems. Chop the rosemary and sage finely. Measure after chopping. For stuffing set aside 1 tbsp sage and 2 tsp thyme leaves. For chicken measure 2 tsp rosemary, 2 tsp thyme leaves, 1 tsp sage and 2 tbsp chopped parsley. If sage runs short, give stuffing first pick. Save the remaining parsley whole in the fridge for tomorrow (3 tbsp stuffing, 1 tbsp potatoes, 2 tbsp peas, 1 tbsp optional carrots).</span></label></li>
-<li><label class="check"><input type="checkbox" data-prep="4"><span><strong>Prep the stuffing vegetables.</strong> Slice 8 oz cremini and 4 oz shiitakes, discarding tough shiitake stems. Separately dice 1 large yellow onion, 1 shallot and 3 celery stalks. Cover and refrigerate the vegetables, stuffing herbs and minced garlic until cooking.</span></label></li>
-<li><label class="check"><input type="checkbox" data-prep="5"><span><strong>When the garlic is soft.</strong> Lower the oven to 250°F. Open the foil carefully. Once cool enough, squeeze the cloves into a bowl and mash. Let the mash cool before mixing with butter. Chill promptly if waiting. Set out 8 tbsp (1 stick, 113 g) unsalted butter to soften.</span></label></li>
-<li><label class="check"><input type="checkbox" data-prep="6"><span><strong>Dry the cubed sourdough.</strong> When the oven reaches 250°F, spread 12 oz (340 g before drying) of the already cubed boule in one layer. Toss every 15 minutes. At 30 minutes split a cube. Keep drying up to 60 minutes or as needed until pale and dry all the way through. Switch off the oven. Cool completely and seal at room temperature.</span></label></li>
-<li><label class="check"><input type="checkbox" data-prep="7"><span><strong>While the bread dries, mix the chicken butter.</strong> Mash the 8 tbsp (1 stick, 113 g) softened butter with all the cooled roasted garlic. Mix in the 2 grated cloves and 1 tsp lemon zest. Add the chicken herb pile and 1 tsp cracked black pepper. Mix, cover and refrigerate. No salt here. The butter goes under the skin tomorrow.</span></label></li>
-<li><label class="check"><input type="checkbox" data-prep="8"><span><strong>Toast the ham topping.</strong> Melt 1 tbsp unsalted butter over medium heat. Stir in ⅓ cup plain panko for 3–4 minutes until golden. Turn off the heat and stir in ½ tsp smoked paprika. Cool on a plate and seal separately at room temperature. Leave the ham refrigerated and whole.</span></label></li>
-<li><label class="check"><input type="checkbox" data-prep="9"><span><strong>5 pm · Salt the chicken.</strong> Clear the counter. For the plain, unseasoned 4.37 lb bird only, weigh 15 g kosher salt total. Remove giblets, pat dry without rinsing and gently loosen breast and thigh skin. Divide that salt evenly under and over the skin. Leave the cavity empty. Place breast up on a rack over a rimmed tray, uncovered on the bottom fridge shelf. Wash hands and sanitise the work area.</span></label></li>
-
-
-
-<li><label class="check"><input type="checkbox" data-prep="13"><span><strong>6:35 pm · Pack tomorrow’s vegetables.</strong> Pack 2 celery stalks in chunks and 1 quartered onion for the roasting pan. Refrigerate and chill both cartons of stock. Leave potatoes whole.</span></label></li>
-<li><label class="check"><input type="checkbox" data-prep="14"><span><strong>Before finishing · Check tomorrow’s setup.</strong> With the oven cold, check the uncovered Dutch oven fits below the potato sheet and then below the 9×13 stuffing dish, one at a time. Allow clearance above the bird. Confirm the pot is rated for 425°F. If tight, use a shallow roaster or a foil roasting pan supported on a sturdy rimmed sheet. Keep foil pans off burners. Check the fish ball package for thawing instructions and test the thermometer in ice water (32°F).</span></label></li>
-</ol>
-<p><strong>Stop here.</strong> The dry bread and crumbs are sealed separately. Butter, raw sausage, chopped herbs, vegetables and chicken are chilled. Leave the potatoes whole. <a href="#x-24">Continue on December 24 →</a></p>
-<h3 id="x-stores">Where to shop</h3>
-<p><strong>Walmart+</strong> covers the sturdy produce, dairy, eggs, panko, plain gelatin and two cartons of unsalted stock. Check the pantry before reordering.</p>
-<p><strong>Check produce on arrival.</strong> Look for firm peppers, firm mushrooms and green, unwilted herbs. Keep mushrooms in their original packaging or a paper bag and wrap herbs loosely in a barely damp paper towel in a bag. If anything arrives in poor shape, add just that item to Wednesday’s pickup.</p>
-<p><strong>Brazilian market · One trip for both dishes.</strong> Pick up fully cooked linguiça calabresa dated through December 24 on the same trip as the fish balls. Go Monday for frozen fish balls or Wednesday for chilled ones. Get the same mini <em>bolinhos de peixe</em> as last year and keep frozen. If the market sells them chilled, wait until Wednesday and confirm the package allows cooking Thursday.</p>
-<p><strong>Whole Foods</strong> covers the meats, herbs, wine and bread. The sourdough is already cubed. Check for missing items on the 23rd.</p>
-
-
-
-
-
-
-
-<div class="shopping"><h3 id="x-shopping">Grocery checklist</h3>
-<p>Tick off what you already have. The filters show where to fill any gaps.</p>
-<div class="stores no-print" role="group" aria-label="Filter grocery checklist" hidden>
-<button data-view="all" aria-pressed="true">All</button>
-<button data-view="home" aria-pressed="false">At home</button>
-<button data-view="walmart" aria-pressed="false">Walmart · Dec 21</button>
-<button data-view="whole" aria-pressed="false">Whole Foods · Dec 23</button>
-<button data-view="brazil" aria-pressed="false">Brazilian market</button>
-</div>
-
-<h4>Meat and poultry</h4><ul><li data-store="whole" data-index="0">Bell &amp; Evans air-chilled whole chicken, 4.37 lb, unseasoned</li><li data-store="whole" data-item="wellshire">Wellshire Black Forest fully cooked uncured ham nugget, one pack dated through Dec 24. Serve 1–1½ lb without a sweet glaze.</li><li data-store="whole" data-index="3">365 Mild Italian pork sausage, 1 lb. Use 8 oz for stuffing and freeze the rest.</li></ul>
-<h4>Produce</h4><ul><li data-store="walmart" data-index="4">2 lb Yukon Gold or yellow potatoes</li><li data-store="home" data-item="carrot-shreds">Optional · 6 oz shredded carrots from home</li><li data-store="walmart" data-index="7">8 oz whole cremini or baby bella mushrooms</li><li data-store="walmart" data-index="8">4 oz whole shiitakes, or buy 12–16 oz baby bellas total and use 12 oz</li><li data-store="walmart" data-index="9">2 large yellow onions</li><li data-store="walmart" data-index="10">2 shallots</li><li data-store="walmart" data-index="11">3 whole garlic bulbs (1 for roasting plus 11 cloves)</li><li data-store="walmart" data-index="12">1 bunch celery with at least 5 stalks</li><li data-store="walmart" data-index="13">1 lemon · zest for chicken butter, wedges for fish balls and 1 tsp juice for optional carrots</li></ul>
-<h4>Herbs</h4><ul><li data-store="whole" data-item="poultry-mix">2 × 0.5 oz Rock Garden poultry blend (sage, rosemary and thyme)</li><li data-store="whole" data-item="extra-thyme">1 × 0.5 oz fresh thyme</li><li data-store="whole" data-index="17">1 bunch Italian parsley for 9 tbsp chopped leaves including optional carrots</li></ul>
-<h4>Dairy, eggs and fats</h4><ul><li data-store="walmart" data-index="19">1 lb Great Value or other unsalted butter. Four sticks cover the cooking.</li><li data-store="walmart" data-index="22">2 large eggs — check the fridge before ordering</li></ul>
-<h4>Bakery</h4><ul><li data-store="whole" data-index="24">San Francisco sourdough boule, already cubed. Use 12 oz before drying.</li><li data-store="walmart" data-index="26">1 small box plain Japanese panko, ⅓ cup needed</li></ul>
-<h4>Stock and gravy</h4><ul><li data-store="walmart" data-item="premium-stock">2 × 32 fl oz cartons premium unsalted chicken stock (8 cups total, up to 5½ cups needed)</li><li data-store="walmart" data-item="gravy-gelatin">1 box Knox or equivalent unflavoured powdered gelatin, 1½ tsp for gravy</li></ul>
-<h4>Wine and condiments</h4><ul><li data-store="whole" data-index="27">Josh Cellars California Sauvignon Blanc, 1 cup total</li><li data-store="home" data-index="30">½ cup olive oil on hand, including 4 tbsp for potatoes</li></ul>
-<h4>Pantry</h4><ul><li data-store="home" data-index="32">Kosher salt, at least ¼ cup on hand plus salt for boiling water</li><li data-store="home" data-index="33">2 tbsp whole black peppercorns, grind as needed</li><li data-store="home" data-index="34">½ tsp smoked paprika</li><li data-store="home" data-index="35">3 tbsp all-purpose flour</li><li data-store="home" data-index="36">½ tsp baking soda</li><li data-store="home" data-index="38">Flaky salt if already on hand. Kosher salt works too.</li></ul>
-<h4>Feijão-fradinho · Christmas side</h4><ul><li data-store="walmart" data-item="fradinho-0">1 can plain black-eyed peas, 15 oz</li><li data-store="walmart" data-item="fradinho-1">2 oz thick-cut smoked bacon (about 2 slices)</li><li data-store="walmart" data-item="fradinho-2">1 small red onion, use ¼ cup diced</li><li data-store="walmart" data-item="fradinho-3">1 red bell pepper, use ⅓ cup diced</li><li data-store="walmart" data-item="fradinho-4">1 Roma tomato</li><li data-store="brazil" data-item="fradinho-7">Brazilian market · 3 oz fully cooked linguiça calabresa, separate from the Italian stuffing sausage</li></ul>
-<h4>Fish ball starter</h4><ul><li data-store="brazil" data-index="40">Dec 21 if frozen, Dec 23 if chilled · Brazilian market · 1 small pack of ready-to-fry mini fish balls (bolinhos de peixe), enough for 8–12 pieces</li><li data-store="home" data-index="41">Canola oil for frying the fish balls. Check you have enough for your fryer before ordering more.</li></ul>
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<h3 id="x-temps">Thermometer checks</h3>
-<ul>
-<li>Chicken · USDA minimum 165°F in the thickest breast and innermost thigh and wing away from bone. The Bell &amp; Evans bag pictured recommends 175°F in the breast. Follow the higher package instruction for this bird. Thighs can go to 175–180°F for texture.</li>
-<li>Ground pork sausage · 160°F before mixing. Stuffing · 165°F in the centre.</li>
-<li>Fully cooked smoked ham · 140°F if originally sealed at a USDA-inspected plant and still in that original package at purchase. For repackaged cooked ham or leftovers, use 165°F. Follow higher label instructions. This plan requires a fully cooked ham.</li>
-<li>Hold hot dishes at 140°F or above. Refrigerate leftovers in shallow containers within 2 hours, or 1 hour above 90°F. Use within 3–4 days. Reheat to 165°F and boil leftover gravy.</li>
-</ul>
-<h3 id="x-recipes">Recipes and quantities</h3>
-<h3 id="x-fish">Tiny fried fish balls · December 24</h3>
-<p class="amounts">8–12 mini bolinhos for two, plus canola oil for deep-frying.</p>
-<p>Follow the package or market instructions for whether to thaw, oil temperature and cooking time. Use a separate heavy pot. Stay with the oil, keep a metal lid close and never put water on an oil fire. Fry in small batches until crisp and cooked through. Drain on a rack and serve immediately with lemon wedges on the side. Squeeze a few drops over each bite to keep the crust crisp. Reserve the other half for the optional carrots. Turn off the heat after the last batch and leave the oil to cool.</p>
-<h3 id="x-stock">Premium chicken stock · December 24</h3>
-<p>Use two 32 fl oz cartons of good-quality unsalted chicken stock. Measure out ½ cup for the roasting pan, ½ cup for the ham, 1½–2 cups for stuffing and 2½ cups for gravy. Refrigerate the extra stock for another meal.</p>
-<p>Keep all portions plain until making the gravy. Only the gravy gets gelatin. The drippings and reduced wine bring the roast flavour, so taste before adding salt.</p>
-<h3 id="x-roast">1 · Whole roast chicken</h3>
-<p class="amounts">4.37 lb Bell &amp; Evans chicken, 15 g kosher salt, 8 tbsp (1 stick, 113 g) softened unsalted butter, 1 whole roasted garlic bulb, 2 grated fresh garlic cloves, 2 tsp chopped rosemary, 2 tsp thyme, 1 tsp sage, 2 tbsp chopped parsley, 1 tsp lemon zest, 1 tsp cracked black pepper and 1 tbsp olive oil. For the pan use 1 quartered onion, 2 celery stalks, ½ cup Josh Sauvignon Blanc and ½ cup stock.</p>
-<p>On December 23 at 5 pm, remove giblets and pat dry without rinsing. Loosen the skin over the breast and thighs, distribute the full 15 g salt evenly under and over the skin, and refrigerate uncovered on a rack over a tray on the bottom shelf for 18–24 hours. Use the salt quantity only for an unseasoned bird. Skip enhanced, pre-brined or injected birds. Keep the herb butter refrigerated separately.</p>
-<p>Soften the butter and spread under the skin. Rub the exterior lightly with olive oil. Tuck wings, tie legs loosely and leave the cavity free of stuffing. Set breast up on the onion and celery in the uncovered Dutch oven, with wine and stock below the bird. Roast 20 minutes at 425°F, then lower to 375°F. Start checking at about 60 minutes total. Allow roughly 75–100 minutes total depending on the bird and oven. Avoid frequent basting. Meet the <a href="#x-temps">temperature checks</a>, clear of bone, then rest 20–25 minutes before carving. Save the drippings.</p>
-<h3 id="x-ham">2 · Black Forest ham with cracked pepper butter</h3>
-<p class="amounts">1–1½ lb sliced from a fully cooked Wellshire Black Forest ham nugget, ½ cup unsalted chicken stock, 2 tbsp unsalted butter divided, ¾ tsp coarsely cracked black pepper, ½ tsp smoked paprika and ⅓ cup plain panko.</p>
-<p><strong>December 23 · Toast the crumbs.</strong> Melt 1 tbsp butter in a small skillet over medium heat. Stir in the panko until golden, about 3–4 minutes. Take off the heat and stir in the paprika. Spread on a plate to cool, then store airtight.</p>
-<p><strong>December 24 · Make the reduction at 2 pm.</strong> Simmer the reserved ½ cup stock and cracked pepper uncovered in a small saucepan until about 2 tbsp remain, roughly 8–12 minutes. Check often near the end. Transfer to a small covered container and refrigerate until dinner. Follow the ham package instructions for warming.</p>
-<p><strong>One-oven adaptation.</strong> <a href="https://eatwellshire.com/our-products/black-forest-fully-cooked-seasoned-uncured-ham-nugget/">Wellshire</a> says this ham can be served cold and gives a 325°F oven method for a whole nugget. For this dinner, slice only what you need ⅜ inch thick and refrigerate the rest.</p>
-<p><strong>5:30 pm · Warm slices.</strong> Overlap slightly in a wide skillet with 3 tbsp water. Cover over medium-low heat, turning once and adding a splash of water if dry. Check sideways into the thickest slice after 8 minutes and every few minutes until it meets the <a href="#x-temps">ham target</a>. Keep covered and hot.</p>
-<p><strong>At the table.</strong> Reheat the pepper reduction to bubbling, remove from heat and swirl in the last tablespoon of cold butter. Spoon over the drained slices and scatter the paprika crumbs on top.</p>
-<h3 id="x-stuffing">3 · Brown butter sausage and mushroom stuffing</h3>
-<p class="amounts">12 oz (340 g) cubed San Francisco sourdough before drying, 8 oz (227 g) 365 Mild Italian pork sausage, 8 oz cremini, 4 oz shiitake, 5 tbsp unsalted butter, 1 large onion, 1 shallot, 3 celery stalks, 4 garlic cloves, 1 tbsp chopped fresh sage, 2 tsp thyme, 3 tbsp parsley, 1½–2 cups cooled stock, 2 eggs, ½ tsp pepper and salt to taste.</p>
-<p>Dry the 1-inch cubes at 250°F for 30–60 minutes, tossing every 15 minutes. Split one to check the middle is dry. Cool fully before sealing. On December 24 at 10 am, remove casings and brown sausage to 160°F. Trim tough shiitake stems. Sear sliced mushrooms in batches until moisture evaporates and edges brown. Reserve a little butter for the dish. Brown the rest until nutty, reduce the heat, then immediately soften diced onion, celery and shallot in it. Add minced garlic, sage and thyme for the last minute. Refrigerate the cooked filling promptly in shallow containers, separate from the bread. <a href="#stuffing-prep">Morning steps and times</a>.</p>
-<p>Just before baking, toss filling with bread and parsley. Whisk eggs with 1½ cups cooled stock. Fold through bread and add more stock gradually until moist with no pooling. Spread loosely in the buttered 9×13-inch dish with uneven peaks. Cover with foil and bake at 375°F for 25 minutes. Uncover for 20–25 minutes or until browned and 165°F in the center. Cold filling may take longer.</p>
-<h3 id="x-potatoes">4 · Crispy olive oil roast potatoes</h3>
-<p class="amounts">2 lb Yukon Gold potatoes, 4 tbsp olive oil, ½ tsp baking soda, 4 garlic cloves, 1 rosemary sprig, 2 thyme sprigs, 1 tbsp chopped parsley, salt and pepper.</p>
-<p>Peel and cut into large even chunks. Parboil in 2 quarts of salted water with baking soda about 10 minutes until tender enough for a knife to enter with little resistance. Drain, steam dry and shake vigorously to roughen the edges. Gently warm the olive oil with crushed garlic, rosemary and thyme until fragrant, then strain to keep the aromatics from burning. Toss potatoes in the strained oil, space on a rimmed sheet and roast above the bird at 425°F for 20 minutes and 375°F for 15–20 minutes. Remove the tray for the stuffing, then crisp at 425°F for 15–20 minutes as the chicken rests. Turn once the first side releases easily. Finish when deeply golden outside and fluffy inside. Finish with parsley, pepper and optional flaky salt.</p>
-<h3 id="x-carrots">5 · Optional lemon and parsley carrots</h3>
-<p class="amounts">6 oz (170 g) shredded carrots, 1 tbsp olive oil, 1 tbsp chopped parsley, 1 tsp fresh lemon juice, salt and black pepper.</p>
-<p>At 5:45 heat the oil in a wide skillet over medium heat. Toss the shreds with a pinch of salt and sauté uncovered for 2–4 minutes. Stop while they still have a little bite. Off heat, fold in parsley, pepper and ½ tsp lemon juice. Taste and add the remaining ½ tsp if needed. Serve immediately.</p>
-<h3 id="x-beans">6 · Feijão-fradinho com bacon e calabresa</h3>
-<p>A smaller version of the <a href="#feijao-fradinho">Brazilian black-eyed pea salad</a> for four side portions. Half the red onion softens in the skillet and half adds crunch.</p>
-<p class="amounts">1 can (15 oz) plain black-eyed peas, 2 oz diced smoked bacon, 3 oz diced fully cooked calabresa, ¼ cup finely diced red onion, ⅓ cup diced red bell pepper, 1 minced garlic clove, 1 Roma tomato, 2 tbsp chopped parsley, 1 tbsp olive oil and black pepper.</p>
-<p><strong>December 24 · 11:15 am.</strong> Rinse and drain the peas well. Reserve half the diced red onion for crunch.</p>
-<p>Start bacon in a cold skillet over medium heat. Cook until crisp, drain and refrigerate separately. Leave 1 tsp fat in the pan. Brown the calabresa for 4–5 minutes and transfer to a shallow dish. Soften the remaining onion and bell pepper in the skillet for 3 minutes. Add garlic for 30 seconds and gently warm the peas for 2 minutes.</p>
-<p>Gently toss the warm peas and vegetables with the calabresa, reserved red onion, olive oil and black pepper. Refrigerate promptly in the shallow dish.</p>
-<p><strong>Just before serving.</strong> Seed and dice the tomato and fold it into the salad with the parsley. Taste with a piece of sausage before adding any salt. Scatter the bacon on top.</p>
-<h3 id="x-gravy">7 · Shallot and white wine pan gravy</h3>
-<p class="amounts">Chicken pan juices, 3 tbsp unsalted butter for the base, 3 tbsp flour, 1 minced shallot, ½ cup Josh Sauvignon Blanc, 2½ cups premium unsalted chicken stock (including ½ cup for thinning), 1½ tsp unflavoured powdered gelatin, 2 thyme sprigs, 1 tbsp cold unsalted butter and black pepper.</p>
-<p><strong>At 2 pm,</strong> sprinkle the 1½ tsp gelatin evenly over ¼ cup cold stock from the gravy portion. Let it bloom for 5 minutes. Meanwhile soften the minced shallot in 3 tbsp butter over medium-low heat for 4–5 minutes until translucent. Stir in the flour and cook, whisking, for 3–4 minutes. Gradually whisk in 1¾ cups plain stock. Bring to a boil, add thyme and simmer 10–15 minutes. Strain, then whisk the bloomed gelatin into the hot base off heat until completely dissolved. Cool rapidly and refrigerate. Reserve the last ½ cup plain stock for thinning. The chilled base may set and will loosen again as it heats.</p>
-<p><strong>While the chicken rests · Collect the juices.</strong> Strain the pan liquid into a heatproof jug. Let the fat rise and skim it off. The herb butter will leave plenty. Keep the savoury juices underneath.</p>
-<p><strong>Reduce the wine.</strong> Off heat, use the remaining ½ cup Sauvignon Blanc to loosen golden-brown bits with a wooden spoon. Leave blackened spots behind. If using foil, keep it supported on the tray and off the stove. Transfer the wine and browned bits to a saucepan and simmer until about ¼ cup remains.</p>
-<p><strong>Build the flavour.</strong> Whisk the chilled base into the reduced wine and bring to a boil. Add defatted drippings a spoonful at a time, returning the gravy to a boil before tasting. Stop when it tastes richly of roast chicken. You may have juices left over, especially with a dry-brined bird.</p>
-<p><strong>Check the texture.</strong> Aim for a thin coat on the back of a spoon. If thin and lightly seasoned, simmer a little longer. If thick or salty, whisk in reserved unsalted stock 1 tbsp at a time. Keep it slightly loose as the gelatin thickens on cooling. Just before serving, remove from heat and whisk in the final 1 tbsp cold butter. Taste for pepper and salt last.</p>
-
-
-<p class="refs">Cooking guidance · <a href="https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts">Cold storage</a> · <a href="https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures">FoodSafety.gov</a> · <a href="https://ask.fsis.usda.gov/article/Can-you-stuff-a-turkey">Stuffing</a> · <a href="https://ask.fsis.usda.gov/article/What-is-the-difference-between-ready-to-cook-and-ready-to-eat-hams">Ham</a> · <a href="https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely">Storage</a> · <a href="https://ask.fsis.usda.gov/article/What-methods-of-reheating-food-are-safe">Reheating</a></p>
-<div class="bar"><a href="#library">← All recipes</a><a href="#christmas-dinner">Back to top ↑</a></div>
-</article>
-
 <article id="hibachi-steak">
       <div class="bar"><a href="#library">← All recipes</a></div>
 <h2>Hibachi steak with roasted garlic butter</h2>
@@ -532,34 +303,28 @@
       <h4>Beef and aromatics</h4>
       <ul class="ingredients">
         <li>5 lb thick boneless beef chuck short ribs or 7 lb thick English-cut bone-in short ribs</li>
-        <li>18 g kosher salt, plus more to taste</li>
+        <li>1 tbsp fine salt, plus more to taste</li>
         <li>2 tsp freshly ground black pepper</li>
-        <li>3 tbsp beef tallow or avocado oil</li>
-        <li>2 large yellow onions, 4 shallots, 3 carrots and 3 celery stalks, roughly chopped</li>
-        <li>1 large leek, white and pale green parts washed and sliced</li>
-        <li>1 head of garlic, halved across the cloves</li>
-        <li>10 thyme sprigs, 1 small rosemary sprig, 8 parsley stems and 3 bay leaves</li>
-        <li>1 tsp whole black peppercorns</li>
-        <li>2 tbsp double-concentrated tomato paste</li>
+        <li>3 tbsp neutral oil</li>
+        <li>2 large yellow onions, 3 carrots and 3 celery stalks, roughly chopped</li>
+        <li>1 whole garlic bulb (reserve 3 cloves for the purée and halve the rest)</li>
+        <li>8 thyme sprigs, 8 parsley stems and 3 bay leaves</li>
+        <li>2 tbsp tomato paste</li>
       </ul>
       <h4>Braising liquid and finishing sauce</h4>
       <ul class="ingredients">
         <li>1 bottle (750 ml) dry red wine, preferably Côtes du Rhône</li>
         <li>4 cups unsalted beef stock</li>
-        <li>14 g unflavoured powdered gelatin (two 7 g packets), optional if the stock sets firmly when cold</li>
-        <li>10 g dried porcini mushrooms</li>
-        <li>¼ cup Cognac</li>
-        <li>1 cup ruby port</li>
         <li>3 tbsp cold unsalted butter, cubed</li>
         <li>1–2 tsp red wine vinegar, to taste</li>
       </ul>
       <h4>Pommes purée</h4>
       <ul class="ingredients">
         <li>3 lb Yukon Gold potatoes, scrubbed</li>
-        <li>250 g cold unsalted butter, cubed</li>
-        <li>¾ cup whole milk and ½ cup heavy cream</li>
-        <li>3 garlic cloves, lightly crushed</li>
-        <li>Fine sea salt to taste</li>
+        <li>16 tbsp (2 sticks) cold unsalted butter, cubed</li>
+        <li>1 cup whole milk</li>
+        <li>3 reserved garlic cloves, lightly crushed</li>
+        <li>Fine salt to taste</li>
       </ul>
       <h4>Mushroom and pearl onion garnish</h4>
       <ul class="ingredients">
@@ -567,27 +332,25 @@
         <li>1 lb cremini mushrooms, halved</li>
         <li>12 oz peeled pearl onions</li>
         <li>2 tbsp unsalted butter</li>
-        <li>1 bunch flat-leaf parsley, leaves chopped</li>
+        <li>1 bunch flat-leaf parsley, leaves chopped (use stems in the braise)</li>
       </ul>
       <h3>Day 1 · Salt the beef</h3>
-      <p>Trim tough silver skin and excess surface fat, leaving the marbling intact. Cut boneless beef into 3–4 inch lengths. Season evenly with the 18 g salt. Set on a rack over a rimmed tray and refrigerate uncovered on the bottom shelf for 12–24 hours.</p>
+      <p>Trim tough silver skin and excess surface fat, leaving the marbling intact. Cut boneless beef into 3–4 inch lengths. Season evenly with the 1 tbsp fine salt. Set on a rack over a rimmed tray and refrigerate uncovered on the bottom shelf for 12–24 hours.</p>
       <h3>Day 2 · Braise and chill</h3>
       <ol>
-        <li><strong>Concentrate the wine.</strong> In a saucepan, combine the wine with 1 onion, 1 carrot, 1 celery stalk, 2 shallots, half the garlic, 4 thyme sprigs, 1 bay leaf and the peppercorns. Simmer uncovered until about 1¼ cups remain, roughly 35–50 minutes. Strain and keep the liquid.</li>
-        <li><strong>Prepare the stock.</strong> While the wine reduces, sprinkle gelatin over 1 cup of cold stock. Let it bloom for 10 minutes, then whisk it into the remaining 3 cups of warm stock until dissolved. Separately, soak the porcini in ½ cup hot water for 20 minutes. Chop the mushrooms and filter the soaking water through a coffee filter to remove grit.</li>
-        <li><strong>Brown the beef.</strong> Heat the oven to 300°F. Pat the ribs dry. Heat the tallow in a 6–8 qt Dutch oven over medium-high heat. Sear in small batches for 3–4 minutes per broad side, then brown the edges. Transfer to a tray. Leave 2 tbsp fat in the pot.</li>
-        <li><strong>Build the base.</strong> Cook the remaining onions, shallots, carrots and celery with the leek over medium heat for 12–15 minutes until golden. Add the remaining garlic and chopped porcini for 2 minutes. Stir in the tomato paste and cook for 3–4 minutes until brick red. Take the pot off the heat, add the measured Cognac, then return to the heat and scrape up the brown bits as the liquid cooks down.</li>
-        <li><strong>Braise gently.</strong> Add the wine reduction, filtered mushroom liquid, remaining herbs and ground pepper. Nestle in the ribs with their juices. Pour in enough stock to reach two-thirds to three-quarters of the way up the meat. Reserve any extra. Bring to a gentle simmer, lay a circle of parchment directly on top, cover and transfer to the oven.</li>
+        <li><strong>Concentrate the wine.</strong> In a saucepan, combine the wine with 1 onion, 1 carrot, 1 celery stalk, half the halved garlic, 4 thyme sprigs, 1 bay leaf and ½ tsp black pepper. Simmer uncovered until about 1¼ cups remain, roughly 35–50 minutes. Strain and keep the liquid.</li>
+        <li><strong>Brown the beef.</strong> Heat the oven to 300°F. Pat the ribs dry. Heat the neutral oil in a 6–8 qt Dutch oven over medium-high heat. Sear in small batches for 3–4 minutes per broad side, then brown the edges. Transfer to a tray. Leave 2 tbsp fat in the pot.</li>
+        <li><strong>Build the base.</strong> Cook the remaining onion, carrots and celery over medium heat for 12–15 minutes until golden. Add the remaining halved garlic for 2 minutes. Stir in the tomato paste and cook for 3–4 minutes until brick red.</li>
+        <li><strong>Braise gently.</strong> Add the wine reduction, remaining herbs and remaining black pepper, scraping up the browned bits. Nestle in the ribs with their juices. Pour in enough stock to reach two-thirds to three-quarters of the way up the meat. Reserve any extra. Bring to a gentle simmer, lay a circle of parchment directly on top, cover and transfer to the oven.</li>
         <li><strong>Check for tenderness.</strong> Turn the ribs halfway through. Allow 2½–3½ hours for boneless ribs or 3–4 hours for bone-in, longer for large pieces. Start checking at the early end. A skewer should slide through easily while the meat still holds its shape.</li>
         <li><strong>Chill overnight.</strong> Lift the beef out carefully. Strain the braise through a fine sieve and discard the spent vegetables and herbs. Divide the meat and liquid among shallow containers. Cool rapidly in an ice bath and refrigerate within 2 hours. Chill any extra stock separately.</li>
       </ol>
       <h3>Day 3 · Finish and serve</h3>
       <ol>
-        <li><strong>Reduce the port.</strong> Simmer the ruby port separately until about 3 tbsp remain. Set aside. Heat the oven to 325°F.</li>
-        <li><strong>Refine the sauce.</strong> Lift the solid fat off the chilled braise. Transfer the beef to a snug baking dish. Bring the strained liquid to a boil in a wide saucepan, then simmer and skim until glossy, aiming for 2–2½ cups. Stop earlier if the flavour is already concentrated. Strain again. Stir in the reduced port 1 tsp at a time, tasting as you go. You may only need a little. Balance with vinegar, salt and pepper.</li>
+        <li><strong>Refine the sauce.</strong> Heat the oven to 325°F. Lift the solid fat off the chilled braise. Transfer the beef to a snug baking dish. Bring the strained liquid to a boil in a wide saucepan, then simmer and skim until glossy, aiming for 2–2½ cups. Stop earlier if the flavour is already concentrated. Strain again and balance with red wine vinegar, salt and pepper.</li>
         <li><strong>Glaze the ribs.</strong> Spoon about ¾ cup sauce over the meat. Cover and reheat in the oven for about 30–45 minutes, until the centre reaches 165°F. Uncover for the last 10 minutes and baste several times. Keep the rest of the sauce for serving.</li>
-        <li><strong>Make the pommes purée.</strong> While the beef reheats, cover the whole potatoes with cold salted water and simmer until tender, about 25–35 minutes depending on size. Warm the milk and cream with the garlic, then strain. Peel the hot potatoes and pass through a ricer. Stir over low heat for 2–3 minutes to dry them. Gradually work in the cold butter, then enough warm dairy to make a silky purée. Season and pass through a fine sieve for an extra-smooth finish.</li>
-        <li><strong>Cook the garnish.</strong> Crisp the pancetta in a skillet and set aside. Brown the mushrooms in batches in the rendered fat and 1 tbsp butter. Remove. Sauté the pearl onions in the remaining butter until golden, then add a splash of reserved stock or water and simmer until tender. Toss with the mushrooms, pancetta and chopped parsley.</li>
+        <li><strong>Make the pommes purée.</strong> While the beef reheats, cover the whole potatoes with cold salted water and simmer until tender, about 25–35 minutes depending on size. Warm the milk with the 3 reserved crushed garlic cloves, then strain. Peel the hot potatoes and pass through a ricer. Stir over low heat for 2–3 minutes to dry them. Gradually work in the 16 tbsp cold butter, then enough warm milk to make a silky purée. Season with fine salt and pass through a fine sieve for an extra-smooth finish.</li>
+        <li><strong>Cook the garnish.</strong> Crisp the pancetta in a skillet and set aside. Brown the mushrooms in batches in the rendered fat and 1 tbsp butter. Remove. Sauté the pearl onions in the remaining 1 tbsp butter until golden, then add a splash of reserved stock or water and simmer until tender. Toss with the mushrooms, pancetta and chopped parsley.</li>
         <li><strong>Finish with cold butter.</strong> Bring the reserved sauce back to a boil, then remove from the heat. Whisk in the 3 tbsp cold butter a cube at a time. The sauce should coat a spoon. If too thick, loosen with a splash of hot water. Spoon the purée into shallow bowls, add the glazed ribs and garnish, and pour the sauce over the beef.</li>
       </ol>
     <div class="bar"><a href="#library">← All recipes</a><a href="#short-ribs">Back to top ↑</a></div>
@@ -595,50 +358,51 @@
 
 <article id="blackened-salmon">
       <div class="bar"><a href="#library">← All recipes</a></div>
-<h2>Blackened salmon with roasted butternut squash risotto</h2>
-      <p class="meta">Serves 2 generously · 60 minutes</p>
-      <p>A home version of a dinner I loved at Sandbar on Anna Maria Island, Florida. The finishing touch is a drizzle of tart pomegranate molasses over the buttery rice.</p>
+<h2>Sandbar-Style Blackened Salmon Risotto</h2>
+      <p class="meta">Serves 2 generously · 1 hour</p>
+      <p>A 1:1 recreation of the Blackened Salmon Risotto from The Sandbar Seafood &amp; Spirits on Anna Maria Island, Florida: cast-iron blackened Atlantic salmon over velvety roasted butternut squash risotto, garlicky sautéed rainbow chard, buttery toasted pepitas and a tart drizzle of pomegranate molasses.</p>
       <h3>Ingredients</h3>
-      <h4>Salmon and blackening spices</h4>
+      <h4>Salmon and blackening crust</h4>
       <ul class="ingredients">
-        <li>2 centre-cut Atlantic salmon fillets, 7 oz each</li>
-        <li>1 tsp each smoked paprika and sweet paprika</li>
-        <li>½ tsp each garlic powder, onion powder, dried thyme, black pepper and fine sea salt</li>
+        <li>2 centre-cut Atlantic salmon fillets, 7 oz each, skin removed</li>
+        <li>1 tsp smoked paprika and 1 tsp sweet paprika</li>
+        <li>½ tsp each garlic powder, onion powder, dried thyme, freshly ground black pepper and fine salt</li>
         <li>¼ tsp each dried oregano and cayenne</li>
-        <li>1 tbsp avocado oil and 1 tbsp unsalted butter</li>
+        <li>1 tbsp neutral oil and 1 tbsp unsalted butter</li>
       </ul>
-      <h4>Butternut squash risotto</h4>
+      <h4>Roasted butternut squash risotto</h4>
       <ul class="ingredients">
-        <li>350 g peeled butternut squash, cut into ½-inch cubes</li>
-        <li>1 tbsp olive oil, salt and black pepper</li>
+        <li>12 oz (350 g) peeled butternut squash, cut into ½-inch cubes</li>
+        <li>1 tbsp olive oil, ¼ tsp fine salt and ¼ tsp black pepper</li>
         <li>3½ cups low-sodium chicken stock</li>
         <li>3 tbsp unsalted butter, divided</li>
         <li>3 fresh sage leaves</li>
         <li>1 large shallot, finely diced, and 2 garlic cloves, minced</li>
         <li>¾ cup (150 g) Carnaroli or Arborio rice, unwashed</li>
         <li>⅓ cup dry white wine</li>
-        <li>40 g freshly grated Parmigiano-Reggiano</li>
-        <li>1 tbsp heavy cream, optional</li>
+        <li>1½ oz (40 g) freshly grated Parmigiano-Reggiano</li>
+        <li>2 tbsp heavy cream</li>
       </ul>
-      <h4>Rainbow chard and toppings</h4>
+      <h4>Sautéed rainbow chard, pepitas and pomegranate molasses</h4>
       <ul class="ingredients">
-        <li>2 tbsp shelled pumpkin seeds (pepitas)</li>
-        <li>1 bunch rainbow chard, stems and leaves chopped separately</li>
+        <li>3 tbsp raw shelled pumpkin seeds (pepitas), ½ tsp unsalted butter and a pinch of fine salt</li>
+        <li>1 bunch rainbow chard, stems thinly sliced and leaves roughly chopped</li>
         <li>1 tbsp olive oil and 1 garlic clove, minced</li>
-        <li>1 tsp unsalted butter and ½ lemon</li>
-        <li>2–3 tsp pomegranate molasses</li>
+        <li>1 tsp unsalted butter, ½ lemon and a pinch of fine salt</li>
+        <li>2–3 tsp pomegranate molasses (100% reduced pomegranate juice)</li>
       </ul>
       <h3>Method</h3>
       <ol>
-        <li><strong>Roast the squash.</strong> Heat the oven to 425°F. Toss the cubes with olive oil, salt and pepper. Roast for 25–30 minutes, turning halfway, until tender with browned edges. Blend two-thirds with ¼ cup of stock until smooth. Save the remaining cubes.</li>
-        <li><strong>Prep while the squash roasts.</strong> Warm the remaining stock in a saucepan. Toast the pepitas in a dry skillet for 2–3 minutes until fragrant, then set aside. Mix the blackening spices and salt in a small bowl.</li>
-        <li><strong>Start the risotto.</strong> Melt 1 tbsp butter in a wide pan over medium-low heat. Soften the shallot with the sage for 3–4 minutes. Remove the sage. Stir in garlic for 30 seconds, then toast the rice for 2 minutes. Add the wine and stir until nearly absorbed.</li>
-        <li><strong>Simmer the rice.</strong> Add warm stock about ½ cup at a time, stirring often. Let each addition mostly absorb before adding more. Stir in the squash purée after 12 minutes. Cook until the grains have a slight bite, about 18–22 minutes total.</li>
-        <li><strong>Blacken the salmon.</strong> About 10 minutes into cooking the rice, pat the fish dry. Rub with a little avocado oil and press the spices onto the flesh. Heat the remaining oil in a heavy skillet over medium-high heat. Sear spice-side down for 3–4 minutes. Flip, reduce to medium and baste with butter until the centre reaches 145°F. Transfer to a plate.</li>
-        <li><strong>Sauté the chard.</strong> Wipe the skillet clean. Cook the stems in olive oil over medium heat for 2–3 minutes. Add garlic and leaves and toss until wilted. Finish with butter, salt and a squeeze of lemon.</li>
-        <li><strong>Finish the risotto.</strong> Off the heat, beat in the remaining 2 tbsp cold butter and Parmesan. Fold in the squash cubes and optional cream. Taste for salt. Loosen with warm stock or water until the rice spreads slowly across a plate.</li>
-        <li><strong>Serve.</strong> Divide the risotto between two shallow bowls. Add the chard and salmon, crust facing up. Scatter the pepitas and drizzle 1 tsp pomegranate molasses around each bowl. Taste before adding more.</li>
+        <li><strong>Roast and purée the squash.</strong> Heat the oven to 425°F. Toss the squash cubes with 1 tbsp olive oil, ¼ tsp fine salt and ¼ tsp black pepper. Roast for 25–30 minutes, turning halfway, until tender with caramelized brown edges. Blend two-thirds of the roasted squash with ¼ cup warm stock until velvety smooth; reserve the remaining caramelized cubes to fold in at the end.</li>
+        <li><strong>Prep the stock, pepitas and blackening rub.</strong> Warm the remaining chicken stock in a saucepan over low heat. In a small skillet over medium heat, toast the pepitas with ½ tsp butter until puffed, golden and popping, 2–3 minutes; transfer to a plate and sprinkle with a pinch of salt. Mix the smoked paprika, sweet paprika, garlic powder, onion powder, dried thyme, dried oregano, cayenne, ½ tsp black pepper and ½ tsp fine salt in a small bowl.</li>
+        <li><strong>Start the risotto.</strong> Melt 1 tbsp butter in a wide heavy pot over medium-low heat. Soften the shallot with the sage leaves for 3–4 minutes without browning, then discard the sage. Stir in 2 minced garlic cloves for 30 seconds, add the rice and toast for 2 minutes until the edges turn translucent. Pour in the dry white wine and stir until nearly absorbed.</li>
+        <li><strong>Simmer the rice.</strong> Add warm stock about ½ cup at a time, stirring often and letting each ladleful mostly absorb before adding the next. Stir in the warm butternut squash purée after 12 minutes so every grain turns sunset-orange and creamy. Cook until tender with a slight bite, 18–22 minutes total.</li>
+        <li><strong>Blacken the salmon in cast iron.</strong> About 10 minutes into cooking the risotto, pat the salmon fillets very dry. Brush the top flesh lightly with a little of the neutral oil and press the blackening spice blend firmly onto the tops. Heat the remaining neutral oil in a heavy cast-iron skillet over medium-high heat until shimmering. Lay the fillets spice-side down and sear undisturbed for 3–4 minutes until a deep mahogany crust forms. Flip, lower to medium, add 1 tbsp butter and baste until the centre reaches 145°F. Transfer crust-side up to a warm plate.</li>
+        <li><strong>Sauté the rainbow chard.</strong> Wipe the skillet clean and heat 1 tbsp olive oil over medium heat. Sauté the sliced chard stems for 2–3 minutes until crisp-tender, then add 1 minced garlic clove and the chard leaves, tossing until just wilted and glossy. Off heat, fold in 1 tsp butter, a pinch of salt and a squeeze of fresh lemon juice.</li>
+        <li><strong>Finish the risotto (mantecatura).</strong> Take the risotto off the heat and beat in the remaining 2 tbsp cold butter, Parmigiano-Reggiano and heavy cream until glossy. Fold in the reserved roasted squash cubes, taste for salt and loosen with a splash of warm stock so it spreads slowly across a plate.</li>
+        <li><strong>Plate like The Sandbar.</strong> Spoon the butternut squash risotto into two wide shallow bowls, nestle the garlicky rainbow chard alongside and set the blackened salmon crust-side up on top. Scatter the salted toasted pepitas over the bowls and finish with a 1–1½ tsp ribbon of tart pomegranate molasses drizzled around each plate.</li>
       </ol>
+      <p class="refs">Recipe inspiration · <a href="https://sandbardining.com/menus/">The Sandbar Restaurant (Anna Maria Island)</a></p>
     <div class="bar"><a href="#library">← All recipes</a><a href="#blackened-salmon">Back to top ↑</a></div>
 </article>
 
@@ -692,16 +456,16 @@
 <p>For crisp quesabirria, save the red fat that rises above the broth. Brush it onto the tortillas and keep the rich consommé for dipping.</p>
 <h3>Ingredients</h3>
 <h4>Beef and chiles</h4>
-<ul class="ingredients"><li>3 lb beef chuck, cut in 3-inch pieces</li><li>12 g fine salt, plus more to taste, and 1 tbsp neutral oil</li><li>40 g dried guajillo and 25 g dried ancho chiles, weighed after removing stems and seeds</li><li>1 dried chile de árbol, optional</li><li>2 Roma tomatoes, 1 white onion, 5 peeled garlic cloves</li></ul>
+<ul class="ingredients"><li>3 lb boneless beef chuck, cut in 3-inch pieces</li><li>2 tsp fine salt, plus more to taste, and 1 tbsp neutral oil</li><li>40 g dried guajillo and 25 g dried ancho chiles, weighed after removing stems and seeds</li><li>1 dried chile de árbol, optional</li><li>2 Roma tomatoes, 1 large yellow onion and 5 peeled garlic cloves</li></ul>
 <h4>Adobo and broth</h4>
-<ul class="ingredients"><li>2 tbsp apple cider vinegar</li><li>2 tsp Mexican oregano, 1 tsp cumin, ½ tsp black pepper, ¼ tsp cinnamon and 1 whole clove</li><li>4 cups unsalted beef stock, plus water as needed</li><li>2 bay leaves</li></ul>
+<ul class="ingredients"><li>2 tbsp apple cider vinegar</li><li>2 tsp dried oregano, 1 tsp ground cumin, ½ tsp black pepper and ¼ tsp ground cinnamon</li><li>4 cups unsalted beef stock, plus water as needed</li><li>2 bay leaves</li></ul>
 <h4>To serve</h4>
 <ul class="ingredients"><li>16 small corn tortillas and 12 oz shredded Oaxaca cheese</li><li>½ cup chopped cilantro and 2 limes, cut into wedges</li></ul>
 <h3>Method</h3>
 <ol>
 <li><strong>Wake up the chiles.</strong> Heat the oven to 325°F. Open the dried chiles flat and press briefly against a dry medium-hot skillet, about 5–10 seconds per side. Stop as soon as they smell fruity. Cover with hot water for 20 minutes. Discard the soaking water.</li>
-<li><strong>Blend the adobo.</strong> Reserve half the onion for serving. Char the other half, tomatoes and garlic in the skillet, removing the garlic as soon as speckled. Blend with drained chiles, vinegar, spices and 1½ cups stock until silky. Strain if skins remain.</li>
-<li><strong>Braise.</strong> Salt the beef and deeply brown in oil in batches in a Dutch oven. Remove. Fry the purée in the drippings over medium heat for 5 minutes, stirring. Add remaining stock, bay and beef. Add water to barely cover. Bring to a simmer and cover. Bake 3–3½ hours until a fork twists easily.</li>
+<li><strong>Blend the adobo.</strong> Reserve half the onion for serving. Char the other half, tomatoes and garlic in the skillet, removing the garlic as soon as speckled. Blend with drained chiles, vinegar, oregano, cumin, black pepper, cinnamon and 1½ cups stock until silky. Strain if skins remain.</li>
+<li><strong>Braise.</strong> Salt the beef and deeply brown in oil in batches in a Dutch oven. Remove. Fry the purée in the drippings over medium heat for 5 minutes, stirring. Add remaining stock, bay leaves and beef. Add water to barely cover. Bring to a simmer and cover. Bake 3–3½ hours until a fork twists easily.</li>
 <li><strong>Separate the layers.</strong> Rest 10 minutes. Skim the red fat into a cup. Shred the beef, discarding large pockets of fat. Strain the broth, taste for salt and moisten the meat with a small ladleful. Keep the rest hot for dipping. Finely dice the reserved onion.</li>
 <li><strong>Crisp to order.</strong> Brush warm tortillas lightly with red fat on both sides. Lay on a medium-hot griddle. Add cheese, beef and a little onion to one half. Fold and fry 1–2 minutes per side until lacy and crisp. Serve immediately with cups of broth, cilantro, onion and lime.</li>
 </ol>
@@ -846,13 +610,13 @@
 <p>Roasted marrow gives the butter richness. Capers and lemon keep it sharp. Use a thick steak so the outside can brown hard while the centre finishes gently.</p>
 <h3>Ingredients</h3>
 <h4>Steak</h4>
-<ul class="ingredients"><li>1 boneless ribeye, 20–24 oz and 1¾–2 inches thick</li><li>6 g fine salt, cracked pepper and 2 tsp avocado oil</li></ul>
+<ul class="ingredients"><li>1 boneless ribeye, 20–24 oz and 1¾–2 inches thick</li><li>6 g (about 1 tsp) fine salt, ½ tsp cracked black pepper and 2 tsp neutral oil</li></ul>
 <h4>Marrow butter</h4>
-<ul class="ingredients"><li>2 canoe-cut beef marrow bones, about 6 inches long</li><li>4 tbsp softened unsalted butter</li><li>1 tbsp finely chopped flat-leaf parsley and 1 tsp minced drained capers</li><li>½ tsp lemon zest, 1 tsp lemon juice and ½ small garlic clove, grated</li></ul>
+<ul class="ingredients"><li>2 canoe-cut beef marrow bones, about 6 inches long</li><li>4 tbsp softened unsalted butter</li><li>1 tsp minced drained capers</li><li>½ tsp lemon zest, 1 tsp lemon juice and ½ small garlic clove, grated</li></ul>
 <h3>Method</h3>
 <ol>
 <li><strong>Season and roast the marrow.</strong> Salt the steak and refrigerate on a rack while making the butter, or salt overnight. Heat oven to 450°F. Set bones cut-side up on a rimmed tray. Roast 15–20 minutes until the marrow is soft and bubbling. Scoop out 2 tbsp marrow, checking for bone fragments, and cool until just pliable.</li>
-<li><strong>Whip the butter.</strong> Mash cooled marrow with butter, parsley, capers, lemon and garlic. Roll in parchment and chill until sliceable. Save extra butter in the freezer. Reduce oven to 250°F and let it cool to temperature.</li>
+<li><strong>Whip the butter.</strong> Mash cooled marrow with butter, capers, lemon and garlic. Roll in parchment and chill until sliceable. Save extra butter in the freezer. Reduce oven to 250°F and let it cool to temperature.</li>
 <li><strong>Warm the centre.</strong> Pat steak dry, season with pepper and set on a clean rack over a sheet pan. Cook until the centre reaches 130–135°F, about 30–55 minutes. Probe horizontally from the side, avoiding seams of fat.</li>
 <li><strong>Sear quickly.</strong> Heat a heavy skillet with the oil until shimmering. Sear the broad faces 45–60 seconds each, then hold the fat edge against the pan with tongs. Flip every 30 seconds until the centre reaches 145°F. Lower heat if the crust is already dark.</li>
 <li><strong>Rest and carve.</strong> Top with 2 generous slices of marrow butter. Rest for 5 minutes. Separate the outer cap from the eye along the seam and slice each across its own grain. Spoon the melted butter and juices over both.</li>
@@ -870,15 +634,15 @@
 <h4>Pasta and seafood</h4>
 <ul class="ingredients"><li>12 oz cavatappi or small shells, plus salt for the water</li><li>12 oz warm, freshly cooked lobster meat, cut into large bites</li></ul>
 <h4>Cheese sauce</h4>
-<ul class="ingredients"><li>One 12 fl oz can unsweetened evaporated milk</li><li>5 oz sharp white cheddar and 3 oz Gruyère, freshly grated</li><li>2 tsp cornstarch, 1 tsp Dijon mustard and a pinch of cayenne</li></ul>
+<ul class="ingredients"><li>1 can unsweetened evaporated milk (12 fl oz)</li><li>5 oz sharp white cheddar and 3 oz Gruyère, freshly grated</li><li>2 tsp cornstarch and ⅛ tsp cayenne</li></ul>
 <h4>Crumbs</h4>
-<ul class="ingredients"><li>2 tbsp unsalted butter, ¾ cup panko and 1 minced garlic clove</li><li>1 tsp lemon zest and 2 tbsp chopped chives</li></ul>
+<ul class="ingredients"><li>2 tbsp unsalted butter, ¾ cup Japanese panko and 1 tsp lemon zest (from 1 lemon)</li></ul>
 <h3>Method</h3>
 <ol>
-<li><strong>Toast the lid.</strong> Melt butter over medium heat. Stir in panko and cook until golden, 3–5 minutes. Add the garlic for the last 30 seconds. Transfer to a plate and stir in the lemon zest.</li>
+<li><strong>Toast the lid.</strong> Melt butter over medium heat. Stir in panko and cook until golden, 3–5 minutes. Transfer to a plate and stir in the lemon zest.</li>
 <li><strong>Cook the pasta.</strong> Boil in lightly salted water until just tender. Reserve 1 cup cooking water before draining. Meanwhile pat the lobster dry and save a few attractive pieces for the top.</li>
-<li><strong>Emulsify the cheese.</strong> Toss the cheeses thoroughly with the cornstarch. Heat the evaporated milk until steaming. Add cheese by handfuls over low heat, whisking until each melts. Stir until the sauce gently bubbles and thickens, about a minute. Add mustard and cayenne.</li>
-<li><strong>Finish loose.</strong> Fold in pasta and enough hot pasta water, a splash at a time, to make the sauce flow between the spirals. Remove from the heat. Fold in the warm lobster. Divide immediately and top with reserved pieces, crumbs and chives.</li>
+<li><strong>Emulsify the cheese.</strong> Toss the cheeses thoroughly with the cornstarch. Heat the evaporated milk until steaming. Add cheese by handfuls over low heat, whisking until each melts. Stir until the sauce gently bubbles and thickens, about a minute. Add cayenne.</li>
+<li><strong>Finish loose.</strong> Fold in pasta and enough hot pasta water, a splash at a time, to make the sauce flow between the spirals. Remove from the heat. Fold in the warm lobster. Divide immediately and top with reserved pieces and lemon crumbs.</li>
 </ol>
 <p class="refs">Recipe inspiration · <a href="https://lobsterfrommaine.com/recipe/maine-lobster-mac-cheese/?pg=1">Maine Lobster</a> · <a href="https://www.seriouseats.com/how-to-use-cornstarch-and-evaporated-milk-to-make-stable-emulsion-cheese-sauce">Serious Eats</a></p>
 <div class="bar"><a href="#library">← All recipes</a><a href="#lobster-mac">Back to top ↑</a></div>
@@ -913,17 +677,17 @@
 <p>Fresh egg pasta, lobster folded through lemon ricotta and nutty sage butter. Leave the claw meat in small pieces so every bite has some texture.</p>
 <h3>Ingredients</h3>
 <h4>Egg pasta</h4>
-<ul class="ingredients"><li>200 g Italian 00 flour, plus extra for rolling</li><li>110 g beaten egg, about 2 large eggs plus a little extra</li><li>1 tsp olive oil, semolina for dusting and salt for the water</li></ul>
+<ul class="ingredients"><li>1½ cups (200 g) all-purpose flour, plus extra for rolling and dusting</li><li>2 large eggs</li><li>1 tsp olive oil and salt for the water</li></ul>
 <h4>Filling</h4>
-<ul class="ingredients"><li>180 g cooked chilled lobster meat, finely chopped</li><li>100 g well-drained whole-milk ricotta</li><li>1 tsp grated lemon zest, 1 tbsp chopped chives, salt and pepper</li></ul>
+<ul class="ingredients"><li>6½ oz (180 g) cooked chilled lobster meat, finely chopped</li><li>½ cup (100 g) well-drained whole-milk ricotta</li><li>1 tsp grated lemon zest, ¼ tsp fine salt and ¼ tsp black pepper</li></ul>
 <h4>Brown butter sauce</h4>
-<ul class="ingredients"><li>6 tbsp unsalted butter, 10 small sage leaves and 2 tsp lemon juice</li></ul>
+<ul class="ingredients"><li>6 tbsp unsalted butter, 10 small fresh sage leaves and 2 tsp lemon juice</li></ul>
 <h3>Method</h3>
 <ol>
-<li><strong>Knead and rest.</strong> Mix flour, egg and oil to a shaggy dough. If dry crumbs remain after pressing, knead in water ½ tsp at a time. Knead 8–10 minutes until smooth and elastic. Wrap and rest at room temperature for 30 minutes.</li>
-<li><strong>Keep the filling dry.</strong> Blot the lobster and fold with ricotta, zest and chives. Season lightly. Refrigerate while you roll the dough. Dust a tray with semolina.</li>
+<li><strong>Knead and rest.</strong> Mix flour, eggs and olive oil to a shaggy dough. If dry crumbs remain after pressing, knead in water ½ tsp at a time. Knead 8–10 minutes until smooth and elastic. Wrap and rest at room temperature for 30 minutes.</li>
+<li><strong>Keep the filling dry.</strong> Blot the lobster and fold with ricotta, lemon zest, salt and black pepper. Refrigerate while you roll the dough. Lightly flour a tray.</li>
 <li><strong>Roll thin sheets.</strong> Quarter the dough and keep unused pieces covered. Flatten one piece, pass through the widest pasta roller setting, fold in thirds and repeat twice. Progress one setting at a time until about 0.7 mm thick, thin enough to see a hand through it. Aim for a 5-inch-wide strip at least 16 inches long. Keep sheets covered with a towel until filled.</li>
-<li><strong>Seal without air.</strong> Arrange six 12 g mounds along one long side of the strip, 2½ inches apart. Barely dampen edges if dry. Fold the other side over. Press from the filling outwards to expel air, then cut into squares with a ½-inch seal around each mound. Repeat with the other quarters. Refrigerate finished pieces in one layer.</li>
+<li><strong>Seal without air.</strong> Arrange six 12 g mounds along one long side of the strip, 2½ inches apart. Barely dampen edges if dry. Fold the other side over. Press from the filling outwards to expel air, then cut into squares with a ½-inch seal around each mound. Repeat with the other quarters. Refrigerate finished pieces on the floured tray in one layer.</li>
 <li><strong>Brown the butter.</strong> Melt butter in a wide light-coloured skillet over medium heat. Add sage and swirl until the milk solids turn hazelnut brown. Take off heat immediately. Lift out the crisp leaves.</li>
 <li><strong>Cook gently.</strong> Simmer ravioli in salted water in batches for 3–5 minutes, until the seams are tender and the filling is hot through. Whisk 3 tbsp pasta water into the warm butter off heat, then add lemon juice. Lift ravioli straight into the sauce and swirl gently. Serve with the crisp sage.</li>
 </ol>
@@ -938,16 +702,16 @@
 <p>A Burgundy-style stew with two sets of vegetables. The first flavours the wine and stock. Freshly browned mushrooms, carrots and pearl onions go in near the end so each tastes distinct.</p>
 <h3>Ingredients</h3>
 <h4>Braise</h4>
-<ul class="ingredients"><li>3 lb boneless beef chuck, cut into 3 thick slabs</li><li>10 g fine salt and 1 tsp black pepper</li><li>5 oz thick-cut bacon, cut into batons</li><li>2 cups cold unsalted beef stock and 7 g unflavoured gelatin if the stock is thin</li><li>1 large onion, 1 carrot and 1 celery stalk, roughly chopped</li><li>4 crushed garlic cloves, 2 tbsp tomato paste and 2 tbsp flour</li><li>One 750 ml bottle dry Pinot Noir</li><li>5 thyme sprigs and 2 bay leaves</li></ul>
+<ul class="ingredients"><li>3 lb boneless beef chuck, cut into 3 thick slabs</li><li>1½ tsp fine salt, plus more to taste, and 1 tsp black pepper</li><li>5 oz thick-cut bacon, cut into batons</li><li>2 cups unsalted beef stock</li><li>1 large yellow onion and 1 carrot, roughly chopped</li><li>4 crushed garlic cloves, 2 tbsp tomato paste and 2 tbsp all-purpose flour</li><li>1 bottle (750 ml) dry red wine, ideally Pinot Noir</li><li>1 tsp dried thyme and 2 bay leaves</li></ul>
 <h4>Garnish</h4>
-<ul class="ingredients"><li>2 tbsp unsalted butter</li><li>1 lb small cremini mushrooms, halved</li><li>10 oz peeled pearl onions and 3 carrots in ¾-inch rounds</li><li>¼ cup chopped parsley and 1 tsp red wine vinegar, to taste</li></ul>
+<ul class="ingredients"><li>2 tbsp unsalted butter</li><li>1 lb small cremini mushrooms, halved</li><li>10 oz peeled pearl onions and 3 carrots in ¾-inch rounds</li><li>1 tsp red wine vinegar, to taste</li></ul>
 <h3>Method</h3>
 <ol>
-<li><strong>Brown large pieces.</strong> Heat oven to 300°F. Bloom gelatin on the cold stock for 10 minutes if using. Render the bacon over medium heat in a Dutch oven, then reserve the crisp pieces. Season the beef. Sear the slabs in the fat until dark on both broad faces. Transfer to a board, then cut into 2-inch chunks.</li>
-<li><strong>Make a wine base.</strong> Leave 2 tbsp fat in the pot. Brown the roughly chopped vegetables for 8 minutes. Add garlic and paste for 2 minutes. Sprinkle over flour and stir for 1 minute. Gradually pour in the wine, scraping up the fond, and simmer until reduced by about a third.</li>
-<li><strong>Braise gently.</strong> Add stock, herbs, beef with its juices and half the bacon. Bring to a quiet simmer. Cover with the lid slightly ajar and bake, turning the beef every hour. Begin checking at 2½ hours. Allow up to 3½ hours, until tender with a little resistance. Add hot water if the liquid drops below halfway up the beef.</li>
+<li><strong>Brown large pieces.</strong> Heat oven to 300°F. Render the bacon over medium heat in a Dutch oven, then reserve the crisp pieces. Season the beef with salt and pepper. Sear the slabs in the fat until dark on both broad faces. Transfer to a board, then cut into 2-inch chunks.</li>
+<li><strong>Make a wine base.</strong> Leave 2 tbsp fat in the pot. Brown the roughly chopped onion and carrot for 8 minutes. Add garlic and tomato paste for 2 minutes. Sprinkle over flour and stir for 1 minute. Gradually pour in the wine, scraping up the fond, and simmer until reduced by about a third.</li>
+<li><strong>Braise gently.</strong> Add stock, dried thyme, bay leaves, beef with its juices and half the bacon. Bring to a quiet simmer. Cover with the lid slightly ajar and bake, turning the beef every hour. Begin checking at 2½ hours. Allow up to 3½ hours, until tender with a little resistance. Add hot water if the liquid drops below halfway up the beef.</li>
 <li><strong>Cook the garnish.</strong> While the beef cooks, brown mushrooms in 1 tbsp butter in batches. Set aside. Add remaining butter, pearl onions and sliced carrots. Brown lightly, then cover with ½ cup water and simmer 10–15 minutes until almost tender. Uncover to evaporate any water.</li>
-<li><strong>Strain and finish.</strong> Lift out the meat. Strain the liquid, discard spent aromatics and skim fat. Reduce until it just coats a spoon. Return beef and fresh garnish and simmer 10–15 minutes until the vegetables are tender. Taste for salt and brighten with vinegar as needed. Scatter reserved bacon and parsley on top.</li>
+<li><strong>Strain and finish.</strong> Lift out the meat. Strain the liquid, discard spent aromatics and skim fat. Reduce until it just coats a spoon. Return beef and fresh garnish and simmer 10–15 minutes until the vegetables are tender. Taste for salt and brighten with red wine vinegar as needed. Scatter the reserved crisp bacon on top.</li>
 </ol>
 <p class="refs">Recipe inspiration · <a href="https://www.seriouseats.com/beef-bourguignon-red-wine-stew-recipe">Serious Eats</a> · <a href="https://www.americastestkitchen.com/recipes/188-beef-burgundy">America’s Test Kitchen</a></p>
 <div class="bar"><a href="#library">← All recipes</a><a href="#beef-bourguignon">Back to top ↑</a></div>
@@ -960,15 +724,15 @@
 <p>Press coarse pepper onto one side of the steak. Searing the plain side first gives the sauce a dark beefy base while keeping the pepper fragrant.</p>
 <h3>Ingredients</h3>
 <h4>Steak</h4>
-<ul class="ingredients"><li>2 boneless New York strips, 8–10 oz each and 1–1¼ inches thick</li><li>4 g fine salt and 1½ tbsp whole black peppercorns</li><li>1 tbsp neutral oil</li></ul>
+<ul class="ingredients"><li>2 boneless New York strips, 8–10 oz each and 1–1¼ inches thick</li><li>4 g (about ¾ tsp) fine salt and 1½ tbsp whole black peppercorns</li><li>1 tbsp neutral oil</li></ul>
 <h4>Cognac sauce</h4>
-<ul class="ingredients"><li>1 tbsp unsalted butter and 1 small shallot, minced</li><li>3 tbsp Cognac, measured into a cup</li><li>½ cup unsalted beef stock and ⅓ cup heavy cream</li><li>½ tsp Dijon mustard and 1 tbsp snipped chives</li></ul>
+<ul class="ingredients"><li>1 tbsp unsalted butter and 1 small shallot, minced</li><li>3 tbsp Cognac, measured into a cup</li><li>½ cup unsalted beef stock and ⅓ cup heavy cream</li><li>½ tsp Dijon mustard</li></ul>
 <h3>Method</h3>
 <ol>
 <li><strong>Crack the pepper.</strong> Salt the steaks. Crush the peppercorns with a heavy pan or mortar to coarse crumbs. Shake out fine dust through a sieve. Pat the steaks dry and press a single even layer of pepper onto one broad face.</li>
 <li><strong>Sear the plain side.</strong> Heat oil in a stainless skillet over medium-high. Start pepper-side up and sear 3–4 minutes. Reduce to medium, flip and cook for another 2–4 minutes. Turn as needed until 145°F inside. Rest for at least 3 minutes while making the sauce.</li>
 <li><strong>Deglaze carefully.</strong> Pour off excess fat and discard any scorched pepper, keeping the dark brown bits. Soften the shallot in butter for 2 minutes. Remove pan from the burner and add the measured Cognac away from flame. Return to gentle heat and reduce to about 1 tbsp.</li>
-<li><strong>Reduce and enrich.</strong> Add stock and scrape up the fond. Boil down to about ¼ cup. Add cream and simmer just until the sauce coats a spoon. Stir in resting juices and simmer briefly. Off heat whisk in Dijon and chives. Spoon around the steak to preserve the crust.</li>
+<li><strong>Reduce and enrich.</strong> Add stock and scrape up the fond. Boil down to about ¼ cup. Add cream and simmer just until the sauce coats a spoon. Stir in resting juices and simmer briefly. Off heat whisk in Dijon. Spoon around the steak to preserve the crust.</li>
 </ol>
 <p class="refs">Recipe inspiration · <a href="https://www.seriouseats.com/steak-au-poivre">Serious Eats</a> · <a href="https://www.americastestkitchen.com/recipes/13115-steak-au-poivre-with-brandied-cream-sauce-for-two">America’s Test Kitchen</a></p>
 <div class="bar"><a href="#library">← All recipes</a><a href="#steak-au-poivre">Back to top ↑</a></div>
@@ -978,18 +742,18 @@
 <div class="bar"><a href="#library">← All recipes</a></div>
 <h2>French Onion Braised Beef Cheeks</h2>
 <p class="meta">4 servings · 5 hr</p>
-<p>Whole beef cheeks under a blanket of deeply browned onions, with Gruyère toast for dragging through the juices. A splash of dry sherry gives the onions a savoury finish.</p>
+<p>Whole beef cheeks under a blanket of deeply browned onions, with Gruyère toast for dragging through the juices. A splash of dry red wine gives the onions a savoury finish.</p>
 <h3>Ingredients</h3>
 <h4>Braise</h4>
-<ul class="ingredients"><li>4 trimmed beef cheeks, about 2½–3 lb total</li><li>10 g fine salt and 1 tsp black pepper</li><li>2 tbsp neutral oil, divided</li><li>1 carrot and 1 celery stalk, diced, and 3 crushed garlic cloves</li><li>1 tbsp tomato paste, 1½ cups dry red wine and 2½ cups unsalted beef stock</li><li>4 thyme sprigs and 1 bay leaf</li></ul>
+<ul class="ingredients"><li>4 trimmed beef cheeks, about 2½–3 lb total</li><li>1½ tsp fine salt and 1 tsp black pepper</li><li>2 tbsp neutral oil, divided</li><li>3 crushed garlic cloves and 1 tbsp tomato paste</li><li>1¾ cups dry red wine, divided, and 2½ cups unsalted beef stock</li><li>1 tsp dried thyme and 1 bay leaf</li></ul>
 <h4>Onions and toast</h4>
-<ul class="ingredients"><li>2 lb yellow onions, sliced root to stem about ⅛ inch thick</li><li>3 tbsp unsalted butter and a pinch of salt</li><li>¼ cup dry sherry and 1 tsp sherry vinegar</li><li>4 thick slices baguette and 3 oz freshly grated Gruyère</li></ul>
+<ul class="ingredients"><li>2 lb yellow onions, sliced root to stem about ⅛ inch thick</li><li>3 tbsp unsalted butter and ¼ tsp fine salt</li><li>1 tsp red wine vinegar</li><li>4 thick slices baguette and 3 oz freshly grated Gruyère</li></ul>
 <h3>Method</h3>
 <ol>
-<li><strong>Sear the cheeks.</strong> Heat oven to 300°F. Remove any tough exterior membrane and pat dry. Season with salt and pepper. Heat 1 tbsp oil in a Dutch oven. Brown cheeks in batches for 3–4 minutes per broad side. Remove.</li>
-<li><strong>Build the braise.</strong> Soften carrot and celery for 5 minutes. Add garlic and tomato paste for 1 minute. Add wine, scrape and boil down by half. Return cheeks with stock and herbs. Liquid should reach about three-quarters up the meat. Bring to a simmer, cover and bake for 3½–4½ hours, turning halfway, until a spoon can divide a cheek.</li>
-<li><strong>Caramelize slowly.</strong> About 90 minutes before serving, warm butter and remaining oil in a wide skillet. Add onions and a pinch of salt. Cover 10 minutes over medium-low to wilt. Uncover and cook 45–65 minutes, stirring often and adding spoonfuls of water when the fond darkens. Look for an even chestnut colour. Stir in sherry and reduce until nearly dry.</li>
-<li><strong>Marry the sauces.</strong> Move tender beef to a warm dish. Strain and skim the braising liquid and reduce to about 2 cups. Add the caramelized onions and vinegar. Return beef and baste over low heat for 5 minutes.</li>
+<li><strong>Sear the cheeks.</strong> Heat oven to 300°F. Remove any tough exterior membrane and pat dry. Season with the 1½ tsp salt and black pepper. Heat 1 tbsp oil in a Dutch oven. Brown cheeks in batches for 3–4 minutes per broad side. Remove.</li>
+<li><strong>Build the braise.</strong> Lower heat to medium and cook the garlic and tomato paste in the drippings for 1 minute. Add 1½ cups of the red wine, scrape up the browned bits and boil down by half. Return cheeks with stock, dried thyme and bay leaf. Liquid should reach about three-quarters up the meat. Bring to a simmer, cover and bake for 3½–4½ hours, turning halfway, until a spoon can divide a cheek.</li>
+<li><strong>Caramelize slowly.</strong> About 90 minutes before serving, warm butter and remaining 1 tbsp oil in a wide skillet. Add onions and ¼ tsp salt. Cover 10 minutes over medium-low to wilt. Uncover and cook 45–65 minutes, stirring often and adding spoonfuls of water when the fond darkens. Look for an even chestnut colour. Stir in the remaining ¼ cup dry red wine and reduce until nearly dry.</li>
+<li><strong>Marry the sauces.</strong> Move tender beef to a warm dish. Strain and skim the braising liquid and reduce to about 2 cups. Add the caramelized onions and red wine vinegar. Return beef and baste over low heat for 5 minutes.</li>
 <li><strong>Toast the cheese.</strong> Toast baguette slices on a metal sheet under the broiler, then top with Gruyère and broil until bubbling, watching constantly. Ladle onions and jus around each cheek and lean the toast against the edge.</li>
 </ol>
 <p class="refs">Recipe inspiration · <a href="https://www.recipetineats.com/slow-cooker-red-wine-beef-cheeks/">RecipeTin Eats</a> · <a href="https://www.bascofinefoods.com/spanish-recipes/french-onion-and-beef-cheek-soup/">Basco</a></p>
@@ -1004,27 +768,27 @@
 <h3>Ingredients</h3>
 <h4>Pasta and beef filling</h4>
 <ul class="ingredients">
-<li>1 lb (454 g) dried penne and salt for the pasta water</li>
-<li>1 tbsp olive oil and 1 large yellow onion, finely diced</li>
-<li>1 lb (454 g) ground beef, preferably 85% lean</li>
+<li>1 lb dried penne and salt for the pasta water</li>
+<li>1 tbsp neutral oil and 1 large yellow onion, finely diced</li>
+<li>1 lb 80/20 ground beef</li>
 <li>3 garlic cloves, minced</li>
-<li>½ tsp each fine salt, ground black pepper and ground allspice</li>
-<li>3 tbsp tomato paste and ½ cup unsalted beef stock</li>
+<li>½ tsp fine salt, ½ tsp black pepper and ½ tsp ground allspice</li>
+<li>3 tbsp tomato paste</li>
 </ul>
 <h4>Béchamel</h4>
 <ul class="ingredients">
-<li>5 tbsp (70 g) unsalted butter, plus a little for the dish</li>
-<li>½ cup (60 g) all-purpose flour</li>
-<li>4 cups (950 ml) whole milk, warmed</li>
-<li>¾ tsp fine salt, ¼ tsp white pepper and a small pinch of freshly grated nutmeg</li>
+<li>5 tbsp unsalted butter</li>
+<li>½ cup all-purpose flour</li>
+<li>4 cups whole milk, warmed</li>
+<li>¾ tsp fine salt, ¼ tsp black pepper and a pinch of ground nutmeg</li>
 </ul>
 <h3>Method</h3>
 <ol>
-<li><strong>Start the filling.</strong> Heat the oven to 375°F and butter the baking dish. Bring a large pot of salted water to a boil. In a wide skillet, soften the onion in olive oil over medium heat for 5–7 minutes.</li>
-<li><strong>Brown the beef.</strong> Raise the heat to medium-high. Spread the beef over the pan and let it brown undisturbed for 2 minutes. Break it into small crumbles and cook until browned. Spoon off excess fat. Add garlic, salt, black pepper and allspice. Stir for 30 seconds.</li>
-<li><strong>Concentrate the filling.</strong> Fry the tomato paste for 2 minutes until brick red. Pour in the stock, scrape up the browned bits and simmer until the beef is moist but no liquid pools when you tilt the pan, about 5 minutes. Cook the ground beef to 160°F. Set aside.</li>
+<li><strong>Start the filling.</strong> Heat the oven to 375°F and lightly grease the baking dish. Bring a large pot of salted water to a boil. In a wide skillet, soften the onion in neutral oil over medium heat for 5–7 minutes.</li>
+<li><strong>Brown the beef.</strong> Raise the heat to medium-high. Spread the beef over the pan and let it brown undisturbed for 2 minutes. Break it into small crumbles and cook until browned. Spoon off excess fat. Add garlic, ½ tsp salt, ½ tsp black pepper and allspice. Stir for 30 seconds.</li>
+<li><strong>Concentrate the filling.</strong> Fry the tomato paste for 2 minutes until brick red. Pour in ½ cup water, scrape up the browned bits and simmer until the beef is moist but no liquid pools when you tilt the pan, about 5 minutes. Cook the ground beef to 160°F. Set aside.</li>
 <li><strong>Undercook the penne slightly.</strong> Boil the pasta for 2 minutes less than the package’s al dente time. Drain well. While it cooks, start the sauce.</li>
-<li><strong>Make the béchamel.</strong> Melt the butter in a saucepan over medium heat. Whisk in the flour and cook for 2 minutes, keeping it pale. Add the first cup of warm milk in small splashes, whisking smooth after each. Gradually whisk in the remaining milk. Bring to a gentle simmer and stir for 5–8 minutes, reaching into the corners, until the sauce coats a spoon but still pours easily. Season with salt, white pepper and nutmeg.</li>
+<li><strong>Make the béchamel.</strong> Melt the butter in a saucepan over medium heat. Whisk in the flour and cook for 2 minutes, keeping it pale. Add the first cup of warm milk in small splashes, whisking smooth after each. Gradually whisk in the remaining milk. Bring to a gentle simmer and stir for 5–8 minutes, reaching into the corners, until the sauce coats a spoon but still pours easily. Season with ¾ tsp salt, ¼ tsp black pepper and nutmeg.</li>
 <li><strong>Layer the pasta.</strong> Spread a thin film of sauce in the dish. Toss the penne with 1½ cups of sauce. Spread half the pasta evenly in the dish, spoon the beef over it and cover with the remaining pasta. Pour the reserved sauce over the top and smooth it all the way to the edges.</li>
 <li><strong>Bake and rest.</strong> Bake uncovered for 30–35 minutes, until bubbling at the edges, golden in spots and 165°F in the centre. For extra colour, use the broiler for 1–2 minutes only if the dish is broiler-safe. Watch closely. Rest 15 minutes before cutting into squares.</li>
 </ol>
@@ -1039,11 +803,11 @@
 <p>Spaghetti alla carbonara with guanciale, Pecorino Romano and toasted pepper. A warm bowl over the pasta pot gives you control over the egg sauce.</p>
 <h3>Ingredients</h3>
 <h4>For two</h4>
-<ul class="ingredients"><li>200 g dried spaghetti or rigatoni</li><li>90 g guanciale, rind removed, cut into ¼-inch batons</li><li>1 whole egg and 2 extra yolks, from pasteurized eggs</li><li>50 g Pecorino Romano, grated very finely, divided</li><li>1 tsp freshly cracked black pepper</li><li>2 litres water and 8 g fine salt</li></ul>
+<ul class="ingredients"><li>7 oz (200 g) dried spaghetti or rigatoni</li><li>3 oz (90 g) guanciale, rind removed, cut into ¼-inch batons</li><li>1 whole egg and 2 extra yolks, from 3 pasteurized eggs</li><li>2 oz (50 g) Pecorino Romano, grated very finely, divided</li><li>1 tsp black pepper (freshly cracked)</li><li>1½ tsp fine salt, for 2 quarts pasta water</li></ul>
 <h3>Method</h3>
 <ol>
 <li><strong>Render slowly.</strong> Start guanciale in a cold skillet over medium-low heat. Cook for 8–12 minutes until crisp outside with a little give inside. Remove the pieces. Save 2 tbsp rendered fat and let it cool until warm. Toast the pepper briefly in the warm pan.</li>
-<li><strong>Make a thick paste.</strong> Bring the salted water to a boil. Cook pasta just to al dente. Meanwhile whisk the whole egg and yolks with 40 g cheese and most of the pepper in a large heatproof metal bowl. Slowly whisk in the warm fat.</li>
+<li><strong>Make a thick paste.</strong> Bring the salted water to a boil. Cook pasta just to al dente. Meanwhile whisk the whole egg and yolks with three-quarters of the cheese and most of the pepper in a large heatproof metal bowl. Slowly whisk in the warm fat.</li>
 <li><strong>Use the pasta water.</strong> Reserve a mug of starchy cooking water. Whisk 2 tbsp gradually into the eggs. Transfer the pasta straight to the bowl with tongs or a spider. Toss immediately. Lower the pot to a bare simmer.</li>
 <li><strong>Thicken gently.</strong> Set the bowl above the pot without touching the water. Toss continuously, lifting the bowl off whenever the sauce thickens quickly at the edges. Add hot pasta water a spoonful at a time until a shiny film clings to each strand. Use pasteurized eggs for this gently thickened sauce.</li>
 <li><strong>Serve at once.</strong> Fold in half the guanciale and divide between warm plates. Finish with remaining guanciale, Pecorino and pepper. Keep a spoonful of water handy because the sauce tightens as it sits.</li>
@@ -1080,16 +844,16 @@
 <p>Keep the beef reduction separate from the risotto. A small spoonful over each portion brings the wine through without masking the wild mushrooms. With leftover braised ribs, start at the mushroom step.</p>
 <h3>Ingredients</h3>
 <h4>Short ribs</h4>
-<ul class="ingredients"><li>1½ lb boneless chuck short ribs, cut into 4 portions, or substitute 1 lb leftover cooked short ribs with ¾ cup jus for this entire braise</li><li>6 g fine salt, ½ tsp black pepper and 1 tbsp neutral oil</li><li>1 chopped onion, 1 chopped carrot, 2 crushed garlic cloves and 1 tbsp tomato paste</li><li>1 cup dry red wine, 2 cups unsalted beef stock and 3 thyme sprigs</li></ul>
+<ul class="ingredients"><li>1½ lb boneless chuck short ribs, cut into 4 portions, or substitute 1 lb leftover cooked short ribs with ¾ cup jus for this entire braise</li><li>1 tsp fine salt, ½ tsp black pepper and 1 tbsp neutral oil</li><li>½ yellow onion, roughly chopped, 2 crushed garlic cloves and 1 tbsp tomato paste</li><li>1 cup dry red wine, 2 cups unsalted beef stock and ½ tsp dried thyme</li></ul>
 <h4>Risotto</h4>
-<ul class="ingredients"><li>15 g dried porcini, 1 cup hot water and 4 cups unsalted chicken stock</li><li>12 oz mixed cultivated oyster, shiitake and maitake mushrooms, trimmed and torn</li><li>2 tbsp olive oil and 3 tbsp unsalted butter, divided</li><li>1 minced shallot, 1½ cups (300 g) Carnaroli rice and ½ cup dry white wine</li><li>50 g finely grated Parmesan, 1 tbsp snipped chives, salt and pepper</li></ul>
+<ul class="ingredients"><li>15 g dried porcini, 1 cup hot water and 4 cups unsalted chicken stock</li><li>12 oz mixed wild mushrooms (such as oyster, shiitake or cremini), trimmed and torn</li><li>2 tbsp neutral oil and 3 tbsp unsalted butter, divided</li><li>½ yellow onion, finely minced, 1½ cups Arborio or Carnaroli rice and ½ cup dry white wine</li><li>½ cup finely grated Parmesan, ½ tsp fine salt and ¼ tsp black pepper</li></ul>
 <h3>Method</h3>
 <ol>
-<li><strong>Braise until tender.</strong> Heat oven to 300°F. Season beef and brown in oil in a snug Dutch oven, about 3 minutes per broad side. Remove. Cook onion and carrot 6 minutes. Add garlic and paste for 1 minute. Reduce red wine by half. Return beef, add beef stock and thyme and bring to a simmer. Cover and bake 2½–3½ hours until fork-tender, turning halfway.</li>
+<li><strong>Braise until tender.</strong> Heat oven to 300°F. Season beef with the 1 tsp salt and ½ tsp black pepper and brown in 1 tbsp neutral oil in a snug Dutch oven, about 3 minutes per broad side. Remove. Cook the roughly chopped onion for 6 minutes. Add garlic and tomato paste for 1 minute. Reduce red wine by half. Return beef, add beef stock and dried thyme and bring to a simmer. Cover and bake 2½–3½ hours until fork-tender, turning halfway.</li>
 <li><strong>Glaze the ribs.</strong> Strain the liquid and skim the fat. Reduce to about ¾ cup, tasting as you go. Return the meat to the sauce and hold warm, covered. For leftover ribs, bring jus to a boil and gently reheat beef in it to 165°F while the rice cooks.</li>
-<li><strong>Layer mushroom flavour.</strong> Soak porcini in hot water for 20 minutes. Chop the softened mushrooms. Filter the liquid through a coffee filter into the chicken stock and keep hot. Brown fresh mushrooms in oil in batches, leaving them undisturbed for the first 2 minutes. Season and save half for serving.</li>
-<li><strong>Toast and simmer.</strong> Soften shallot in 1 tbsp butter in a wide saucepan. Add the porcini and rice and stir for 2 minutes. Add white wine and cook until nearly dry. Add hot mushroom stock a ladle at a time, stirring often and replenishing when almost absorbed. Fold in half the fresh mushrooms halfway through. Start tasting at 16 minutes. Allow 18–22 minutes, adding hot water if needed.</li>
-<li><strong>Finish off heat.</strong> Beat in remaining butter and Parmesan. Adjust salt, pepper and consistency with warm stock. Spoon the flowing rice into warm bowls, top with short ribs and reserved mushrooms, then drizzle with just enough jus to glaze. Finish with chives.</li>
+<li><strong>Layer mushroom flavour.</strong> Soak porcini in hot water for 20 minutes. Chop the softened mushrooms. Filter the liquid through a coffee filter into the chicken stock and keep hot. Brown fresh mushrooms in 2 tbsp neutral oil in batches, leaving them undisturbed for the first 2 minutes. Season lightly and save half for serving.</li>
+<li><strong>Toast and simmer.</strong> Soften the finely minced onion in 1 tbsp butter in a wide saucepan. Add the porcini and rice and stir for 2 minutes. Add white wine and cook until nearly dry. Add hot mushroom stock a ladle at a time, stirring often and replenishing when almost absorbed. Fold in half the fresh mushrooms halfway through. Start tasting at 16 minutes. Allow 18–22 minutes, adding hot water if needed.</li>
+<li><strong>Finish off heat.</strong> Beat in remaining 2 tbsp butter, Parmesan, ½ tsp salt and ¼ tsp pepper, adjusting seasoning and consistency with warm stock. Spoon the flowing rice into warm bowls, top with short ribs and reserved mushrooms, then drizzle with just enough jus to glaze.</li>
 </ol>
 <p class="refs">Recipe inspiration · <a href="https://www.seriouseats.com/pressure-cooker-mushroom-risotto-recipe">The Food Lab</a> · <a href="https://www.jlohr.com/recipes/braised-painted-hills-beef-short-ribs">J. Lohr</a></p>
 <div class="bar"><a href="#library">← All recipes</a><a href="#short-rib-risotto">Back to top ↑</a></div>
@@ -1102,16 +866,16 @@
 <p>Roast the centre cut whole and carve thick medallions at the table. A strained porcini infusion gives the Cognac sauce depth while fresh mushrooms supply browned edges.</p>
 <h3>Ingredients</h3>
 <h4>Tenderloin</h4>
-<ul class="ingredients"><li>2 lb centre-cut beef tenderloin, silver skin removed, tied at 1½-inch intervals</li><li>9 g fine salt, 1 tsp black pepper and 1 tbsp neutral oil</li></ul>
+<ul class="ingredients"><li>2 lb centre-cut beef tenderloin, silver skin removed, tied at 1½-inch intervals</li><li>9 g (about 1½ tsp) fine salt, 1 tsp black pepper and 1 tbsp neutral oil</li></ul>
 <h4>Porcini cream</h4>
-<ul class="ingredients"><li>20 g dried porcini, 1 cup hot water and 1 cup unsalted beef stock</li><li>8 oz sliced cremini, 2 tbsp unsalted butter and 1 minced shallot</li><li>1 minced garlic clove and 1 tsp thyme leaves</li><li>¼ cup Cognac, ½ cup heavy cream and 1 tsp Dijon mustard</li><li>1 tbsp chopped parsley, salt and pepper</li></ul>
+<ul class="ingredients"><li>20 g dried porcini, 1 cup hot water and 1 cup unsalted beef stock</li><li>8 oz cremini mushrooms, sliced, 2 tbsp unsalted butter and 1 minced shallot</li><li>1 minced garlic clove and ½ tsp dried thyme</li><li>¼ cup Cognac, ½ cup heavy cream and 1 tsp Dijon mustard</li><li>Fine salt and black pepper to taste</li></ul>
 <h3>Method</h3>
 <ol>
 <li><strong>Brown the roast.</strong> Heat oven to 250°F. Pat tenderloin dry, season with salt and pepper and sear in hot oil in a heavy skillet, turning until all sides brown, 6–8 minutes total. Transfer to a rack over a tray. Keep the skillet for the sauce.</li>
 <li><strong>Roast to temperature.</strong> Roast until the centre reaches 145°F, starting checks after 35 minutes and allowing 45–75 minutes depending on diameter. Rest for 10 minutes before removing the twine.</li>
 <li><strong>Make the infusion while the beef roasts.</strong> Cover porcini with hot water for 20 minutes. Lift out and chop. Pass the liquid through a paper coffee filter to catch grit. Boil it with the stock until reduced to ¾ cup.</li>
-<li><strong>Brown the mushrooms.</strong> In the reserved skillet, melt butter over medium-high heat. Cook cremini in a single layer, in batches if needed, until golden. Lower heat. Cook the shallot 2 minutes, then add porcini, garlic and thyme for 1 minute.</li>
-<li><strong>Finish the sauce.</strong> Measure Cognac into a cup. Take the pan off the burner and add Cognac away from flame. Return to heat and reduce to a thin film. Add the infusion and cream. Simmer until the sauce lightly coats a spoon. Add resting juices and bring briefly to a simmer. Off heat stir in mustard and parsley and season to taste. Slice beef across the grain and spoon sauce around it.</li>
+<li><strong>Brown the mushrooms.</strong> In the reserved skillet, melt butter over medium-high heat. Cook cremini in a single layer, in batches if needed, until golden. Lower heat. Cook the shallot 2 minutes, then add porcini, garlic and dried thyme for 1 minute.</li>
+<li><strong>Finish the sauce.</strong> Measure Cognac into a cup. Take the pan off the burner and add Cognac away from flame. Return to heat and reduce to a thin film. Add the infusion and cream. Simmer until the sauce lightly coats a spoon. Add resting juices and bring briefly to a simmer. Off heat stir in Dijon mustard and season to taste. Slice beef across the grain and spoon sauce around it.</li>
 </ol>
 <p class="refs">Recipe inspiration · <a href="https://altonbrown.com/recipes/center-cut-tenderloin-roast/">Alton Brown</a> · <a href="https://shop.legalseafoods.com/blogs/recipes/filet-mignon-with-porcini-mushroom-sauce">Legal Sea Foods</a> · <a href="https://www.americastestkitchen.com/recipes/13115-steak-au-poivre-with-brandied-cream-sauce-for-two">America’s Test Kitchen</a></p>
 <div class="bar"><a href="#library">← All recipes</a><a href="#porcini-tenderloin">Back to top ↑</a></div>
@@ -1145,17 +909,17 @@
 <p class="meta">4–6 servings · 4 hr</p>
 <p>Wide egg noodles catch the strands of beef in this red wine ragù. Save a pound of meat and half a cup of jus from the <a href="#short-ribs">French short ribs</a> for the 30-minute version below.</p>
 <h3>Ingredients</h3>
-<h4>Main ingredients</h4><ul class="ingredients"><li>1 lb dried egg pappardelle</li><li>1 lemon</li><li>1 bunch flat-leaf parsley</li><li>2 oz Parmesan</li><li>2 tbsp unsalted butter</li></ul>
-<h4>Pantry</h4><ul class="ingredients"><li>Salt and black pepper</li><li>1 tbsp olive oil</li></ul>
-<h4>For the fresh braise only</h4><ul class="ingredients"><li>3½ lb bone-in beef short ribs or 2¼ lb boneless</li><li>1 onion</li><li>1 carrot</li><li>1 celery rib</li><li>4 garlic cloves</li><li>2 tbsp tomato paste</li><li>1 cup dry red wine</li><li>2 cups unsalted beef stock</li><li>14 oz crushed tomatoes</li><li>2 thyme sprigs</li><li>1 bay leaf</li></ul>
+<h4>Main ingredients</h4><ul class="ingredients"><li>1 lb dried egg pappardelle</li><li>2 oz Parmesan</li><li>2 tbsp unsalted butter</li></ul>
+<h4>Pantry</h4><ul class="ingredients"><li>1 tbsp olive oil</li><li>1 tsp fine salt plus pasta salt</li><li>½ tsp black pepper</li></ul>
+<h4>For the fresh braise only</h4><ul class="ingredients"><li>3½ lb bone-in beef short ribs or 2¼ lb boneless</li><li>1 yellow onion</li><li>1 carrot</li><li>4 garlic cloves</li><li>2 tbsp tomato paste</li><li>1 cup dry red wine</li><li>2 cups unsalted beef stock</li><li>14 oz crushed tomatoes</li><li>½ tsp dried thyme</li></ul>
 <h3>Method</h3>
 <ol>
 <li><strong>Brown the ribs.</strong> Heat the oven to 300°F. Dry the beef, season with salt and pepper and brown in the oil in a Dutch oven over medium-high heat, about 10–15 minutes in batches. Remove the ribs and leave 2 tbsp fat.</li>
-<li><strong>Build the sauce.</strong> Finely dice the onion, carrot and celery. Soften over medium heat for 8 minutes. Add minced garlic and tomato paste and stir until brick red, 2 minutes. Scrape up the brown bits with the wine and reduce by half.</li>
-<li><strong>Braise gently.</strong> Add tomatoes, herbs and ribs. Pour in enough stock to come two-thirds up the meat. Bring to a simmer, cover and bake until a fork turns easily in the beef, about 2½–3¼ hours. Check after 2 hours and top up if dry.</li>
-<li><strong>Shred and reduce.</strong> Discard herbs, bones and tough connective tissue. Pull the meat into short strands. Skim the sauce thoroughly and simmer uncovered until a spoon leaves a brief trail. Return the beef and taste for salt.</li>
+<li><strong>Build the sauce.</strong> Finely dice the onion and carrot. Soften over medium heat for 8 minutes. Add minced garlic, dried thyme and tomato paste and stir until brick red, 2 minutes. Scrape up the brown bits with the wine and reduce by half.</li>
+<li><strong>Braise gently.</strong> Add crushed tomatoes and ribs. Pour in enough stock to come two-thirds up the meat. Bring to a simmer, cover and bake until a fork turns easily in the beef, about 2½–3¼ hours. Check after 2 hours and top up if dry.</li>
+<li><strong>Shred and reduce.</strong> Discard bones and tough connective tissue. Pull the meat into short strands. Skim the sauce thoroughly and simmer uncovered until a spoon leaves a brief trail. Return the beef and taste for salt.</li>
 <li><strong>Or start here with leftover ribs.</strong> While the pasta water heats, shred 1 lb cooked ribs. Warm with ½ cup defatted jus and ½ cup water in a wide skillet. Bring to a simmer and heat through to 165°F. Reduce until glossy. Skip the olive oil and start the pasta.</li>
-<li><strong>Finish together.</strong> Cook noodles in salted water until a minute shy of tender. Reserve a mug of water. Toss noodles and ragù over medium heat for a minute with ¼ cup pasta water. Off heat, fold in butter and half the finely grated Parmesan. Loosen as needed and finish with the remaining cheese, 2 tbsp chopped parsley and 1 tsp lemon zest.</li>
+<li><strong>Finish together.</strong> Cook noodles in salted water until a minute shy of tender. Reserve a mug of water. Toss noodles and ragù over medium heat for a minute with ¼ cup pasta water. Off heat, fold in butter and half the finely grated Parmesan. Loosen as needed and finish with the remaining cheese.</li>
 </ol>
 <p class="refs">Recipe inspiration · <a href="https://www.thekitchn.com/short-rib-pappardelle-23768996">thekitchn.com</a> · <a href="https://www.foodnetwork.com/recipes/short-rib-pappardelle-13843458">foodnetwork.com</a></p>
 <div class="bar"><a href="#library">← All recipes</a><a href="#short-rib-pappardelle">Back to top ↑</a></div>
@@ -1167,14 +931,14 @@
 <p class="meta">4 servings · 30 min</p>
 <p>A smoky crust on thin chicken cutlets, with a mild garlic Parmesan sauce underneath. Keep the two pans separate so the dark spices stay on the chicken.</p>
 <h3>Ingredients</h3>
-<h4>Main ingredients</h4><ul class="ingredients"><li>1¼ lb chicken breast cutlets</li><li>12 oz fettuccine</li><li>1¼ cups heavy cream</li><li>3 oz Parmesan wedge</li><li>2 tbsp unsalted butter</li><li>2 garlic cloves</li><li>1 lemon</li></ul>
-<h4>Pantry</h4><ul class="ingredients"><li>1 tbsp neutral oil</li><li>1½ tsp smoked paprika</li><li>½ tsp each garlic powder, onion powder and dried thyme</li><li>⅛ tsp cayenne</li><li>¾ tsp fine salt plus pasta salt</li><li>½ tsp black pepper</li></ul>
+<h4>Main ingredients</h4><ul class="ingredients"><li>1¼ lb chicken breast cutlets</li><li>12 oz fettuccine</li><li>1¼ cups heavy cream</li><li>3 oz Parmesan wedge</li><li>2 tbsp unsalted butter</li><li>2 garlic cloves</li></ul>
+<h4>Pantry</h4><ul class="ingredients"><li>1 tbsp neutral oil</li><li>1½ tsp smoked paprika</li><li>½ tsp garlic powder and ½ tsp dried thyme</li><li>⅛ tsp cayenne</li><li>¾ tsp fine salt plus pasta salt</li><li>½ tsp black pepper</li></ul>
 <h3>Method</h3>
 <ol>
-<li><strong>Start the pasta.</strong> Boil salted water and cook fettuccine until just shy of al dente. Save a mug of cooking water. Meanwhile pound the cutlets to ½ inch, pat dry and coat with the spices, salt and pepper.</li>
+<li><strong>Start the pasta.</strong> Boil salted water and cook fettuccine until just shy of al dente. Save a mug of cooking water. Meanwhile pound the cutlets to ½ inch, pat dry and coat with smoked paprika, garlic powder, dried thyme, cayenne, salt and pepper.</li>
 <li><strong>Sear the chicken.</strong> Heat oil in a heavy skillet over medium-high. Cook in a single layer, roughly 3–5 minutes per side to 165°F in the centre. Lower the heat if the paprika starts to burn. Rest 5 minutes before slicing.</li>
 <li><strong>Reduce the cream.</strong> In a separate wide pan, melt butter over medium-low. Add minced garlic for 30 seconds. Stir in cream and simmer gently for 3–5 minutes until it lightly coats a spoon. Finely grate the Parmesan.</li>
-<li><strong>Toss off heat.</strong> Finish the noodles in cream for a minute. Take the pan off the burner, wait for bubbling to stop and toss in cheese a handful at a time. Add hot pasta water by the spoonful until the sauce flows. Plate immediately, top with chicken and squeeze a little lemon over the meat.</li>
+<li><strong>Toss off heat.</strong> Finish the noodles in cream for a minute. Take the pan off the burner, wait for bubbling to stop and toss in cheese a handful at a time. Add hot pasta water by the spoonful until the sauce flows. Plate immediately and top with the sliced chicken.</li>
 </ol>
 <p class="refs">Recipe inspiration · <a href="https://brianlagerstrom.com/recipes/blackened-chicken-alfredo/">brianlagerstrom.com</a> · <a href="https://louisianacookin.com/blackened-chicken-alfredo/">louisianacookin.com</a></p>
 <div class="bar"><a href="#library">← All recipes</a><a href="#blackened-chicken-alfredo">Back to top ↑</a></div>
@@ -1186,14 +950,14 @@
 <p class="meta">2–3 servings · 30 min</p>
 <p>Sear sirloin in small batches, then pour the garlicky pan juices over creamy orzo.</p>
 <h3>Ingredients</h3>
-<h4>Main ingredients</h4><ul class="ingredients"><li>1 lb top sirloin steak, 1 inch thick</li><li>1 cup orzo</li><li>2½ cups low-sodium chicken stock</li><li>1 oz Parmesan</li><li>3 tbsp butter</li><li>4 garlic cloves</li><li>1 lemon</li><li>Flat-leaf parsley, 2 tbsp chopped</li></ul>
-<h4>Pantry</h4><ul class="ingredients"><li>1 tbsp neutral oil</li><li>½ tsp fine salt and black pepper to taste</li></ul>
+<h4>Main ingredients</h4><ul class="ingredients"><li>1 lb top sirloin steak, 1 inch thick</li><li>1 cup orzo</li><li>2½ cups low-sodium chicken stock</li><li>1 oz Parmesan</li><li>3 tbsp unsalted butter</li><li>4 garlic cloves</li><li>1 lemon</li></ul>
+<h4>Pantry</h4><ul class="ingredients"><li>1 tbsp neutral oil</li><li>½ tsp fine salt</li><li>¼ tsp black pepper</li></ul>
 <h3>Method</h3>
 <ol>
 <li><strong>Toast the orzo.</strong> Melt 1 tbsp butter in a saucepan. Toast orzo for 2 minutes, then stir in 2 cups stock. Simmer, stirring often, 9–12 minutes until tender. Add the remaining stock as needed to keep it loose.</li>
-<li><strong>Sear in batches.</strong> Meanwhile cut steak into 1-inch cubes. Dry well and season. Heat oil in a wide skillet over high heat. Brown half the cubes undisturbed for 90 seconds, then turn to colour the other sides. Transfer to a plate and repeat.</li>
+<li><strong>Sear in batches.</strong> Meanwhile cut steak into 1-inch cubes. Dry well and season with salt and pepper. Heat oil in a wide skillet over high heat. Brown half the cubes undisturbed for 90 seconds, then turn to colour the other sides. Transfer to a plate and repeat.</li>
 <li><strong>Baste gently.</strong> Lower heat and let the skillet cool briefly. Melt remaining butter and stir in finely chopped garlic for 30 seconds. Return beef and juices and toss to 145°F inside. Rest for 3 minutes.</li>
-<li><strong>Plate.</strong> Fold grated Parmesan and 1 tsp lemon zest into orzo. Spoon steak and pan butter over it, scatter with parsley and serve with lemon wedges.</li>
+<li><strong>Plate.</strong> Fold grated Parmesan and 1 tsp lemon zest into orzo. Spoon steak and pan butter over it and serve with lemon wedges.</li>
 </ol>
 <p class="refs">Recipe inspiration · <a href="https://www.jocooks.com/recipes/garlic-butter-steak-bites/">jocooks.com</a> · <a href="https://www.thekitchn.com/garlic-butter-steak-bites-22947830">thekitchn.com</a></p>
 <div class="bar"><a href="#library">← All recipes</a><a href="#steak-bites">Back to top ↑</a></div>
@@ -1224,13 +988,12 @@
 <p class="meta">2 servings · 25 min</p>
 <p>Chewy noodles, browned mushrooms and thinly sliced steak in a buttery soy glaze.</p>
 <h3>Ingredients</h3>
-<h4>Main ingredients</h4><ul class="ingredients"><li>12 oz sirloin steak</li><li>8 oz cremini mushrooms</li><li>3 scallions</li><li>4 garlic cloves</li><li>2 tbsp unsalted butter</li></ul>
-<h4>Also needed</h4><ul class="ingredients"><li>Two 7 oz packs plain precooked udon</li></ul>
-<h4>Pantry</h4><ul class="ingredients"><li>1 tbsp neutral oil</li><li>1½ tbsp low-sodium soy sauce</li><li>1 tsp rice vinegar</li><li>Black pepper</li></ul>
+<h4>Main ingredients</h4><ul class="ingredients"><li>12 oz sirloin steak</li><li>8 oz cremini mushrooms</li><li>3 scallions</li><li>4 garlic cloves</li><li>2 tbsp unsalted butter</li><li>Two 7 oz packs plain precooked udon</li></ul>
+<h4>Pantry</h4><ul class="ingredients"><li>1 tbsp neutral oil</li><li>1½ tbsp soy sauce</li><li>¼ tsp black pepper</li></ul>
 <h3>Method</h3>
 <ol>
-<li><strong>Prepare everything first.</strong> Loosen udon according to the package, reserving ½ cup hot water. Drain well. Mix soy, vinegar and 3 tbsp of the water. Slice mushrooms, mince garlic and chop scallions, keeping greens separate.</li>
-<li><strong>Sear the steak.</strong> Slice thinly across the grain, pat dry and pepper. In a very hot skillet with half the oil, brown in batches, turning until cooked through to 145°F. Rest at least 3 minutes while the mushrooms cook.</li>
+<li><strong>Prepare everything first.</strong> Loosen udon according to the package, reserving ½ cup hot water. Drain well. Mix soy sauce with 3 tbsp of the noodle water. Slice mushrooms, mince garlic and chop scallions, keeping greens separate.</li>
+<li><strong>Sear the steak.</strong> Slice thinly across the grain, pat dry and season with black pepper. In a very hot skillet with half the oil, brown in batches, turning until cooked through to 145°F. Rest at least 3 minutes while the mushrooms cook.</li>
 <li><strong>Brown the mushrooms.</strong> Add remaining oil and spread mushrooms across the pan. Leave for 2 minutes before stirring. Once golden and dry, reduce heat to medium. Add scallion whites, garlic and 1 tbsp butter for 30 seconds.</li>
 <li><strong>Glaze.</strong> Add udon and soy mixture. Toss for a minute, scraping the pan. Return steak and juices. Off heat, swirl in remaining butter and just enough noodle water to make a glossy coating. Top with scallion greens.</li>
 </ol>
@@ -1284,11 +1047,11 @@
 <p class="meta">2 servings · 1 hr 20 min</p>
 <p>A flat iron steak sliced across the grain with a cold pat of lemony herb butter. The potatoes get their second fry as the steak rests.</p>
 <h3>Ingredients</h3>
-<h4>Main ingredients</h4><ul class="ingredients"><li>1 lb flat iron steak</li><li>1½ lb russet potatoes</li><li>3 tbsp softened butter</li><li>1 garlic clove</li><li>2 tbsp chopped parsley</li><li>1 tbsp chopped chives</li><li>1 lemon</li><li>2 qt canola oil for frying</li></ul>
-<h4>Pantry</h4><ul class="ingredients"><li>Salt and cracked pepper</li></ul>
+<h4>Main ingredients</h4><ul class="ingredients"><li>1 lb flat iron steak</li><li>1½ lb russet potatoes</li><li>3 tbsp softened unsalted butter</li><li>1 garlic clove</li><li>3 tbsp chopped flat-leaf parsley</li><li>1 lemon</li><li>2 quarts neutral oil, for frying and searing</li></ul>
+<h4>Pantry</h4><ul class="ingredients"><li>1 tsp fine salt, plus more for the fries</li><li>½ tsp cracked black pepper</li></ul>
 <h3>Method</h3>
 <ol>
-<li><strong>Season and soak.</strong> Salt steak. Cut potatoes into ¼-inch sticks and soak in cold water for 30 minutes. Mix butter with grated garlic, herbs, ½ tsp lemon zest and a pinch of salt. Roll in parchment and chill.</li>
+<li><strong>Season and soak.</strong> Salt steak. Cut potatoes into ¼-inch sticks and soak in cold water for 30 minutes. Mix butter with grated garlic, parsley, ½ tsp lemon zest and a pinch of salt. Roll in parchment and chill.</li>
 <li><strong>First fry.</strong> Drain potatoes and dry thoroughly with towels. In a heavy deep pot filled no more than a third with oil, heat to 325°F. Fry in small batches until flexible and pale, about 4–6 minutes. Drain on a rack, letting oil recover between batches.</li>
 <li><strong>Cook the steak.</strong> Turn off the frying burner while searing. Pat steak dry and pepper it. Sear in a lightly oiled hot skillet, turning every minute until 145°F in the centre. Rest on a board for at least 3 minutes.</li>
 <li><strong>Second fry.</strong> Bring oil to 375°F. Fry potatoes again in small batches until golden and crisp, about 2 minutes. Drain and salt immediately. Slice steak across the grain, top with rounds of herb butter and serve with fries and lemon wedges.</li>
@@ -1304,14 +1067,14 @@
 <p>A boneless rib roast with twelve crisp Yorkshire puddings. Use any extra slices for the <a href="#prime-rib-dip">prime rib French dip</a>.</p>
 <h3>Ingredients</h3>
 <h4>Also needed</h4><ul class="ingredients"><li>4 lb boneless rib roast</li></ul>
-<h4>Main ingredients</h4><ul class="ingredients"><li>4 large eggs</li><li>¾ cup whole milk</li><li>3 cups unsalted beef stock</li><li>1 shallot</li><li>3 tbsp butter</li><li>2 thyme sprigs</li></ul>
-<h4>Pantry</h4><ul class="ingredients"><li>14 g fine salt for beef plus ½ tsp for batter</li><li>2 tsp cracked pepper</li><li>140 g all-purpose flour plus 3 tbsp for gravy</li><li>¼ cup canola oil</li><li>1 tsp Worcestershire sauce</li></ul>
+<h4>Main ingredients</h4><ul class="ingredients"><li>4 large eggs</li><li>¾ cup whole milk</li><li>3 cups unsalted beef stock</li><li>1 shallot</li><li>3 tbsp unsalted butter</li></ul>
+<h4>Pantry</h4><ul class="ingredients"><li>14 g (about 2½ tsp) fine salt for beef, plus ½ tsp for batter</li><li>2 tsp cracked black pepper</li><li>140 g (about 1 cup plus 2 tbsp) all-purpose flour for batter, plus 3 tbsp for gravy</li><li>¼ cup neutral oil</li><li>½ tsp dried thyme</li><li>1 tsp Worcestershire sauce</li></ul>
 <h3>Method</h3>
 <ol>
-<li><strong>The night before.</strong> Salt roast all over with 14 g salt and refrigerate uncovered on a rack over a pan. Whisk eggs, milk, ¼ cup water, 140 g flour and ½ tsp salt until smooth. Cover and refrigerate separately.</li>
+<li><strong>The night before.</strong> Salt roast all over with 14 g (2½ tsp) salt and refrigerate uncovered on a rack over a pan. Whisk eggs, milk, ¼ cup water, 140 g flour and ½ tsp salt until smooth. Cover and refrigerate separately.</li>
 <li><strong>Roast slowly.</strong> Heat oven to 250°F. Pepper beef and roast fat side up on a rack until the centre reaches 145°F. Start checking at 2 hours and allow 2½–3½ hours depending on thickness. Tent loosely and rest while you bake the puddings.</li>
 <li><strong>Heat the tin.</strong> Raise oven to 450°F. Put 1 tsp oil in each well of a metal 12-cup muffin tin and heat for 10 minutes. Whisk batter again. Working carefully, divide it evenly among the hot wells and bake 20–25 minutes without opening the door until tall and deeply browned.</li>
-<li><strong>Make the gravy.</strong> Meanwhile soften minced shallot in butter over medium heat for 3 minutes. Stir in 3 tbsp flour until nutty, about 3 minutes. Gradually whisk in stock and defatted roast juices. Add thyme and simmer 8–10 minutes. Remove thyme, add Worcestershire and season to taste.</li>
+<li><strong>Make the gravy.</strong> Meanwhile soften minced shallot in butter over medium heat for 3 minutes. Stir in 3 tbsp flour and dried thyme until nutty, about 3 minutes. Gradually whisk in stock and defatted roast juices and simmer 8–10 minutes. Stir in Worcestershire and season to taste.</li>
 <li><strong>Crust and carve.</strong> Transfer puddings to a rack. Raise oven to 500°F. Brown roast on a clean roasting tray for 5–8 minutes, watching closely. Rest at least 3 minutes. Slice across the grain and serve with hot gravy alongside the puddings.</li>
 </ol>
 <p class="refs">Recipe inspiration · <a href="https://www.seriouseats.com/food-lab-guide-to-prime-rib">seriouseats.com</a> · <a href="https://www.seriouseats.com/how-to-make-perfect-prime-rib-for-christmas-dinner">seriouseats.com</a></p>
@@ -1342,14 +1105,14 @@
 <p class="meta">2 servings · 40 min</p>
 <p>A little marinara under the mozzarella leaves a crunchy rim on every cutlet. The rest goes straight into the spaghetti.</p>
 <h3>Ingredients</h3>
-<ul class="ingredients"><li>2 thin chicken breast cutlets, 12 oz total</li><li>6 oz spaghetti</li><li>1½ cups marinara</li><li>1 large egg</li><li>¾ cup panko</li><li>1 oz Parmesan, finely grated</li><li>3 oz low-moisture mozzarella, shredded</li><li>6 fresh basil leaves</li><li>¼ cup flour</li><li>¼ cup neutral oil</li><li>½ tsp dried oregano</li><li>¼ tsp fine salt plus pasta salt</li><li>¼ tsp black pepper</li></ul>
+<ul class="ingredients"><li>12 oz chicken breast cutlets (2 thin cutlets)</li><li>6 oz spaghetti</li><li>1½ cups marinara</li><li>1 large egg</li><li>¾ cup panko</li><li>1 oz Parmesan, finely grated</li><li>3 oz low-moisture mozzarella, shredded</li><li>¼ cup all-purpose flour</li><li>¼ cup neutral oil</li><li>½ tsp dried oregano</li><li>¼ tsp fine salt plus pasta salt</li><li>¼ tsp black pepper</li></ul>
 <h3>Method</h3>
 <ol>
 <li><strong>Set up.</strong> Heat the oven to 450°F and put salted pasta water on to boil. Warm the marinara in a saucepan. Pound chicken to an even ¼ inch, pat dry and season with salt and pepper.</li>
 <li><strong>Bread the chicken.</strong> Set out flour, beaten egg, then panko mixed with oregano and half the Parmesan in separate dishes. Coat each cutlet in that order, shaking off excess flour and pressing on the crumbs.</li>
 <li><strong>Cook in parallel.</strong> Start the spaghetti. Heat the oil in a wide skillet over medium-high until a crumb sizzles. Fry the cutlets until golden, about 2–3 minutes per side. Work in batches if needed. Drain on a rack over a sheet pan.</li>
 <li><strong>Melt the cheese.</strong> Spoon 2 tbsp hot marinara down the centre of each cutlet. Top with mozzarella and bake for 4–6 minutes, until bubbly and the chicken reaches 165°F. Check from the side with a thermometer.</li>
-<li><strong>Finish the pasta.</strong> Reserve a mug of pasta water and drain the spaghetti just shy of al dente. Toss with the remaining marinara and a splash of the water over medium heat for a minute. Serve alongside the chicken with torn basil and the remaining Parmesan.</li>
+<li><strong>Finish the pasta.</strong> Reserve a mug of pasta water and drain the spaghetti just shy of al dente. Toss with the remaining marinara and a splash of the water over medium heat for a minute. Serve alongside the chicken with the remaining Parmesan.</li>
 </ol>
 <p class="refs">Recipe inspiration · <a href="https://www.americastestkitchen.com/recipes/4563-crispy-parmesan-chicken-cutlets">America’s Test Kitchen</a> · <a href="https://www.seriouseats.com/knife-skills-how-to-cut-chicken-breasts-into-cutlets">Serious Eats</a></p>
 <div class="bar"><a href="#library">← All recipes</a><a href="#chicken-parmesan">Back to top ↑</a></div>
@@ -1658,15 +1421,15 @@
 <div class="bar"><a href="#library">← All recipes</a></div>
 <h2>Miso Butter Salmon with Lo Mein Noodles</h2>
 <p class="meta">2 servings · 30 min</p>
-<p>A warm miso butter dressing coats the noodles. Crisp cucumber and cherry tomatoes go in at the end so they stay fresh.</p>
+<p>A warm miso butter dressing coats the noodles. Crisp cucumber and scallions go in at the end so they stay fresh.</p>
 <h3>Ingredients</h3>
-<ul class="ingredients"><li>2 skin-on salmon fillets, 6 oz each</li><li>6 oz dry lo mein noodles</li><li>1 small cucumber</li><li>1 cup cherry tomatoes</li><li>2 scallions</li><li>2 tbsp unsalted butter</li><li>1½ tbsp white miso</li><li>1 tbsp mirin</li><li>2 tsp rice vinegar</li><li>2 tsp neutral oil</li></ul>
+<ul class="ingredients"><li>2 skin-on salmon fillets, 6 oz each</li><li>6 oz dry lo mein noodles</li><li>1 small cucumber</li><li>2 scallions</li><li>2 tbsp unsalted butter</li><li>1½ tbsp white miso</li><li>2 tsp rice vinegar</li><li>2 tsp neutral oil</li></ul>
 <h3>Method</h3>
 <ol>
-<li><strong>Prep.</strong> Halve tomatoes, thinly slice cucumber and separate sliced scallion whites and greens. Mash softened butter with miso. Cook noodles according to the packet, reserving ½ cup cooking water before draining.</li>
+<li><strong>Prep.</strong> Thinly slice the cucumber and separate sliced scallion whites and greens. Mash softened butter with miso. Cook noodles according to the packet, reserving ½ cup cooking water before draining.</li>
 <li><strong>Crisp the skin.</strong> Dry salmon well. Heat oil in a skillet over medium-high. Lay fillets skin down and press lightly for 20 seconds. Reduce heat to medium and cook 5–7 minutes. Flip and finish to 145°F inside, about 2–4 minutes. Set aside skin up.</li>
-<li><strong>Dress the noodles.</strong> Pour off excess oil. Cook scallion whites for 30 seconds, add mirin and 3 tbsp noodle water and simmer for 1 minute. Turn off heat. Whisk in miso butter and vinegar. Reserve a spoonful for the fish.</li>
-<li><strong>Serve.</strong> Toss noodles in the pan, loosening with cooking water. Fold in cucumber and tomatoes. Divide between bowls and add salmon, reserved sauce and scallion greens.</li>
+<li><strong>Dress the noodles.</strong> Pour off excess oil. Cook scallion whites for 30 seconds, add 3 tbsp noodle water and simmer for 30 seconds. Turn off heat. Whisk in miso butter and rice vinegar. Reserve a spoonful for the fish.</li>
+<li><strong>Serve.</strong> Toss noodles in the pan, loosening with cooking water. Fold in cucumber. Divide between bowls and top with salmon, reserved sauce and scallion greens.</li>
 </ol>
 <p class="refs">Recipe inspiration · <a href="https://media.blueapron.com/recipes/2418/c_card_pdfs/1501628459-8-0023-0554/FPF_Miso-ButterSalmon_LoMeinNoodles_LN_RM_AR.pdf#page=1">Blue Apron</a></p>
 <div class="bar"><a href="#library">← All recipes</a><a href="#miso-salmon">Back to top ↑</a></div>
@@ -1696,12 +1459,12 @@
 <p class="meta">2 servings · 30 min</p>
 <p>A quick tomato and cream sauce with browned chicken sausage, grated zucchini and Parmesan caught in the pasta spirals.</p>
 <h3>Ingredients</h3>
-<ul class="ingredients"><li>6 oz dry cavatappi</li><li>8 oz raw mild Italian chicken sausage</li><li>1 small zucchini</li><li>1 shallot</li><li>2 garlic cloves</li><li>1 cup crushed tomatoes</li><li>¼ cup heavy cream</li><li>¼ cup grated Parmesan</li><li>1 tbsp olive oil</li><li>1 tbsp tomato paste</li><li>½ tsp Italian seasoning</li><li>Salt for the pasta water</li></ul>
+<ul class="ingredients"><li>6 oz dry cavatappi</li><li>8 oz raw mild Italian chicken sausage</li><li>1 small zucchini</li><li>½ small yellow onion</li><li>2 garlic cloves</li><li>1 cup crushed tomatoes</li><li>¼ cup heavy cream</li><li>1 oz Parmesan, finely grated</li><li>1 tbsp olive oil</li><li>½ tsp dried oregano</li><li>¼ tsp fine salt, plus salt for the pasta water</li><li>¼ tsp black pepper</li></ul>
 <h3>Method</h3>
 <ol>
 <li><strong>Start the pasta.</strong> Boil salted water. Cook the spirals just shy of al dente, saving a mug of water before draining. Meanwhile grate zucchini coarsely and squeeze out excess moisture.</li>
 <li><strong>Brown the sausage.</strong> Remove casings and cook in oil over medium-high in a wide pan. Break into small pieces and let the edges brown, 5–7 minutes. Check that the largest pieces reach 165°F.</li>
-<li><strong>Build the sauce.</strong> Add minced shallot and zucchini and fry until dry, about 4 minutes. Stir in chopped garlic, tomato paste and seasoning for 1 minute. Add tomatoes and simmer for 5 minutes.</li>
+<li><strong>Build the sauce.</strong> Add finely diced onion and zucchini and fry until dry, about 4 minutes. Stir in chopped garlic, dried oregano, salt and black pepper for 1 minute. Add crushed tomatoes and simmer for 5 minutes.</li>
 <li><strong>Finish together.</strong> Reduce heat to low. Fold in the cream and pasta with 2 tbsp pasta water. Toss for 1 minute. Off heat stir in half the Parmesan, adding water if needed. Top with the remaining cheese.</li>
 </ol>
 <p class="refs">Recipe inspiration · <a href="https://www.hellofresh.com/recipes/chicken-sausage-cavatappi-bolognese-61f98622422b687c017a9408">HelloFresh</a></p>
@@ -1712,17 +1475,17 @@
 <div class="bar"><a href="#library">← All recipes</a></div>
 <h2>Sandbar-Style Jumbo Coconut Shrimp</h2>
 <p class="meta">2 servings · 35 min</p>
-<p>Inspired by Sandbar Seafood &amp; Spirits on Anna Maria Island. Their menu describes Royal Reds with a Malibu coconut crust and sweet Thai chilli sauce. This home version uses coconut milk in a light sparkling batter and two kinds of shredded coconut.</p>
+<p>Inspired by Sandbar Seafood &amp; Spirits on Anna Maria Island. Their menu describes Royal Reds with a Malibu coconut crust and sweet Thai chilli sauce. This home version pairs a crisp cornstarch batter and sweet coconut-panko crust with a lime-brightened chilli dip.</p>
 <h3>Ingredients</h3>
-<ul class="ingredients"><li>1 lb raw jumbo Royal Red shrimp, ideally 10–15 per lb, thawed</li><li>¾ cup sweetened shredded coconut</li><li>½ cup unsweetened shredded coconut</li><li>¾ cup Japanese panko</li><li>1 egg</li><li>⅓ cup ice-cold plain sparkling water</li><li>3 tbsp unsweetened coconut milk</li><li>¼ cup Thai sweet chilli sauce</li><li>1 lime, for 1 tsp juice</li><li>1 tsp pineapple juice</li><li>Canola oil for a 2-inch depth in a deep pot</li><li>¾ cup all-purpose flour, divided</li><li>¼ cup cornstarch</li><li>½ tsp baking powder</li><li>¼ tsp garlic powder</li><li>½ tsp fine salt</li><li>½ tsp rice vinegar</li></ul>
+<ul class="ingredients"><li>1 lb raw jumbo Royal Red shrimp, ideally 10–15 per lb, thawed</li><li>1 cup sweetened shredded coconut</li><li>1 egg</li><li>¼ cup Thai sweet chilli sauce</li><li>1 lime</li><li>Canola oil for a 2-inch depth in a deep pot</li><li>¾ cup Japanese panko</li><li>¾ cup all-purpose flour, divided</li><li>¼ cup cornstarch</li><li>¼ tsp garlic powder</li><li>½ tsp fine salt</li></ul>
 <h3>Method</h3>
 <ol>
-<li><strong>Mix the dip.</strong> Stir together sweet chilli sauce, lime juice, pineapple juice and rice vinegar. Keep it on the side so the crust stays crisp.</li>
+<li><strong>Mix the dip.</strong> Stir together sweet chilli sauce and 1 tsp lime juice. Cut the remaining lime into wedges for serving. Keep the dip on the side so the crust stays crisp.</li>
 <li><strong>Butterfly the shrimp.</strong> Peel and devein, leaving the tail fans attached. Cut along the back almost through to the belly, stopping short of the tail. Open each into a broad fan. Pat very dry and season with salt.</li>
-<li><strong>Set up three dishes.</strong> Put ¼ cup flour in the first. In the second combine the other ½ cup flour, cornstarch, baking powder and garlic powder. Whisk in the egg, sparkling water and coconut milk just until combined. Add a splash more sparkling water if the batter does not fall in a thin ribbon. Combine both coconuts and panko in the third dish.</li>
+<li><strong>Set up three dishes.</strong> Put ¼ cup flour in the first. In the second combine the other ½ cup flour, cornstarch and garlic powder, then whisk in the egg and ½ cup ice-cold water just until smooth (add a splash more water if the batter does not fall in a thin ribbon). Combine coconut and panko in the third dish.</li>
 <li><strong>Build the crust.</strong> Hold each shrimp by its tail. Dust in flour, shake off excess, dip in batter and let it drip briefly. Press both faces into the coconut mix. Lay in one layer on a lined tray and refrigerate 10 minutes.</li>
 <li><strong>Fry a tester.</strong> Heat 2 inches of canola oil to 350°F in a heavy pot filled no more than a third full. Lower in one shrimp and check after a minute, turning it over. Royal Reds are naturally red even when raw. Cut into the thickest part and look for firm, pearly opaque flesh throughout.</li>
-<li><strong>Serve hot.</strong> Fry the rest in batches of 3–4, turning until evenly golden and cooked through, about 1½–3 minutes depending on thickness. Let the oil recover between batches. Drain on a wire rack and serve immediately with the dip.</li>
+<li><strong>Serve hot.</strong> Fry the rest in batches of 3–4, turning until evenly golden and cooked through, about 1½–3 minutes depending on thickness. Let the oil recover between batches. Drain on a wire rack and serve immediately with the dip and lime wedges.</li>
 </ol>
 <p class="refs">Recipe inspiration · <a href="https://www.tripadvisor.com/Restaurant_Review-g29166-d391568-Reviews-Sandbar_Seafood_Spirits-Anna_Maria_Anna_Maria_Island_Florida.html">Sandbar menu on Tripadvisor</a> · <a href="https://cafedelites.com/coconut-shrimp/">Cafe Delites</a></p>
 <div class="bar"><a href="#library">← All recipes</a><a href="#sandbar-coconut-shrimp">Back to top ↑</a></div>
@@ -1745,6 +1508,27 @@
 </ol>
 <p><strong>Optional crunchy centre.</strong> For either wrap, lay a small tostada on the queso before adding sour cream. Both versions use the soft circle on top to hold the folds together.</p>
 <div class="bar"><a href="#library">← All recipes</a><a href="#crunchwraps">Back to top ↑</a></div>
+</article>
+
+<article id="sandbar-pina-colada">
+<div class="bar"><a href="#library">← All recipes</a></div>
+<h2>Sandbar-Style Frozen Piña Colada</h2>
+<p class="meta">2 generous cocktails · 5 min</p>
+<p>A 1:1 recreation of the signature frozen Piña Colada at The Sandbar Seafood &amp; Spirits on Anna Maria Island: Cruzan Coconut Rum blended smooth with real cream of coconut and frozen pineapple for commercial slush-machine velvetiness, finished with a slow dark rum floater.</p>
+<h3>Ingredients</h3>
+<h4>Frozen piña colada</h4>
+<ul class="ingredients"><li>3 oz (6 tbsp) Cruzan Coconut Rum (or Siesta Key Toasted Coconut Rum for a local Sarasota upgrade)</li><li>4 oz (½ cup) cream of coconut (Coco Lopez or Coco Reàl), stirred smooth</li><li>4 oz (½ cup) chilled 100% pineapple juice</li><li>1½ cups frozen pineapple chunks</li><li>1 tbsp (½ oz) fresh lime juice (from ½ lime)</li><li>2 cups ice cubes</li></ul>
+<h4>Floater and garnish</h4>
+<ul class="ingredients"><li>1 oz (2 tbsp) dark rum (Myers’s Original Dark or Cruzan Dark), for floating</li><li>Fresh pineapple wedges and maraschino cherries, to garnish (optional)</li></ul>
+<h3>Method</h3>
+<ol>
+<li><strong>Chill the glasses.</strong> Put two 12–14 oz hurricane or tall glasses in the freezer while you measure. Stir or shake the cream of coconut thoroughly so the thick coconut solids and sweet syrup are completely smooth.</li>
+<li><strong>Blend until velvety.</strong> Add the chilled pineapple juice, cream of coconut, Cruzan Coconut Rum, fresh lime juice, frozen pineapple chunks and ice to a high-powered blender in that order (liquids at the bottom). Blend on high for 30–45 seconds until thick, frosty and completely smooth with no ice shards—frozen pineapple replaces half the ice so it stays thick without turning watery. Add a splash more pineapple juice if it stalls, or 3–4 ice cubes if too thin.</li>
+<li><strong>Float the dark rum.</strong> Pour into the chilled glasses, leaving ½ inch at the rim. Slowly pour ½ oz dark rum over the back of a spoon held just above the top of each drink so it cascades in rich, caramel ribbons down the surface.</li>
+<li><strong>Garnish and serve.</strong> Add a pineapple wedge and maraschino cherry if you have them and serve right away with a straw. For The Sandbar’s <strong>My AMI Vice</strong>, blend 1 cup frozen strawberries with 1½ oz Cruzan light rum, 1 tbsp sugar and ½ oz lime juice, layer into the glasses with the frozen colada and add the dark rum floater. For a <strong>virgin frozen colada</strong>, omit both rums and blend in 2 oz extra pineapple juice.</li>
+</ol>
+<p class="refs">Recipe inspiration · <a href="https://sandbardining.com/menus/">The Sandbar Restaurant (Anna Maria Island)</a></p>
+<div class="bar"><a href="#library">← All recipes</a><a href="#sandbar-pina-colada">Back to top ↑</a></div>
 </article>
 </main>
 <script>
@@ -1976,50 +1760,44 @@
   ]
 },
   "sandbar-coconut-shrimp": {
-  "note": "Ask the seafood counter for raw Gulf Royal Reds first. If unavailable, large wild Argentine red shrimp are a good alternative. Walmart should cover the coating and dip. Use a splash from canned pineapple in juice. No rum needed.",
-  "walmart": [
-    "¾ cup sweetened shredded coconut",
-    "½ cup unsweetened shredded coconut",
-    "¾ cup Japanese panko",
-    "1 egg",
-    "⅓ cup ice-cold plain sparkling water",
-    "3 tbsp unsweetened coconut milk",
-    "¼ cup Thai sweet chilli sauce",
-    "1 lime, for 1 tsp juice",
-    "1 tsp pineapple juice",
-    "Canola oil for a 2-inch depth in a deep pot"
-  ],
-  "home": [
-    "¾ cup all-purpose flour, divided",
-    "¼ cup cornstarch",
-    "½ tsp baking powder",
-    "¼ tsp garlic powder",
-    "½ tsp fine salt",
-    "½ tsp rice vinegar"
-  ],
-  "whole": [
-    "1 lb raw jumbo Royal Red shrimp, ideally 10–15 per lb, thawed · Ask for Royal Reds first, or use jumbo Argentine red shrimp"
-  ]
-},
+    "note": "Ask the seafood counter for raw Gulf Royal Reds first. If unavailable, large wild Argentine red shrimp are a good alternative. Walmart covers the coating and dip.",
+    "whole": [
+      "1 lb raw jumbo Royal Red shrimp, ideally 10–15 per lb, thawed · Ask for Royal Reds first, or use jumbo Argentine red shrimp"
+    ],
+    "walmart": [
+      "1 cup sweetened shredded coconut",
+      "1 egg",
+      "¼ cup Thai sweet chilli sauce",
+      "1 lime",
+      "Canola oil for a 2-inch depth in a deep pot"
+    ],
+    "home": [
+      "¾ cup Japanese panko",
+      "¾ cup all-purpose flour, divided",
+      "¼ cup cornstarch",
+      "¼ tsp garlic powder",
+      "½ tsp fine salt"
+    ]
+  },
   "sausage-cavatappi": {
-  "note": "Walmart. Look for mild Italian chicken sausage in the fresh meat case. If cavatappi is labelled cellentani, that works too.",
-  "walmart": [
-    "6 oz dry cavatappi",
-    "8 oz raw mild Italian chicken sausage",
-    "1 small zucchini",
-    "1 shallot",
-    "2 garlic cloves",
-    "1 cup crushed tomatoes",
-    "¼ cup heavy cream",
-    "¼ cup grated Parmesan"
-  ],
-  "home": [
-    "1 tbsp olive oil",
-    "1 tbsp tomato paste",
-    "½ tsp Italian seasoning",
-    "Salt for the pasta water"
-  ]
-},
+    "note": "Walmart. Look for mild Italian chicken sausage in the fresh meat case. If cavatappi is labelled cellentani, that works too.",
+    "walmart": [
+      "6 oz dry cavatappi",
+      "8 oz raw mild Italian chicken sausage",
+      "1 small zucchini",
+      "½ small yellow onion",
+      "2 garlic cloves",
+      "1 cup crushed tomatoes",
+      "¼ cup heavy cream",
+      "1 oz Parmesan, finely grated"
+    ],
+    "home": [
+      "1 tbsp olive oil",
+      "½ tsp dried oregano",
+      "¼ tsp fine salt plus pasta salt",
+      "¼ tsp black pepper"
+    ]
+  },
   "mini-meatloaves": {
     "note": "Walmart. A pound pack of 85/15 ground beef leaves 4 oz to freeze. Use unsalted stock so the gravy can reduce.",
     "walmart": [
@@ -2042,22 +1820,20 @@
     ]
   },
   "miso-salmon": {
-  "note": "Walmart for salmon and produce. Check for white miso in the refrigerated section and lo mein in the noodle aisle. Whole Foods is a backup for miso. Plain Chinese egg noodles work well.",
-  "walmart": [
-    "2 skin-on salmon fillets, 6 oz each",
-    "6 oz dry lo mein noodles",
-    "1 small cucumber",
-    "1 cup cherry tomatoes",
-    "2 scallions",
-    "2 tbsp unsalted butter",
-    "1½ tbsp white miso"
-  ],
-  "home": [
-    "1 tbsp mirin",
-    "2 tsp rice vinegar",
-    "2 tsp neutral oil"
-  ]
-},
+    "note": "Walmart for salmon and produce. Check for white miso in the refrigerated section and lo mein in the noodle aisle. Whole Foods is a backup for miso. Plain Chinese egg noodles work well.",
+    "walmart": [
+      "2 skin-on salmon fillets, 6 oz each",
+      "6 oz dry lo mein noodles",
+      "1 small cucumber",
+      "2 scallions",
+      "2 tbsp unsalted butter",
+      "1½ tbsp white miso"
+    ],
+    "home": [
+      "2 tsp rice vinegar",
+      "2 tsp neutral oil"
+    ]
+  },
   "panko-ranch-chicken": {
     "note": "Walmart. Check the pantry for dried dill and garlic powder first. No ranch packet needed.",
     "walmart": [
@@ -2383,25 +2159,24 @@
     ]
   },
   "chicken-parmesan": {
-  "note": "Walmart should cover everything. Choose thin chicken breasts and low-moisture mozzarella. A thick basil marinara saves a separate sauce cook.",
-  "walmart": [
-    "2 thin chicken breast cutlets, 12 oz total",
-    "6 oz spaghetti",
-    "1½ cups marinara",
-    "1 large egg",
-    "¾ cup panko",
-    "1 oz Parmesan, finely grated",
-    "3 oz low-moisture mozzarella, shredded",
-    "6 fresh basil leaves"
-  ],
-  "home": [
-    "¼ cup flour",
-    "¼ cup neutral oil",
-    "½ tsp dried oregano",
-    "¼ tsp fine salt plus pasta salt",
-    "¼ tsp black pepper"
-  ]
-},
+    "note": "Walmart should cover everything. Choose thin chicken breasts and low-moisture mozzarella. A thick basil marinara saves a separate sauce cook.",
+    "walmart": [
+      "12 oz chicken breast cutlets",
+      "6 oz spaghetti",
+      "1½ cups marinara",
+      "1 large egg",
+      "1 oz Parmesan, finely grated",
+      "3 oz low-moisture mozzarella, shredded"
+    ],
+    "home": [
+      "¾ cup panko",
+      "¼ cup all-purpose flour",
+      "¼ cup neutral oil",
+      "½ tsp dried oregano",
+      "¼ tsp fine salt plus pasta salt",
+      "¼ tsp black pepper"
+    ]
+  },
   "cheesesteak": {
   "note": "Look for plain shaved steak in the Walmart meat case. If unavailable, ask the Whole Foods counter to shave ribeye across the grain. A soft sub roll with a thin crust works well.",
   "walmart": [
@@ -2436,42 +2211,42 @@
     ]
   },
   "prime-rib": {
-  "note": "Check Costco for a small roast. If only large packs are available, ask for a cut-to-size roast at the Whole Foods counter and get the rest at Walmart.",
-  "costco": [
-    "4 lb boneless rib roast"
-  ],
-  "walmart": [
-    "4 large eggs",
-    "¾ cup whole milk",
-    "3 cups unsalted beef stock",
-    "1 shallot",
-    "3 tbsp butter",
-    "2 thyme sprigs"
-  ],
-  "home": [
-    "14 g fine salt for beef plus ½ tsp for batter",
-    "2 tsp cracked pepper",
-    "140 g all-purpose flour plus 3 tbsp for gravy",
-    "¼ cup canola oil",
-    "1 tsp Worcestershire sauce"
-  ]
-},
+    "note": "Check Costco for a small roast. If only large packs are available, ask for a cut-to-size roast at the Whole Foods counter and get the rest at Walmart.",
+    "costco": [
+      "4 lb boneless rib roast"
+    ],
+    "walmart": [
+      "4 large eggs",
+      "¾ cup whole milk",
+      "3 cups unsalted beef stock",
+      "1 shallot",
+      "3 tbsp unsalted butter"
+    ],
+    "home": [
+      "Fine salt, 3 tsp",
+      "Black pepper, 2 tsp (cracked)",
+      "All-purpose flour, 1⅓ cups",
+      "Neutral oil, ¼ cup",
+      "Dried thyme, ½ tsp",
+      "Worcestershire sauce, 1 tsp"
+    ]
+  },
   "steak-frites": {
-  "note": "Start at Walmart. A well-marbled strip steak works if the meat case is out of flat iron.",
-  "walmart": [
-    "1 lb flat iron steak",
-    "1½ lb russet potatoes",
-    "3 tbsp softened butter",
-    "1 garlic clove",
-    "2 tbsp chopped parsley",
-    "1 tbsp chopped chives",
-    "1 lemon",
-    "2 qt canola oil for frying"
-  ],
-  "home": [
-    "Salt and cracked pepper"
-  ]
-},
+    "note": "Start at Walmart. A well-marbled strip steak works if the meat case is out of flat iron.",
+    "walmart": [
+      "1 lb flat iron steak",
+      "1½ lb russet potatoes",
+      "3 tbsp unsalted butter",
+      "1 garlic clove",
+      "3 tbsp chopped flat-leaf parsley",
+      "1 lemon",
+      "2 quarts neutral oil (for frying)"
+    ],
+    "home": [
+      "Fine salt, 1 tsp plus extra",
+      "Black pepper, ½ tsp (cracked)"
+    ]
+  },
   "chicken-madeira": {
     "note": "Check the wine section for dry Madeira before ordering groceries; any dry or Rainwater Madeira works (avoid salted cooking wine). If needed, do one Wegmans trip for the entire meal.",
     "walmart": [
@@ -2496,24 +2271,21 @@
     ]
   },
   "steak-udon": {
-  "note": "Check Walmart for vacuum-packed udon first. If unavailable, pick up plain frozen or precooked udon at Whole Foods. Skip the seasoning packets.",
-  "walmart": [
-    "12 oz sirloin steak",
-    "8 oz cremini mushrooms",
-    "3 scallions",
-    "4 garlic cloves",
-    "2 tbsp unsalted butter"
-  ],
-  "whole": [
-    "Two 7 oz packs plain precooked udon"
-  ],
-  "home": [
-    "1 tbsp neutral oil",
-    "1½ tbsp low-sodium soy sauce",
-    "1 tsp rice vinegar",
-    "Black pepper"
-  ]
-},
+    "note": "Check Walmart’s international aisle for vacuum-packed plain precooked udon (or pick up frozen/precooked udon at Whole Foods or an Asian market if out). Skip any seasoning packets.",
+    "walmart": [
+      "12 oz sirloin steak",
+      "8 oz cremini mushrooms",
+      "3 scallions",
+      "4 garlic cloves",
+      "2 tbsp unsalted butter",
+      "Two 7 oz packs plain precooked udon"
+    ],
+    "home": [
+      "1 tbsp neutral oil",
+      "1½ tbsp soy sauce",
+      "¼ tsp black pepper"
+    ]
+  },
   "chicken-stroganoff": {
   "note": "Try Walmart for the whole meal. Plain canned shoestring potato sticks give the right crunch if Brazilian batata palha is unavailable.",
   "walmart": [
@@ -2534,69 +2306,66 @@
   ]
 },
   "steak-bites": {
-  "note": "Walmart should have everything. A whole steak gives you more even cubes than stew meat.",
-  "walmart": [
-    "1 lb top sirloin steak, 1 inch thick",
-    "1 cup orzo",
-    "2½ cups low-sodium chicken stock",
-    "1 oz Parmesan",
-    "3 tbsp butter",
-    "4 garlic cloves",
-    "1 lemon",
-    "Flat-leaf parsley, 2 tbsp chopped"
-  ],
-  "home": [
-    "1 tbsp neutral oil",
-    "½ tsp fine salt and black pepper to taste"
-  ]
-},
+    "note": "Walmart should have everything. A whole steak gives you more even cubes than stew meat.",
+    "walmart": [
+      "1 lb top sirloin steak, 1 inch thick",
+      "1 cup orzo",
+      "2½ cups low-sodium chicken stock",
+      "1 oz Parmesan",
+      "3 tbsp unsalted butter",
+      "4 garlic cloves",
+      "1 lemon"
+    ],
+    "home": [
+      "Neutral oil, 1 tbsp",
+      "Fine salt, ½ tsp",
+      "Black pepper, ¼ tsp"
+    ]
+  },
   "blackened-chicken-alfredo": {
-  "note": "One Walmart order should cover it. Choose a wedge you can grate finely so it melts evenly.",
-  "walmart": [
-    "1¼ lb chicken breast cutlets",
-    "12 oz fettuccine",
-    "1¼ cups heavy cream",
-    "3 oz Parmesan wedge",
-    "2 tbsp unsalted butter",
-    "2 garlic cloves",
-    "1 lemon"
-  ],
-  "home": [
-    "1 tbsp neutral oil",
-    "1½ tsp smoked paprika",
-    "½ tsp each garlic powder, onion powder and dried thyme",
-    "⅛ tsp cayenne",
-    "¾ tsp fine salt plus pasta salt",
-    "½ tsp black pepper"
-  ]
-},
+    "note": "One Walmart order should cover it. Choose a Parmesan wedge you can grate finely so it melts evenly.",
+    "walmart": [
+      "1¼ lb chicken breast cutlets",
+      "12 oz fettuccine",
+      "1¼ cups heavy cream",
+      "3 oz Parmesan wedge",
+      "2 tbsp unsalted butter",
+      "2 garlic cloves"
+    ],
+    "home": [
+      "1 tbsp neutral oil",
+      "1½ tsp smoked paprika",
+      "½ tsp garlic powder",
+      "½ tsp dried thyme",
+      "⅛ tsp cayenne",
+      "¾ tsp fine salt plus pasta salt",
+      "½ tsp black pepper"
+    ]
+  },
   "short-rib-pappardelle": {
-  "note": "Buy the beef at Costco if you’re stocking up. Otherwise try Walmart for the whole list, including the fresh braise section. Whole Foods is a backup for egg pappardelle. With leftover ribs, skip the entire fresh braise section.",
-  "walmart": [
-    "1 lb dried egg pappardelle",
-    "1 lemon",
-    "1 bunch flat-leaf parsley",
-    "2 oz Parmesan",
-    "2 tbsp unsalted butter"
-  ],
-  "home": [
-    "Salt and black pepper",
-    "1 tbsp olive oil"
-  ],
-  "braise": [
-    "3½ lb bone-in beef short ribs or 2¼ lb boneless",
-    "1 onion",
-    "1 carrot",
-    "1 celery rib",
-    "4 garlic cloves",
-    "2 tbsp tomato paste",
-    "1 cup dry red wine",
-    "2 cups unsalted beef stock",
-    "14 oz crushed tomatoes",
-    "2 thyme sprigs",
-    "1 bay leaf"
-  ]
-},
+    "note": "Buy the beef at Costco if you’re stocking up. Otherwise try Walmart for the whole list, including the fresh braise section. Whole Foods is a backup for egg pappardelle. With leftover ribs, skip the entire fresh braise section.",
+    "walmart": [
+      "1 lb dried egg pappardelle",
+      "2 oz Parmesan",
+      "2 tbsp unsalted butter"
+    ],
+    "home": [
+      "1 tbsp olive oil",
+      "1 tsp fine salt plus pasta salt",
+      "½ tsp black pepper"
+    ],
+    "braise": [
+      "3½ lb bone-in beef short ribs or 2¼ lb boneless",
+      "1 yellow onion",
+      "1 carrot",
+      "4 garlic cloves",
+      "2 tbsp tomato paste",
+      "1 cup dry red wine",
+      "2 cups unsalted beef stock",
+      "14 oz crushed tomatoes",
+      "½ tsp dried thyme"
+    ]
+  },
   "hibachi-steak": {
     "note": "Shop the whole dinner at Walmart, including the rice, vegetables and mustard dip. Look for a 1½-inch-thick New York strip steak (or grab one at the Whole Foods meat counter or Costco).",
     "walmart": [
@@ -2623,77 +2392,60 @@
     ]
   },
   "short-ribs": {
-    "note": "Costco for the beef and Walmart for the rest. Order dried porcini ahead if the grocery aisle comes up short. The quantity includes the potato purée and garnish. Buy the dried mushrooms and gelatin once for future braises. Buy at least 60 ml Cognac if the cupboard is empty.",
+    "note": "Costco for the beef and Walmart for the rest. The quantities cover the braised ribs, silky pommes purée and mushroom–pearl onion garnish, all with a single bottle of dry red wine.",
     "costco": [
       "5 lb thick boneless chuck short ribs or 7 lb thick English-cut bone-in ribs. Skip the thin flanken cut."
     ],
     "walmart": [
       "2 large yellow onions",
-      "4 shallots",
       "3 carrots",
       "3 celery stalks",
-      "1 large leek",
-      "2 garlic bulbs (1 head plus 3 cloves)",
-      "10 sprigs thyme",
-      "1 sprig rosemary",
+      "1 whole garlic bulb",
+      "8 sprigs thyme",
       "1 bunch flat-leaf parsley, including 8 stems",
       "3 lb Yukon Gold potatoes",
-      "1 lb cremini",
-      "12 oz peeled pearl onions, frozen is fine",
+      "1 lb cremini mushrooms",
+      "12 oz peeled pearl onions (frozen is fine)",
       "4 oz pancetta or thick-cut bacon",
-      "1 lb unsalted butter (about 321 g used)",
-      "¾ cup whole milk",
-      "½ cup heavy cream",
+      "21 tbsp unsalted butter",
+      "1 cup whole milk",
       "3 bay leaves",
-      "2 tbsp double-concentrated tomato paste",
-      "1 quart unsalted beef stock",
-      "14 g unflavoured gelatin (skip if stock sets firmly)",
-      "750 ml dry red wine, ideally Côtes du Rhône",
-      "1 cup ruby port"
-    ],
-    "order": [
-      "10 g dried porcini"
-    ],
-    "abc": [
-      "¼ cup Cognac (60 ml), if needed"
+      "2 tbsp tomato paste",
+      "4 cups unsalted beef stock",
+      "750 ml dry red wine, ideally Côtes du Rhône"
     ],
     "home": [
-      "Kosher salt, 18 g plus extra",
-      "Fine sea salt for potatoes",
-      "Black peppercorns, 1 tsp whole plus enough to grind 2 tsp and season",
-      "Beef tallow or avocado oil, 3 tbsp",
+      "Fine salt, 1 tbsp plus extra",
+      "Black pepper, 2 tsp",
+      "Neutral oil, 3 tbsp",
       "Red wine vinegar, 1–2 tsp"
     ],
     "links": [
       [
         "Costco short ribs",
         "https://sameday.costco.com/store/costco/products/32652-beef-boneless-chuck-short-ribs-per-lb"
-      ],
-      [
-        "Whole Foods porcini",
-        "https://www.wholefoodsmarket.com/grocery/product/igda-igda-dried-porcini-mushrooms-1-oz-b008xnkrfy"
       ]
     ]
   },
   "blackened-salmon": {
-    "note": "Check the seafood and produce departments together. Keep the pomegranate molasses for its tart finish. Order a bottle ahead if the shelf is empty. A small bag of plain pre-cut squash saves peeling.",
+    "note": "Check Whole Foods for centre-cut Atlantic salmon, rainbow chard and real pomegranate molasses (100% reduced pomegranate juice—key to The Sandbar’s tart finish; order ahead if out), and grab the rest at Walmart. Pre-cut butternut squash saves peeling.",
     "whole": [
       "2 centre-cut Atlantic salmon fillets, 7 oz each",
       "1 bunch rainbow chard",
       "2–3 tsp pomegranate molasses"
     ],
     "walmart": [
-      "350 g peeled butternut squash",
+      "12 oz (350 g) peeled butternut squash",
       "3 fresh sage leaves",
       "1 large shallot",
       "3 garlic cloves",
-      "1 lemon (use half)",
-      "Unsalted butter, 4 tbsp plus 1 tsp",
+      "1 lemon",
+      "4½ tbsp unsalted butter",
       "3½ cups low-sodium chicken stock",
-      "150 g Carnaroli or Arborio rice",
-      "40 g Parmigiano-Reggiano",
-      "1 tbsp heavy cream, optional",
-      "2 tbsp plain shelled pumpkin seeds",
+      "¾ cup (150 g) Carnaroli or Arborio rice",
+      "1½ oz (40 g) Parmigiano-Reggiano",
+      "2 tbsp heavy cream",
+      "3 tbsp raw shelled pumpkin seeds (pepitas)",
       "⅓ cup dry white wine"
     ],
     "home": [
@@ -2704,8 +2456,9 @@
       "Dried thyme, ½ tsp",
       "Dried oregano, ¼ tsp",
       "Cayenne, ¼ tsp",
-      "Fine sea salt and black pepper, ½ tsp each plus extra",
-      "Avocado oil, 1 tbsp",
+      "Fine salt, 1 tsp plus extra",
+      "Black pepper, ¾ tsp plus extra",
+      "Neutral oil, 1 tbsp",
       "Olive oil, 2 tbsp"
     ],
     "links": [
@@ -2773,24 +2526,23 @@
       "1 pack dried anchos, about 2 oz (25 g cleaned)",
       "1 dried chile de árbol, optional",
       "2 Roma tomatoes",
-      "1 white onion",
+      "1 large yellow onion",
       "5 garlic cloves",
       "½ cup chopped cilantro",
       "2 limes",
-      "1 quart unsalted beef stock",
+      "4 cups unsalted beef stock",
       "2 bay leaves",
-      "Mexican oregano, 2 tsp",
       "16 small corn tortillas",
       "12 oz Oaxaca cheese"
     ],
     "home": [
-      "Fine salt, 12 g plus extra",
+      "Fine salt, 2 tsp plus extra",
       "Neutral oil, 1 tbsp",
       "Apple cider vinegar, 2 tbsp",
-      "Cumin, 1 tsp",
+      "Dried oregano, 2 tsp",
+      "Ground cumin, 1 tsp",
       "Black pepper, ½ tsp",
-      "Cinnamon, ¼ tsp",
-      "1 whole clove"
+      "Ground cinnamon, ¼ tsp"
     ]
   },
   "montreal-smoked-meat": {
@@ -2925,38 +2677,34 @@
     ],
     "walmart": [
       "4 tbsp unsalted butter",
-      "1 tbsp chopped flat-leaf parsley",
       "1 tsp drained capers",
-      "1 lemon for zest and juice",
+      "1 lemon (for zest and juice)",
       "1 garlic clove (use half)"
     ],
     "home": [
-      "Fine salt, 6 g",
-      "Cracked black pepper",
-      "Avocado oil, 2 tsp"
+      "Fine salt, 1 tsp",
+      "Black pepper, ½ tsp (cracked)",
+      "Neutral oil, 2 tsp"
     ]
   },
   "lobster-mac": {
     "note": "Buy by the weight of the picked meat. Freshly cooked claw and knuckle meat works beautifully here. Ask the counter to steam and pick if available. A pound of shell-on lobster will not yield a pound of meat.",
     "whole": [
       "12 oz freshly cooked, picked lobster meat",
-      "3 oz Gruyère, in a block"
+      "3 oz Gruyère"
     ],
     "walmart": [
       "12 oz cavatappi or small shells",
-      "1 can unsweetened evaporated milk, 12 fl oz",
-      "5 oz sharp white cheddar, in a block",
-      "1 tsp Dijon",
+      "1 can unsweetened evaporated milk (12 fl oz)",
+      "5 oz sharp white cheddar",
       "2 tbsp unsalted butter",
-      "¾ cup panko",
-      "1 garlic clove",
-      "1 lemon for zest",
-      "2 tbsp chopped chives"
+      "1 lemon"
     ],
     "home": [
-      "Salt for pasta water",
-      "Cornstarch, 2 tsp",
-      "Cayenne, a pinch"
+      "¾ cup Japanese panko",
+      "2 tsp cornstarch",
+      "⅛ tsp cayenne",
+      "Salt for pasta water"
     ]
   },
   "yakisoba": {
@@ -2989,47 +2737,43 @@
     ]
   },
   "lobster-ravioli": {
-    "note": "Pick up the lobster and pasta flours together. Look for fine 00 flour suitable for fresh pasta. The lobster quantity is picked meat, weighed without shell.",
+    "note": "Pick up the cooked, picked lobster meat at the Whole Foods seafood counter (weighed without shell) and grab the rest at Walmart. Standard all-purpose flour works great for pasta dough (or use Italian 00 if you have it).",
     "whole": [
-      "180 g (about 6½ oz) chilled cooked lobster meat",
-      "200 g Italian 00 flour plus extra for rolling",
-      "Semolina for dusting"
+      "6½ oz (180 g) chilled cooked lobster meat"
     ],
     "walmart": [
-      "3 large eggs (weigh out 110 g beaten)",
-      "100 g drained whole-milk ricotta",
-      "1 lemon for zest and juice",
-      "1 tbsp chopped chives",
+      "2 large eggs",
+      "½ cup (100 g) whole-milk ricotta",
+      "1 lemon",
       "10 small fresh sage leaves",
       "6 tbsp unsalted butter"
     ],
     "home": [
-      "Olive oil, 1 tsp",
-      "Salt and black pepper"
+      "1½ cups all-purpose flour, plus extra for rolling",
+      "1 tsp olive oil",
+      "¼ tsp fine salt plus pasta salt",
+      "¼ tsp black pepper"
     ]
   },
   "beef-bourguignon": {
     "note": "Start with one Walmart order. Frozen peeled pearl onions save time and hold their shape in the garnish. Keep the chuck in large pieces for browning.",
     "walmart": [
-      "3 lb boneless chuck roast",
+      "3 lb boneless beef chuck",
       "5 oz thick-cut bacon",
       "2 cups unsalted beef stock",
-      "7 g plain powdered gelatin if the stock is thin",
-      "1 large onion",
+      "1 large yellow onion",
       "4 carrots",
-      "1 celery stalk",
       "4 garlic cloves",
-      "5 thyme sprigs",
       "2 bay leaves",
-      "1 lb small cremini",
+      "1 lb cremini mushrooms",
       "10 oz peeled pearl onions",
-      "¼ cup chopped parsley",
       "2 tbsp tomato paste",
-      "750 ml dry Pinot Noir",
+      "750 ml dry red wine (ideally Pinot Noir)",
       "2 tbsp unsalted butter"
     ],
     "home": [
-      "Fine salt, 10 g",
+      "Dried thyme, 1 tsp",
+      "Fine salt, 1½ tsp plus extra",
       "Black pepper, 1 tsp",
       "All-purpose flour, 2 tbsp",
       "Red wine vinegar, 1 tsp"
@@ -3043,14 +2787,13 @@
       "1 small shallot",
       "½ cup unsalted beef stock",
       "⅓ cup heavy cream",
-      "½ tsp Dijon",
-      "1 tbsp snipped chives"
+      "½ tsp Dijon mustard"
     ],
     "abc": [
       "3 tbsp Cognac (45 ml), if needed"
     ],
     "home": [
-      "Fine salt, 4 g",
+      "Fine salt, ¾ tsp",
       "Whole black peppercorns, 1½ tbsp",
       "Neutral oil, 1 tbsp"
     ]
@@ -3059,60 +2802,55 @@
     "note": "Check Walmart first for beef cheek meat. If the packs are trimmings, ask a local meat counter to reserve four whole cheeks. Confirm the cut before you go. The weight here is after trimming.",
     "walmart": [
       "4 whole beef cheeks, 2½–3 lb trimmed, allow extra weight for trimming",
-      "1 carrot",
-      "1 celery rib",
       "3 garlic cloves",
       "2 lb yellow onions",
-      "4 sprigs thyme",
       "1 bay leaf",
       "1 tbsp tomato paste",
       "2½ cups unsalted beef stock",
-      "1½ cups dry red wine",
-      "¼ cup dry drinking sherry",
-      "1 tsp sherry vinegar",
+      "1¾ cups dry red wine",
       "3 tbsp unsalted butter",
       "4 thick slices of baguette",
       "3 oz Gruyère"
     ],
     "home": [
-      "Fine salt, 10 g plus a pinch",
+      "Dried thyme, 1 tsp",
+      "Red wine vinegar, 1 tsp",
+      "Fine salt, 1¾ tsp",
       "Black pepper, 1 tsp",
       "Neutral oil, 2 tbsp"
     ]
   },
   "macarona-bechamel": {
-    "note": "One Walmart order covers this bake. A quart of milk makes the whole sauce. Check for white pepper and nutmeg before ordering.",
+    "note": "One Walmart order covers this bake. A quart of whole milk (4 cups) makes the whole sauce. Check for ground allspice and nutmeg before ordering.",
     "walmart": [
       "1 lb dried penne",
-      "1 lb ground beef, ideally 85% lean",
+      "1 lb 80/20 ground beef",
       "1 large yellow onion",
       "3 garlic cloves",
       "3 tbsp tomato paste",
-      "½ cup unsalted beef stock",
-      "1 stick unsalted butter (5 tbsp plus a little for the dish)",
-      "1 quart whole milk"
+      "5 tbsp unsalted butter",
+      "4 cups whole milk"
     ],
     "home": [
-      "Fine salt, 1¼ tsp plus pasta water seasoning",
-      "Olive oil, 1 tbsp",
-      "Black pepper, ½ tsp",
-      "Ground allspice, ½ tsp",
-      "All-purpose flour, ½ cup",
-      "White pepper, ¼ tsp",
-      "Nutmeg, a small pinch"
+      "1¼ tsp fine salt",
+      "1 tbsp neutral oil",
+      "¾ tsp black pepper",
+      "½ tsp ground allspice",
+      "½ cup all-purpose flour",
+      "Pinch of ground nutmeg"
     ]
   },
   "carbonara": {
     "note": "Check Wegmans for guanciale and Pecorino together. Confirm pasteurized shell eggs before making the trip. Keep the cured pork jowl for its fat and flavour. If shelf stock is limited, ask the department to order it.",
     "wegmans": [
-      "90 g trimmed guanciale, allow extra for rind",
-      "50 g Pecorino Romano",
-      "3 pasteurized shell eggs for 1 whole egg plus 2 yolks",
-      "200 g dried spaghetti or rigatoni"
+      "3 oz (90 g) guanciale, allow extra for rind",
+      "2 oz (50 g) Pecorino Romano",
+      "3 pasteurized large eggs (for 1 whole egg plus 2 yolks)",
+      "7 oz (200 g) dried spaghetti or rigatoni"
     ],
     "home": [
-      "Whole black peppercorns for 1 tsp freshly cracked pepper",
-      "Fine salt, 8 g"
+      "1 tsp black pepper (freshly cracked)",
+      "1½ tsp fine salt"
     ],
     "links": [
       [
@@ -3141,34 +2879,32 @@
     ]
   },
   "short-rib-risotto": {
-    "note": "Using leftover short ribs? Skip the braise group and use 1 lb cooked ribs with ¾ cup jus. For a fresh batch, portion a Costco pack or ask for 1½ lb at the meat counter on your mushroom run. Check for Carnaroli before you go.",
+    "note": "Using leftover short ribs? Skip the braise group and use 1 lb cooked ribs with ¾ cup jus. For a fresh batch, portion a Costco pack or ask for 1½ lb at the meat counter on your mushroom run.",
     "braise": [
       "1½ lb boneless chuck short ribs (Costco or Whole Foods)",
-      "1 onion (this and the rest of the braise staples from Walmart)",
-      "1 carrot",
+      "½ yellow onion (this and the rest of the braise staples from Walmart)",
       "2 garlic cloves",
       "1 tbsp tomato paste",
       "1 cup dry red wine",
-      "2 cups unsalted beef stock",
-      "3 thyme sprigs",
-      "1 tbsp neutral oil"
+      "2 cups unsalted beef stock"
     ],
     "whole": [
       "15 g dried porcini",
-      "12 oz fresh mixed oyster, shiitake and maitake mushrooms",
-      "300 g Carnaroli rice"
+      "12 oz mixed wild mushrooms (such as oyster, shiitake or cremini)"
     ],
     "walmart": [
-      "1 quart unsalted chicken stock",
+      "1½ cups Arborio or Carnaroli rice",
+      "4 cups unsalted chicken stock",
       "3 tbsp unsalted butter",
-      "1 shallot",
+      "½ yellow onion",
       "½ cup dry white wine",
-      "50 g Parmesan",
-      "1 tbsp snipped chives"
+      "½ cup finely grated Parmesan"
     ],
     "home": [
-      "Olive oil, 2 tbsp",
-      "Salt and black pepper (include 6 g fine salt and ½ tsp pepper if braising)"
+      "Neutral oil, 3 tbsp (use 2 tbsp if skipping braise)",
+      "Dried thyme, ½ tsp (if braising)",
+      "Fine salt, 1½ tsp (use ½ tsp if skipping braise)",
+      "Black pepper, ¾ tsp (use ¼ tsp if skipping braise)"
     ],
     "links": [
       [
@@ -3189,16 +2925,15 @@
       "2 tbsp unsalted butter",
       "1 shallot",
       "1 garlic clove",
-      "1 tsp fresh thyme leaves",
       "½ cup heavy cream",
-      "1 tsp Dijon",
-      "1 tbsp chopped parsley"
+      "1 tsp Dijon mustard"
     ],
     "abc": [
       "¼ cup Cognac (60 ml), if needed"
     ],
     "home": [
-      "Fine salt, 9 g plus extra",
+      "Dried thyme, ½ tsp",
+      "Fine salt, 1½ tsp plus extra",
       "Black pepper, 1 tsp plus extra",
       "Neutral oil, 1 tbsp"
     ],
@@ -3234,6 +2969,22 @@
         "Brazilian sausages",
         "https://www.masgusto.com/en/grocery-near-me/lang-en/explore/sausage"
       ]
+    ]
+  },
+  "sandbar-pina-colada": {
+    "note": "Grab Cruzan Coconut Rum and Myers’s Original Dark (or Cruzan Dark) at Virginia ABC, and pick up the mixers and frozen pineapple at Walmart. Be sure to buy sweetened cream of coconut (Coco Lopez or Coco Reàl in the drink-mixer aisle), not unsweetened canned coconut milk. Siesta Key Toasted Coconut Rum makes a great local Sarasota upgrade.",
+    "abc": [
+      "Cruzan Coconut Rum, 3 oz (or Siesta Key Toasted Coconut Rum)",
+      "Dark rum, 1 oz (Myers’s Original Dark or Cruzan Dark, for floater)"
+    ],
+    "walmart": [
+      "½ cup (4 oz) cream of coconut (Coco Lopez or Coco Reàl)",
+      "½ cup (4 oz) 100% pineapple juice",
+      "1½ cups frozen pineapple chunks",
+      "1 lime"
+    ],
+    "home": [
+      "Maraschino cherries, for garnish (optional)"
     ]
   }
 };
@@ -3358,6 +3109,11 @@
     [/^worcestershire sauce$/, 'worcestershire', 'Worcestershire sauce', 'Worcestershire sauce'],
     [/^(soy sauce|japanese soy sauce)$/, 'soy-sauce', 'soy sauce', 'soy sauce'],
     [/^cucumbers?$/, 'cucumber', 'cucumber', 'cucumbers'],
+    [/^zucchini(s)?$/, 'zucchini', 'zucchini', 'zucchini'],
+    [/^(peeled\s+)?butternut squash.*$/, 'butternut-squash', 'peeled butternut squash', 'peeled butternut squash'],
+    [/^(dry\s+)?orzo$/, 'orzo', 'orzo', 'orzo'],
+    [/^(arborio|carnaroli)(\s+or\s+(arborio|carnaroli))?\s+rice$/, 'risotto-rice', 'Arborio or Carnaroli rice', 'Arborio or Carnaroli rice'],
+    [/^(freshly |chilled )?cooked( picked)? lobster meat$/, 'cooked-lobster-meat', 'cooked lobster meat', 'cooked lobster meat'],
     [/^(ground cumin|cumin)$/, 'ground-cumin', 'ground cumin', 'ground cumin'],
     [/^yellow mustard$/, 'yellow-mustard', 'yellow mustard', 'yellow mustard'],
     [/^cognac$/, 'cognac', 'Cognac', 'Cognac']
@@ -3835,13 +3591,6 @@
     panel.append(foot);
     (article.querySelector('.recipe-actions') || article.querySelector('.fav-choice')).after(panel);
   }
-  document.querySelectorAll('#eve-prep input, .cook-steps input, #dinner-check input').forEach(box => {
-    const key = (box.closest('.cook-steps, #dinner-check') ? 'recipes:2026:dec24:' : 'recipes:2026:dec23:') + box.dataset.prep;
-    try { box.checked = localStorage.getItem(key) === '1'; } catch {}
-    box.addEventListener('change', () => {
-      try { localStorage.setItem(key, box.checked ? '1' : '0'); } catch {}
-    });
-  });
   function route() {
     if (location.hash === '#coconut-shrimp-soup') history.replaceState(null, '', '#sandbar-coconut-shrimp');
     const target = document.getElementById(location.hash.slice(1));
@@ -3878,7 +3627,7 @@
         status.className = 'meta';
         const clear = document.createElement('button');
         clear.textContent = 'Reset all';
-        const key = plan ? 'recipes:grocery:' + active.id + ':v1' : 'recipes:christmas:2026:v1';
+        const key = 'recipes:grocery:' + active.id + ':v1';
         const itemKeys = boxes.map((box, i) => plan ? box.parentElement.textContent : (box.closest('li').dataset.item || Number(box.closest('li').dataset.index ?? i)));
         const row = document.createElement('div');
         row.className = 'intro-top no-print';
