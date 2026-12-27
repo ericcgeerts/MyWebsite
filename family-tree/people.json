@@ -804,7 +804,7 @@
       "url": "https://archive.org/details/torontocitydirectory1954/page/n389/mode/2up"
     },
     "dir54_387": {
-      "title": "Might’s Toronto City Directory, 1954, Street p. 180, 387 Dundas St E: Acme Electric Supply Ltd. & Eugen Meth & Co. (Internet Archive)",
+      "title": "Might’s Toronto City Directory, 1954, Street p. 180, 387 Dundas St E: Acme Electric Supply Ltd. (Internet Archive)",
       "url": "https://archive.org/details/torontocitydirectory1954/page/n1761/mode/2up"
     },
     "dir59_acme": {
@@ -1932,7 +1932,7 @@
       "url": "https://www.warmuseum.ca/collections/artifact/2145068"
     },
     "dir70_milvan": {
-      "title": "Might’s Greater Toronto City Directory (1970), p. 387 — Eugen Meth & Associates, 190 Milvan Dr (Internet Archive)",
+      "title": "Might’s Greater Toronto City Directory (1970), p. 387 — Lawrence Connelly, vice-president, 190 Milvan Dr, Weston (Internet Archive)",
       "url": "https://archive.org/details/torontocitydir1970/page/387/mode/2up"
     },
     "dir71_emp": {
@@ -1958,10 +1958,6 @@
     "dir93_lc": {
       "title": "Might’s Toronto West Directory (1993), p. 111 — 78 Coral Gable Dr vacated (Internet Archive)",
       "url": "https://archive.org/details/torontocitydir1993west/page/111/mode/2up"
-    },
-    "corp_meth67": {
-      "title": "Eugen Meth & Associates (inc. Jan 27, 1967; renamed EM Plastic Montreal Jul 2, 1970), Corp. 422746 (Corporations Canada)",
-      "url": "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDtls.html?corpId=422746"
     },
     "dir44_hn": {
       "title": "Might’s Toronto City Directory (1944), p. 646 — Holland & Neil Ltd., displays, 474–476 Bathurst St (Internet Archive)",
@@ -2082,6 +2078,94 @@
     "dir59_hc": {
       "title": "Might’s Toronto City Directory, 1959 (p. 261 & Street Guide) — Hugh J. Connelly (CIL), homeowner at 64 Courcelette Rd, Scarborough (Internet Archive)",
       "url": "https://archive.org/details/torontocitydirectory1959/page/n1741/mode/2up"
+    },
+    "dir46_jcjr": {
+      "title": "Might’s Toronto City Directory, 1946 (p. 293) & 1947 (p. 307) — John Connelly Jr. at Tip Top Tailors, 42 High Park Ave to 83 Hook Ave (Internet Archive)",
+      "url": "https://archive.org/details/torontocitydirectory1947/page/n502/mode/2up"
+    },
+    "dir48_jcjr": {
+      "title": "Might’s Toronto City Directory, 1948 (Street p. 270) — John Connelly Jr., homeowner at 83 Hook Ave, Tip Top Tailors (Internet Archive)",
+      "url": "https://archive.org/details/torontocitydirectory1948/page/n2211/mode/2up"
+    },
+    "dir56_jcjr": {
+      "title": "Might’s Toronto City Directory, 1956 (p. 286) & 1957 (p. 289) — John Connelly Jr. at Coca-Cola Ltd., 83 Hook Ave (Internet Archive)",
+      "url": "https://archive.org/details/torontocitydirectory1956/page/n401/mode/2up"
+    },
+    "dir74_jcjr": {
+      "title": "Might’s Greater Toronto City Directory, 1974 (p. 258) — John A. Connelly, postal clerk, 83 Hook Ave (Internet Archive)",
+      "url": "https://archive.org/details/torontocitydir1974/page/n303/mode/2up"
+    },
+    "dir77_jcjr": {
+      "title": "Might’s Greater Toronto City Directory, 1977 (Street p. 405) — John A. Connelly, final year as homeowner at 83 Hook Ave (Internet Archive)",
+      "url": "https://archive.org/details/torontocitydir1977/page/n2060/mode/2up"
+    },
+    "dir48_tiptop": {
+      "title": "Might’s Toronto City Directory, 1948 (Yellow p. 178) — Tip Top Tailors Ltd., 637 Lake Shore Blvd W (Internet Archive)",
+      "url": "https://archive.org/details/torontocitydirectory1948/page/n145/mode/2up"
+    },
+    "dir39_fc": {
+      "title": "Might’s Toronto City Directory, 1939 (p. 287) — Frank Connelly at 49 Cameron St with father John and brother John Jr. (Internet Archive)",
+      "url": "https://archive.org/details/torontocitydirectory1939/page/n504/mode/2up"
+    },
+    "dir62_hc": {
+      "title": "Might’s Greater Toronto City Directory, 1962 (p. 272) & 1964 (p. 263) — Hugh J. Connelly, CIL Paints to general manager of Canadian Canvas Co., 64 Courcelette Rd (Internet Archive)",
+      "url": "https://archive.org/details/torontocitydirectory1964/page/n378/mode/2up"
+    },
+    "dir67_hc": {
+      "title": "Might’s Greater Toronto City Directory, 1967 (p. 250) — Hugh J. Connelly, manager of Canadian Canvas Co., moving to 64 Ashdale Ave (Internet Archive)",
+      "url": "https://archive.org/details/torontocitydirectory1967/page/n383/mode/2up"
+    },
+    "dir83_hc": {
+      "title": "Might’s Greater Toronto City Directory, 1983 (p. 319) — Hugh J. Connelly, retired homeowner at 64 Ashdale Ave (Internet Archive)",
+      "url": "https://archive.org/details/torontocitydir1983/page/n456/mode/2up"
+    },
+    "dir59_cil": {
+      "title": "Might’s Greater Toronto City Directory, 1959 (p. 198) — Canadian Industries Limited (C-I-L) Toronto plants and warehouses (Internet Archive)",
+      "url": "https://archive.org/details/torontocitydirectory1959/page/n313/mode/2up"
+    },
+    "dir60_cope": {
+      "title": "Might’s Greater Toronto City Directory, 1960 (p. 273) — Cope Transport Ltd. relocated from 536 Front St E to 15 Atomic Rd, Etobicoke (Internet Archive)",
+      "url": "https://archive.org/details/torontocitydirectory1960/page/n390/mode/2up"
+    },
+    "dir62_spav": {
+      "title": "Might’s Greater Toronto City Directory, 1962 (p. 1290) — Standard Paving Ltd., 777 Jane St, York Township (Internet Archive)",
+      "url": "https://archive.org/details/torontocitydirectory1962/page/n1405/mode/2up"
+    },
+    "dir61_gl": {
+      "title": "Might’s Greater Toronto City Directory, 1961 (Street p. 296) & 1962 (Street p. 300) — Clearance of 160–190 Glendonwynne Rd for Western Technical-Commercial School (Internet Archive)",
+      "url": "https://archive.org/details/torontocitydirectory1962/page/n1927/mode/2up"
+    },
+    "dir58_bell": {
+      "title": "Might’s Greater Toronto City Directory, 1958 (p. 104) — Bell Telephone Co. of Canada downtown Toronto offices at 76 Adelaide St W & 393 University Ave (Internet Archive)",
+      "url": "https://archive.org/details/torontocitydirectory1958/page/n223/mode/2up"
+    },
+    "dir45_cpc": {
+      "title": "Might’s Toronto City Directory, 1945 (p. 224) — Canadian Photo Copy Co., 122 Adelaide St W (Internet Archive)",
+      "url": "https://archive.org/details/torontocitydirectory1945/page/n401/mode/2up"
+    },
+    "dir55_truck": {
+      "title": "Might’s Toronto City Directory, 1955 (Yellow p. 42) — Motorways Ltd., Strathdee Transport & Overland Express freight terminals (Internet Archive)",
+      "url": "https://archive.org/details/torontocitydirectory1955/page/n55/mode/2up"
+    },
+    "dir55_drug": {
+      "title": "Might’s Toronto City Directory, 1955 (Yellow p. 37) — Drug Trading Co. Limited, 15 Ontario St (Internet Archive)",
+      "url": "https://archive.org/details/torontocitydirectory1955/page/n50/mode/2up"
+    },
+    "dir59_clay": {
+      "title": "Might’s Greater Toronto City Directory, 1959 (Yellow p. 43) & Street p. 1648 — Clayton’s Cartage (26 Berkeley St) & Regent Park South opening at 15 Belshaw Pl (Internet Archive)",
+      "url": "https://archive.org/details/torontocitydirectory1959/page/n1648/mode/2up"
+    },
+    "dir66_cam42": {
+      "title": "Might’s Greater Toronto City Directory, 1966 (Street p. 149) & 1967 (Street p. 117) — Final years of 42 Cameron St (A. Mary Connelly) before 1968 Alexandra Park demolition (Internet Archive)",
+      "url": "https://archive.org/details/torontocitydirectory1966/page/n1646/mode/2up"
+    },
+    "dir65_ccan": {
+      "title": "Might’s Greater Toronto City Directory, 1965 (p. 274) — Edward Connelly (Canadian Canvas Co., 489 Queen St E / 110 Carlaw Ave) alongside brother Hugh J. Connelly, general manager (Internet Archive)",
+      "url": "https://archive.org/details/torontocitydirectory1965/page/n393/mode/2up"
+    },
+    "dir68_ccan": {
+      "title": "Might’s Greater Toronto City Directory, 1968 (p. 256) — Edward Connelly (Canadian Canvas Co., 110 Carlaw Ave) & Hugh J. Connelly (manager, Canadian Canvas Co., 64 Ashdale Ave) (Internet Archive)",
+      "url": "https://archive.org/details/torontocitydirectory1968/page/n287/mode/2up"
     }
   },
   "people": [
@@ -2896,7 +2980,7 @@
       "gen": -3,
       "status": "confirmed",
       "living": false,
-      "note": "Born in Glasgow’s Blackfriars district in 1889 to Francis Connelly and Alice Logan, John knew heartbreak early — losing his father at just four years old in 1893. After his mother remarried James Clegg in 1897, twelve-year-old John stayed right in Blackfriars, raised on the Moir Street and London Street block around the corner from St. Alphonsus’ Catholic Church and its newly expanded Charlotte Street school in a warm household headed by his widowed grandmother Bridget Connelly (fifty-six) alongside his twenty-one-year-old aunt Ellen and eight-year-old Rose Ann. Growing up in Glasgow’s Irish Catholic working-class East End — and always recording his own background as Irish after arriving in Canada — he married Margaret Malone in Dennistoun in 1908 and built a young family by 1911 in the municipal model tenements along Trongate, Saltmarket, King Street, and Chisholm Street — literally a two-minute walk across Trongate from grandmother Bridget’s flat at 79 Bell Street. Their Scottish-born children arrived across Glasgow and Clydebank: John in Calton in 1909, Edward in Blythswood in 1911, baby daughter Margaret in Old Kilpatrick in 1917 (likely lost in infancy in 1918), and Francis Anthony in 1919.\n\nThose wartime Clydebank years put John and Margaret at the fever pitch of the First World War. Yards from the river, John Brown & Company was hammering together the 860-foot armoured hull of the battlecruiser HMS Hood (whose keel had been laid on September 1, 1916), while neighbouring Dalmuir turned out warships around the clock. Towering over the town stood the 200-foot four-faced clock tower of the Singer Sewing Machine factory — then the largest factory in the world, with five-ton clock faces that took four men fifteen minutes twice a week to wind — whose 14,000 workers (roughly seven in ten women by war’s end) turned out 303 million artillery shells, fuses, grenades, aeroplane parts, and even 361,000 horseshoes. Tens of thousands of war workers flooded Clydebank and Old Kilpatrick, squeezing housing so tightly that Clydeside tenants forced Parliament to freeze rents at 1914 levels.\n\nJohn came of age in the Clyde shipyards’ famed “Black Squad,” where piecework riveting teams hammered red-hot rivets inside deafening steel hulls — and where Glasgow erupted during the 1919 Forty Hours Strike and “Bloody Friday” in George Square. A brown-haired, brown-eyed tradesman with a fresh complexion, he sailed from Glasgow aboard the SS Saturnia on August 6, 1920 under Britain’s postwar Free Passage Scheme for ex-service families — a Clyde-built liner launched at Scotstoun and engined in Govan in 1910 that had carried British troops across the Channel to Boulogne and to Gallipoli during the First World War — landing at Quebec on August 15, eleven years to the day before his son Larry was born. With him came Margaret and their three young sons, John (10), Edward (9), and one-year-old Francis. Carrying £30 in cash just three months before Canada raised the landing-money requirement for tradesmen tenfold to $250, he gave his brother-in-law Edward Malone at 38 Graham Square in Glasgow as his closest tie back home and headed for Margaret’s brother-in-law Hugh Hegarty at 15 Fisken Avenue in Toronto.\n\nIn Toronto, the family moved into company housing at 49 Cameron Street in St. Mary’s Parish — whose Bathurst Street church was built over unmarked 1832–34 cholera graves — directly behind Murray Printing’s brand-new six-storey, 60,000-square-foot plant at 192–194 Spadina Avenue. Built in 1920–21 for $250,000 on a 60-by-210-foot lot running straight back from Spadina to Cameron Street (sharing its upper two floors with wholesale tailors Wm. H. Leishman & Co.), the pressroom sat right behind the family’s doorstep and printed huge runs of Eaton’s mail-order catalogues even as owner Douglas Murray helped lead Toronto’s printing employers through the fierce 1921–24 44-Hour Workweek Printers’ Strike. Qualified as a British subject to fire industrial boilers above 50 horsepower under Ontario’s stationary-engineer rules, John lived at 49 Cameron through 1940 — just a hundred metres up the block from the historic Cameron House at 408 Queen Street West (built in 1880 and named in 1896), which reopened as a bustling neighbourhood hotel and licensed beverage room in 1935 with its side door opening directly onto Cameron Street — as his older boys went to work nearby: John Jr. at Artistic Embroidery, Sunshine Co., and Murray Printing; Edward as a garment cutter at Doherty Manufacturing at 310–316 Spadina right through the 1930 and 70-day 1931 Spadina Dressmakers’ Strikes; and Frank still at home in 1939.\n\nAfter leaving Cameron Street around 1940–41, John moved two blocks south to 10 Brant Place and returned to shipbuilding during the Second World War, walking south to the federally run Toronto Shipbuilding yards at 435 Fleet Street at the foot of Spadina in 1943. Reaching a wartime peak of roughly 4,500 to 5,000 workers in July 1943 — the largest shipyard on the Canadian Great Lakes, launching a minesweeper roughly every three weeks (56 in total, including 40 Algerine-class vessels) before Redfern Construction assumed management that August — those slipways turned out 225-foot Royal Navy fleet minesweepers including HMS Persian (launched in February and completed in November 1943), HMS Friendship (completed September 15, 1943), which swept Gold Beach for D-Day before striking a German mine off Normandy in July 1944, and HMS Regulus (launched September 1943), later lost in the Corfu Channel in January 1945. In 1944, John stayed at 10 Brant Place working as a silk-screen printer for Holland & Neil Ltd. at 474–476 Bathurst Street, a retail display and sign-printing firm (ancestor of today’s Holland & Crosby), fifteen years before his son Larry launched his own national career in Toronto’s sign-supply and plastics display industry. That same year he shared the Brant Place house with his daughter Catherine and son-in-law William Menton, who was serving on active duty before returning to drive trucks across Toronto from John, Stewart, Cameron, and Queen Streets. The next generation kept their Toronto anchors close by: eldest son John Connelly Jr. settled for twenty-one years at 83 Hook Avenue in the Junction — moving from Tip Top Tailors to a postal clerk’s counter — Hugh built his career with Canadian Industries Limited from 27 Boultbee Avenue in Riverdale and later 64 Courcelette Road in Scarborough, Leonard drove for Motorways and Overland Express from 42 Cameron Street, Lillian worked as a telephonist, and youngest son Leo took over his late father’s own rooming address on Jarvis Street in 1954 before living on King and Richmond Streets and driving for Clayton’s Cartage. Number 49 Cameron vanished behind 192 Spadina by 1967, and the west side of the street was cleared the following year for Alexandra Park. In his final years, retired John roomed at 403 Jarvis Street (just north of Carlton Street); he died on April 27, 1953 at Toronto Western Hospital — his death registered by his son Hugh — and was laid to rest on April 30 at Mount Hope Cemetery.",
+      "note": "Born in Glasgow’s Blackfriars district in 1889 to Francis Connelly and Alice Logan, John knew heartbreak early — losing his father at just four years old in 1893. After his mother remarried James Clegg in 1897, twelve-year-old John stayed right in Blackfriars, raised on the Moir Street and London Street block around the corner from St. Alphonsus’ Catholic Church and its newly expanded Charlotte Street school in a warm household headed by his widowed grandmother Bridget Connelly (fifty-six) alongside his twenty-one-year-old aunt Ellen and eight-year-old Rose Ann. Growing up in Glasgow’s Irish Catholic working-class East End — and always recording his own background as Irish after arriving in Canada — he married Margaret Malone in Dennistoun in 1908 and built a young family by 1911 in the municipal model tenements along Trongate, Saltmarket, King Street, and Chisholm Street — literally a two-minute walk across Trongate from grandmother Bridget’s flat at 79 Bell Street. Their Scottish-born children arrived across Glasgow and Clydebank: John in Calton in 1909, Edward in Blythswood in 1911, baby daughter Margaret in Old Kilpatrick in 1917 (likely lost in infancy in 1918), and Francis Anthony in 1919.\n\nThose wartime Clydebank years put John and Margaret at the fever pitch of the First World War. Yards from the river, John Brown & Company was hammering together the 860-foot armoured hull of the battlecruiser HMS Hood (whose keel had been laid on September 1, 1916), while neighbouring Dalmuir turned out warships around the clock. Towering over the town stood the 200-foot four-faced clock tower of the Singer Sewing Machine factory — then the largest factory in the world, with five-ton clock faces that took four men fifteen minutes twice a week to wind — whose 14,000 workers (roughly seven in ten women by war’s end) turned out 303 million artillery shells, fuses, grenades, aeroplane parts, and even 361,000 horseshoes. Tens of thousands of war workers flooded Clydebank and Old Kilpatrick, squeezing housing so tightly that Clydeside tenants forced Parliament to freeze rents at 1914 levels.\n\nJohn came of age in the Clyde shipyards’ famed “Black Squad,” where piecework riveting teams hammered red-hot rivets inside deafening steel hulls — and where Glasgow erupted during the 1919 Forty Hours Strike and “Bloody Friday” in George Square. A brown-haired, brown-eyed tradesman with a fresh complexion, he sailed from Glasgow aboard the SS Saturnia on August 6, 1920 under Britain’s postwar Free Passage Scheme for ex-service families — a Clyde-built liner launched at Scotstoun and engined in Govan in 1910 that had carried British troops across the Channel to Boulogne and to Gallipoli during the First World War — landing at Quebec on August 15, eleven years to the day before his son Larry was born. With him came Margaret and their three young sons, John (10), Edward (9), and one-year-old Francis. Carrying £30 in cash just three months before Canada raised the landing-money requirement for tradesmen tenfold to $250, he gave his brother-in-law Edward Malone at 38 Graham Square in Glasgow as his closest tie back home and headed for Margaret’s brother-in-law Hugh Hegarty at 15 Fisken Avenue in Toronto.\n\nIn Toronto, the family moved into company housing at 49 Cameron Street in St. Mary’s Parish — whose Bathurst Street church was built over unmarked 1832–34 cholera graves — directly behind Murray Printing’s brand-new six-storey, 60,000-square-foot plant at 192–194 Spadina Avenue. Built in 1920–21 for $250,000 on a 60-by-210-foot lot running straight back from Spadina to Cameron Street (sharing its upper two floors with wholesale tailors Wm. H. Leishman & Co.), the pressroom sat right behind the family’s doorstep and printed huge runs of Eaton’s mail-order catalogues even as owner Douglas Murray helped lead Toronto’s printing employers through the fierce 1921–24 44-Hour Workweek Printers’ Strike. Qualified as a British subject to fire industrial boilers above 50 horsepower under Ontario’s stationary-engineer rules, John lived at 49 Cameron through 1940 — just a hundred metres up the block from the historic Cameron House at 408 Queen Street West (built in 1880 and named in 1896), which reopened as a bustling neighbourhood hotel and licensed beverage room in 1935 with its side door opening directly onto Cameron Street — as his older boys went to work nearby: John Jr. at Artistic Embroidery, Sunshine Co., and Murray Printing; Edward as a garment cutter at Doherty Manufacturing at 310–316 Spadina right through the 1930 and 70-day 1931 Spadina Dressmakers’ Strikes; and Frank still at home in 1939.\n\nAfter leaving Cameron Street around 1940–41, John moved two blocks south to 10 Brant Place and returned to shipbuilding during the Second World War, walking south to the federally run Toronto Shipbuilding yards at 435 Fleet Street at the foot of Spadina in 1943. Reaching a wartime peak of roughly 4,500 to 5,000 workers in July 1943 — the largest shipyard on the Canadian Great Lakes, launching a minesweeper roughly every three weeks (56 in total, including 40 Algerine-class vessels) before Redfern Construction assumed management that August — those slipways turned out 225-foot Royal Navy fleet minesweepers including HMS Persian (launched in February and completed in November 1943), HMS Friendship (completed September 15, 1943), which swept Gold Beach for D-Day before striking a German mine off Normandy in July 1944, and HMS Regulus (launched September 1943), later lost in the Corfu Channel in January 1945. In 1944, John stayed at 10 Brant Place working as a silk-screen printer for Holland & Neil Ltd. at 474–476 Bathurst Street, a retail display and sign-printing firm (ancestor of today’s Holland & Crosby), fifteen years before his son Larry launched his own national career in Toronto’s sign-supply and plastics display industry. That same year he shared the Brant Place house with his daughter Catherine and son-in-law William Menton, who was serving on active duty before returning to drive trucks across Toronto from John, Stewart, Cameron, and Queen Streets. The next generation kept their Toronto anchors close by: eldest son John Connelly Jr. settled for thirty-one years at 83 Hook Avenue in the Junction — moving from Tip Top Tailors and Coca-Cola to a postal clerk’s counter — Hugh built his career with Canadian Industries Limited and Canadian Canvas Co. across Riverdale, Scarborough, and Leslieville, Leonard drove for Motorways and Overland Express from 42 Cameron Street, Lillian worked as a telephonist, and youngest son Leo took over his late father’s own rooming address on Jarvis Street in 1954 before living on King and Richmond Streets and driving for Clayton’s Cartage. Number 49 Cameron vanished behind 192 Spadina by 1967, and the west side of the street was cleared the following year for Alexandra Park. In his final years, retired John roomed at 403 Jarvis Street (just north of Carlton Street); he died on April 27, 1953 at Toronto Western Hospital — his death registered by his son Hugh — and was laid to rest on April 30 at Mount Hope Cemetery.",
       "sources": [
         "john",
         "a_john",
@@ -2969,7 +3053,17 @@
         "dir59_hc",
         "vl58_wm",
         "vl58_leo",
-        "vl65_mc"
+        "vl65_mc",
+        "dir46_jcjr",
+        "dir56_jcjr",
+        "dir77_jcjr",
+        "dir39_fc",
+        "dir62_hc",
+        "dir67_hc",
+        "dir83_hc",
+        "dir66_cam42",
+        "dir65_ccan",
+        "dir68_ccan"
       ],
       "born": "February 7, 1889, Blackfriars, Glasgow, Scotland",
       "died": "April 27, 1953, Toronto, Ontario",
@@ -3012,7 +3106,7 @@
       "gen": -3,
       "status": "confirmed",
       "living": false,
-      "note": "Born in Glasgow around 1888 to an Irish-rooted family — Belfast-born rag storeman Edward Malone and Liverpool-born Margaret Malone (whose Irish-born parents Hugh Malone and Mary Jane Muldoon had crossed the Irish Sea during the Famine years) — she grew up in the city’s close-knit Irish working-class East End. After losing her mother in 1906, Margaret married Clyde riveter John Connelly in Dennistoun in 1908, and by 1911 they had made their home in Blythswood with young son John (born in Calton in 1909) and baby Edward arriving that year. During the First World War they moved out to Clydebank’s booming shipyard and munitions belt in Old Kilpatrick — right beside John Brown’s yard building HMS Hood and Singer’s giant 14,000-worker shell factory — welcoming baby daughter Margaret in 1917 (likely lost in infancy in 1918) and son Francis Anthony in 1919.\n\nOn August 6, 1920, she set sail from Glasgow aboard the SS Saturnia with John and their three young sons — John (10), Edward (9), and baby Francis (1) — arriving in Quebec nine days later and heading straight for Toronto, where her sister and brother-in-law were waiting at 15 Fisken Avenue. Even across the Atlantic, family ties stayed close: back in Glasgow her brother Edward at 38 Graham Square remained her nearest contact home, and by 1928 Edward himself had crossed to Toronto and was boarding with them at 49 Cameron Street.\n\nMargaret’s older sister Mary Ellen Malone (1884–1963), who worked as a press feeder for a Toronto publishing company, had married County Tyrone-born Hugh Hegarty (1884–1968) in Pollokshields, Glasgow in 1907 before sailing ahead to Toronto in 1912. During the First World War, Hugh trained at Camp Borden and Exhibition Camp with Toronto’s 198th Overseas Battalion — the “Canadian Buffs,” cheered on by the 1916 marching song “Hurrah for the Buffs!” — before sailing from Halifax aboard the S.S. Metagama on March 28, 1917 to reinforce the Canadian Corps overseas, and later worked in shipping for Gunns and Canada Packers at the West Toronto Stockyards.\n\nAfter serving overseas in the Second World War from the Connelly household at 10 Brant Place in 1944, her daughter Catherine and son-in-law William Menton lived on John, Stewart, Cameron, and Queen Streets before buying 184 Glendonwynne Road in High Park in 1959 and welcoming widowed Margaret into their home — just 400 metres from Hugh and Mary Ellen’s longtime house at 286 Willard Avenue. When the entire west side of Glendonwynne Road was cleared in 1961–62 to expand Western Technical-Commercial School, William and Catherine relocated briefly to 88 Westminster Avenue before leaving the city. Meanwhile, her eldest son John Connelly Jr. anchored himself for two decades at 83 Hook Avenue in the Junction — moving from Tip Top Tailors to a postal clerk’s counter — Hugh worked for Canadian Industries Limited from 27 Boultbee Avenue and later Scarborough, Leonard drove for Motorways and Overland Express from 42 Cameron Street, Lillian worked as a telephonist, and youngest son Leo drove for Clayton’s Cartage after starting out at Drug Trading. Outliving John by twenty-two years, Margaret died in 1975 and rests beside him at Mount Hope Cemetery.",
+      "note": "Born in Glasgow around 1888 to an Irish-rooted family — Belfast-born rag storeman Edward Malone and Liverpool-born Margaret Malone (whose Irish-born parents Hugh Malone and Mary Jane Muldoon had crossed the Irish Sea during the Famine years) — she grew up in the city’s close-knit Irish working-class East End. After losing her mother in 1906, Margaret married Clyde riveter John Connelly in Dennistoun in 1908, and by 1911 they had made their home in Blythswood with young son John (born in Calton in 1909) and baby Edward arriving that year. During the First World War they moved out to Clydebank’s booming shipyard and munitions belt in Old Kilpatrick — right beside John Brown’s yard building HMS Hood and Singer’s giant 14,000-worker shell factory — welcoming baby daughter Margaret in 1917 (likely lost in infancy in 1918) and son Francis Anthony in 1919.\n\nOn August 6, 1920, she set sail from Glasgow aboard the SS Saturnia with John and their three young sons — John (10), Edward (9), and baby Francis (1) — arriving in Quebec nine days later and heading straight for Toronto, where her sister and brother-in-law were waiting at 15 Fisken Avenue. Even across the Atlantic, family ties stayed close: back in Glasgow her brother Edward at 38 Graham Square remained her nearest contact home, and by 1928 Edward himself had crossed to Toronto and was boarding with them at 49 Cameron Street.\n\nMargaret’s older sister Mary Ellen Malone (1884–1963), who worked as a press feeder for a Toronto publishing company, had married County Tyrone-born Hugh Hegarty (1884–1968) in Pollokshields, Glasgow in 1907 before sailing ahead to Toronto in 1912. During the First World War, Hugh trained at Camp Borden and Exhibition Camp with Toronto’s 198th Overseas Battalion — the “Canadian Buffs,” cheered on by the 1916 marching song “Hurrah for the Buffs!” — before sailing from Halifax aboard the S.S. Metagama on March 28, 1917 to reinforce the Canadian Corps overseas, and later worked in shipping for Gunns and Canada Packers at the West Toronto Stockyards.\n\nAfter serving overseas in the Second World War from the Connelly household at 10 Brant Place in 1944, her daughter Catherine and son-in-law William Menton lived on John, Stewart, Cameron, and Queen Streets before buying 184 Glendonwynne Road in High Park in 1959 and welcoming widowed Margaret into their home — just 400 metres from Hugh and Mary Ellen’s longtime house at 286 Willard Avenue. When all twelve west-side houses along Glendonwynne Road were cleared in 1961–62 to expand Western Technical-Commercial School, William and Catherine relocated briefly to 88 Westminster Avenue before leaving the city. Meanwhile, her eldest son John Connelly Jr. anchored himself for thirty-one years at 83 Hook Avenue in the Junction — moving from Tip Top Tailors and Coca-Cola to a postal clerk’s counter — Hugh worked for Canadian Industries Limited and later managed Canadian Canvas Co. across East Toronto and Scarborough, Leonard drove for Motorways and Overland Express from 42 Cameron Street, Lillian worked as a telephonist, and youngest son Leo drove for Clayton’s Cartage after starting out at Drug Trading. Outliving John by twenty-two years, Margaret died in 1975 and rests beside him at Mount Hope Cemetery.",
       "sources": [
         "margaret",
         "a_marg",
@@ -3057,7 +3151,14 @@
         "bt27_sat",
         "vl58_wm",
         "vl58_leo",
-        "dir53_hc"
+        "dir53_hc",
+        "dir46_jcjr",
+        "dir77_jcjr",
+        "dir60_cope",
+        "dir61_gl",
+        "dir62_spav",
+        "dir67_hc",
+        "dir83_hc"
       ],
       "born": "1888",
       "died": "1975",
@@ -3071,6 +3172,11 @@
           "url": "/family-tree/media/198th-battalion-cef-1917.jpg",
           "caption": "The 198th Overseas Battalion (“Canadian Buffs”) at Exhibition Camp, Toronto, February 20, 1917 — the regiment in which Margaret’s brother-in-law Hugh Hegarty enlisted.",
           "credit": "Queen’s Own Rifles of Canada Regimental Museum (Public Domain)"
+        },
+        {
+          "url": "/family-tree/media/western-technical-high-park.jpg",
+          "caption": "Western Technical-Commercial School (built 1928) and the surrounding High Park brick homes along Glendonwynne Road, right beside 184 Glendonwynne Road where widowed Margaret lived with her daughter Catherine and son-in-law William Menton in 1959–60 before the block was cleared for the school’s expansion.",
+          "credit": "Lucastphotography (May 1, 2024), Wikimedia Commons (CC BY-SA 4.0)"
         }
       ]
     },
@@ -3205,7 +3311,7 @@
       "gen": -2,
       "status": "confirmed",
       "living": false,
-      "note": "His full first name was Lawrence, though everyone knew him as Larry. The second youngest of nine surviving Connelly children — seven boys and two girls, just ahead of his youngest brother Leo, and ultimately the last of his brothers and sisters to pass — he grew up at 49 Cameron Street in downtown Toronto’s St. Mary’s Parish, where the church at Bathurst and Adelaide stood above unmarked 1832–34 cholera graves, with St. Mary’s Separate School on McDonnell Square and Ogden Public School a block away. As a young man, his addresses traced postwar Toronto’s rapid outward boom: driving for Diamond Taxi from an Annex rooming house at 65 Walmer Road in 1954 — the same year Canada’s first subway opened on Yonge Street and Hurricane Hazel devastated the Humber Valley — before moving into a new Bathurst Manor walk-up at 3851 Bathurst Street in 1955, and then a brand-new Scarborough bungalow at 64 Waringstown Drive in Wexford-Maryvale from 1956 to 1960 while working in sales service for Canadian Westinghouse Supply. After losing his first wife Violet in 1958, he married Eleanor LeMee between late 1958 and May 1962, when federal voters lists already show Lawrence and Mrs. Eleanor Connelly settled together at 78 Coral Gable Drive in Weston.\n\nFrom there, Larry built a remarkable career in Canada’s plastics and sign-supply industry — echoing the silk-screen display shop where his father John had worked in 1944. He joined Acme Electric Supply in 1959 — a firm that had earlier shared 387 Dundas Street East with manufacturers’ agent Eugen Meth and moved west to Industry Street in York Township in 1962 — rising to general manager of Acme Electric at 12 LePage Court in Downsview by 1966 and vice-president of Eugen Meth & Associates at 190 Milvan Drive in Weston by 1970. On August 15, 1967 — his 36th birthday — EM Plastic & Electric Products was incorporated in Toronto alongside its sister Montreal venture (named for Eugen Meth), putting Larry on a five-member national board with future next-door neighbour George Lonsway, Otto Röhm (son and successor of the German chemist who invented Plexiglas®), and Dr. Gerhard Ziener, chief executive of Röhm GmbH in Darmstadt.\n\nFor thirty years from at least May 1962 through 1991, Larry made his home at 78 Coral Gable Drive in Weston, tucked right between fellow EM Plastic executive George Lonsway at number 80 and Toronto’s 250-to-350-year-old Heritage Red Oak next door at number 76 (whose neighbouring bungalow was cleared in 2026 to create a permanent public parkette around the tree). Leading the Toronto operation as it moved under the EM Plastic banner to 34 Millwick Drive in 1971, he guided the firm through its June 1981 coast-to-coast amalgamation across Toronto, Montreal, and Vancouver, rising to president as the company expanded to 430 Norfinch Drive in 1983. After serving as president into the mid-1980s, he stepped back between 1986 and 1988 — shortly before EM Plastic merged with Rotomatic in 1989 and grew into a nine-warehouse national distributor. One former employee summed him up simply as “a boss, a mentor, a friend.” Between 1991 and 1993, he left Coral Gable Drive and spent his later years in Bolton, in Caledon.\n\nLarry’s eight surviving brothers and sisters (alongside a baby sister, Margaret, born in Scotland in 1917 and likely lost in infancy before the family sailed) stayed rooted across Toronto’s working-class West and East Ends for decades. Eldest brother John Connelly Jr. (born 1909 in Glasgow) started out at Artistic Embroidery and behind Cameron Street at Murray Printing before anchoring himself for over twenty years at 83 Hook Avenue in the Junction — moving from Tip Top Tailors to a longtime postal clerk’s counter. Edward “Eddie” (born 1911 in Glasgow) cut garments for Doherty Manufacturing at 310–316 Spadina right through the fierce 1930–31 Spadina Dressmakers’ Strikes before building war equipment at John Inglis from Brunswick Avenue in 1944–45, while Francis “Frank” (born 1919 in Clydebank) arrived as a one-year-old toddler and lived at 49 Cameron into adulthood. Eldest surviving sister Catherine — also recorded as Kathleen or Cathlen (born c. 1921, the first Canadian-born child) — married Second World War veteran and truck driver William Menton; they shared 10 Brant Place during the war in 1944, lived on Cameron Street and above 611a Queen Street West in 1958, and bought 184 Glendonwynne Road in High Park in 1959 where they welcomed widowed mother Margaret until the block was cleared for Western Technical-Commercial School. Sister Lillian (born c. 1924) worked as a telephonist and stayed close to the downtown family orbit, living at 646 Richmond Street West alongside youngest brother Leo and his wife Elizabeth in 1958. Hugh “Huey” (born c. 1927) built a steady career with Canadian Industries Limited (CIL) as a shipper, warehouseman, and watchman, owning a home at 27 Boultbee Avenue in Riverdale through 1958 — where he signed his father John’s April 1953 death certificate — before buying a house at 64 Courcelette Road in Scarborough in 1959. Leonard (born c. 1929) started as a teenage photostat apprentice in 1945 before driving transport trucks for Western Freight Lines, Motorways, and Overland Express from Clinton Street and then his own house right back on the family block at 42 Cameron Street (where Mary Connelly remained through 1965). And youngest brother Leo began his working years rooming at their late father John’s final address at 403 Jarvis Street in 1954 while employed at Drug Trading, moved beside Brant Place at 529 King Street West and then 646 Richmond Street West with his wife Elizabeth and sister Lillian, and drove trucks for Clayton’s Cartage from 15 Belshaw Place in Regent Park South through 1962.",
+      "note": "His full first name was Lawrence, though everyone knew him as Larry. The second youngest of nine surviving Connelly children — seven boys and two girls, just ahead of his youngest brother Leo, and ultimately the last of his brothers and sisters to pass — he grew up at 49 Cameron Street in downtown Toronto’s St. Mary’s Parish, where the church at Bathurst and Adelaide stood above unmarked 1832–34 cholera graves, with St. Mary’s Separate School on McDonnell Square and Ogden Public School a block away. As a young man, his addresses traced postwar Toronto’s rapid outward boom: driving for Diamond Taxi from an Annex rooming house at 65 Walmer Road in 1954 — the same year Canada’s first subway opened on Yonge Street and Hurricane Hazel devastated the Humber Valley — before moving into a new Bathurst Manor walk-up at 3851 Bathurst Street in 1955, and then a brand-new Scarborough bungalow at 64 Waringstown Drive in Wexford-Maryvale from 1956 to 1960 while working in sales service for Canadian Westinghouse Supply. After losing his first wife Violet in 1958, he married Eleanor LeMee between late 1958 and May 1962, when federal voters lists already show Lawrence and Mrs. Eleanor Connelly settled together at 78 Coral Gable Drive in Weston.\n\nFrom there, Larry built a remarkable career in Canada’s plastics and sign-supply industry — echoing the silk-screen display shop where his father John had worked in 1944. He joined Acme Electric Supply in 1959 — a firm that had started at 387 Dundas Street East and moved west to Industry Street in York Township in 1962 — rising to general manager of Acme Electric at 12 LePage Court in Downsview by 1966, and serving as vice-president of the sign-supply distributor at 190 Milvan Drive in Weston by 1970. On August 15, 1967 — his 36th birthday — EM Plastic & Electric Products was federally incorporated in Toronto, putting Larry on a five-member national board alongside future next-door neighbour George Lonsway, Otto Röhm (son and successor of the German chemist who invented Plexiglas®), and Dr. Gerhard Ziener, chief executive of Röhm GmbH in Darmstadt.\n\nFor thirty years from at least May 1962 through 1991, Larry made his home at 78 Coral Gable Drive in Weston, tucked right between fellow EM Plastic executive George Lonsway at number 80 and Toronto’s 250-to-350-year-old Heritage Red Oak next door at number 76 (whose neighbouring bungalow was cleared in 2026 to create a permanent public parkette around the tree). Leading the Toronto operation as it moved under the EM Plastic banner to 34 Millwick Drive in 1971, he guided the firm through its June 1981 coast-to-coast amalgamation across Toronto, Montreal, and Vancouver, rising to president as the company expanded to 430 Norfinch Drive in 1983. After serving as president into the mid-1980s, he stepped back between 1986 and 1988 — shortly before EM Plastic merged with Rotomatic in 1989 and grew into a nine-warehouse national distributor. One former employee summed him up simply as “a boss, a mentor, a friend.” Between 1991 and 1993, he left Coral Gable Drive and spent his later years in Bolton, in Caledon.\n\nLarry’s eight surviving brothers and sisters (alongside a baby sister, Margaret, born in Scotland in 1917 and likely lost in infancy before the family sailed) stayed rooted across Toronto’s working-class West and East Ends for decades. Eldest brother John Connelly Jr. (born 1909 in Glasgow) started out at Artistic Embroidery and Sunshine Co. before working alongside his father at Murray Printing; after rooming at 42 High Park Avenue in 1945–46, he bought his own home at 83 Hook Avenue in the West Toronto Junction in 1947 and held it for thirty-one consecutive years through 1977 (keeping the same 6006 telephone number the entire time), moving from the Art Deco Tip Top Tailors factory on Lake Shore Boulevard (1946–55) through two years at Coca-Cola Ltd. (1956–57) into a long career as a Canada Post clerk until retiring in the late 1970s. Edward “Eddie” (born 1911 in Glasgow) started as a teenage garment cutter at Doherty Manufacturing on Spadina Avenue by 1930 — working right through the fierce 1930–31 Spadina Dressmakers’ Strikes — and is strongly linked to a later East End career in heavy canvas cutting (with Tom Taylor Co. and Western Tarpaulin Co.) before partnering as proprietor of Canadian Canvas Co. at 489 Queen Street East alongside his brother Hugh as general manager (1964–68), while Francis “Frank” (born 1919 in Clydebank) arrived as a one-year-old toddler, lived at 49 Cameron Street into adulthood (1939), and came safely through the Second World War.\n\nEldest surviving sister Catherine — also recorded as Kathleen or Cathlen (born c. 1921, the first Canadian-born child) — married Second World War veteran and truck driver William Menton. After sharing 10 Brant Place during the war in 1944 and living on John, Stewart, Cameron, and Queen Streets, they moved west in 1959 — right as William’s employer Cope Transport relocated its freight terminal from Front Street East to Atomic Road in Etobicoke — buying 184 Glendonwynne Road in High Park and welcoming widowed mother Margaret into their home until all twelve houses along their side of the block were cleared in 1961–62 for a major expansion of Western Technical-Commercial School (after which they lived briefly on Westminster Avenue while William drove for Standard Paving’s nearby Jane Street yard). Sister Lillian (born c. 1924) worked as a downtown Toronto telephonist in the era of manual switchboards and Bell’s downtown EMpire exchange, living at 646 Richmond Street West alongside youngest brother Leo and his wife Elizabeth in 1958. Hugh “Huey” (born c. 1927) spent over thirty years owning three homes all within three kilometres of each other in East Toronto and Scarborough — starting at 27 Boultbee Avenue in Riverdale (1953–58, where he signed his father John’s April 1953 death certificate) while shipping for Canadian Industries Limited (C-I-L), moving to 64 Courcelette Road in Scarborough (1959–66) as a watchman for C-I-L Paints before becoming general manager of Canadian Canvas Co. on Queen Street East in 1964, and then settling for seventeen years at 64 Ashdale Avenue in Leslieville (1967–83), where he retired. Leonard (born c. 1929) started as a sixteen-year-old photostat apprentice at Canadian Photo Copy Co. on Adelaide Street in 1945 and helped at Strathdee Transport before driving transport trucks for Western Freight Lines, Motorways, and Overland Express; by 1954 he owned 42 Cameron Street right across from the old family home, where Mary Connelly remained until 1967, the very last year the house stood before Alexandra Park cleared the block in 1968. And youngest brother Leo began his working years rooming at his late father John’s final address at 403 Jarvis Street in 1954 while employed at Drug Trading Co. on Ontario Street (1954–57), lived on King Street West and at 646 Richmond Street West with his wife Elizabeth and sister Lillian, and in 1959 moved into Regent Park South’s brand-new, award-winning 14-storey modernist tower at 15 Belshaw Place — the exact year it opened — while driving trucks for nearby Clayton’s Cartage on Berkeley Street through 1962.",
       "sources": [
         "egan",
         "card",
@@ -3244,7 +3350,6 @@
         "dir89_lc",
         "dir91_lc",
         "dir93_lc",
-        "corp_meth67",
         "vl57_lc",
         "vl62_lc",
         "vl63_lc",
@@ -3255,7 +3360,29 @@
         "dir53_hc",
         "dir59_hc",
         "ont53_jc",
-        "obit88_el"
+        "obit88_el",
+        "dir46_jcjr",
+        "dir48_jcjr",
+        "dir56_jcjr",
+        "dir74_jcjr",
+        "dir77_jcjr",
+        "dir48_tiptop",
+        "dir39_fc",
+        "dir62_hc",
+        "dir67_hc",
+        "dir83_hc",
+        "dir59_cil",
+        "dir60_cope",
+        "dir62_spav",
+        "dir61_gl",
+        "dir58_bell",
+        "dir45_cpc",
+        "dir55_truck",
+        "dir55_drug",
+        "dir59_clay",
+        "dir66_cam42",
+        "dir65_ccan",
+        "dir68_ccan"
       ],
       "born": "August 15, 1931",
       "died": "September 20, 2012",
@@ -3272,6 +3399,16 @@
           "url": "/family-tree/media/yonge-dundas-signs-1959.jpg",
           "caption": "Yonge Street looking south from Dundas in 1959, lined with illuminated plastic and neon storefronts just blocks west of 387 Dundas Street East — photographed the exact year Larry Connelly joined Acme Electric Supply and began his decades-long career in Canada’s sign-supply and plastics industry.",
           "credit": "Archives of Ontario (1959), Open Government Licence – Ontario / Wikimedia Commons"
+        },
+        {
+          "url": "/family-tree/media/tip-top-tailors-lakeshore.jpg",
+          "caption": "Tip Top Tailors’ Art Deco factory and headquarters at 637 Lake Shore Boulevard West in Toronto (c. 1980, prior to its loft conversion), where eldest brother John Connelly Jr. worked from 1946 to 1955.",
+          "credit": "City of Toronto Archives, Series 1465, File 144, Item 25 (c. 1980), Wikimedia Commons (CC BY 2.0)"
+        },
+        {
+          "url": "/family-tree/media/bell-telephone-switchboard-1943.jpg",
+          "caption": "Bell System long-distance telephone switchboard operators at work in the 1940s, showing the busy mid-century cord-board exchange floor where sister Lillian Connelly worked as a downtown Toronto telephonist.",
+          "credit": "U.S. National Archives (NAID 1633445, c. 1940–45), Wikimedia Commons (Public Domain)"
         }
       ]
     },
@@ -3492,7 +3629,7 @@
       "gen": -1,
       "status": "confirmed",
       "living": false,
-      "note": "Larry and Violet’s daughter, and Nancy’s sister. She had already passed away by the time her father died in 2012.",
+      "note": "",
       "sources": [
         "egan",
         "family"
