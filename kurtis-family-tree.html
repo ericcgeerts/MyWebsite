@@ -1971,16 +1971,16 @@ a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
 <script>
 const CW=168,CH=96,ROW=196,SQ=1.0,PX=80,TOP=84,END=140,NS='http://www.w3.org/2000/svg',$=s=>document.querySelector(s);
 const NEAR=.82,FAR=.58,FEATURED=[
-  ['paul-egan','50+ years caring for Bolton · Albert College captain · Cape Cod summers'],
+  ['paul-egan','50+ years caring for Bolton · Albert College ’59 · Cape Cod summers'],
+  ['helen-egan','WWII Normandy front lines & Holland Red Cross · Egan genealogist'],
   ['william-r-egan','1913 founder · Vaughan to 36 King St E · Model T motor hearse'],
   ['bill-egan','Licensed at 22 · OFSA President (1956–57) · Laurel Hill historian'],
-  ['helen-egan','WWII Canadian Red Cross in Belgium & Holland · Egan genealogist'],
-  ['harold-egan','Bolton Brass Band · Albion Bolton Historical Society founder · Rotary'],
-  ['frances-robinson','Registered Nurse (St. Joseph’s, 1932) · Charter member, Bolton UCW'],
+  ['frances-robinson','Registered Nurse (St. Joseph’s, 1932) · Sunnyside to Bolton'],
+  ['harold-egan','1933 Bolton Brass Band · Historical Society founder · Rotary'],
   ['johnston-egan','Widower from County Monaghan (1831) · Vaughan 8th Concession pioneer'],
   ['joseph-hemphill','County Tyrone to Vaughan (1841) · cleared Lot 33 across from the Egans'],
-  ['jane-hemphill','Crossed the 9th Line in 1846 to marry next-door neighbour Richard Egan'],
-  ['richard-egan','Farmed Lot 33, Concession 8, Vaughan · raised nine children'],
+  ['jane-hemphill','Crossed the 9th Line in 1846 to marry neighbour Richard Egan'],
+  ['richard-egan','1878 Vaughan Atlas homestead (Lot 33, Conc. 8) · nine children'],
   ['dwight-egan','Bolton roots to Victoria & Portland · warmth across two coasts'],
   ['tom-heppell','25 years teaching in Victoria · 51-year marriage to Lois']
 ];
@@ -2075,6 +2075,16 @@ const sourceBadge=s=>{
   if(u.includes('caledoncitizen.com'))return'Caledon Citizen';
   if(u.includes('mccallgardens.com'))return'McCall Gardens';
   if(u.includes('legacy.com'))return'Obituary';
+  if(u.includes('banq.qc.ca'))return'BAnQ / Montreal Star';
+  if(u.includes('digital.library.mcgill.ca'))return'McGill County Atlas';
+  if(u.includes('unityhealth.to'))return'St. Joseph’s History';
+  if(u.includes('csj-to.ca'))return'Sisters of St. Joseph';
+  if(u.includes('thecanadianencyclopedia.ca'))return'Canadian Encyclopedia';
+  if(u.includes('navalandmilitarymuseum.org'))return'RCN Navy List';
+  if(u.includes('finalsite.net'))return'Albert College';
+  if(u.includes('biographi.ca'))return'Dict. of Canadian Bio';
+  if(u.includes('trha.ca'))return'Toronto Railway Hist.';
+  if(u.includes('heritageguide.ca'))return'Heritage Caledon';
   if(u.includes('boltonhistory.com'))return'Bolton History';
   if(u.includes('ofsa.org'))return'OFSA';
   if(u.includes('trueblue98.com'))return'True Blue No. 98';
@@ -2095,7 +2105,7 @@ const sourceBadge=s=>{
 const calm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
 const small=()=>innerWidth<=820;
 
-fetch('/kurtis-family-tree/people.json?v=1',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
+fetch('/kurtis-family-tree/people.json?v=2',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
   const by=Object.fromEntries(d.people.map(p=>[p.id,p]));
   const box=$('#scroll'),tree=$('#tree'),panel=$('#panel'),map=$('#map'),mapWrap=$('#mapWrap'),scrim=$('#scrim');
   const gens=d.people.map(p=>p.gen);
@@ -2915,9 +2925,9 @@ fetch('/kurtis-family-tree/people.json?v=1',{cache:'no-cache'}).then(r=>{if(!r.o
       c2.append(c2h);
       const g2=el('div','story-grid');
       if(by['bill-egan'])g2.append(makeStoryCard(by['bill-egan'],'Great-grandfather · OFSA President & Laurel Hill historian',2));
-      if(by['frances-robinson'])g2.append(makeStoryCard(by['frances-robinson'],'Great-grandmother · Registered Nurse (St. Joseph’s, 1932)',1));
+      if(by['frances-robinson'])g2.append(makeStoryCard(by['frances-robinson'],'Great-grandmother · Registered Nurse (St. Joseph’s, 1932)',2));
       if(by['harold-egan'])g2.append(makeStoryCard(by['harold-egan'],'2x great-uncle · Co-steward of Egan Brothers',2));
-      if(by['helen-egan'])g2.append(makeStoryCard(by['helen-egan'],'2x great-aunt · WWII Canadian Red Cross & Egan genealogist',1));
+      if(by['helen-egan'])g2.append(makeStoryCard(by['helen-egan'],'2x great-aunt · WWII Normandy & Holland Red Cross · Genealogist',2));
       if(by['marguerite-egan'])g2.append(makeStoryCard(by['marguerite-egan'],'2x great-aunt · Eldest daughter',1));
       c2.append(g2);
       wrap.append(c2);
@@ -2948,9 +2958,9 @@ fetch('/kurtis-family-tree/people.json?v=1',{cache:'no-cache'}).then(r=>{if(!r.o
       c4.append(c4h);
       const tGrid=el('div','story-threads');
       const threads=[
-        ['var(--egan)','1932 — A Turning Point Year','In 1932, founder William R. Egan passed early at sixty-one; that very same year his twenty-two-year-old son Bill earned his funeral director’s licence to carry the firm forward, and Frances Robinson graduated as a Registered Nurse from St. Joseph’s Hospital in Toronto.'],
-        ['var(--robinson)','January 2 — Nineteen Years Apart','Great-aunt Helen Mabel Egan — the WWII Canadian Red Cross officer who devoted years to recording the Egan Family History — passed away on January 2, 2003. Nineteen years later to the day, on January 2, 2022, her nephew Paul followed her home to Laurel Hill Cemetery.'],
-        ['var(--hemphill)','Across the 9th Line to Bolton','Widower Johnston Egan arrived from County Monaghan in 1831 to farm Lot 33, Concession 8 in Vaughan; ten years later, Joseph Hemphill and Mary Adams arrived from County Tyrone directly across the road on Lot 33, Concession 9. Their children married in 1846 — and sixty-seven years later the family moved just three-and-a-half miles west into Bolton.']
+        ['var(--egan)','1932 — A Turning Point Year','In 1932, founder William R. Egan passed early at sixty-one; that very same year his twenty-two-year-old son Bill earned his funeral director’s licence to carry the firm forward, and Frances Josephine Robinson graduated as a Registered Nurse from St. Joseph’s Hospital on Toronto’s Sunnyside Avenue.'],
+        ['var(--robinson)','January 2 — Nineteen Years Apart','Great-aunt Helen Mabel Egan — who tended wounded Canadians at forward Normandy Casualty Clearing Stations weeks after D-Day and devoted years to writing the Egan Family History — passed away on January 2, 2003. Nineteen years later to the day, on January 2, 2022, her nephew Paul followed her home to Laurel Hill Cemetery.'],
+        ['var(--hemphill)','From George Bolton’s Mill to Four Corners','Widower Johnston Egan arrived from County Monaghan in 1831 to farm Lot 33, Concession 8 in Vaughan, hauling wheat west to George Bolton’s 1823 Humber mill; ten years later, Joseph Hemphill and Mary Adams arrived from County Tyrone onto Lot 33, Concession 9. Their children married in 1846 — and eighty-two years after Johnston’s crossing, the Egan name settled permanently at Bolton’s four corners.']
       ];
       for(const [cVar,title,body] of threads){
         const tc=el('div','thread-card');
@@ -2972,7 +2982,7 @@ fetch('/kurtis-family-tree/people.json?v=1',{cache:'no-cache'}).then(r=>{if(!r.o
       c5.append(c5h);
       const g5=el('div','story-grid');
       for(const pid of ['richard-egan','jane-hemphill','johnston-egan','joseph-hemphill','mary-adams']){
-        if(by[pid])g5.append(makeStoryCard(by[pid],null,1));
+        if(by[pid])g5.append(makeStoryCard(by[pid],null,pid==='richard-egan'?2:1));
       }
       c5.append(g5);
       wrap.append(c5);
