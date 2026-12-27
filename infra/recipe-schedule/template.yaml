@@ -1,0 +1,220 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: Serverless weekly recipe schedule API for ericconnelly.me/recipes.html
+
+Parameters:
+  AllowedOrigin:
+    Type: String
+    Default: https://ericconnelly.me
+    Description: Exact browser origin allowed by Lambda Function URL CORS.
+  PinSalt:
+    Type: String
+    NoEcho: true
+    MinLength: 8
+    Description: "Random salt prepended as <PinSalt>:<pin> before SHA-256 hashing."
+  PinHash:
+    Type: String
+    NoEcho: true
+    MinLength: 64
+    MaxLength: 64
+    AllowedPattern: "^[0-9a-f]{64}$"
+    ConstraintDescription: PinHash must be a 64-character lowercase hexadecimal SHA-256 digest.
+    Description: "Lowercase hex SHA-256 digest of <PinSalt>:<pin>."
+
+Resources:
+  ScheduleTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      TableName: ericconnelly-recipes-schedule
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - AttributeName: pk
+          AttributeType: S
+      KeySchema:
+        - AttributeName: pk
+          KeyType: HASH
+      SSESpecification:
+        SSEEnabled: true
+
+  ScheduleLogGroup:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: /aws/lambda/ericconnelly-recipes-schedule
+      RetentionInDays: 14
+
+  ScheduleFunctionRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: lambda.amazonaws.com
+            Action: sts:AssumeRole
+      Policies:
+        - PolicyName: ScheduleFunctionLeastPrivilege
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Sid: ScheduleTableReadWrite
+                Effect: Allow
+                Action:
+                  - dynamodb:GetItem
+                  - dynamodb:PutItem
+                Resource: !GetAtt ScheduleTable.Arn
+              - Sid: ScheduleLogStreamWrite
+                Effect: Allow
+                Action:
+                  - logs:CreateLogStream
+                  - logs:PutLogEvents
+                Resource: !GetAtt ScheduleLogGroup.Arn
+              - Sid: ScheduleLogGroupCreate
+                Effect: Allow
+                Action:
+                  - logs:CreateLogGroup
+                Resource:
+                  - !GetAtt ScheduleLogGroup.Arn
+                  - !Sub "arn:${AWS::Partition}:logs:${AWS::Region}:${AWS::AccountId}:log-group:/aws/lambda/ericconnelly-recipes-schedule"
+
+  ScheduleFunction:
+    Type: AWS::Lambda::Function
+    DependsOn: ScheduleLogGroup
+    Properties:
+      FunctionName: ericconnelly-recipes-schedule
+      Runtime: nodejs22.x
+      Handler: index.handler
+      Role: !GetAtt ScheduleFunctionRole.Arn
+      MemorySize: 128
+      Timeout: 5
+      Environment:
+        Variables:
+          TABLE_NAME: !Ref ScheduleTable
+          PIN_SALT: !Ref PinSalt
+          PIN_HASH: !Ref PinHash
+      Code:
+        ZipFile: |
+          const crypto = require("crypto");
+          const { DynamoDBClient, GetItemCommand, PutItemCommand } = require("@aws-sdk/client-dynamodb");
+          const ddb = new DynamoDBClient({});
+          const DAYS = ["sun", "mon", "tue", "wed"];
+          const RECIPE_RE = /^[a-z0-9-]{1,64}$/;
+          const CTRL_RE = /[\u0000-\u001F\u007F-\u009F]/g;
+          const DEFAULT_SCHEDULE = {
+            days: {
+              sun: { type: "recipe", recipeId: "chicken-stroganoff" },
+              mon: { type: "recipe", recipeId: "smash-burgers" },
+              tue: { type: "recipe", recipeId: "crunchwraps" },
+              wed: { type: "empty" },
+            },
+            updatedAt: null,
+          };
+          const json = (statusCode, body) => ({
+            statusCode,
+            headers: { "Content-Type": "application/json", "Cache-Control": "no-store" },
+            body: JSON.stringify(body),
+          });
+          const getHeader = (h, name) => {
+            if (!h || typeof h !== "object") return "";
+            const k = Object.keys(h).find((x) => x.toLowerCase() === name);
+            return k && typeof h[k] === "string" ? h[k] : "";
+          };
+          const verifyPin = (pin) => {
+            const salt = process.env.PIN_SALT || "";
+            const expHex = (process.env.PIN_HASH || "").toLowerCase();
+            if (!pin || !salt || expHex.length !== 64) return false;
+            const a = Buffer.from(crypto.createHash("sha256").update(`${salt}:${pin}`).digest("hex"), "utf8");
+            const b = Buffer.from(expHex, "utf8");
+            return a.length === b.length && crypto.timingSafeEqual(a, b);
+          };
+          const validateDays = (days) => {
+            if (!days || typeof days !== "object" || Array.isArray(days)) return null;
+            if (Object.keys(days).length !== 4 || !DAYS.every((d) => Object.hasOwn(days, d))) return null;
+            const out = {};
+            for (const d of DAYS) {
+              const v = days[d];
+              if (!v || typeof v !== "object" || Array.isArray(v)) return null;
+              if (v.type === "recipe") {
+                if (typeof v.recipeId !== "string" || !RECIPE_RE.test(v.recipeId)) return null;
+                out[d] = { type: "recipe", recipeId: v.recipeId };
+              } else if (v.type === "custom") {
+                if (typeof v.text !== "string") return null;
+                const text = v.text.replace(CTRL_RE, "").trim();
+                if (text.length < 1 || text.length > 80) return null;
+                out[d] = { type: "custom", text };
+              } else if (v.type === "empty") {
+                out[d] = { type: "empty" };
+              } else return null;
+            }
+            return out;
+          };
+          exports.handler = async (event) => {
+            const TableName = process.env.TABLE_NAME;
+            const method = (event?.requestContext?.http?.method || event?.httpMethod || "").toUpperCase();
+            try {
+              if (method === "GET") {
+                const res = await ddb.send(new GetItemCommand({ TableName, Key: { pk: { S: "current" } }, ConsistentRead: true }));
+                const raw = res.Item?.payload?.S;
+                return json(200, raw ? JSON.parse(raw) : DEFAULT_SCHEDULE);
+              }
+              if (method === "PUT") {
+                if (!verifyPin(getHeader(event?.headers, "x-schedule-pin"))) return json(401, { error: "Invalid PIN" });
+                if (typeof event?.body !== "string" || event.body.length > 4096) return json(400, { error: "Invalid body" });
+                const buf = Buffer.from(event.body, event.isBase64Encoded ? "base64" : "utf8");
+                if (buf.length > 2048) return json(400, { error: "Payload too large" });
+                let parsed;
+                try { parsed = JSON.parse(buf.toString("utf8")); } catch { return json(400, { error: "Invalid JSON" }); }
+                const days = parsed && typeof parsed === "object" && !Array.isArray(parsed) ? validateDays(parsed.days) : null;
+                if (!days) return json(400, { error: "Invalid schedule payload" });
+                const record = { days, updatedAt: new Date().toISOString() };
+                await ddb.send(new PutItemCommand({ TableName, Item: { pk: { S: "current" }, payload: { S: JSON.stringify(record) } } }));
+                return json(200, record);
+              }
+              return json(405, { error: "Method not allowed" });
+            } catch (err) {
+              console.error("schedule error:", err);
+              return json(500, { error: "Internal server error" });
+            }
+          };
+
+  ScheduleFunctionUrl:
+    Type: AWS::Lambda::Url
+    Properties:
+      TargetFunctionArn: !GetAtt ScheduleFunction.Arn
+      AuthType: NONE
+      Cors:
+        AllowOrigins:
+          - !Ref AllowedOrigin
+        AllowMethods:
+          - GET
+          - PUT
+        AllowHeaders:
+          - content-type
+          - x-schedule-pin
+        MaxAge: 86400
+
+  ScheduleFunctionUrlInvokeUrlPermission:
+    Type: AWS::Lambda::Permission
+    Properties:
+      FunctionName: !Ref ScheduleFunction
+      Action: lambda:InvokeFunctionUrl
+      Principal: "*"
+      FunctionUrlAuthType: NONE
+
+  ScheduleFunctionUrlInvokePermission:
+    Type: AWS::Lambda::Permission
+    Properties:
+      FunctionName: !Ref ScheduleFunction
+      Action: lambda:InvokeFunction
+      Principal: "*"
+      InvokedViaFunctionUrl: true
+
+Outputs:
+  ScheduleApiUrl:
+    Description: Public HTTPS Lambda Function URL for the weekly recipe schedule API
+    Value: !GetAtt ScheduleFunctionUrl.FunctionUrl
+  TableName:
+    Description: DynamoDB table storing the shared weekly dinner schedule
+    Value: !Ref ScheduleTable
+  FunctionName:
+    Description: Lambda function serving the weekly dinner schedule API
+    Value: !Ref ScheduleFunction

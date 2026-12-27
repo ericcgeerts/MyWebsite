@@ -119,6 +119,41 @@
     .recipe-shop .stores [aria-pressed=true] { color:var(--bg); background:var(--accent); }
     .recipe-shop.shopping li[data-store] label span::after { content:none; }
     .recipe-shop ul { margin:.5rem 0; }
+    .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+    .schedule-card { background:var(--wash); border:1px solid var(--line); border-radius:10px; padding:1.05rem 1.15rem; margin:0 0 1.35rem; }
+    .schedule-head { display:flex; align-items:flex-start; justify-content:space-between; gap:.75rem; flex-wrap:wrap; margin-bottom:.75rem; }
+    .schedule-title h2 { font:500 1.28rem/1.2 Georgia,serif; letter-spacing:-.015em; margin:0; }
+    .schedule-status { display:block; font-size:.78rem; color:var(--muted); margin-top:.15rem; }
+    .schedule-actions { display:flex; align-items:center; gap:.45rem; flex-wrap:wrap; }
+    .schedule-actions .fav-choice { min-height:34px; padding:.3rem .72rem; font-size:.82rem; background:var(--bg); }
+    .schedule-list { display:grid; border-top:1px solid var(--line); }
+    .schedule-row { display:grid; grid-template-columns:2.75rem 1fr; align-items:baseline; gap:.65rem; padding:.56rem 0; border-bottom:1px solid var(--line); }
+    .schedule-row:last-child { border-bottom:0; padding-bottom:.1rem; }
+    .schedule-day { font-size:.74rem; font-weight:650; text-transform:uppercase; letter-spacing:.08em; color:var(--accent); }
+    .schedule-link { display:flex; align-items:baseline; justify-content:space-between; gap:.6rem; color:var(--ink); text-decoration:none; line-height:1.35; }
+    .schedule-link:hover span { text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:1px; color:var(--accent); }
+    .schedule-link small { flex:none; color:var(--muted); font-size:.8rem; font-variant-numeric:tabular-nums; }
+    .schedule-custom { color:var(--ink); line-height:1.35; }
+    .schedule-empty { color:var(--muted); font-style:italic; font-size:.92rem; }
+    .schedule-editor { border-top:1px solid var(--line); padding-top:.75rem; }
+    .schedule-edit-rows { display:grid; gap:.55rem; }
+    .schedule-edit-row { display:grid; grid-template-columns:2.6rem 1fr auto; align-items:start; gap:.5rem; }
+    .schedule-edit-row .schedule-day { padding-top:.6rem; }
+    .schedule-edit-fields { display:grid; gap:.4rem; min-width:0; }
+    .schedule-edit-fields select, .schedule-edit-fields input, .schedule-pin-wrap input { width:100%; min-width:0; background:var(--bg); border:1px solid var(--line); border-radius:6px; padding:.48rem .56rem; font-size:.92rem; }
+    .schedule-move { display:flex; gap:.2rem; padding-top:.12rem; }
+    .schedule-move button { width:30px; height:34px; display:inline-flex; align-items:center; justify-content:center; border:1px solid var(--line); border-radius:6px; background:var(--bg); color:var(--ink); font-size:.88rem; padding:0; }
+    .schedule-move button:hover:not(:disabled) { border-color:var(--accent); color:var(--accent); }
+    .schedule-move button:disabled { opacity:.35; }
+    .schedule-edit-foot { display:flex; align-items:center; justify-content:space-between; gap:.6rem; flex-wrap:wrap; margin-top:.85rem; padding-top:.75rem; border-top:1px solid var(--line); }
+    .schedule-pin-wrap { flex:1 1 10rem; max-width:13rem; }
+    .schedule-link-btn { font-size:.82rem; color:var(--muted); padding:.35rem 0; text-decoration:underline; text-underline-offset:3px; }
+    .schedule-link-btn:hover { color:var(--accent); }
+    .schedule-edit-btns { display:flex; align-items:center; gap:.65rem; margin-left:auto; }
+    .schedule-edit-btns .fav-choice { min-height:36px; padding:.35rem .95rem; font-size:.86rem; }
+    .schedule-error { margin:.55rem 0 0; font-size:.84rem; color:#b3261e; }
+    @media(prefers-color-scheme: dark) { .schedule-error { color:#f28b82; } }
+    @media(max-width:480px) { .schedule-card { padding:.9rem .95rem; } .schedule-edit-row { grid-template-columns:2.35rem 1fr auto; gap:.4rem; } }
     @media print {
       .recipe-shop:not([open]), .recipe-shop summary span { display:none; }
       .recipe-shop { padding:0; background:white; }
@@ -135,6 +170,34 @@
   <main class="page">
     <header class="intro-top"><h1>Recipes</h1><nav><a href="/">← Eric Connelly</a></nav></header>
 <div id="library">
+<section class="schedule-card no-print" id="week-schedule" aria-label="This week’s dinners">
+  <div class="schedule-head">
+    <div class="schedule-title">
+      <h2>This week’s dinners</h2>
+      <span class="schedule-status" id="schedule-status" role="status"></span>
+    </div>
+    <div class="schedule-actions" id="schedule-view-actions">
+      <button type="button" class="fav-choice" id="schedule-add-basket">+ Grocery list</button>
+      <button type="button" class="fav-choice" id="schedule-edit-btn">Edit</button>
+    </div>
+  </div>
+  <div class="schedule-list" id="schedule-view"></div>
+  <form class="schedule-editor" id="schedule-editor" hidden>
+    <div class="schedule-edit-rows" id="schedule-edit-rows"></div>
+    <div class="schedule-edit-foot">
+      <div class="schedule-pin-wrap" id="schedule-pin-wrap">
+        <label class="sr-only" for="schedule-pin">Household PIN</label>
+        <input id="schedule-pin" type="password" inputmode="numeric" autocomplete="off" placeholder="Household PIN">
+      </div>
+      <button type="button" class="schedule-link-btn" id="schedule-change-pin" hidden>Change PIN</button>
+      <div class="schedule-edit-btns">
+        <button type="button" id="schedule-cancel-btn">Cancel</button>
+        <button type="submit" class="fav-choice primary" id="schedule-save-btn">Save</button>
+      </div>
+    </div>
+    <p class="schedule-error" id="schedule-error" role="alert" hidden></p>
+  </form>
+</section>
 <div class="filters" hidden><input id="search" type="search" placeholder="Search recipes or ingredients" aria-label="Search recipes or ingredients"><select id="group" aria-label="Category"><option value="">All categories</option><option>Brazilian</option><option>Comfort food</option><option>Drinks</option><option>Mild meal kits</option><option>Noodles &amp; pasta</option><option>Sandwiches</option><option>Seafood</option><option>Slow cooking</option><option>Steakhouse</option></select><select id="time" aria-label="Total time"><option value="">Any time</option><option value="fast">Up to 1 hour</option><option value="mid">Over 1 to 2 hr</option><option value="long">Over 2 hours</option></select></div>
 <div class="result-tools"><button class="fav-choice" id="fav-filter" aria-pressed="false" hidden>★ Favourites</button><a class="fav-choice" id="open-basket" href="#grocery-list" hidden>Grocery list</a><span class="count" id="count" role="status"></span><span class="tools-right"><button hidden id="select-visible">Select shown</button><button hidden id="reset">Clear filters</button></span></div>
 <section class="group"><h3>Brazilian</h3>
@@ -1547,7 +1610,10 @@
   const storageKey = 'recipes:favourites:v1';
   const basketKey = 'recipes:basket:v1';
   const basketCheckKey = 'recipes:basket-checks:v1';
+  const SCHEDULE_API_URL = 'https://tfcb2jz5efiwmd36afzngpe7f40ydiof.lambda-url.us-east-1.on.aws/';
+  const schedulePinKey = 'recipes:schedule-pin:v1';
   const validIds = new Set(items.map(el => el.dataset.key));
+  const recipeTimeMap = new Map(items.map(el => [el.dataset.key, el.querySelector('small')?.textContent?.trim() || '']));
   const defaults = ['macarona-bechamel', 'hibachi-steak', 'short-ribs', 'blackened-salmon', 'blackened-chicken-alfredo', 'marry-me-chicken'];
   const favFilter = document.querySelector('#fav-filter');
   const openBasket = document.querySelector('#open-basket');
@@ -1740,6 +1806,388 @@
   search.oninput = group.onchange = time.onchange = filter;
   document.querySelector('#reset').onclick = () => { onlyFavourites = false; search.value = group.value = time.value = ''; filter(); search.focus(); };
   filter();
+  (() => {
+    const scheduleDays = [
+      { key: 'sun', label: 'Sun', full: 'Sunday' },
+      { key: 'mon', label: 'Mon', full: 'Monday' },
+      { key: 'tue', label: 'Tue', full: 'Tuesday' },
+      { key: 'wed', label: 'Wed', full: 'Wednesday' }
+    ];
+    const defaultSchedule = {
+      days: {
+        sun: { type: 'recipe', recipeId: 'chicken-stroganoff' },
+        mon: { type: 'recipe', recipeId: 'smash-burgers' },
+        tue: { type: 'recipe', recipeId: 'crunchwraps' },
+        wed: { type: 'empty' }
+      },
+      updatedAt: null
+    };
+    const viewEl = document.querySelector('#schedule-view');
+    const editorEl = document.querySelector('#schedule-editor');
+    const editRowsEl = document.querySelector('#schedule-edit-rows');
+    const statusEl = document.querySelector('#schedule-status');
+    const viewActionsEl = document.querySelector('#schedule-view-actions');
+    const addBasketBtn = document.querySelector('#schedule-add-basket');
+    const editBtn = document.querySelector('#schedule-edit-btn');
+    const cancelBtn = document.querySelector('#schedule-cancel-btn');
+    const saveBtn = document.querySelector('#schedule-save-btn');
+    const pinWrap = document.querySelector('#schedule-pin-wrap');
+    const pinInput = document.querySelector('#schedule-pin');
+    const changePinBtn = document.querySelector('#schedule-change-pin');
+    const errorEl = document.querySelector('#schedule-error');
+    if (!viewEl || !editorEl) return;
+
+    function sanitizeDay(entry) {
+      if (entry && entry.type === 'recipe' && typeof entry.recipeId === 'string' && validIds.has(entry.recipeId)) {
+        return { type: 'recipe', recipeId: entry.recipeId };
+      }
+      if (entry && entry.type === 'custom' && typeof entry.text === 'string') {
+        const cleaned = entry.text.replace(/[\u0000-\u001f\u007f]/g, '').trim().slice(0, 80);
+        if (cleaned) return { type: 'custom', text: cleaned };
+      }
+      return { type: 'empty' };
+    }
+    function sanitizeSchedule(data) {
+      const days = {};
+      for (const d of scheduleDays) {
+        days[d.key] = sanitizeDay(data?.days?.[d.key]);
+      }
+      const updatedAt = typeof data?.updatedAt === 'string' && !Number.isNaN(Date.parse(data.updatedAt)) ? data.updatedAt : null;
+      return { days, updatedAt };
+    }
+    let currentSchedule = sanitizeSchedule(defaultSchedule);
+    let editing = false;
+    let draftDays = {};
+    let statusTimer = null;
+
+    function readPin() {
+      try { return localStorage.getItem(schedulePinKey) || ''; } catch { return ''; }
+    }
+    function savePin(pin) {
+      try { localStorage.setItem(schedulePinKey, pin); } catch {}
+    }
+    function clearPin() {
+      try { localStorage.removeItem(schedulePinKey); } catch {}
+    }
+    function formatUpdated(iso) {
+      if (!iso) return 'Live';
+      try {
+        const dt = new Date(iso);
+        const fmt = new Intl.DateTimeFormat(undefined, { weekday: 'short', hour: 'numeric', minute: '2-digit' });
+        return 'Updated ' + fmt.format(dt);
+      } catch {
+        return 'Live';
+      }
+    }
+    function setStatus(text) {
+      statusEl.textContent = text;
+    }
+    function showError(msg) {
+      if (!msg) {
+        errorEl.hidden = true;
+        errorEl.textContent = '';
+      } else {
+        errorEl.textContent = msg;
+        errorEl.hidden = false;
+      }
+    }
+    function getScheduledRecipeIds() {
+      const ids = [];
+      for (const d of scheduleDays) {
+        const entry = currentSchedule.days[d.key];
+        if (entry?.type === 'recipe' && validIds.has(entry.recipeId) && !ids.includes(entry.recipeId)) {
+          ids.push(entry.recipeId);
+        }
+      }
+      return ids;
+    }
+    function renderView() {
+      viewEl.replaceChildren();
+      for (const d of scheduleDays) {
+        const entry = currentSchedule.days[d.key];
+        const row = document.createElement('div');
+        row.className = 'schedule-row';
+        const dayEl = document.createElement('span');
+        dayEl.className = 'schedule-day';
+        dayEl.textContent = d.label;
+        row.append(dayEl);
+        if (entry.type === 'recipe' && validIds.has(entry.recipeId)) {
+          const a = document.createElement('a');
+          a.className = 'schedule-link';
+          a.href = '#' + entry.recipeId;
+          const titleSpan = document.createElement('span');
+          titleSpan.textContent = recipeTitle(entry.recipeId);
+          a.append(titleSpan);
+          const cookTime = recipeTimeMap.get(entry.recipeId);
+          if (cookTime) {
+            const sm = document.createElement('small');
+            sm.textContent = cookTime;
+            a.append(sm);
+          }
+          row.append(a);
+        } else if (entry.type === 'custom') {
+          const span = document.createElement('span');
+          span.className = 'schedule-custom';
+          span.textContent = entry.text;
+          row.append(span);
+        } else {
+          const span = document.createElement('span');
+          span.className = 'schedule-empty';
+          span.textContent = 'Open';
+          row.append(span);
+        }
+        viewEl.append(row);
+      }
+      const scheduledIds = getScheduledRecipeIds();
+      addBasketBtn.disabled = scheduledIds.length === 0;
+    }
+
+    const groupedRecipes = [...library.querySelectorAll('.group')].map(sec => ({
+      category: sec.querySelector('h3')?.textContent?.trim() || 'Recipes',
+      recipes: [...sec.querySelectorAll('[data-key]')].map(el => ({
+        id: el.dataset.key,
+        title: recipeTitle(el.dataset.key)
+      }))
+    }));
+
+    function buildSelect(dayInfo, entry) {
+      const sel = document.createElement('select');
+      sel.setAttribute('aria-label', dayInfo.full + ' dinner');
+      const optEmpty = document.createElement('option');
+      optEmpty.value = '__empty__';
+      optEmpty.textContent = 'Open';
+      const optCustom = document.createElement('option');
+      optCustom.value = '__custom__';
+      optCustom.textContent = 'Custom meal…';
+      sel.append(optEmpty, optCustom);
+      for (const grp of groupedRecipes) {
+        const og = document.createElement('optgroup');
+        og.label = grp.category;
+        for (const r of grp.recipes) {
+          const opt = document.createElement('option');
+          opt.value = r.id;
+          opt.textContent = r.title;
+          og.append(opt);
+        }
+        sel.append(og);
+      }
+      if (entry.type === 'recipe' && validIds.has(entry.recipeId)) sel.value = entry.recipeId;
+      else if (entry.type === 'custom') sel.value = '__custom__';
+      else sel.value = '__empty__';
+      return sel;
+    }
+
+    function renderEditor() {
+      editRowsEl.replaceChildren();
+      scheduleDays.forEach((d, idx) => {
+        const entry = draftDays[d.key];
+        const row = document.createElement('div');
+        row.className = 'schedule-edit-row';
+
+        const dayEl = document.createElement('span');
+        dayEl.className = 'schedule-day';
+        dayEl.textContent = d.label;
+
+        const fields = document.createElement('div');
+        fields.className = 'schedule-edit-fields';
+
+        const sel = buildSelect(d, entry);
+        const customInput = document.createElement('input');
+        customInput.type = 'text';
+        customInput.maxLength = 80;
+        customInput.placeholder = 'e.g. Frozen pizza, takeout, leftovers';
+        customInput.setAttribute('aria-label', d.full + ' custom meal');
+        customInput.value = entry.type === 'custom' ? entry.text : '';
+        customInput.hidden = sel.value !== '__custom__';
+
+        sel.addEventListener('change', () => {
+          showError('');
+          if (sel.value === '__empty__') {
+            draftDays[d.key] = { type: 'empty' };
+            customInput.hidden = true;
+          } else if (sel.value === '__custom__') {
+            draftDays[d.key] = { type: 'custom', text: customInput.value };
+            customInput.hidden = false;
+            customInput.focus();
+          } else {
+            draftDays[d.key] = { type: 'recipe', recipeId: sel.value };
+            customInput.hidden = true;
+          }
+        });
+        customInput.addEventListener('input', () => {
+          showError('');
+          draftDays[d.key] = { type: 'custom', text: customInput.value };
+        });
+
+        fields.append(sel, customInput);
+
+        const moveWrap = document.createElement('div');
+        moveWrap.className = 'schedule-move';
+        const upBtn = document.createElement('button');
+        upBtn.type = 'button';
+        upBtn.textContent = '↑';
+        upBtn.setAttribute('aria-label', 'Move ' + d.label + ' up');
+        upBtn.disabled = idx === 0;
+        upBtn.onclick = () => {
+          if (idx === 0) return;
+          const prevKey = scheduleDays[idx - 1].key;
+          const tmp = draftDays[prevKey];
+          draftDays[prevKey] = draftDays[d.key];
+          draftDays[d.key] = tmp;
+          renderEditor();
+        };
+        const downBtn = document.createElement('button');
+        downBtn.type = 'button';
+        downBtn.textContent = '↓';
+        downBtn.setAttribute('aria-label', 'Move ' + d.label + ' down');
+        downBtn.disabled = idx === scheduleDays.length - 1;
+        downBtn.onclick = () => {
+          if (idx === scheduleDays.length - 1) return;
+          const nextKey = scheduleDays[idx + 1].key;
+          const tmp = draftDays[nextKey];
+          draftDays[nextKey] = draftDays[d.key];
+          draftDays[d.key] = tmp;
+          renderEditor();
+        };
+        moveWrap.append(upBtn, downBtn);
+
+        row.append(dayEl, fields, moveWrap);
+        editRowsEl.append(row);
+      });
+    }
+
+    function openEditor() {
+      editing = true;
+      draftDays = {};
+      for (const d of scheduleDays) draftDays[d.key] = { ...currentSchedule.days[d.key] };
+      renderEditor();
+      showError('');
+      const hasCachedPin = !!readPin();
+      pinInput.value = '';
+      pinWrap.hidden = hasCachedPin;
+      changePinBtn.hidden = !hasCachedPin;
+      viewEl.hidden = true;
+      viewActionsEl.hidden = true;
+      editorEl.hidden = false;
+    }
+    function closeEditor() {
+      editing = false;
+      showError('');
+      editorEl.hidden = true;
+      viewEl.hidden = false;
+      viewActionsEl.hidden = false;
+    }
+
+    changePinBtn.onclick = () => {
+      pinInput.value = '';
+      pinWrap.hidden = false;
+      changePinBtn.hidden = true;
+      pinInput.focus();
+    };
+    editBtn.onclick = openEditor;
+    cancelBtn.onclick = closeEditor;
+
+    addBasketBtn.onclick = () => {
+      const ids = getScheduledRecipeIds();
+      if (!ids.length) return;
+      ids.forEach(id => basket.add(id));
+      saveBasket();
+      refreshBasketUI();
+      addBasketBtn.textContent = '✓ Added (' + ids.length + ')';
+      setTimeout(() => { addBasketBtn.textContent = '+ Grocery list'; }, 1600);
+    };
+
+    editorEl.addEventListener('submit', async e => {
+      e.preventDefault();
+      showError('');
+      const payloadDays = {};
+      const rows = [...editRowsEl.children];
+      for (let i = 0; i < scheduleDays.length; i++) {
+        const d = scheduleDays[i];
+        const entry = draftDays[d.key];
+        if (entry.type === 'custom') {
+          const text = (entry.text || '').replace(/[\u0000-\u001f\u007f]/g, '').trim().slice(0, 80);
+          if (!text) {
+            showError('Enter a meal name for ' + d.label + ', or choose Open.');
+            rows[i]?.querySelector('input[type=text]')?.focus();
+            return;
+          }
+          payloadDays[d.key] = { type: 'custom', text };
+        } else if (entry.type === 'recipe' && validIds.has(entry.recipeId)) {
+          payloadDays[d.key] = { type: 'recipe', recipeId: entry.recipeId };
+        } else {
+          payloadDays[d.key] = { type: 'empty' };
+        }
+      }
+      if (!SCHEDULE_API_URL) {
+        showError('Schedule sync isn’t configured yet.');
+        return;
+      }
+      const pin = pinWrap.hidden ? readPin() : pinInput.value.trim();
+      if (!pin) {
+        pinWrap.hidden = false;
+        changePinBtn.hidden = true;
+        showError('Enter your household PIN to save.');
+        pinInput.focus();
+        return;
+      }
+      saveBtn.disabled = true;
+      cancelBtn.disabled = true;
+      saveBtn.textContent = 'Saving…';
+      try {
+        const res = await fetch(SCHEDULE_API_URL, {
+          method: 'PUT',
+          headers: { 'Content-Type': 'application/json', 'X-Schedule-Pin': pin },
+          body: JSON.stringify({ days: payloadDays })
+        });
+        if (res.status === 401) {
+          clearPin();
+          pinInput.value = '';
+          pinWrap.hidden = false;
+          changePinBtn.hidden = true;
+          showError('Wrong PIN — try again.');
+          pinInput.focus();
+          return;
+        }
+        if (!res.ok) {
+          showError('Couldn’t save right now — try again.');
+          return;
+        }
+        const saved = await res.json();
+        savePin(pin);
+        currentSchedule = sanitizeSchedule(saved);
+        closeEditor();
+        renderView();
+        setStatus('Saved for everyone');
+        if (statusTimer) clearTimeout(statusTimer);
+        statusTimer = setTimeout(() => setStatus(formatUpdated(currentSchedule.updatedAt)), 3500);
+      } catch {
+        showError('Couldn’t save right now — check your connection and try again.');
+      } finally {
+        saveBtn.disabled = false;
+        cancelBtn.disabled = false;
+        saveBtn.textContent = 'Save';
+      }
+    });
+
+    renderView();
+    if (SCHEDULE_API_URL) {
+      setStatus('Syncing…');
+      fetch(SCHEDULE_API_URL, { cache: 'no-store' })
+        .then(res => {
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          return res.json();
+        })
+        .then(data => {
+          currentSchedule = sanitizeSchedule(data);
+          if (!editing) renderView();
+          setStatus(formatUpdated(currentSchedule.updatedAt));
+        })
+        .catch(() => {
+          setStatus('Offline · showing default');
+        });
+    }
+  })();
   const shoppingPlans = {
   "crunchwraps": {
   "note": "One Walmart order covers both wraps. Pick the largest soft flour tortillas you can find. Cut two 4-inch circles from a spare tortilla to cover the folds. Skip the tostadas unless you want a crunchy middle.",
