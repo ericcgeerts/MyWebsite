@@ -1,0 +1,945 @@
+{
+  "updated": "December 27, 2026",
+  "about": "Data for /kurtis-family-tree.html. The page draws itself from this file. x is the card centre in px and gen is the row (0 is Kurtis, negative is older). Read sources.md before editing.",
+  "lines": {
+    "egan": "Egan",
+    "hemphill": "Hemphill & Adams",
+    "robinson": "Robinson"
+  },
+  "sources": {
+    "paul_obit": {
+      "title": "Paul Gerald Egan obituary, Egan Funeral Home (January 2022)",
+      "url": "https://www.eganfuneralhome.com/paul-gerald-egan/"
+    },
+    "paul_thanks": {
+      "title": "Note of thanks from the family of Paul G. Egan, Egan Funeral Home (2022)",
+      "url": "https://www.eganfuneralhome.com/thanks-from-family-of-paul-egan/"
+    },
+    "egan_hist": {
+      "title": "Our History, Egan Funeral Home (Bolton, 1913–present)",
+      "url": "https://www.eganfuneralhome.com/bolton/bolton-history/"
+    },
+    "egan_outreach": {
+      "title": "Community Outreach & Memorial Grove, Egan Funeral Home",
+      "url": "https://www.eganfuneralhome.com/outreach/"
+    },
+    "cit_paul": {
+      "title": "“Paul Egan was a staple in the Caledon community and will be missed by many,” Caledon Citizen (January 20, 2022)",
+      "url": "https://caledoncitizen.com/paul-egan-was-a-staple-in-the-caledon-community-and-will-be-missed-by-many/"
+    },
+    "cit_100": {
+      "title": "“Community out to help Egan Funeral Home mark 100 years,” Caledon Citizen (May 16, 2014)",
+      "url": "https://caledoncitizen.com/community-out-to-help-egan-funeral-home-mark-100-years/"
+    },
+    "cit_abhs": {
+      "title": "“Albion Bolton Historical Society to celebrate 50th anniversary,” Caledon Citizen (May 23, 2024)",
+      "url": "https://caledoncitizen.com/albion-bolton-historical-society-to-celebrate-50th-anniversary/"
+    },
+    "frances_obit": {
+      "title": "Frances J. Egan (née Robinson) obituary, McCall Gardens (March 2002)",
+      "url": "https://www.mccallgardens.com/obituaries/frances-j-egan/"
+    },
+    "dwight_obit": {
+      "title": "William Dwight Egan obituary, McCall Gardens (October 2007)",
+      "url": "https://www.mccallgardens.com/obituaries/wm-dwight-egan-of-portland/"
+    },
+    "tom_obit_efh": {
+      "title": "Thomas George “Tom” Heppell memorial notice, Egan Funeral Home (2011)",
+      "url": "https://www.eganfuneralhome.com/heppell-thomas-george-tom-b-ed-m-ed/"
+    },
+    "tom_obit_mc": {
+      "title": "Thomas George “Tom” Heppell obituary, McCall Gardens (January 2011)",
+      "url": "https://www.mccallgardens.com/obituaries/thomas-george-tom-heppell/"
+    },
+    "helen_obit": {
+      "title": "Helen Mabel Egan obituary, Victoria Times Colonist (January 11, 2003)",
+      "url": "https://www.legacy.com/ca/obituaries/timescolonist/name/helen-egan-obituary?id=41339039"
+    },
+    "kay_obit": {
+      "title": "Kathleen Elizabeth “Kay” Keachie (née Robinson) obituary, The Globe and Mail (June 2009)",
+      "url": "https://www.legacy.com/ca/obituaries/theglobeandmail/name/kathleen-keachie-obituary?id=41568814"
+    },
+    "jim_obit": {
+      "title": "James Bicknell Keachie obituary, The Globe and Mail (March 2007)",
+      "url": "https://www.legacy.com/ca/obituaries/theglobeandmail/name/james-keachie-obituary?id=41708033"
+    },
+    "ofsa_pres": {
+      "title": "Past Presidents — William E. Egan (1956–1957), Ontario Funeral Service Association",
+      "url": "https://www.ofsa.org/past_presidents"
+    },
+    "trueblue": {
+      "title": "The Journey Continues (1983–2008), True Blue Lodge No. 98 A.F. & A.M., Bolton",
+      "url": "https://www.trueblue98.com/journeycontinues.html"
+    },
+    "abhs_und": {
+      "title": "Undertaking in Bolton (Samuel Bolton, Albert Dodds & Egan family), Albion Bolton Historical Society",
+      "url": "https://boltonhistory.com/undertaking/"
+    },
+    "abhs_car": {
+      "title": "Bolton Carriage Works & 36 King Street East, Albion Bolton Historical Society",
+      "url": "https://boltonhistory.com/carriage-works-new/"
+    },
+    "abhs_lh": {
+      "title": "Laurel Hill Cemetery (citing William E. Egan’s 1893–1988 history), Albion Bolton Historical Society",
+      "url": "https://boltonhistory.com/laurel-hill/"
+    },
+    "abhs_band": {
+      "title": "Bolton Bands (Harold Egan & the 1930s Bolton Brass Band), Albion Bolton Historical Society",
+      "url": "https://boltonhistory.com/bolton-bands/"
+    },
+    "her_walk": {
+      "title": "Bolton Village Core Heritage Walking Tour (Egan Brothers stores, 29–51 Queen St N), Heritage Caledon (2022)",
+      "url": "https://cdn.prod.website-files.com/611d31a2eee96b9c18e12353/629b995bc8442b1519d08ba0_Bolton%20Village%20Core%20Tour%20-%20June%202022.pdf"
+    },
+    "rotary_harold": {
+      "title": "Rotary–Harold Egan Community Events Award, Rotary Club of Bolton",
+      "url": "https://boltonrotary.ca/stories/3-student-awards-at-humberview"
+    },
+    "pama_2022": {
+      "title": "2022 Year in Review (Harold Egan Estate archival gift, pp. 15, 24), Peel Art Gallery, Museum and Archives",
+      "url": "https://pama.peelregion.ca/sites/default/files/2023-05/2022YearinReview.pdf"
+    },
+    "heppell_bio": {
+      "title": "Robin Heppell family memoir (working with Grandpa Bill at Laurel Hill Cemetery & Uncle Paul)",
+      "url": "https://www.funeralfuturist.com/keynotes-workshops/photos-and-bios/"
+    },
+    "cen_rich": {
+      "title": "1881 Vaughan & 1931 Bolton Census index (Richard, Jane, William Richard, Ida Mabel & Harold Egan), MesAieux",
+      "url": "https://www.mesaieux.com/genealogy/richard_egan"
+    },
+    "cen_edw": {
+      "title": "1931 Bolton Census index (William Edward Egan), MesAieux",
+      "url": "https://www.mesaieux.com/genealogy/edward_egan"
+    },
+    "cen_hel": {
+      "title": "1931 Bolton Census index (Helen Mabel Egan), MesAieux",
+      "url": "https://www.mesaieux.com/genealogy/helen_egan"
+    },
+    "york_1885": {
+      "title": "History of Toronto and County of York, Ontario, Vol. II (1885) — Vaughan Township biographies of Richard Egan / Johnston Egan & William / Joseph Hemphill",
+      "url": "https://www.fadedpage.com/showbook.php?pid=20180408"
+    },
+    "york_ia": {
+      "title": "History of Toronto and County of York, Ontario, Vol. II (1885), Internet Archive",
+      "url": "https://archive.org/details/historyyork02unknuoft"
+    },
+    "tyrone_bio": {
+      "title": "County Tyrone Genealogy Project — Biographies of County Tyrone Born in the Toronto Area (Joseph Hemphill)",
+      "url": "https://cotyrone.com/biographies/tyroneborntoronto.html"
+    },
+    "uc_mar46": {
+      "title": "Upper Canada Marriage Register — Richard Egan & Jane Hemphill (November 27, 1846), Ontario Genealogy",
+      "url": "https://www.ontariogenealogy.com/uppercanadamarriages/uppercanadamarriages.html"
+    },
+    "hemp_51": {
+      "title": "1851 Census of Vaughan Township (Roll 401, p. 20a) & St. Paul’s Cemetery records for Joseph Hemphill, Mary Adams & Jane Hemphill",
+      "url": "http://www.langstaff.net/Family%20Tree/p1307.htm"
+    },
+    "stpauls": {
+      "title": "St. Paul’s Presbyterian Church Cemetery, Vaughan (est. 1844 — resting place of Richard Egan & Mary Adams Hemphill)",
+      "url": "https://lostcemeteries.blogspot.com/2011/05/st-pauls-presbyterian-church-cemetery.html"
+    }
+  },
+  "people": [
+    {
+      "id": "kurtis",
+      "name": "Kurtis",
+      "relation": "Root of this tree",
+      "tag": "",
+      "dates": "",
+      "line": "kurtis",
+      "x": 548,
+      "gen": 0,
+      "status": "confirmed",
+      "living": true,
+      "note": "",
+      "sources": [],
+      "born": "",
+      "died": "",
+      "countries": [],
+      "images": []
+    },
+    {
+      "id": "siobhan",
+      "name": "Siobhan",
+      "relation": "Sister",
+      "tag": "",
+      "dates": "",
+      "line": "egan",
+      "x": 332,
+      "gen": 0,
+      "status": "confirmed",
+      "living": true,
+      "note": "",
+      "sources": [],
+      "born": "",
+      "died": "",
+      "countries": [],
+      "images": []
+    },
+    {
+      "id": "cameron",
+      "name": "Cameron",
+      "relation": "Brother",
+      "tag": "",
+      "dates": "",
+      "line": "egan",
+      "x": 764,
+      "gen": 0,
+      "status": "confirmed",
+      "living": true,
+      "note": "",
+      "sources": [],
+      "born": "",
+      "died": "",
+      "countries": [],
+      "images": []
+    },
+    {
+      "id": "steve",
+      "name": "Steve",
+      "relation": "Father",
+      "tag": "",
+      "dates": "",
+      "line": "egan",
+      "x": 440,
+      "gen": -1,
+      "status": "confirmed",
+      "living": true,
+      "note": "Father of Siobhan, Kurtis, and Cameron.",
+      "sources": [],
+      "born": "",
+      "died": "",
+      "countries": [],
+      "images": []
+    },
+    {
+      "id": "elaine",
+      "name": "Elaine",
+      "relation": "Mother",
+      "tag": "",
+      "dates": "",
+      "line": "egan",
+      "x": 656,
+      "gen": -1,
+      "status": "confirmed",
+      "living": true,
+      "note": "Mother of Siobhan, Kurtis, and Cameron, carrying forward the fourth generation of family care in Bolton.",
+      "sources": [],
+      "born": "",
+      "died": "",
+      "countries": [],
+      "images": []
+    },
+    {
+      "id": "john-egan",
+      "name": "John Egan",
+      "relation": "Uncle",
+      "tag": "Remembered with love",
+      "dates": "Died 1965",
+      "line": "egan",
+      "x": 872,
+      "gen": -1,
+      "status": "confirmed",
+      "living": false,
+      "note": "Infant son of Paul and Lynne Egan, who died in 1965 and rests in the Egan family plot at Laurel Hill Cemetery in Bolton. Though his time was brief, John was always held close in the hearts of his parents, sisters, and grandparents, lovingly remembered across the decades alongside his family.",
+      "sources": [
+        "paul_obit",
+        "frances_obit"
+      ],
+      "born": "",
+      "died": "1965, Bolton, Ontario",
+      "countries": [
+        "CA"
+      ],
+      "images": [
+        {
+          "url": "/kurtis-family-tree/media/bolton-laurel-hill-gatehouse.jpg",
+          "caption": "The historic 1900 brick gatehouse at Laurel Hill Cemetery in Bolton, where John rests in the Egan family plot alongside four generations of his family.",
+          "credit": "Mhsheikholeslami, Wikimedia Commons (CC BY-SA 4.0)"
+        }
+      ]
+    },
+    {
+      "id": "heather",
+      "name": "Heather",
+      "relation": "Aunt",
+      "tag": "",
+      "dates": "",
+      "line": "egan",
+      "x": 1088,
+      "gen": -1,
+      "status": "confirmed",
+      "living": true,
+      "note": "",
+      "sources": [],
+      "born": "",
+      "died": "",
+      "countries": [],
+      "images": []
+    },
+    {
+      "id": "kim",
+      "name": "Kim",
+      "relation": "Aunt",
+      "tag": "",
+      "dates": "",
+      "line": "egan",
+      "x": 1304,
+      "gen": -1,
+      "status": "confirmed",
+      "living": true,
+      "note": "",
+      "sources": [],
+      "born": "",
+      "died": "",
+      "countries": [],
+      "images": []
+    },
+    {
+      "id": "lynne",
+      "name": "Lynne",
+      "relation": "Grandmother",
+      "tag": "",
+      "dates": "",
+      "line": "egan",
+      "x": 656,
+      "gen": -2,
+      "status": "confirmed",
+      "living": true,
+      "note": "Wife of Paul Gerald Egan for fifty-seven years, mother of Elaine, John, Heather, and Kim, and grandmother to five cherished grandchildren.",
+      "sources": [],
+      "born": "",
+      "died": "",
+      "countries": [],
+      "images": []
+    },
+    {
+      "id": "paul-egan",
+      "name": "Paul Gerald Egan",
+      "relation": "Grandfather",
+      "tag": "50+ years caring for Bolton",
+      "dates": "c. 1941–2022",
+      "line": "egan",
+      "x": 872,
+      "gen": -2,
+      "status": "confirmed",
+      "living": false,
+      "note": "To Bolton and all of Caledon, Paul Gerald Egan was a quiet, steady harbour in life’s hardest moments — a man who spent more than fifty years caring for grieving neighbours as though every single family were his own. Born in Bolton around 1941 to Bill and Frances Egan, he grew up fishing and playing hockey on the frozen Humber River, sledding down Willow Street, and swimming at Dick’s Dam. After Bolton Public School and Brampton High School, he went on to Albert College in Belleville, where he captained both the football and swim teams and playfully tucked cards reading “Brownlee and Egan. Undertakers” inside his helmet with teammate Barry Brownlee. Though recruited by the Canadian Football League, Paul chose the calling waiting at home beside his father, apprenticing at Turner & Porter in Toronto, earning his funeral director’s licence in 1961, and guiding Egan Funeral Home from 1972 onward.\n\nPaul married his beloved wife Lynne around 1964, beginning fifty-seven years of deep partnership, family warmth, and quiet humour. Nothing brought him greater joy than his daughters and his five grandchildren, or the cherished family summers in Chatham, Cape Cod — morning coffee at Chatham Cookware, Friday concerts at the Band Shell, evening baseball games, and nightly ice cream runs out to Chatham Lighthouse. Even on holiday, he stepped aside each evening to phone grieving families back in Bolton to make sure they were cared for. No task was ever beneath him, whether vacuuming the chapel, parking cars, or personally driving a widowed mother home to Caledon East through a Boxing Day freezing rainstorm.\n\nAcross decades of community service — Past Master, District Deputy Grand Master, and thirty-two-year Treasurer of True Blue Lodge No. 98 (famous for the witty yellow Post-it notes he tapped out on his beloved typewriter), Secretary-Treasurer of Laurel Hill Cemetery, Treasurer of Bolton United Church, and Bolton Fair Board member — Paul left an indelible mark of grace. When he passed peacefully on January 2, 2022 at eighty, nearly five hundred neighbours, friends, and community leaders wrote to share how his gentleness had carried them through their darkest days.",
+      "sources": [
+        "paul_obit",
+        "paul_thanks",
+        "cit_paul",
+        "cit_100",
+        "egan_hist",
+        "egan_outreach",
+        "trueblue",
+        "heppell_bio"
+      ],
+      "born": "c. 1941, Bolton, Ontario",
+      "died": "January 2, 2022, Ontario",
+      "countries": [
+        "CA"
+      ],
+      "images": [
+        {
+          "url": "/kurtis-family-tree/media/bolton-humber-bridge.jpg",
+          "caption": "Golden hour on the historic concrete arch bridge spanning the Humber River in Bolton, where Paul fished and skated as a boy and spent a lifetime caring for his hometown.",
+          "credit": "Allen McGregor, Wikimedia Commons (CC BY 2.0)"
+        },
+        {
+          "url": "/kurtis-family-tree/media/albert-college-belleville-1959.jpg",
+          "caption": "Albert College in Belleville, Ontario, photographed in 1959 — the very era Paul walked its grounds as captain of both the football and swim teams before returning home to join his father.",
+          "credit": "Archives of Ontario (I0005662), Open Government Licence – Ontario"
+        },
+        {
+          "url": "/kurtis-family-tree/media/bolton-gibson-lake.jpg",
+          "caption": "Autumn reflections on Gibson Lake just north of Bolton in the Caledon hills, part of the community Paul cherished for eighty years.",
+          "credit": "Steve Knight, Wikimedia Commons (CC BY 2.0)"
+        }
+      ]
+    },
+    {
+      "id": "lois",
+      "name": "Lois",
+      "relation": "Great-aunt",
+      "tag": "",
+      "dates": "",
+      "line": "egan",
+      "x": 1088,
+      "gen": -2,
+      "status": "confirmed",
+      "living": true,
+      "note": "",
+      "sources": [],
+      "born": "",
+      "died": "",
+      "countries": [],
+      "images": []
+    },
+    {
+      "id": "tom-heppell",
+      "name": "Tom Heppell",
+      "relation": "Great-uncle (by marriage)",
+      "tag": "Victoria educator · 51-year marriage",
+      "dates": "1931–2011",
+      "line": "egan",
+      "x": 1304,
+      "gen": -2,
+      "status": "confirmed",
+      "living": false,
+      "note": "Born Thomas George Heppell in Victoria, British Columbia on January 6, 1931, Tom devoted twenty-five years to teaching in Greater Victoria, earning both his B.Ed. and M.Ed. along the way. Married to Paul’s sister Lois for fifty-one years, he bridged the West Coast and Bolton across generations — his family remained closely woven into Egan life in Ontario, and after his passing in Victoria on January 13, 2011, friends and relatives gathered for a memorial service at Egan Funeral Home in Bolton.",
+      "sources": [
+        "tom_obit_efh",
+        "tom_obit_mc",
+        "paul_obit",
+        "heppell_bio"
+      ],
+      "born": "January 6, 1931, Victoria, British Columbia",
+      "died": "January 13, 2011, Victoria, British Columbia",
+      "countries": [
+        "CA"
+      ],
+      "images": []
+    },
+    {
+      "id": "dwight-egan",
+      "name": "William Dwight Egan",
+      "relation": "Great-uncle",
+      "tag": "Travel career · Victoria & Portland",
+      "dates": "c. 1948–2007",
+      "line": "egan",
+      "x": 1520,
+      "gen": -2,
+      "status": "confirmed",
+      "living": false,
+      "note": "Paul’s younger brother Dwight was born in Bolton around 1948 to Bill and Frances Egan and carried the family’s warm, welcoming spirit to the Pacific Northwest. Building a long career in the travel industry, he lived first in Victoria, British Columbia and then for twenty years in Portland, Oregon with his wife Joanne. Though miles from the Humber River, Dwight stayed deeply connected to home — when he passed peacefully at home in Portland on October 16, 2007 in his fifty-ninth year, family and longtime friends came together to honour him at Egan Funeral Home in Bolton.",
+      "sources": [
+        "dwight_obit",
+        "frances_obit",
+        "paul_obit"
+      ],
+      "born": "c. 1948, Bolton, Ontario",
+      "died": "October 16, 2007, Portland, Oregon",
+      "countries": [
+        "CA",
+        "US"
+      ],
+      "images": []
+    },
+    {
+      "id": "deborah",
+      "name": "Deborah",
+      "relation": "Great-aunt",
+      "tag": "",
+      "dates": "",
+      "line": "egan",
+      "x": 1736,
+      "gen": -2,
+      "status": "confirmed",
+      "living": true,
+      "note": "",
+      "sources": [],
+      "born": "",
+      "died": "",
+      "countries": [],
+      "images": []
+    },
+    {
+      "id": "marguerite-egan",
+      "name": "Marguerite Hutchinson",
+      "relation": "2x great-aunt",
+      "tag": "Came to Bolton as a child in 1913",
+      "dates": "Before 1913–before 2003",
+      "line": "egan",
+      "x": 440,
+      "gen": -3,
+      "status": "confirmed",
+      "living": false,
+      "note": "Born Marguerite Egan, she was the eldest daughter of William Richard and Ida Mabel Egan and one of the two young daughters who moved from Vaughan Township to Bolton with her parents and brother Bill in 1913. Growing up in the brick home beside the carriage works at 36 King Street East, she married into the Hutchinson family and remained a cherished sister to Bill, Helen, and Harold throughout her life.",
+      "sources": [
+        "helen_obit",
+        "cit_100"
+      ],
+      "born": "Ontario",
+      "died": "Before 2003",
+      "countries": [
+        "CA"
+      ],
+      "images": []
+    },
+    {
+      "id": "helen-egan",
+      "name": "Helen Mabel Egan",
+      "relation": "2x great-aunt",
+      "tag": "WWII Red Cross · Egan genealogist",
+      "dates": "1912–2003",
+      "line": "egan",
+      "x": 656,
+      "gen": -3,
+      "status": "confirmed",
+      "living": false,
+      "note": "Born in Vaughan Township on January 9, 1912 — just one year before her father William R. Egan moved the family west to Bolton — Helen Mabel Egan led a remarkable life of service and curiosity. During the Second World War she went overseas to Belgium and the Netherlands as a welfare officer with the Canadian Red Cross, bringing comfort to Canadian servicemen far from home.\n\nMoving to British Columbia in 1952, Helen became the devoted keeper of her family’s past, spending years gathering stories and records as the Egan family genealogist and compiling the Egan Family History. She passed away in Victoria on January 2, 2003 — nineteen years to the very day before her nephew Paul — and returned home to rest in the Egan family plot at Laurel Hill Cemetery in Bolton.",
+      "sources": [
+        "helen_obit",
+        "frances_obit",
+        "cen_hel",
+        "cit_100"
+      ],
+      "born": "January 9, 1912, Vaughan Township, Ontario",
+      "died": "January 2, 2003, Victoria, British Columbia",
+      "countries": [
+        "CA"
+      ],
+      "images": [
+        {
+          "url": "/kurtis-family-tree/media/vaughan-kleinburg-1910.jpg",
+          "caption": "Main Street in Kleinburg, Vaughan Township, around 1910 — just two years before Helen was born in Vaughan Township in January 1912.",
+          "credit": "Archival photograph via Wikimedia Commons (Public Domain)"
+        }
+      ]
+    },
+    {
+      "id": "harold-egan",
+      "name": "Harold Richard Egan",
+      "relation": "2x great-uncle",
+      "tag": "Egan Bros. · Bolton historian & Rotarian",
+      "dates": "c. 1915–c. 2001",
+      "line": "egan",
+      "x": 872,
+      "gen": -3,
+      "status": "confirmed",
+      "living": false,
+      "note": "Born in Bolton around 1915, Harold Richard Egan was the youngest child of William Richard and Ida Mabel Egan and his brother Bill’s lifelong partner. After their father’s early death in 1932, Harold and Bill stood shoulder to shoulder to build Egan Brothers across King Street East and Queen Street North — a partnership True Blue Lodge No. 98 warmly remembered as “a brother act that brought excellence not only to the lodge and Masonry in general, but also to the Town of Bolton.”\n\nHarold’s love for his hometown showed in everything he touched. He played in the 1930s Bolton Brass Band, served as Worshipful Master of True Blue Lodge No. 98 in 1945 (earning his sixty-year pin), and in 1974 became Founding Chair of the Albion Bolton Historical Society to safeguard local memory. Through the Rotary Club of Bolton he helped establish Rotary Place and the Caledon Seniors’ Centre — where the Harold Egan Room bears his name today, alongside the Rotary–Harold Egan Community Events Award at Humberview Secondary School and a 2022 archival donation from his estate to the Peel Art Gallery, Museum and Archives.",
+      "sources": [
+        "cen_rich",
+        "egan_hist",
+        "trueblue",
+        "cit_abhs",
+        "abhs_band",
+        "her_walk",
+        "rotary_harold",
+        "pama_2022"
+      ],
+      "born": "c. 1915, Bolton, Ontario",
+      "died": "c. 2000–2001, Bolton, Ontario",
+      "countries": [
+        "CA"
+      ],
+      "images": [
+        {
+          "url": "/kurtis-family-tree/media/albion-township-1877-map.jpg",
+          "caption": "1877 map of Albion Township, Peel County, showing Bolton along the Humber River — the local heritage Harold championed as founding chair of the Albion Bolton Historical Society.",
+          "credit": "J. H. Pope, Illustrated Historical Atlas of the County of Peel (1877), Public Domain"
+        },
+        {
+          "url": "/kurtis-family-tree/media/peel-county-courthouse-1867.jpg",
+          "caption": "The historic 1867 Peel County Courthouse in Brampton, now the Peel Art Gallery, Museum and Archives (PAMA), which received a 2022 archival gift from the Harold Egan Estate.",
+          "credit": "Peter K Burian, Wikimedia Commons (CC BY-SA 4.0)"
+        }
+      ]
+    },
+    {
+      "id": "bill-egan",
+      "name": "William Edward “Bill” Egan",
+      "relation": "Great-grandfather",
+      "tag": "OFSA President · Laurel Hill historian",
+      "dates": "1910–1997",
+      "line": "egan",
+      "x": 1088,
+      "gen": -3,
+      "status": "confirmed",
+      "living": false,
+      "note": "William Edward “Bill” Egan was only three years old when his parents moved from Vaughan Township to Bolton in 1913, and only twenty-two when his father died in 1932. Earning his funeral director’s licence that very year, Bill stepped forward alongside his younger brother Harold to steady the family firm and grow it for a new generation. Together they transformed the main floor of 36 King Street East into a dedicated funeral home, opened Egan Brothers’ Hardware & Furniture Store at 29 Queen Street North in 1947, and moved the funeral home to its permanent home on Bolton’s South Hill at 203 Queen Street South in 1957 — the same year Bill served as President of the Ontario Funeral Service Association.\n\nMarried to Registered Nurse Frances Robinson, Bill raised Lois, Paul, Dwight, and Deborah in a home rooted in service and curiosity. A pillar of True Blue Lodge No. 98 — Worshipful Master in 1937 and later awarded his sixty-year pin — he was remembered by his fellow Masons as “a Mason who comes along once in a lifetime.” Bill also cared deeply for Laurel Hill Cemetery, mentoring his grandson there in the 1980s and writing A History of Laurel Hill Cemetery 1893–1988 so the stories of Bolton’s families would never be forgotten. He passed away in 1997 at eighty-seven and rests in the Egan family plot he tended so faithfully.",
+      "sources": [
+        "egan_hist",
+        "cit_100",
+        "ofsa_pres",
+        "trueblue",
+        "abhs_lh",
+        "her_walk",
+        "heppell_bio",
+        "cen_edw",
+        "frances_obit"
+      ],
+      "born": "1910, Vaughan Township, Ontario",
+      "died": "1997, Bolton, Ontario",
+      "countries": [
+        "CA"
+      ],
+      "images": [
+        {
+          "url": "/kurtis-family-tree/media/bolton-laurel-hill-gatehouse.jpg",
+          "caption": "The 1900 brick gatehouse at Laurel Hill Cemetery in Bolton, whose history Bill preserved in his 1988 booklet and where he rests alongside four generations of his family.",
+          "credit": "Mhsheikholeslami, Wikimedia Commons (CC BY-SA 4.0)"
+        },
+        {
+          "url": "/kurtis-family-tree/media/bolton-plan-1877.jpg",
+          "caption": "Plan of Bolton (1877), showing King Street East and Queen Street — the village streets where Bill and Harold grew Egan Brothers across half a century.",
+          "credit": "J. H. Pope, Illustrated Historical Atlas of the County of Peel (1877), Public Domain"
+        }
+      ]
+    },
+    {
+      "id": "frances-robinson",
+      "name": "Frances J. Robinson",
+      "relation": "Great-grandmother",
+      "tag": "Registered Nurse · St. Joseph’s 1932",
+      "dates": "c. 1911–2002",
+      "line": "robinson",
+      "x": 1304,
+      "gen": -3,
+      "status": "confirmed",
+      "living": false,
+      "note": "Born Frances J. Robinson in Ontario around 1911, she trained as a Registered Nurse at St. Joseph’s Hospital School of Nursing in Toronto, graduating in 1932 — the very same year Bill Egan earned his funeral director’s licence back in Bolton. Bringing a nurse’s calm compassion into her marriage with Bill, Frances was the warm heart of the Egan household, raising four children — Lois, Paul, Dwight, and Deborah — and welcoming grandchildren and great-grandchildren with grace.\n\nDeeply rooted in Bolton’s community life, she was a Charter Member of the Bolton United Church Women and stayed closely connected to her sister Kathleen “Kay” Keachie (c. 1917–2009) in Toronto and her brothers John Wesley and Clarence “Charlie” Robinson. Frances lived into her ninety-first year, passing peacefully in Shelburne on March 11, 2002, and rests beside Bill in the Egan family plot at Laurel Hill Cemetery.",
+      "sources": [
+        "frances_obit",
+        "kay_obit",
+        "jim_obit",
+        "dwight_obit",
+        "paul_obit"
+      ],
+      "born": "c. 1911, Ontario",
+      "died": "March 11, 2002, Shelburne, Ontario",
+      "countries": [
+        "CA"
+      ],
+      "images": [
+        {
+          "url": "/kurtis-family-tree/media/caledon-rural-farm-ao.jpg",
+          "caption": "Split-rail cedar fences and rolling pasture in Caledon, evoking the countryside around Bolton where Frances made her home with Bill for more than sixty years.",
+          "credit": "Archives of Ontario (I0014918), Open Government Licence – Ontario"
+        }
+      ]
+    },
+    {
+      "id": "william-r-egan",
+      "name": "William Richard Egan",
+      "relation": "2x great-grandfather",
+      "tag": "1913 founder · Egan Funeral Home",
+      "dates": "c. 1871–1932",
+      "line": "egan",
+      "x": 764,
+      "gen": -4,
+      "status": "confirmed",
+      "living": false,
+      "note": "Founder of the Egan family’s century-long presence in Bolton, William Richard Egan was born in Vaughan Township, York County around 1871 — just three-and-a-half miles east across the township line from Bolton. In 1913, with his wife Ida Mabel, their young daughters Marguerite and Helen, and three-year-old son Bill, William made the short journey west into the village of Bolton (then home to roughly seven hundred people) and purchased Albert Dodds’s carriage works, undertaking business, and red-brick residence at 36 King Street East.\n\nWilliam had a sharp eye for how the world was changing. Realizing that Henry Ford’s Model T would soon end the age of horse-drawn carriages, he replaced the village’s horse-drawn hearse with an ornate Ford Model T motor hearse shortly after the First World War, wound down carriage repair in 1925, and converted the carriage shop into a thriving hardware, paint, and wallpaper store. Though his life ended far too early in 1932 around the age of sixty-one, the quiet integrity and foresight he planted on King Street East grew into four generations of family care for Bolton and Caledon.",
+      "sources": [
+        "egan_hist",
+        "cit_100",
+        "abhs_und",
+        "abhs_car",
+        "helen_obit",
+        "cen_rich"
+      ],
+      "born": "c. 1871, Vaughan Township, Ontario",
+      "died": "1932, Bolton, Ontario",
+      "countries": [
+        "CA"
+      ],
+      "images": [
+        {
+          "url": "/kurtis-family-tree/media/horse-drawn-hearse-1905.jpg",
+          "caption": "A turn-of-the-century horse-drawn funeral hearse and matched team (c. 1905), reflecting the carriage era in which William R. Egan began in 1913 before introducing Bolton’s first motorized hearse.",
+          "credit": "Museum of History & Industry (MOHAI 9465), Public Domain"
+        },
+        {
+          "url": "/kurtis-family-tree/media/bolton-plan-1877.jpg",
+          "caption": "Plan of Bolton (1877), showing King Street East and the Humber River mill pond where William R. Egan purchased Albert Dodds’s carriage works and undertaking business in 1913.",
+          "credit": "J. H. Pope, Illustrated Historical Atlas of the County of Peel (1877), Public Domain"
+        },
+        {
+          "url": "/kurtis-family-tree/media/bolton-agricultural-works-1877.jpg",
+          "caption": "Bolton Agricultural Works beneath the Humber Valley hills (1877), capturing the horse-drawn workshops and village industry of historic Bolton.",
+          "credit": "J. H. Pope, Illustrated Historical Atlas of the County of Peel (1877), Public Domain"
+        }
+      ]
+    },
+    {
+      "id": "ida-mabel-egan",
+      "name": "Ida Mabel Josephine Egan",
+      "relation": "2x great-grandmother",
+      "tag": "Co-founder of the Bolton home (1913)",
+      "dates": "Bolton, 1913–1931+",
+      "line": "egan",
+      "x": 980,
+      "gen": -4,
+      "status": "confirmed",
+      "living": false,
+      "note": "Alongside her husband William Richard Egan, Ida Mabel Josephine moved from Vaughan Township to Bolton in 1913 to build a new home and family business at 36 King Street East. There she raised four children — Marguerite, Bill, Helen, and Harold — in the red-brick house beside the carriage works, anchoring the family through the First World War, the early years of the hardware store, and the sudden loss of her husband in 1932. She rests in the Egan family plot at Laurel Hill Cemetery in Bolton.",
+      "sources": [
+        "cen_rich",
+        "helen_obit",
+        "cit_100"
+      ],
+      "born": "Ontario",
+      "died": "Bolton, Ontario",
+      "countries": [
+        "CA"
+      ],
+      "images": [
+        {
+          "url": "/kurtis-family-tree/media/albion-mills-1877-engraving.jpg",
+          "caption": "Rolling hills, orchards, and homesteads of Albion Township (1877), the Peel County countryside surrounding Bolton where Ida Mabel and William R. raised their four children.",
+          "credit": "J. H. Pope, Illustrated Historical Atlas of the County of Peel (1877), Public Domain"
+        }
+      ]
+    },
+    {
+      "id": "richard-egan",
+      "name": "Richard Egan",
+      "relation": "3x great-grandfather",
+      "tag": "Vaughan 8th Concession farmer",
+      "dates": "c. 1825–1891",
+      "line": "egan",
+      "x": 580,
+      "gen": -5,
+      "status": "likely",
+      "living": false,
+      "note": "Born in County Monaghan, Ireland around 1825, Richard was the youngest son of widower Johnston Egan, who brought his children across the Atlantic to Upper Canada in 1831. Growing up as the pioneer bush was cleared north of Kleinburg, Richard married his next-door neighbour Jane Hemphill on November 27, 1846 in Vaughan Township, in a Presbyterian ceremony performed by Rev. Peter McNaughton.\n\nTaking over his father’s homestead on Lot 33, Concession 8 — just three-and-a-half miles east of Bolton — Richard and Jane farmed there for decades and raised nine children, worshipping at St. Paul’s Presbyterian Church. He died in Vaughan Township on October 18, 1891 and rests at St. Paul’s Presbyterian Church Cemetery. In the 1881 Census of Vaughan, Richard and Jane are the only Richard and Jane Egan household in the township alongside young William Richard Egan, making them almost certainly the bridge between County Monaghan and Bolton’s 1913 founder.",
+      "sources": [
+        "york_1885",
+        "york_ia",
+        "uc_mar46",
+        "cen_rich",
+        "stpauls"
+      ],
+      "born": "c. 1825, County Monaghan, Ireland",
+      "died": "October 18, 1891, Vaughan Township, Ontario",
+      "countries": [
+        "IE",
+        "CA"
+      ],
+      "images": [
+        {
+          "url": "/kurtis-family-tree/media/vaughan-kleinburg-1910.jpg",
+          "caption": "Main Street in Kleinburg, Vaughan Township (c. 1910), just south of the Eighth Concession homestead where Richard and Jane raised their nine children.",
+          "credit": "Archival photograph via Wikimedia Commons (Public Domain)"
+        }
+      ]
+    },
+    {
+      "id": "jane-hemphill",
+      "name": "Jane Hemphill",
+      "relation": "3x great-grandmother",
+      "tag": "County Tyrone to Vaughan (1841)",
+      "dates": "c. 1828–1911",
+      "line": "hemphill",
+      "x": 948,
+      "gen": -5,
+      "status": "likely",
+      "living": false,
+      "note": "Born in County Tyrone, Ireland around 1828 to Joseph Hemphill and Mary Adams, Jane sailed to Upper Canada with her parents and siblings in 1841 at about thirteen years old. Her family settled on Lot 33, Concession 9 in Vaughan Township — directly across the 9th Line from Johnston and Richard Egan’s farm on Lot 33, Concession 8.\n\nFive years after stepping off the boat, Jane crossed that country road to marry her neighbour Richard Egan on November 27, 1846. Together they raised nine children on the Eighth Concession, turning forested pioneer lots into lasting farmland. Jane outlived Richard by twenty years, passing away on September 7, 1911 — just two years before the Egan family established its roots in nearby Bolton.",
+      "sources": [
+        "uc_mar46",
+        "hemp_51",
+        "york_1885",
+        "tyrone_bio",
+        "cen_rich"
+      ],
+      "born": "c. 1828, County Tyrone, Ireland",
+      "died": "September 7, 1911, Vaughan Township, Ontario",
+      "countries": [
+        "IE",
+        "CA"
+      ],
+      "images": [
+        {
+          "url": "/kurtis-family-tree/media/county-tyrone-ireland.jpg",
+          "caption": "Golden light over the ancient Beaghmore Stone Circles and upland hills of County Tyrone, Ireland — the homeland Jane left as a girl of thirteen in 1841.",
+          "credit": "JulienWittenberg, Wikimedia Commons (CC BY-SA 4.0)"
+        }
+      ]
+    },
+    {
+      "id": "johnston-egan",
+      "name": "Johnston Egan",
+      "relation": "4x great-grandfather",
+      "tag": "County Monaghan pioneer (1831)",
+      "dates": "c. 1803–1858",
+      "line": "egan",
+      "x": 580,
+      "gen": -6,
+      "status": "likely",
+      "living": false,
+      "note": "Born in County Monaghan, Ireland around 1803, Johnston Egan made the courageous Atlantic crossing to Upper Canada in 1831 as a widower raising his children alone. Heading straight into Vaughan Township north of York (soon to be Toronto), he purchased Lot 31, Concession 7 from the Canada Company, clearing and working that land for three years before buying Lot 33, Concession 8 around 1834.\n\nThat Eighth Concession farm, tucked north of Kleinburg just a few miles east of Bolton, stayed in Egan hands for generations. Johnston died in Vaughan Township in 1858 around the age of fifty-five, leaving behind a rooted Ontario homestead built from nothing by a father who had crossed an ocean for his children’s future.",
+      "sources": [
+        "york_1885",
+        "york_ia"
+      ],
+      "born": "c. 1803, County Monaghan, Ireland",
+      "died": "1858, Vaughan Township, Ontario",
+      "countries": [
+        "IE",
+        "CA"
+      ],
+      "images": [
+        {
+          "url": "/kurtis-family-tree/media/county-monaghan-ireland.jpg",
+          "caption": "Moss-lined woodland stream and stone bridge in Rossmore, County Monaghan, Ireland — the Ulster drumlin county Johnston Egan left in 1831 to build a pioneer homestead in Vaughan Township.",
+          "credit": "Walking with a phone, Wikimedia Commons (CC BY-SA 4.0)"
+        }
+      ]
+    },
+    {
+      "id": "joseph-hemphill",
+      "name": "Joseph Hemphill",
+      "relation": "4x great-grandfather",
+      "tag": "County Tyrone pioneer (1841)",
+      "dates": "c. 1795–1878",
+      "line": "hemphill",
+      "x": 840,
+      "gen": -6,
+      "status": "likely",
+      "living": false,
+      "note": "Born in County Tyrone, Ireland around 1795, Joseph Hemphill married Mary Adams there around 1821 and spent twenty years building a family in Ulster before sailing with Mary and their children to Upper Canada in 1841. Settling on Lot 33, Concession 9 in Vaughan Township — directly across the road from Johnston and Richard Egan — Joseph found his new acreage “all bush.”\n\nWith patience and grit, he and Mary raised a one-story log home and cleared the forest tree by tree, welcoming their youngest daughters Catherine and Ellen on Canadian soil and worshipping as Established Presbyterians. Joseph lived to eighty-four, dying in Vaughan Township in 1878 after watching his wilderness lot become a thriving family farm.",
+      "sources": [
+        "york_1885",
+        "tyrone_bio",
+        "hemp_51"
+      ],
+      "born": "c. 1795, County Tyrone, Ireland",
+      "died": "1878, Vaughan Township, Ontario",
+      "countries": [
+        "IE",
+        "CA"
+      ],
+      "images": [
+        {
+          "url": "/kurtis-family-tree/media/county-tyrone-ireland.jpg",
+          "caption": "Upland hills of County Tyrone, Ireland — ancestral homeland of Joseph Hemphill and Mary Adams before their 1841 voyage to Upper Canada.",
+          "credit": "JulienWittenberg, Wikimedia Commons (CC BY-SA 4.0)"
+        }
+      ]
+    },
+    {
+      "id": "mary-adams",
+      "name": "Mary Adams",
+      "relation": "4x great-grandmother",
+      "tag": "Cleared bush on Vaughan’s 9th Line",
+      "dates": "c. 1801–1877",
+      "line": "hemphill",
+      "x": 1056,
+      "gen": -6,
+      "status": "likely",
+      "living": false,
+      "note": "Born in County Tyrone, Ireland around 1801, Mary Adams married Joseph Hemphill around 1821 and crossed the Atlantic with him and their five Irish-born children in 1841. Making a warm home inside a one-story log house on Lot 33, Concession 9 in Vaughan Township while the surrounding woods were still uncleared bush, she bore two more daughters in Upper Canada and saw her daughter Jane marry neighbour Richard Egan just across the 9th Line in 1846. Mary passed away on September 16, 1877 at seventy-six and rests at St. Paul’s Presbyterian Church Cemetery in Vaughan.",
+      "sources": [
+        "hemp_51",
+        "york_1885",
+        "tyrone_bio",
+        "stpauls"
+      ],
+      "born": "c. 1801, County Tyrone, Ireland",
+      "died": "September 16, 1877, Vaughan Township, Ontario",
+      "countries": [
+        "IE",
+        "CA"
+      ],
+      "images": []
+    }
+  ],
+  "unions": [
+    {
+      "partners": [
+        "steve",
+        "elaine"
+      ],
+      "children": [
+        "siobhan",
+        "kurtis",
+        "cameron"
+      ],
+      "line": "egan"
+    },
+    {
+      "partners": [
+        "lynne",
+        "paul-egan"
+      ],
+      "children": [
+        "elaine",
+        "john-egan",
+        "heather",
+        "kim"
+      ],
+      "line": "egan"
+    },
+    {
+      "partners": [
+        "lois",
+        "tom-heppell"
+      ],
+      "children": [],
+      "line": "egan"
+    },
+    {
+      "partners": [
+        "bill-egan",
+        "frances-robinson"
+      ],
+      "children": [
+        "paul-egan",
+        "lois",
+        "dwight-egan",
+        "deborah"
+      ],
+      "line": "egan"
+    },
+    {
+      "partners": [
+        "william-r-egan",
+        "ida-mabel-egan"
+      ],
+      "children": [
+        "marguerite-egan",
+        "helen-egan",
+        "harold-egan",
+        "bill-egan"
+      ],
+      "line": "egan"
+    },
+    {
+      "partners": [
+        "richard-egan",
+        "jane-hemphill"
+      ],
+      "children": [
+        "william-r-egan"
+      ],
+      "line": "egan",
+      "others": [
+        "Johnston (c. 1848–1910)",
+        "Richard Jr.",
+        "and six other siblings raised on Vaughan’s 8th Concession"
+      ]
+    },
+    {
+      "partners": [
+        "johnston-egan"
+      ],
+      "children": [
+        "richard-egan"
+      ],
+      "line": "egan"
+    },
+    {
+      "partners": [
+        "joseph-hemphill",
+        "mary-adams"
+      ],
+      "children": [
+        "jane-hemphill"
+      ],
+      "line": "hemphill",
+      "others": [
+        "William James (1823–1883)",
+        "Elizabeth (1826–1896)",
+        "William J. (1831–1909)",
+        "Margaret (born c. 1836)",
+        "Catherine (born c. 1842)",
+        "Ellen (born c. 1844)"
+      ]
+    }
+  ]
+}
