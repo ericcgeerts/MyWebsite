@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#FAF8F3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#131210" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+  <title>2027 Optimal Points &amp; Airfare Guide | Eric Connelly</title>
+  <meta name="description" content="19 global destinations ranked from DC local airports (IAD/DCA/BWI) for May–December 2027 — live cash baselines, award sweet spots, USD FX power, and visa rules.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500;1,6..72,600&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('travel-theme');
+        var theme = (saved === 'light' || saved === 'dark')
+          ? saved
+          : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.dataset.theme = theme;
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="travel/styles.css?v=1">
+  <script defer src="travel/app.js?v=1"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-brand">
+        <a href="/">&larr; Eric Connelly</a>
+        <span class="brand-sep" aria-hidden="true">/</span>
+        <span class="brand-title">2027 Travel Guide</span>
+      </div>
+      <nav class="topbar-nav" aria-label="Guide sections">
+        <a href="#spotlight">Top Plays</a>
+        <a href="#wallet">Wallet</a>
+        <a href="#explorer">Explorer</a>
+        <a href="#calendar">Seasonality</a>
+        <a href="#tools">2027 Intel</a>
+        <a href="#checklist">Checklist</a>
+      </nav>
+      <div class="topbar-actions">
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Switch color theme" title="Toggle light / dark theme"></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-label="Guide overview">
+      <div class="hero-media">
+        <img id="hero-img" src="travel/media/hero.jpg?v=1" alt="Dramatic snow-capped coastal peaks illuminated by golden sunrise light above a deep blue sea" width="1600" height="900" fetchpriority="high">
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <p class="hero-eyebrow" id="hero-eyebrow">IAD &middot; DCA &middot; BWI &middot; May &ndash; December 2027 &middot; 2 Adults</p>
+        <h1 class="hero-title" id="hero-title">2027 Optimal Points &amp; Airfare Guide</h1>
+        <p class="hero-subtitle" id="hero-subtitle">19 global destinations ranked from local DC airports &mdash; live cash baselines, award sweet spots, USD FX purchasing power, and visa rules.</p>
+        <div class="hero-stats" id="hero-stats">
+          <div class="hero-stat">
+            <strong class="stat-val">19</strong>
+            <span class="stat-label">Ranked Destinations</span>
+          </div>
+          <div class="hero-stat">
+            <strong class="stat-val">&le; 1 Stop</strong>
+            <span class="stat-label">IAD / DCA / BWI Rule</span>
+          </div>
+          <div class="hero-stat">
+            <strong class="stat-val" id="hero-stat-window">May &ndash; Dec</strong>
+            <span class="stat-label">2027 Target Window</span>
+          </div>
+          <div class="hero-stat">
+            <strong class="stat-val" id="hero-stat-updated">Dec 31, 2026</strong>
+            <span class="stat-label">Live Cash Baselines</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-credit">
+        <a id="hero-credit" href="https://unsplash.com/license" target="_blank" rel="noopener noreferrer">Photo: Unsplash License</a>
+      </div>
+    </section>
+
+    <div id="app-error" class="container" hidden></div>
+
+    <section id="spotlight" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Executive Summary</p>
+            <h2 class="section-title">7 Highest-Value 2027 Plays</h2>
+            <p class="section-desc">Curated across Economy sweet spots, Lie-Flat Business steals, Chase Aeroplan &ge;15% discounts, and Venture X cash flips. Click any card for the full playbook.</p>
+          </div>
+        </div>
+        <div id="spotlight-grid" class="spotlight-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="wallet" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Currency-Aware Affordability Engine</p>
+            <h2 class="section-title">Interactive Points Wallet</h2>
+            <p class="section-desc">Adjust your balances or planning toggles below. Affordability recalculates live across all 19 destinations while enforcing real transfer rules (locked Aeroplan never falsely covers Avios, Virgin, Turkish, or United awards).</p>
+          </div>
+        </div>
+
+        <div class="wallet-panel">
+          <div class="wallet-grid">
+            <div class="wallet-input-card">
+              <label for="input-ur">Chase Ultimate Rewards</label>
+              <input id="input-ur" type="number" min="0" max="5000000" step="1000" inputmode="numeric" value="110000" data-wallet-key="ur">
+              <small class="wallet-hint">1:1 Avios, Aeroplan, UA, VS, FB</small>
+            </div>
+            <div class="wallet-input-card">
+              <label for="input-c1">Capital One Miles</label>
+              <input id="input-c1" type="number" min="0" max="5000000" step="1000" inputmode="numeric" value="110000" data-wallet-key="c1">
+              <small class="wallet-hint">1:1 BA, Finnair, Turkish, Aeroplan, VS</small>
+            </div>
+            <div class="wallet-input-card">
+              <label for="input-mr">Amex Membership Rewards</label>
+              <input id="input-mr" type="number" min="0" max="5000000" step="1000" inputmode="numeric" value="25000" data-wallet-key="mr">
+              <small class="wallet-hint">1:1 Avios, Aeroplan, VS, FB + point.me</small>
+            </div>
+            <div class="wallet-input-card">
+              <label for="input-aeroplan">Aeroplan Balance (Locked)</label>
+              <input id="input-aeroplan" type="number" min="0" max="5000000" step="1000" inputmode="numeric" value="70000" data-wallet-key="aeroplan">
+              <small class="wallet-hint">Aeroplan-redeemable plays only (&ge;15% AC)</small>
+            </div>
+          </div>
+
+          <div class="wallet-toggles">
+            <label class="toggle-chip" id="chip-rio-reserve">
+              <input type="checkbox" id="toggle-rio-reserve" checked>
+              <span id="label-rio-reserve">Reserve 78k C1 for Jan trip (&minus;78k C1)</span>
+            </label>
+            <label class="toggle-chip" id="chip-spring-earn">
+              <input type="checkbox" id="toggle-spring-earn" checked>
+              <span id="label-spring-earn">Add +72k Spring Organic Earn (+36k UR / +36k C1)</span>
+            </label>
+            <label class="toggle-chip" id="chip-vx-credit">
+              <input type="checkbox" id="toggle-vx-credit">
+              <span id="label-vx-credit">Apply $300 Venture X Credit to Cash (&minus;$300)</span>
+            </label>
+            <button type="button" id="wallet-reset" class="btn btn-ghost btn-sm">Reset Defaults</button>
+          </div>
+
+          <div class="wallet-summary">
+            <div class="wallet-metric">
+              <span class="metric-label">Bank-Transferable Pool</span>
+              <strong class="metric-val" id="pool-bank">239,000</strong>
+              <small id="pool-bank-breakdown">UR 146k &middot; C1 68k &middot; MR 25k</small>
+            </div>
+            <div class="wallet-metric">
+              <span class="metric-label">Locked Aeroplan Pool</span>
+              <strong class="metric-val" id="pool-aeroplan">70,000</strong>
+              <small>AC &amp; Star Alliance partners only</small>
+            </div>
+            <div class="wallet-metric">
+              <span class="metric-label">Combined Aeroplan-Eligible</span>
+              <strong class="metric-val" id="pool-total">309,000</strong>
+              <small>Bank transferable + locked Aeroplan</small>
+            </div>
+            <div class="wallet-metric">
+              <span class="metric-label" id="pool-covered-label">Covered (Economy)</span>
+              <strong class="metric-val" id="pool-covered-count">0 / 19</strong>
+              <small id="pool-covered-sub">Live currency-aware check</small>
+            </div>
+          </div>
+
+          <div id="card-perks-strip" class="card-perks-strip" aria-label="Active card perks"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="explorer" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">19 Global Destinations</p>
+            <h2 class="section-title">Destination Explorer</h2>
+            <p class="section-desc">Compare live Dec 31 cash baselines against optimal 2-adult award redemptions, USD FX tailwinds, and entry rules. Pin up to 3 destinations to compare side-by-side.</p>
+          </div>
+        </div>
+
+        <div class="controls-bar" role="region" aria-label="Destination filters and sorting">
+          <div class="controls-row">
+            <div class="search-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.3-4.3"></path>
+              </svg>
+              <input id="search-input" type="search" placeholder="Search destination, airport (MAD, HND), or program..." aria-label="Search destinations">
+              <button type="button" id="search-clear" class="search-clear" aria-label="Clear search" hidden>&times;</button>
+            </div>
+
+            <div class="cabin-switch" role="group" aria-label="Select cabin class">
+              <button type="button" class="is-active" data-cabin="economy" aria-pressed="true">Economy</button>
+              <button type="button" data-cabin="business" aria-pressed="false">Business / Split J</button>
+            </div>
+
+            <button type="button" id="filter-covered" class="pill" aria-pressed="false">Covered Only</button>
+
+            <select id="sort-select" class="sort-select" aria-label="Sort destinations">
+              <option value="rank">Sort: Best Overall (Rank)</option>
+              <option value="cpp">Sort: Highest CPP</option>
+              <option value="points">Sort: Lowest Points</option>
+              <option value="cash">Sort: Lowest Live Cash</option>
+              <option value="fx">Sort: Strongest USD FX %</option>
+            </select>
+          </div>
+
+          <div class="controls-row">
+            <div id="strategy-pills" class="pill-group" role="group" aria-label="Filter by strategy">
+              <button type="button" class="pill is-active" data-strategy="all" aria-pressed="true">All 19</button>
+              <button type="button" class="pill" data-strategy="points-win" aria-pressed="false">Points Wins</button>
+              <button type="button" class="pill" data-strategy="business-steal" aria-pressed="false">Business Steals</button>
+              <button type="button" class="pill" data-strategy="aeroplan-15" aria-pressed="false">Aeroplan &ge;15%</button>
+              <button type="button" class="pill" data-strategy="cash-flip" aria-pressed="false">Cash + VX Flips</button>
+              <button type="button" class="pill" data-strategy="favorites" aria-pressed="false">&#9733; Favorites</button>
+            </div>
+
+            <select id="region-select" class="sort-select" aria-label="Filter by region">
+              <option value="all">All Regions</option>
+            </select>
+          </div>
+
+          <div class="controls-row">
+            <div id="month-pills" class="pill-group" role="group" aria-label="Filter by ideal travel month">
+              <button type="button" class="pill is-active" data-month="all" aria-pressed="true">All Months</button>
+              <button type="button" class="pill" data-month="May" aria-pressed="false">May</button>
+              <button type="button" class="pill" data-month="Jun" aria-pressed="false">Jun</button>
+              <button type="button" class="pill" data-month="Jul" aria-pressed="false">Jul</button>
+              <button type="button" class="pill" data-month="Aug" aria-pressed="false">Aug</button>
+              <button type="button" class="pill" data-month="Sep" aria-pressed="false">Sep</button>
+              <button type="button" class="pill" data-month="Oct" aria-pressed="false">Oct</button>
+              <button type="button" class="pill" data-month="Nov" aria-pressed="false">Nov</button>
+              <button type="button" class="pill" data-month="Dec" aria-pressed="false">Dec</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="results-meta">
+          <span id="results-count">Loading destinations&hellip;</span>
+          <button type="button" id="reset-filters-btn" class="btn btn-ghost btn-sm" hidden>Reset Filters</button>
+        </div>
+
+        <div id="dest-grid" class="dest-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="calendar" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">May &ndash; December 2027</p>
+            <h2 class="section-title">Seasonality &amp; Value Heatmap</h2>
+            <p class="section-desc">Click any month header to filter the Explorer above to destinations with Peak Value or Good conditions that month. Click any destination row to inspect its playbook.</p>
+          </div>
+        </div>
+        <div class="heatmap-legend" aria-label="Heatmap status legend">
+          <span class="badge hm-peak">Peak Value</span>
+          <span class="badge hm-good">Good</span>
+          <span class="badge hm-caution">Caution</span>
+          <span class="badge hm-avoid">Avoid</span>
+        </div>
+        <div id="heatmap-wrap" class="heatmap-wrap"></div>
+      </div>
+    </section>
+
+    <section id="tools" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">2027 Intelligence Hub</p>
+            <h2 class="section-title">Transfer Bonuses, Devaluations &amp; Search Stack</h2>
+            <p class="section-desc">Projected transfer bonus windows, confirmed 2026&ndash;2027 chart landmines to avoid, and the zero-bloat award search stack.</p>
+          </div>
+        </div>
+
+        <div class="intel-tabs" role="tablist" aria-label="2027 intelligence sections">
+          <button type="button" role="tab" class="is-active" id="tab-bonuses" data-intel-tab="bonuses" aria-selected="true" aria-controls="panel-bonuses">Projected Transfer Bonuses</button>
+          <button type="button" role="tab" id="tab-devals" data-intel-tab="devals" aria-selected="false" aria-controls="panel-devals">2026/2027 Devaluations</button>
+          <button type="button" role="tab" id="tab-tools" data-intel-tab="tools" aria-selected="false" aria-controls="panel-tools">Search Tools Stack</button>
+        </div>
+
+        <div id="panel-bonuses" class="intel-panel" role="tabpanel" aria-labelledby="tab-bonuses">
+          <div id="bonus-grid" class="bonus-grid"></div>
+        </div>
+        <div id="panel-devals" class="intel-panel" role="tabpanel" aria-labelledby="tab-devals" hidden>
+          <div id="deval-grid" class="deval-grid"></div>
+        </div>
+        <div id="panel-tools" class="intel-panel" role="tabpanel" aria-labelledby="tab-tools" hidden>
+          <div id="tools-wrap"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="checklist" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Execution Roadmap</p>
+            <h2 class="section-title">2027 Action Checklist</h2>
+            <p class="section-desc">Check items off as you execute &mdash; progress persists automatically in your browser. Prioritize immediate account setups so transfer partner links clear before booking windows open.</p>
+          </div>
+        </div>
+        <div id="checklist-wrap" class="checklist-wrap"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p id="footer-meta">2027 Optimal Points &amp; Airfare Guide &middot; Live cash baselines verified Dec 31, 2026 &middot; Nonstop or 1-stop from IAD / DCA / BWI.</p>
+      <div class="footer-actions">
+        <a href="/" class="btn btn-ghost btn-sm">&larr; ericconnelly.me</a>
+        <button type="button" id="print-guide-btn" class="btn btn-ghost btn-sm">Print Guide</button>
+      </div>
+    </div>
+  </footer>
+
+  <aside id="compare-dock" class="compare-dock" aria-label="Pinned destinations comparison bar" hidden>
+    <div class="compare-dock-inner">
+      <strong id="compare-dock-count">Compare (0 / 3)</strong>
+      <div id="compare-chips" class="compare-chips"></div>
+      <div class="compare-dock-actions">
+        <button type="button" id="open-compare-btn" class="btn btn-primary btn-sm">Compare Side-by-Side</button>
+        <button type="button" id="clear-compare-btn" class="btn btn-ghost btn-sm">Clear</button>
+      </div>
+    </div>
+  </aside>
+
+  <div id="detail-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="detail-modal-title" hidden>
+    <div class="modal-sheet" tabindex="-1" id="detail-modal-sheet"></div>
+  </div>
+
+  <div id="compare-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="compare-modal-title" hidden>
+    <div class="modal-sheet" tabindex="-1" id="compare-modal-sheet"></div>
+  </div>
+</body>
+</html>

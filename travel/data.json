@@ -1,0 +1,2260 @@
+{
+  "meta": {
+    "title": "2027 Optimal Points & Airfare Guide",
+    "subtitle": "19 Global Destinations Ranked from Local DC Airports (IAD / DCA / BWI) — Live Cash Baselines, Award Sweet Spots, USD FX Power & Visa Rules for 2 Adults",
+    "updated": "2026-12-31",
+    "targetWindow": "May 2027 – December 2027",
+    "party": "2 Adults (US/CA Dual Citizen + Partner w/ BR Passport & US Green Card)",
+    "originAirports": ["IAD", "DCA", "BWI"],
+    "routingRule": "Nonstop or 1-stop only from local DC airports",
+    "heroPhoto": {
+      "src": "travel/media/hero.jpg?v=1",
+      "fallbackUrl": "https://images.unsplash.com/photo-1759675795062-a657fcb278b1?auto=format&fit=crop&w=1600&h=900&q=85",
+      "alt": "Dramatic snow-capped coastal peaks illuminated by golden sunrise light above a deep blue sea",
+      "credit": "Unsplash Contributor (Unsplash License)",
+      "creditUrl": "https://unsplash.com/license"
+    }
+  },
+  "defaultWallet": {
+    "ur": 110000,
+    "c1": 110000,
+    "mr": 25000,
+    "aeroplan": 70000,
+    "vxCredit": 300,
+    "acCredit": 100,
+    "rioReserveC1": 78000,
+    "springEarnBank": 72000,
+    "toggles": {
+      "rioReserve": {
+        "label": "Reserve 78k C1 for Jan trip",
+        "deltaC1": -78000,
+        "defaultOn": true
+      },
+      "springEarn": {
+        "label": "Add +72k Spring Organic Earn",
+        "deltaUr": 36000,
+        "deltaC1": 36000,
+        "defaultOn": true
+      }
+    },
+    "cardPerks": [
+      {
+        "id": "csp",
+        "name": "Chase Sapphire Preferred",
+        "currency": "ur",
+        "tag": "1:1 Avios, Aeroplan, United, Virgin, Flying Blue (Hyatt 4:3)"
+      },
+      {
+        "id": "vx",
+        "name": "Capital One Venture X",
+        "currency": "c1",
+        "tag": "$300 Annual Travel Credit + 10k Anniversary Miles + 1¢ Purchase Eraser"
+      },
+      {
+        "id": "amex-gold",
+        "name": "Amex Gold",
+        "currency": "mr",
+        "tag": "Free amex.point.me Award Search + 1:1 Aeroplan, Avios, Virgin, Flying Blue"
+      },
+      {
+        "id": "chase-aeroplan",
+        "name": "Chase Aeroplan Card",
+        "currency": "aeroplan",
+        "tag": "Permanent 25K Status + ≥15% Off AC Metal + Free 1st Bags + $50 H1/$50 H2 Credits"
+      }
+    ]
+  },
+  "topPlays": [
+    {
+      "id": "ireland",
+      "category": "economy-king",
+      "categoryLabel": "Economy Value King",
+      "title": "Ireland Nonstop (IAD–DUB)",
+      "headline": "52,000 Avios + $240 for 2 RT",
+      "bonusHeadline": "43,334 Chase UR w/ projected Mar 20% Avios bonus",
+      "cpp": "2.4¢–3.0¢/pt",
+      "window": "Sep–Nov or May 1–12",
+      "summary": "Aer Lingus off-peak nonstop includes free 23 kg checked bags and US CBP Preclearance at DUB versus $1,420–$1,515 Basic nonstop live cash."
+    },
+    {
+      "id": "alaska",
+      "category": "economy-king",
+      "categoryLabel": "Economy Value King",
+      "title": "Alaska Nonstop (IAD–ANC) & Hawaii via Finnair",
+      "headline": "60,000 Miles + $22.40 for 2 RT",
+      "bonusHeadline": "90k First Class (3.1¢–4.2¢) · Hawaii 60k Finnair Avios",
+      "cpp": "2.55¢–4.2¢/pt",
+      "window": "May 27–Jun 5 · Aug 28–Sep 8",
+      "summary": "Turkish Miles&Smiles on United IAD–ANC nonstop crushes $1,552 live cash; Finnair Plus books AA to Hawaii for 60k Avios Econ / 152k Lie-Flat J + $22.40.",
+      "secondaryIds": ["hawaii"]
+    },
+    {
+      "id": "spain",
+      "category": "business-steal",
+      "categoryLabel": "Lie-Flat Business Steal",
+      "title": "Spain Nonstop Split-Cabin Lie-Flat (IAD–MAD)",
+      "headline": "113k Avios Split J/Y · 162k Full RT J",
+      "bonusHeadline": "94,167 Chase UR Split J/Y w/ projected Mar 20% bonus",
+      "cpp": "3.09¢+/pt",
+      "window": "May 5–26 · Sep 20–Oct 31",
+      "summary": "Overnight eastbound Iberia A321XLR Lie-Flat Business plus daytime Economy return fits inside Chase UR alone and leaves points for boutique hotels."
+    },
+    {
+      "id": "portugal",
+      "category": "business-steal",
+      "categoryLabel": "Lie-Flat Business Steal",
+      "title": "Portugal + Morocco 2-in-1 / Chile Lie-Flat J",
+      "headline": "240k–250k Aeroplan Lie-Flat J ($0 YQ)",
+      "bonusHeadline": "New IAD–OPO nonstop · Copa MAX 9 Dreams to SCL",
+      "cpp": "2.3¢–2.8¢/pt",
+      "window": "May/Oct (PT+MA) · Nov–Dec (CL)",
+      "summary": "TAP IAD–LIS[stop]–CMN stays ≤4,000 mi (250k J w/ multi-day Lisbon stopover), or fly Copa MAX 9 Lie-Flat IAD–PTY–SCL into Chile's +45.6% FX windfall.",
+      "secondaryIds": ["morocco", "chile-patagonia"]
+    },
+    {
+      "id": "banff",
+      "category": "aeroplan-showcase",
+      "categoryLabel": "Aeroplan ≥15% Showcase",
+      "title": "Banff Larches, Quebec Foliage & Tokyo 1-Stop",
+      "headline": "27.2k–42.5k Canada · 153k Tokyo Floor",
+      "bonusHeadline": "Burns locked Aeroplan + $50–$100 AC credits + free bags",
+      "cpp": "1.52¢–4.5¢/pt",
+      "window": "Sep 16–23 (YYC) · Oct 1–9 (QC)",
+      "summary": "Cardholder ≥15% off Air Canada metal plus free checked bags and AC statement credits unlock peak-value redemptions on Sep Banff, Oct Quebec, and May/Oct Tokyo.",
+      "secondaryIds": ["montreal-quebec", "japan"]
+    },
+    {
+      "id": "costa-rica",
+      "category": "cash-flip",
+      "categoryLabel": "Cash + $300 VX Flip",
+      "title": "Early Banff ($688), Costa Rica ($714) & Cartagena ($715)",
+      "headline": "$388–$415 Net for 2 RT after $300 VX",
+      "bonusHeadline": "$194–$208/pp net · Earn 5x portal miles",
+      "cpp": "Save pts for 3¢+",
+      "window": "Jun 11–18 (YYC) · May 20–27 (SJO)",
+      "summary": "Deploy the resetting March $300 Venture X Travel Credit on sub-$720 live Americas fares instead of burning transferable points below 1.1¢/pt.",
+      "secondaryIds": ["banff", "colombia"]
+    },
+    {
+      "id": "thailand",
+      "category": "cash-flip",
+      "categoryLabel": "Cash + $300 VX Flip",
+      "title": "Long-Haul Cash Arbitrage (MAD, OPO, BKK, ICN, CPT)",
+      "headline": "$650–$1,949 Net after $300 VX Credit",
+      "bonusHeadline": "Beats 0.5¢–0.98¢ Economy awards every time",
+      "cpp": "Cash Crushes Y",
+      "window": "May & Oct–Nov 2027",
+      "summary": "Live cash fares to Madrid ($950), Porto nonstop ($1,150), Bangkok ($1,835), Seoul ($1,945), and Cape Town ($2,249) crush standard Economy award rates.",
+      "secondaryIds": ["spain", "portugal", "south-korea", "south-africa"]
+    }
+  ],
+  "destinations": [
+    {
+      "id": "spain",
+      "rank": 1,
+      "isDarkHorse": false,
+      "name": "Spain",
+      "country": "Spain",
+      "region": "Europe",
+      "airports": ["MAD", "SVQ", "BCN"],
+      "tier": "S",
+      "isFavorite": true,
+      "photo": {
+        "src": "travel/media/spain.jpg?v=1",
+        "fallbackUrl": "https://images.unsplash.com/photo-1573611030146-ff6916c398fa?auto=format&fit=crop&w=1200&h=800&q=80",
+        "alt": "Plaza de España in Seville showing ornate brick towers, tiled bridge, and calm canal under a bright blue sky",
+        "credit": "Unsplash Contributor (Unsplash License)",
+        "creditUrl": "https://unsplash.com/license"
+      },
+      "verdictType": "business-steal",
+      "verdictLabel": "Lie-Flat Split-Cabin",
+      "verdictSummary": "Book Iberia A321XLR nonstop Split-Cabin (113k Avios) or Full RT Business (162k Avios) with points; pay Cash + $300 VX only if grabbing sub-$1,050 1-stop Economy.",
+      "sweetSpotWindows": "May 5–26 or Sep 20–Oct 31",
+      "operatingDaysNote": "Iberia IAD–MAD drops to Tue / Thu / Sun ONLY from late Oct through March.",
+      "months": {
+        "May": { "status": "peak-value", "tip": "Off-peak Avios, warm Andalusia weather, $950–$1,032 live 1-stop cash." },
+        "Jun": { "status": "good", "tip": "Early June good before peak Avios pricing & summer heat spike." },
+        "Jul": { "status": "avoid", "tip": "Peak Avios chart, scorching 100°F+ Seville/Madrid heat, high hotel rates." },
+        "Aug": { "status": "avoid", "tip": "Peak Avios pricing, extreme inland heat, August local closures." },
+        "Sep": { "status": "peak-value", "tip": "Late Sep (20+) returns to off-peak Avios with golden autumn weather." },
+        "Oct": { "status": "peak-value", "tip": "Prime off-peak Iberia Avios & mild temps; watch late-Oct Tue/Thu/Sun cut." },
+        "Nov": { "status": "good", "tip": "Off-peak Avios & low crowds, but Iberia IAD–MAD flies Tue/Thu/Sun only." },
+        "Dec": { "status": "caution", "tip": "Tue/Thu/Sun nonstop schedule; mid-Dec onward flips to peak holiday pricing." }
+      },
+      "routing": {
+        "primary": "Iberia IAD–MAD Nonstop (A321XLR) or TAP 1-stop via LIS",
+        "stops": 0,
+        "localAirport": "IAD",
+        "badge": "Nonstop IAD (A321XLR)"
+      },
+      "liveCash": {
+        "lowTotal": 950,
+        "highTotal": 1716,
+        "display": "$950–$1,032 1-stop · $1,437–$1,716 IB Nonstop",
+        "carrierNote": "TAP 1-stop $950 (May 6–12) / $1,032 (May 11–20); Iberia/UA Nonstop $1,437–$1,716",
+        "windowLabel": "May & Oct 2027",
+        "checkedDate": "2026-12-31"
+      },
+      "points": {
+        "economy": {
+          "pts": 64000,
+          "taxes": 460,
+          "program": "Iberia Club Off-Peak Avios",
+          "bankSources": ["ur", "mr", "c1"],
+          "cpp": 1.96,
+          "cppDisplay": "1.53¢–1.96¢ vs NS (0.89¢ vs 1-stop)",
+          "summary": "64,000 Avios + ~$460 taxes for 2 RT nonstop IAD–MAD (drops to 53,334 UR w/ projected Mar 20% Avios bonus).",
+          "bonusNote": "Projected Mar 2027 Chase 20% Avios bonus cuts cost to 53.3k UR."
+        },
+        "business": {
+          "pts": 162000,
+          "taxes": 500,
+          "program": "Iberia Club Off-Peak Avios",
+          "bankSources": ["ur", "mr", "c1"],
+          "cpp": 3.09,
+          "cppDisplay": "3.09¢+ Lie-Flat J",
+          "summary": "162,000 Avios + ~$500 taxes for 2 RT Lie-Flat A321XLR Business (135k UR w/ projected Mar 20% bonus).",
+          "bonusNote": "Projected Mar 2027 Chase 20% Avios bonus drops full RT J to 135k UR."
+        },
+        "recommendedCabin": "split",
+        "splitOption": {
+          "pts": 113000,
+          "taxes": 480,
+          "label": "Split-Cabin Hack (Overnight J Out / Daytime Y Back)",
+          "summary": "81k Avios eastbound Lie-Flat Business + 32k Avios daytime Economy return = 113,000 Avios + ~$480 (94,167 UR w/ Mar 20% bonus!)."
+        }
+      },
+      "fx": {
+        "currency": "EUR",
+        "rate": "0.948",
+        "vs2019Pct": 6.2,
+        "label": "+6.2% USD vs 2019",
+        "dailyCost2Pax": "$250–$360/day",
+        "isTrap": false
+      },
+      "visa": {
+        "status": "visa-free",
+        "badge": "Visa-Free 90d (Watch ETIAS)",
+        "details": "Both US/CA and Brazilian passports enter Schengen visa-free for up to 90 days in any 180-day period.",
+        "watchouts": "Watch Q2 2027 EU ETIAS launch (€20 online authorization per adult before departure)."
+      },
+      "transferPaths": [
+        "Chase UR (1:1) or Amex MR (1:1) directly into Iberia Club (instant once account is active).",
+        "Capital One Miles (1:1) → British Airways Executive Club → Combine My Avios → Iberia Club (requires both accounts ≥30 days old — open Jan 1 to clear by Feb 1!).",
+        "Verify exact Iberia off-peak dates before transferring; Iberia awards are strict on cancellation/change fees."
+      ],
+      "watchouts": [
+        "Iberia IAD–MAD drops to Tue / Thu / Sun ONLY from late October through March.",
+        "Both BA and Iberia accounts must be ≥30 days old with identical name/DOB/email to move Capital One Avios via BA→Iberia.",
+        "Barcelona peak hotel/tourist fees inflate daily costs — pair Madrid with Seville/Granada/Lisbon for stronger value."
+      ],
+      "links": {
+        "googleFlights": "https://www.google.com/travel/flights?q=Flights+to+MAD+from+IAD+roundtrip",
+        "awardSearch": "https://amex.point.me",
+        "airlineDirect": "https://www.iberia.com"
+      }
+    },
+    {
+      "id": "portugal",
+      "rank": 2,
+      "isDarkHorse": false,
+      "name": "Portugal",
+      "country": "Portugal",
+      "region": "Europe",
+      "airports": ["LIS", "OPO"],
+      "tier": "S",
+      "isFavorite": true,
+      "photo": {
+        "src": "travel/media/portugal.jpg?v=1",
+        "fallbackUrl": "https://images.unsplash.com/photo-1555881400-74d7acaacd8b?auto=format&fit=crop&w=1200&h=800&q=80",
+        "alt": "Colorful historic Ribeira waterfront houses and traditional rabelo boats on the Douro River in Porto, Portugal",
+        "credit": "Unsplash Contributor (Unsplash License)",
+        "creditUrl": "https://unsplash.com/license"
+      },
+      "verdictType": "business-steal",
+      "verdictLabel": "New IAD–OPO NS · 240k J",
+      "verdictSummary": "Pay Cash + $300 VX for May Economy ($850 net on the new TAP IAD–OPO nonstop!) or burn 240k Aeroplan ($0 YQ) for Lie-Flat open-jaw LIS/OPO Business.",
+      "sweetSpotWindows": "May 4–26 or Sep 10–Oct 26",
+      "operatingDaysNote": "NEW TAP IAD–OPO (Porto) nonstop launches March 30, 2027 (3x/week on A321LR); IAD–LIS runs daily.",
+      "months": {
+        "May": { "status": "peak-value", "tip": "New IAD–OPO nonstop $1,150 live cash ($850 net w/ VX); lush Douro Valley." },
+        "Jun": { "status": "good", "tip": "Lisbon Santo António festivals & warm beaches; cash rises mid-June." },
+        "Jul": { "status": "caution", "tip": "Peak European summer crowds & hotel surges in Lisbon/Algarve." },
+        "Aug": { "status": "avoid", "tip": "Highest crowds, hottest interior temps, scarce partner J space." },
+        "Sep": { "status": "peak-value", "tip": "Douro grape harvest, warm ocean, strong Aeroplan 240k J value." },
+        "Oct": { "status": "peak-value", "tip": "Mild 70°F weather; cash spikes to $2,066 NS making Aeroplan J shine." },
+        "Nov": { "status": "good", "tip": "Quiet, rainy spells in Porto, strong hotel bargains." },
+        "Dec": { "status": "caution", "tip": "Shorter days & winter Atlantic rain; holiday fare surges late Dec." }
+      },
+      "routing": {
+        "primary": "TAP Air Portugal IAD–LIS or NEW IAD–OPO Nonstop (A321LR)",
+        "stops": 0,
+        "localAirport": "IAD",
+        "badge": "Nonstop IAD (LIS & NEW OPO)"
+      },
+      "liveCash": {
+        "lowTotal": 1150,
+        "highTotal": 2066,
+        "display": "$1,150 OPO NS · $1,232 LIS NS (May) / $1,505–$2,066 (Oct)",
+        "carrierNote": "May 7–13 TAP IAD–OPO Nonstop $1,150; May 11–20 TAP IAD–LIS NS $1,232; Oct LIS NS $2,066",
+        "windowLabel": "May & Oct 2027",
+        "checkedDate": "2026-12-31"
+      },
+      "points": {
+        "economy": {
+          "pts": 130000,
+          "taxes": 260,
+          "program": "Aeroplan Fixed Partner (TAP ≤4,000 mi)",
+          "bankSources": ["aeroplan", "ur", "c1", "mr"],
+          "cpp": 0.68,
+          "cppDisplay": "0.68¢ May / 1.35¢ Oct NS",
+          "summary": "130,000 Aeroplan + ~$260 ($0 YQ) — skip in May when cash is $1,150; fair value only if Oct nonstop exceeds $2,000.",
+          "bonusNote": "Aeroplan dropped ≤4,000 mi Atlantic Y to 32.5k OW, but May cash still beats it."
+        },
+        "business": {
+          "pts": 240000,
+          "taxes": 320,
+          "program": "Aeroplan Fixed Partner (TAP ≤4,000 mi)",
+          "bankSources": ["aeroplan", "ur", "c1", "mr"],
+          "cpp": 2.35,
+          "cppDisplay": "2.3¢+ Lie-Flat J ($0 YQ)",
+          "summary": "240,000 Aeroplan + ~$320 ($0 YQ) for 2 RT Lie-Flat A321LR J; book open-jaw IAD→LIS // OPO→IAD or add Morocco (+10k stopover = 250k)!",
+          "bonusNote": "Projected Apr 2027 Chase 20% Aeroplan bonus lowers bank transfer requirement by 20%."
+        },
+        "recommendedCabin": "business",
+        "splitOption": null
+      },
+      "fx": {
+        "currency": "EUR",
+        "rate": "0.948",
+        "vs2019Pct": 6.2,
+        "label": "+6.2% USD vs 2019",
+        "dailyCost2Pax": "$210–$310/day",
+        "isTrap": false
+      },
+      "visa": {
+        "status": "visa-free",
+        "badge": "Visa-Free 90d (Watch ETIAS)",
+        "details": "Both US/CA and Brazilian passports enter Portugal/Schengen visa-free for 90 days.",
+        "watchouts": "Watch Q2 2027 EU ETIAS launch (€20 online authorization per adult)."
+      },
+      "transferPaths": [
+        "Combine existing Aeroplan balance with Chase UR (1:1), Capital One (1:1), or Amex MR (1:1) → Air Canada Aeroplan.",
+        "Search open-jaw IAD→LIS // OPO→IAD (both ≤4,000 mi fixed band = 60k OW J, $0 YQ) to eliminate backtracking.",
+        "Or combine Portugal + Morocco via IAD–LIS[stopover]–CMN (3,967 mi total — stays ≤4,000 mi!) for 250,000 Aeroplan RT Lie-Flat J."
+      ],
+      "watchouts": [
+        "Never burn 130k Aeroplan Economy in May when TAP nonstop cash is $1,150 ($850 net after $300 Venture X credit!).",
+        "NEW TAP IAD–OPO launches March 30, 2027 (3x/wk) — align return days with operating schedule.",
+        "TAP A321LR has staggered 'throne' single seats and paired seats; inspect seat map on AeroLOPA before selecting."
+      ],
+      "links": {
+        "googleFlights": "https://www.google.com/travel/flights?q=Flights+to+OPO+from+IAD+roundtrip",
+        "awardSearch": "https://www.aircanada.com/aeroplan",
+        "airlineDirect": "https://www.flytap.com"
+      }
+    },
+    {
+      "id": "ireland",
+      "rank": 3,
+      "isDarkHorse": false,
+      "name": "Ireland",
+      "country": "Ireland",
+      "region": "Europe",
+      "airports": ["DUB"],
+      "tier": "S",
+      "isFavorite": false,
+      "photo": {
+        "src": "travel/media/ireland.jpg?v=1",
+        "fallbackUrl": "https://images.unsplash.com/photo-1535479804851-93f60320e644?auto=format&fit=crop&w=1200&h=800&q=80",
+        "alt": "Lush green Cliffs of Moher rising sheer above the Atlantic Ocean in County Clare, Ireland",
+        "credit": "Leighton Smith (@pioneermedia) / Unsplash (Unsplash License)",
+        "creditUrl": "https://unsplash.com/license"
+      },
+      "verdictType": "points-win",
+      "verdictLabel": "★ #1 Europe Econ Points",
+      "verdictSummary": "52,000 off-peak Avios (+$240) for 2 RT nonstop with free 23 kg checked bags and US CBP Preclearance delivers 2.43¢–3.03¢/pt while preserving 80%+ of your points.",
+      "sweetSpotWindows": "Sep 1–16, Sep 19–30, ALL Oct/Nov (or May 1–6 / May 9–12)",
+      "operatingDaysNote": "WARNING: Aer Lingus 2027 May 13–31 is PEAK (jumps 52k → 80k)! Target Oct/Nov or Sep 1–16/19–30.",
+      "months": {
+        "May": { "status": "caution", "tip": "ONLY May 1–6 & 9–12 are off-peak (52k); May 13–31 is PEAK (80k)!" },
+        "Jun": { "status": "avoid", "tip": "Peak Avios chart (80k Y) and peak hotel rates." },
+        "Jul": { "status": "avoid", "tip": "Peak Avios chart and busiest Wild Atlantic Way crowds." },
+        "Aug": { "status": "avoid", "tip": "Peak Avios pricing and high rental car/lodging costs." },
+        "Sep": { "status": "peak-value", "tip": "Off-peak Sep 1–16 & 19–30 (52k Avios) with crisp green coastal weather." },
+        "Oct": { "status": "peak-value", "tip": "ALL of Oct is off-peak (52k Avios / 43.3k w/ bonus) vs $1,515 cash!" },
+        "Nov": { "status": "peak-value", "tip": "ALL of Nov is off-peak (52k Avios) — ideal European gateway + €50 hop." },
+        "Dec": { "status": "caution", "tip": "Early Dec off-peak, mid-to-late Dec flips to peak holiday pricing." }
+      },
+      "routing": {
+        "primary": "Aer Lingus IAD–DUB Nonstop (with US CBP Preclearance at DUB)",
+        "stops": 0,
+        "localAirport": "IAD",
+        "badge": "Nonstop IAD + US Preclearance"
+      },
+      "liveCash": {
+        "lowTotal": 1241,
+        "highTotal": 1515,
+        "display": "$1,420–$1,515 Nonstop ($1,241–$1,492 1-stop)",
+        "carrierNote": "Aer Lingus/UA Basic nonstop $1,420–$1,515 (~$1,720–$1,815 Main w/ checked bags)",
+        "windowLabel": "May & Oct 2027",
+        "checkedDate": "2026-12-31"
+      },
+      "points": {
+        "economy": {
+          "pts": 52000,
+          "taxes": 240,
+          "program": "Aer Lingus AerClub Off-Peak Avios",
+          "bankSources": ["ur", "mr", "c1"],
+          "cpp": 2.75,
+          "cppDisplay": "2.43¢–3.03¢ (incl. 23kg bags)",
+          "summary": "52,000 Avios + ~$240 total for 2 RT nonstop (43,334 Chase UR during projected Mar 2027 20% Avios bonus!), including free 23 kg checked bags.",
+          "bonusNote": "Projected Mar 2027 Chase 20% Avios bonus drops cost to 43.3k UR total!"
+        },
+        "business": {
+          "pts": 200000,
+          "taxes": 370,
+          "program": "Aer Lingus AerClub Off-Peak Avios",
+          "bankSources": ["ur", "mr", "c1"],
+          "cpp": 2.1,
+          "cppDisplay": "~2.1¢ Lie-Flat J",
+          "summary": "200,000 Avios + ~$370 for 2 RT Lie-Flat Business (good, though Iberia 113k Split / 162k Full J beats it on points).",
+          "bonusNote": "166.7k Chase UR with projected Mar 20% Avios bonus."
+        },
+        "recommendedCabin": "economy",
+        "splitOption": null
+      },
+      "fx": {
+        "currency": "EUR",
+        "rate": "0.948",
+        "vs2019Pct": 6.2,
+        "label": "+6.2% USD vs 2019",
+        "dailyCost2Pax": "$260–$360/day",
+        "isTrap": false
+      },
+      "visa": {
+        "status": "visa-free",
+        "badge": "Visa-Free 90d (No ETIAS)",
+        "details": "Ireland is non-Schengen and visa-free for 90 days for both US/CA and Brazilian passports (no EU ETIAS required).",
+        "watchouts": "Avoid connecting via UK/LHR or crossing into Northern Ireland unless obtaining the £20 UK ETA."
+      },
+      "transferPaths": [
+        "Chase UR (1:1) → Aer Lingus AerClub directly (or via BA → Avios.com).",
+        "Capital One (1:1) or Amex MR (1:1) → British Airways → Transfer to AerClub via avios.com.",
+        "Always book on aerlingus.com (NOT ba.com) to avoid British Airways carrier surcharge bloat."
+      ],
+      "watchouts": [
+        "Aer Lingus 2027 off-peak calendar trap: May 13–31 is PEAK (80k instead of 52k) — book Oct/Nov, Sep 1–16/19–30, or May 1–12 only!",
+        "Avoid routing back through London Heathrow (UK APD + £20 UK ETA); DUB gives seamless US CBP Preclearance.",
+        "Pair Dublin with €50–€90 Ryanair/Aer Lingus hops to Portugal, Spain, Italy, or Poland on separate cash tickets."
+      ],
+      "links": {
+        "googleFlights": "https://www.google.com/travel/flights?q=Flights+to+DUB+from+IAD+roundtrip",
+        "awardSearch": "https://amex.point.me",
+        "airlineDirect": "https://www.aerlingus.com"
+      }
+    },
+    {
+      "id": "japan",
+      "rank": 4,
+      "isDarkHorse": false,
+      "name": "Japan",
+      "country": "Japan",
+      "region": "Asia",
+      "airports": ["HND", "NRT", "CTS", "KIX"],
+      "tier": "S",
+      "isFavorite": true,
+      "photo": {
+        "src": "travel/media/japan.jpg?v=1",
+        "fallbackUrl": "https://images.unsplash.com/photo-1528164344705-47542687000d?auto=format&fit=crop&w=1200&h=800&q=80",
+        "alt": "Iconic five-story Chureito Pagoda overlooking Fujiyoshida with snow-capped Mount Fuji glowing at twilight",
+        "credit": "Unsplash Contributor (Unsplash License)",
+        "creditUrl": "https://unsplash.com/license"
+      },
+      "verdictType": "aeroplan-15",
+      "verdictLabel": "Aeroplan ≥15% + #1 FX",
+      "verdictSummary": "Burn locked Aeroplan on 100% Air Canada 1-stop (~153k floor + ~$240 net) or snag Virgin→ANA Business w/ Feb 30% bonus — NEVER book Virgin→ANA Economy after Jan 1 YQ hike!",
+      "sweetSpotWindows": "May 11–25 (post-Golden Week) or Oct 12–Nov 19 (autumn foliage)",
+      "operatingDaysNote": "ANA IAD–HND flies daily nonstop; AC DCA–YYZ–HND/NRT runs daily 1-stop with US Preclearance at YYZ. No Silver Week in 2027!",
+      "months": {
+        "May": { "status": "peak-value", "tip": "May 11–25 dodges Golden Week; crisp greenery & strong AC 153k floor." },
+        "Jun": { "status": "caution", "tip": "Tsuyu rainy season begins mid-June across Honshu (Hokkaido stays dry)." },
+        "Jul": { "status": "avoid", "tip": "Hot, humid summer & high transpacific cash/award pricing." },
+        "Aug": { "status": "avoid", "tip": "Oppressive humidity, typhoon risk, Obon holiday crowds." },
+        "Sep": { "status": "caution", "tip": "Late-summer heat & peak typhoon season; eases late Sep." },
+        "Oct": { "status": "peak-value", "tip": "Prime autumn weather, zero Silver Week in 2027, $2,494–$3,263 cash." },
+        "Nov": { "status": "peak-value", "tip": "Peak Kyoto/Tokyo koyo autumn foliage (book hotels early; +49% FX!)." },
+        "Dec": { "status": "good", "tip": "Early Dec crisp & sunny; late Dec holiday fares surge." }
+      },
+      "routing": {
+        "primary": "AC DCA–YYZ–HND/NRT 1-Stop (US Preclearance) or ANA IAD–HND Nonstop",
+        "stops": 1,
+        "localAirport": "IAD/DCA",
+        "badge": "1-Stop DCA (YYZ) / NS IAD"
+      },
+      "liveCash": {
+        "lowTotal": 2379,
+        "highTotal": 3263,
+        "display": "$2,379–$2,571 1-stop · $3,253–$3,263 ANA/UA Nonstop",
+        "carrierNote": "May: $2,571 AC / $3,253 NS · Oct: $2,379 EVA / $2,494 AC / $3,263 NS",
+        "windowLabel": "May & Oct 2027",
+        "checkedDate": "2026-12-31"
+      },
+      "points": {
+        "economy": {
+          "pts": 153000,
+          "taxes": 240,
+          "program": "Aeroplan 100% AC Post-15% Floor",
+          "bankSources": ["aeroplan", "ur", "c1", "mr"],
+          "cpp": 1.52,
+          "cppDisplay": "1.52¢–1.97¢ (AC 15%-off)",
+          "summary": "~153k floor (187k median) + ~$240 net (after $50 AC credit) + free 1st bags + YYZ Preclearance; or ANA via Aeroplan 200k Y (+$260, $0 YQ; +10k Sapporo/Osaka stopover!).",
+          "bonusNote": "Stacks with Chase Aeroplan ≥15% AC discount & projected Apr 20% Chase UR bonus."
+        },
+        "business": {
+          "pts": 240000,
+          "taxes": 1908,
+          "program": "Virgin → ANA IAD–HND Nonstop J",
+          "bankSources": ["ur", "c1", "mr"],
+          "cpp": 3.15,
+          "cppDisplay": "2.75¢–3.56¢ (high YQ)",
+          "summary": "240k Virgin pts (185k w/ projected Feb 30% bonus) + ~$1,908 post-Jan 1 YQ for nonstop 787 Lie-Flat; OR Aeroplan ANA 340k J + ~$260 ($0 YQ).",
+          "bonusNote": "Projected Feb 2027 Chase 30%–40% Virgin bonus drops bank points to ~172k–185k."
+        },
+        "recommendedCabin": "economy",
+        "splitOption": null
+      },
+      "fx": {
+        "currency": "JPY",
+        "rate": "162.4",
+        "vs2019Pct": 49.0,
+        "label": "+49.0% USD — #1 Global FX!",
+        "dailyCost2Pax": "$210–$310/day",
+        "isTrap": false
+      },
+      "visa": {
+        "status": "visa-free",
+        "badge": "Visa-Free 90d (BR e-Passport)",
+        "details": "Both US/CA and Brazilian passports enjoy 90-day visa-free entry (Brazil waiver extended through Sep 29, 2029).",
+        "watchouts": "MANDATORY: Partner's Brazilian passport MUST have the ICAO biometric e-Passport chip to qualify for the visa waiver."
+      },
+      "transferPaths": [
+        "Economy Stretch: Log into aircanada.com (to unlock ≥15% cardholder discount), confirm DCA–YYZ–HND/NRT floor (~153k), then top up Aeroplan via UR/C1/MR.",
+        "Zero-YQ 2-in-1: Book ANA via Aeroplan IAD–HND[stopover]–CTS (Sapporo, 7,273 mi) or KIX/ITM for 210k Y / 350k J + ~$280 ($0 YQ).",
+        "Nonstop J Unicorn: Confirm ANA I-class saver on united.com, call Virgin Atlantic to hold 2 seats, then transfer UR/C1/MR (ideally during Feb 30% bonus)."
+      ],
+      "watchouts": [
+        "CRITICAL: ANA fuel surcharges hike Jan 1, 2027 to $452 OW ($1,808 YQ / ~$1,908 total for 2 RT) — NEVER book Virgin→ANA Economy!",
+        "Aeroplan bans >24h stopovers inside US/Canada (stopovers must be in Japan, e.g., Tokyo + Sapporo/Osaka ≤7,500 mi).",
+        "CSP→Hyatt is 4:3; at 162.4 JPY/USD, pay cash ($120–$165/nt) or Venture X credit for boutique hotels (Mitsui Garden, Dormy Inn, Candeo) instead of burning Hyatt points."
+      ],
+      "links": {
+        "googleFlights": "https://www.google.com/travel/flights?q=Flights+to+TYO+from+WAS+roundtrip",
+        "awardSearch": "https://www.aircanada.com/aeroplan",
+        "airlineDirect": "https://www.ana.co.jp/en/us/"
+      }
+    },
+    {
+      "id": "south-korea",
+      "rank": 5,
+      "isDarkHorse": false,
+      "name": "South Korea",
+      "country": "South Korea",
+      "region": "Asia",
+      "airports": ["ICN"],
+      "tier": "B",
+      "isFavorite": false,
+      "photo": {
+        "src": "travel/media/south-korea.jpg?v=1",
+        "fallbackUrl": "https://images.unsplash.com/photo-1768006378015-2cb810dbeb90?auto=format&fit=crop&w=1200&h=800&q=80",
+        "alt": "Gyeongbokgung Palace rooftops surrounded by warm autumn trees beneath Bugaksan Mountain in Seoul, South Korea",
+        "credit": "zero take / Unsplash (Unsplash License)",
+        "creditUrl": "https://unsplash.com/license"
+      },
+      "verdictType": "cash-flip",
+      "verdictLabel": "Air Premia Cash + VX",
+      "verdictSummary": "Buy Air Premia IAD–ICN nonstop promos ($1,400–$1,945 cash) with the $300 Venture X credit; use Virgin→Korean Air (148k Y) only if cash exceeds $2,200.",
+      "sweetSpotWindows": "May 11–25 or Oct 12–Nov 8",
+      "operatingDaysNote": "Air Premia flies IAD–ICN nonstop 4x/week (note: Oct 2027 schedule files closer to departure); Korean Air flies daily nonstop.",
+      "months": {
+        "May": { "status": "peak-value", "tip": "Dry spring weather & $1,930–$1,945 live Air Premia nonstop cash." },
+        "Jun": { "status": "good", "tip": "Warm early June before late-month monsoon rains arrive." },
+        "Jul": { "status": "avoid", "tip": "Jangma monsoon season, heavy rain, humid summer fares." },
+        "Aug": { "status": "avoid", "tip": "Peak heat, humidity, and summer holiday pricing." },
+        "Sep": { "status": "caution", "tip": "Dodge Chuseok (Sep 14–16) when trains & domestic hotels sell out." },
+        "Oct": { "status": "peak-value", "tip": "Oct 12+ dodges Chinese Golden Week (Oct 1–7); crisp autumn foliage." },
+        "Nov": { "status": "peak-value", "tip": "Early Nov peak Seoul maple colors & $1,906 1-stop cash." },
+        "Dec": { "status": "caution", "tip": "Freezing winter temps, though Seoul cafes & skiing are lively." }
+      },
+      "routing": {
+        "primary": "Air Premia IAD–ICN Nonstop (4x/wk) or Korean Air NS / AC DCA–YYZ–ICN",
+        "stops": 0,
+        "localAirport": "IAD",
+        "badge": "Nonstop IAD (Air Premia / KE)"
+      },
+      "liveCash": {
+        "lowTotal": 1906,
+        "highTotal": 2812,
+        "display": "$1,930–$1,945 Air Premia NS · $1,906 QR 1-stop · $2,812 KE NS",
+        "carrierNote": "Air Premia nonstop $1,930–$1,945 live (often drops to $1,400–$1,800 on flash promos); KE nonstop $2,812–$3,507",
+        "windowLabel": "May & Oct 2027",
+        "checkedDate": "2026-12-31"
+      },
+      "points": {
+        "economy": {
+          "pts": 148000,
+          "taxes": 500,
+          "program": "Virgin → Korean Air NS (≤7,000 mi)",
+          "bankSources": ["ur", "c1", "mr"],
+          "cpp": 0.98,
+          "cppDisplay": "0.98¢ vs AP / 1.56¢ vs KE NS",
+          "summary": "148k Virgin pts (114k w/ projected Feb 30% bonus) + ~$500 for KE nonstop, or ~153k AC 1-stop post-15% + ~$240 net.",
+          "bonusNote": "Projected Feb 2027 30% Virgin bonus cuts KE nonstop to 114k bank pts (~2.03¢ vs KE cash)."
+        },
+        "business": null,
+        "recommendedCabin": "cash",
+        "splitOption": null
+      },
+      "fx": {
+        "currency": "KRW",
+        "rate": "1,330",
+        "vs2019Pct": 14.1,
+        "label": "+14.1% USD vs 2019",
+        "dailyCost2Pax": "$200–$290/day",
+        "isTrap": false
+      },
+      "visa": {
+        "status": "online-eta",
+        "badge": "Visa-Free + $8 K-ETA",
+        "details": "Visa-free 90 days for both passports, with mandatory online K-ETA (~$8) required for Brazilian passport holders.",
+        "watchouts": "Apply for K-ETA at least 72 hours before departure (confirm whether US temporary K-ETA exemption still applies in 2027)."
+      },
+      "transferPaths": [
+        "Preferred Cash Flip: Watch Air Premia flash promos ($1,400–$1,800 for 2) and deploy $300 Venture X Travel Credit + Purchase Eraser.",
+        "Points Backup (if cash >$2,200): Transfer Chase UR / C1 / Amex MR → Virgin Atlantic (IAD–ICN is 6,943 mi, staying inside the ≤7,000-mi band = 37k OW Y).",
+        "Aeroplan Backup: 100% AC metal DCA–YYZ–ICN post-15% floor (~153k + ~$240 net + free bags)."
+      ],
+      "watchouts": [
+        "Dodge Chuseok (Sep 14–16, 2027) and Chinese Golden Week (Oct 1–7, 2027) for calmer palaces and lower hotel prices.",
+        "Air Premia's fall schedule publishes later than legacy carriers — check directly on airpremia.com for Oct/Nov promos.",
+        "Verify Korean Air blackout dates before transferring to Virgin Atlantic."
+      ],
+      "links": {
+        "googleFlights": "https://www.google.com/travel/flights?q=Flights+to+ICN+from+IAD+roundtrip",
+        "awardSearch": "https://amex.point.me",
+        "airlineDirect": "https://www.airpremia.com"
+      }
+    },
+    {
+      "id": "bali",
+      "rank": 6,
+      "isDarkHorse": false,
+      "name": "Bali, Indonesia",
+      "country": "Indonesia",
+      "region": "Asia",
+      "airports": ["DPS"],
+      "tier": "B",
+      "isFavorite": false,
+      "photo": {
+        "src": "travel/media/bali.jpg?v=1",
+        "fallbackUrl": "https://images.unsplash.com/photo-1555400038-63f5ba517a47?auto=format&fit=crop&w=1200&h=800&q=80",
+        "alt": "Lush green Tegallalang rice terraces and palm trees bathed in morning light near Ubud, Bali, Indonesia",
+        "credit": "Unsplash Contributor (Unsplash License)",
+        "creditUrl": "https://unsplash.com/license"
+      },
+      "verdictType": "cash-flip",
+      "verdictLabel": "Cash + VX (#2 Global FX)",
+      "verdictSummary": "Pay Cash + $300 VX ($2,112 net on Qatar 1-stop) in Economy and splurge on private villas with +30.5% USD FX; burn points only for Qsuite or a Tokyo+Bali 2-in-1.",
+      "sweetSpotWindows": "May 6–28 or Sep 8–Oct 25 (prime dry season)",
+      "operatingDaysNote": "Qatar IAD–DOH–DPS and EVA IAD–TPE–DPS run daily 1-stop; Taipei airside transit <24h is visa-free.",
+      "months": {
+        "May": { "status": "peak-value", "tip": "Dry season starts, lush post-rain rice terraces, $2,412 live Qatar cash." },
+        "Jun": { "status": "good", "tip": "Sunny dry weather; Australian winter school crowds build late June." },
+        "Jul": { "status": "caution", "tip": "Dry weather but peak European/Australian crowds & Canggu/Ubud traffic." },
+        "Aug": { "status": "caution", "tip": "Peak tourist season with highest villa rates." },
+        "Sep": { "status": "peak-value", "tip": "Prime dry season, thinning crowds, strong villa deals ($130–$190/day)." },
+        "Oct": { "status": "peak-value", "tip": "Warm shoulder season before monsoon; great Qsuite & cash value." },
+        "Nov": { "status": "caution", "tip": "Wet season ramps up with afternoon tropical downpours ($2,469 Etihad)." },
+        "Dec": { "status": "avoid", "tip": "Heavy monsoon rains and holiday surge pricing." }
+      },
+      "routing": {
+        "primary": "Qatar IAD–DOH–DPS 1-Stop or EVA Air IAD–TPE–DPS 1-Stop",
+        "stops": 1,
+        "localAirport": "IAD",
+        "badge": "1-Stop IAD (DOH / TPE)"
+      },
+      "liveCash": {
+        "lowTotal": 2412,
+        "highTotal": 2559,
+        "display": "$2,412 Qatar · $2,469 Etihad · $2,559 Emirates (1-stop)",
+        "carrierNote": "May: $2,412 Qatar / $2,559 Emirates · Nov: $2,469 Etihad / $2,520 Qatar",
+        "windowLabel": "May & Nov 2027",
+        "checkedDate": "2026-12-31"
+      },
+      "points": {
+        "economy": {
+          "pts": 190000,
+          "taxes": 575,
+          "program": "Qatar Privilege Club Off-Peak Avios",
+          "bankSources": ["ur", "c1", "mr"],
+          "cpp": 0.97,
+          "cppDisplay": "0.97¢ (1.26¢ w/ 30% bonus)",
+          "summary": "190k Avios (146k w/ bonus) + ~$575 — weak CPP vs $2,412 live cash; pay cash + $300 VX instead.",
+          "bonusNote": "Aeroplan 2-in-1 Tokyo[stop]–Bali = 270k Y + ~$320 if combining two trips."
+        },
+        "business": {
+          "pts": 380000,
+          "taxes": 575,
+          "program": "Qatar Qsuite Off-Peak Avios",
+          "bankSources": ["ur", "c1", "mr"],
+          "cpp": 2.55,
+          "cppDisplay": "2.2¢–2.9¢ Qsuite",
+          "summary": "380k Avios (292k w/ 30% bonus) + ~$575 for 2 RT Qsuite; or Aeroplan Tokyo[stop]–Bali 420k J + ~$320 (requires Upside pool).",
+          "bonusNote": "Projected Mar 2027 Chase 20% Avios bonus drops Qsuite via BA→QR to ~317k UR."
+        },
+        "recommendedCabin": "cash",
+        "splitOption": null
+      },
+      "fx": {
+        "currency": "IDR",
+        "rate": "18,450",
+        "vs2019Pct": 30.5,
+        "label": "+30.5% USD — #2 Global FX!",
+        "dailyCost2Pax": "$130–$190/day",
+        "isTrap": false
+      },
+      "visa": {
+        "status": "visa-free",
+        "badge": "Visa-Free 30d (+$9 Bali Levy)",
+        "details": "Brazilian passport enters Indonesia visa-free for 30 days (US/CA uses 30-day e-VOA ~$35); pay IDR 150,000 (~$9) Bali tourist levy online.",
+        "watchouts": "EVA IAD–TPE–DPS airside transit <24h is visa-free for both passports (do not clear Taiwan immigration)."
+      },
+      "transferPaths": [
+        "Economy Cash Play: Book Qatar/Etihad 1-stop cash ($2,412 − $300 VX = $2,112 net) and save points for 3¢+ Business.",
+        "Qsuite Play: Link British Airways Executive Club ↔ Qatar Privilege Club (1:1 instant) and transfer UR/C1/MR during an Avios transfer bonus.",
+        "2-in-1 Play: Search Aeroplan IAD–HND[stopover]–DPS (ANA/EVA/SQ) for 270k Y / 420k J + ~$320 ($0 YQ)."
+      ],
+      "watchouts": [
+        "Qatar Flexi awards cost 2x Avios — strictly book off-peak Saver (95k OW J) or wait for space.",
+        "Remember Bali's mandatory IDR 150k (~$9) provincial tourist levy (Love Bali portal) + Indonesia e-CD customs form.",
+        "Do NOT book separate self-transfer tickets via Taipei (TPE) since clearing Taiwan immigration triggers visa rules."
+      ],
+      "links": {
+        "googleFlights": "https://www.google.com/travel/flights?q=Flights+to+DPS+from+IAD+roundtrip",
+        "awardSearch": "https://amex.point.me",
+        "airlineDirect": "https://www.qatarairways.com"
+      }
+    },
+    {
+      "id": "thailand",
+      "rank": 7,
+      "isDarkHorse": false,
+      "name": "Thailand",
+      "country": "Thailand",
+      "region": "Asia",
+      "airports": ["BKK"],
+      "tier": "B",
+      "isFavorite": false,
+      "photo": {
+        "src": "travel/media/thailand.jpg?v=1",
+        "fallbackUrl": "https://images.unsplash.com/photo-1676220022985-f8de09546464?auto=format&fit=crop&w=1200&h=800&q=80",
+        "alt": "Traditional wooden longtail boat gliding across emerald Andaman water between towering limestone cliffs in Southern Thailand",
+        "credit": "Unsplash Contributor (Unsplash License)",
+        "creditUrl": "https://unsplash.com/license"
+      },
+      "verdictType": "cash-flip",
+      "verdictLabel": "Cash + VX Crushes Y",
+      "verdictSummary": "Cash + $300 VX ($1,535–$1,665 net on Qatar 1-stop) crushes 0.68¢–0.74¢ Economy awards; reserve points strictly for Business Class (~289k AC winter floor or Qsuite).",
+      "sweetSpotWindows": "Nov 5–20 or Dec 1–12 (dry season)",
+      "operatingDaysNote": "Air Canada YVR–BKK is SUSPENDED May 7–Oct 30, 2027 (resumes Oct 31, and requires 2 stops from DC since IAD–YVR is suspended).",
+      "months": {
+        "May": { "status": "good", "tip": "Hot/early-monsoon shoulder, but $1,835 live Qatar cash ($1,535 net w/ VX)!" },
+        "Jun": { "status": "caution", "tip": "Southwest monsoon brings rain to Phuket/Krabi (Koh Samui stays drier)." },
+        "Jul": { "status": "caution", "tip": "Rainy season on Andaman coast; Gulf islands okay." },
+        "Aug": { "status": "avoid", "tip": "Heavy monsoon rain in Bangkok/Chiang Mai/Andaman." },
+        "Sep": { "status": "avoid", "tip": "Wettest month of the year across most of Thailand." },
+        "Oct": { "status": "caution", "tip": "Late monsoon tapering off; AC YVR–BKK still suspended until Oct 31." },
+        "Nov": { "status": "peak-value", "tip": "Dry season begins, Loy Krathong lanterns, $1,965 live Qatar 1-stop!" },
+        "Dec": { "status": "peak-value", "tip": "Dec 1–12 peak blue-sky weather before Christmas fare spike." }
+      },
+      "routing": {
+        "primary": "Qatar IAD–DOH–BKK 1-Stop (or Turkish IST / Emirates DXB 1-Stop)",
+        "stops": 1,
+        "localAirport": "IAD",
+        "badge": "1-Stop IAD (DOH / IST)"
+      },
+      "liveCash": {
+        "lowTotal": 1835,
+        "highTotal": 1998,
+        "display": "$1,835 May QR · $1,965 Nov QR · $1,998 Nov TK (1-stop)",
+        "carrierNote": "May: $1,835 Qatar ($1,838 Korean Air deal) · Nov: $1,965 Qatar / $1,998 Turkish 1-stop",
+        "windowLabel": "May & Nov 2027",
+        "checkedDate": "2026-12-31"
+      },
+      "points": {
+        "economy": {
+          "pts": 190000,
+          "taxes": 550,
+          "program": "Qatar Privilege Club Off-Peak Avios",
+          "bankSources": ["ur", "c1", "mr"],
+          "cpp": 0.74,
+          "cppDisplay": "0.68¢–0.74¢ ❌ (Cash wins)",
+          "summary": "190k Avios + ~$550 delivers <0.75¢/pt vs $1,835–$1,965 cash — always pay Cash + $300 VX in Economy.",
+          "bonusNote": "Nov–Dec 2-stop AC metal floor ~170k post-15% + ~$270 still loses to $1,965 1-stop cash."
+        },
+        "business": {
+          "pts": 289000,
+          "taxes": 270,
+          "program": "Aeroplan 100% AC Post-15% (Nov–Dec 2-Stop)",
+          "bankSources": ["aeroplan", "ur", "c1", "mr"],
+          "cpp": 2.67,
+          "cppDisplay": "2.67¢ AC J (or Qsuite 380k)",
+          "summary": "Nov–Dec AC DCA–YYZ–YVR–BKK post-15% floor ~289k J + ~$270 net (2 stops), or Qatar Qsuite 1-stop 380k Avios + ~$550.",
+          "bonusNote": "Stacks with Chase Aeroplan ≥15% AC discount + $50 H2 credit."
+        },
+        "recommendedCabin": "cash",
+        "splitOption": null
+      },
+      "fx": {
+        "currency": "THB",
+        "rate": "33.96",
+        "vs2019Pct": 9.4,
+        "label": "+9.4% USD vs 2019",
+        "dailyCost2Pax": "$140–$200/day",
+        "isTrap": false
+      },
+      "visa": {
+        "status": "visa-free",
+        "badge": "Visa-Free 90d (+Free TDAC)",
+        "details": "Visa-free entry for both passports (90d Brazil / 60d US/CA).",
+        "watchouts": "Complete Thailand's free online TDAC (Thailand Digital Arrival Card) within 72 hours prior to arrival."
+      },
+      "transferPaths": [
+        "Best Play (Cash): Book Qatar or Turkish 1-stop via Capital One Travel ($1,835–$1,965 − $300 VX = $1,535–$1,665 net) and earn 5x miles.",
+        "Optional Winter Business: Search aircanada.com logged in for Nov–Dec DCA–YYZ–YVR–BKK post-15% Lie-Flat J (~289k floor), or BA→Qatar Qsuite (380k)."
+      ],
+      "watchouts": [
+        "Air Canada YVR–BKK is SUSPENDED May 7–Oct 30, 2027 (resumes Oct 31).",
+        "Because AC IAD–YVR nonstop is suspended, any all-AC routing from DC to BKK requires 2 stops (YYZ + YVR).",
+        "Check Doha (DOH) layover duration on the cheapest $1,835 Qatar fare (11h layover vs 4h50m for $209 more)."
+      ],
+      "links": {
+        "googleFlights": "https://www.google.com/travel/flights?q=Flights+to+BKK+from+IAD+roundtrip",
+        "awardSearch": "https://amex.point.me",
+        "airlineDirect": "https://www.qatarairways.com"
+      }
+    },
+    {
+      "id": "banff",
+      "rank": 8,
+      "isDarkHorse": false,
+      "name": "Banff / Canadian Rockies",
+      "country": "Canada",
+      "region": "North America",
+      "airports": ["YYC"],
+      "tier": "A",
+      "isFavorite": true,
+      "photo": {
+        "src": "travel/media/banff.jpg?v=1",
+        "fallbackUrl": "https://images.unsplash.com/photo-1503614472-8c93d56e92ce?auto=format&fit=crop&w=1200&h=800&q=80",
+        "alt": "Calm turquoise waters of Moraine Lake reflecting the rugged Valley of the Ten Peaks in Banff National Park, Canada",
+        "credit": "John Lee / Unsplash (Unsplash License)",
+        "creditUrl": "https://unsplash.com/license"
+      },
+      "verdictType": "aeroplan-15",
+      "verdictLabel": "Aeroplan ≥15% Showcase",
+      "verdictSummary": "Pay Cash + $300 VX in June ($388 net for 2!), then unleash locked Aeroplan in Sept Golden Larches (42.5k floor Y / 85k 787 J vs $1,344–$1,801 live cash)!",
+      "sweetSpotWindows": "Jun 10–25 (Moraine thawed) or Sep 15–Oct 4 (Golden Larches)",
+      "operatingDaysNote": "AC DCA–YYZ/YUL/YOW–YYC runs daily year-round; United IAD–YYC seasonal nonstop runs Jun 24–Sep 22 only.",
+      "months": {
+        "May": { "status": "caution", "tip": "Moraine Lake road closed until ~Jun 1; lakes still frozen." },
+        "Jun": { "status": "peak-value", "tip": "Jun 11–18 live $688 AC cash ($388 net w/ VX!) + Moraine Lake thawed!" },
+        "Jul": { "status": "caution", "tip": "Peak Banff hotel surge ($450–$600/nt) and packed trails." },
+        "Aug": { "status": "caution", "tip": "Peak summer crowds, high lodge prices, occasional wildfire smoke." },
+        "Sep": { "status": "peak-value", "tip": "Sep 15–30 Golden Larches! Live cash $1,344–$1,801 → Aeroplan 42.5k–85k shines!" },
+        "Oct": { "status": "good", "tip": "Early Oct (1–4) tail end of larches; Moraine closes mid-Oct." },
+        "Nov": { "status": "caution", "tip": "Early winter transition, limited hiking, ski season just opening." },
+        "Dec": { "status": "good", "tip": "Winter ski wonderland (Sunshine/Lake Louise), holiday fare spikes." }
+      },
+      "routing": {
+        "primary": "Air Canada DCA–YYZ/YUL/YOW–YYC 1-Stop (Daily Year-Round)",
+        "stops": 1,
+        "localAirport": "DCA",
+        "badge": "1-Stop DCA (AC 787 J option)"
+      },
+      "liveCash": {
+        "lowTotal": 688,
+        "highTotal": 1817,
+        "display": "$688 Jun 11–18 AC · $1,344–$1,817 Sep 16–23",
+        "carrierNote": "Jun 11–18: $688 AC via YOW · Sep 16–23: $1,344 AA/DL / $1,801–$1,817 AC",
+        "windowLabel": "Jun & Sep 2027",
+        "checkedDate": "2026-12-31"
+      },
+      "points": {
+        "economy": {
+          "pts": 42500,
+          "taxes": 90,
+          "program": "Aeroplan 100% AC Post-15% Floor",
+          "bankSources": ["aeroplan", "ur", "c1", "mr"],
+          "cpp": 3.05,
+          "cppDisplay": "1.74¢–3.8¢ in Sep (Cash in Jun!)",
+          "summary": "42.5k floor (74.8k median) + $0–$90 net (after $50–$100 AC credits + free 1st bags) vs $1,344–$1,801 Sep cash!",
+          "bonusNote": "Burns locked Aeroplan balance + stacks Chase Aeroplan ≥15% AC discount."
+        },
+        "business": {
+          "pts": 85000,
+          "taxes": 90,
+          "program": "Aeroplan AC 787 Lie-Flat Post-15%",
+          "bankSources": ["aeroplan", "ur", "c1", "mr"],
+          "cpp": 3.8,
+          "cppDisplay": "3.0¢–3.8¢ (YYZ–YYC 787 Lie-Flat)",
+          "summary": "85k post-15% floor + $0–$90 net for 2 RT including widebody 787 Signature Lie-Flat on YYZ–YYC + Maple Leaf Lounge.",
+          "bonusNote": "Check YYZ–YYC flight equipment on aircanada.com to guarantee 787/A330 lie-flat."
+        },
+        "recommendedCabin": "economy",
+        "splitOption": null
+      },
+      "fx": {
+        "currency": "CAD",
+        "rate": "1.44",
+        "vs2019Pct": 8.5,
+        "label": "+8.5% USD vs 2019",
+        "dailyCost2Pax": "$350–$550/day (summer hotels)",
+        "isTrap": false
+      },
+      "visa": {
+        "status": "visa-free",
+        "badge": "Visa- & eTA-EXEMPT (US I-551)",
+        "details": "Canadian passport enters directly; partner with Brazilian passport + physical unexpired US Green Card (Form I-551) is completely Visa- AND eTA-exempt (rule since Apr 26, 2022).",
+        "watchouts": "MUST carry the physical unexpired US Green Card alongside the Brazilian passport at airport check-in."
+      },
+      "transferPaths": [
+        "June Trip ($688 cash): Book via Capital One Travel ($688 − $300 VX = $388 net for 2!) and save Aeroplan points.",
+        "September Larches ($1,344–$1,801 cash): Log into aircanada.com to apply ≥15% cardholder discount + free bags + $50 H2 AC credit (uses locked Aeroplan balance first!).",
+        "Bonus: Schedule a YYZ NEXUS interview during the Toronto connection."
+      ],
+      "watchouts": [
+        "CRITICAL: Private cars are banned year-round at Moraine Lake — book Parks Canada shuttles the morning reservations open (April 15, 2027)!",
+        "Summer Banff/Canmore hotels run $350–$550/night — offset lodging with Venture X credit or Points Boost.",
+        "United IAD–YYC seasonal nonstop runs Jun 24–Sep 22 only; Air Canada 1-stop from DCA operates daily."
+      ],
+      "links": {
+        "googleFlights": "https://www.google.com/travel/flights?q=Flights+to+YYC+from+DCA+roundtrip",
+        "awardSearch": "https://www.aircanada.com/aeroplan",
+        "airlineDirect": "https://www.aircanada.com"
+      }
+    },
+    {
+      "id": "alaska",
+      "rank": 9,
+      "isDarkHorse": false,
+      "name": "Alaska",
+      "country": "United States",
+      "region": "North America",
+      "airports": ["ANC"],
+      "tier": "A",
+      "isFavorite": false,
+      "photo": {
+        "src": "travel/media/alaska.jpg?v=1",
+        "fallbackUrl": "https://images.unsplash.com/photo-1565073182887-6bcefbe225b1?auto=format&fit=crop&w=1200&h=800&q=80",
+        "alt": "Snow-capped Denali massif towering above sweeping green Alaskan tundra under crisp blue skies",
+        "credit": "Unsplash Contributor (Unsplash License)",
+        "creditUrl": "https://unsplash.com/license"
+      },
+      "verdictType": "points-win",
+      "verdictLabel": "★ Top Domestic Points Play",
+      "verdictSummary": "Transfer 60k Capital One Miles to Turkish Miles&Smiles (+$22.40) for United IAD–ANC nonstop Economy (2.55¢/pt) or 90k First Class (3.1¢–4.2¢/pt)!",
+      "sweetSpotWindows": "May 27–Jun 5 or Aug 28–Sep 7/8",
+      "operatingDaysNote": "United IAD–ANC seasonal daily nonstop (737 MAX 8) operates May 27–Sep 8, 2027. Dodge Memorial Day Fri & Labor Day Mon to unlock X/I Saver space!",
+      "months": {
+        "May": { "status": "peak-value", "tip": "UA IAD–ANC nonstop launches May 27; long daylight & 60k Turkish saver space!" },
+        "Jun": { "status": "peak-value", "tip": "Early June (1–5) prime saver value; midnight sun & Kenai Fjords open." },
+        "Jul": { "status": "caution", "tip": "Peak summer lodging/rental car surge; UA X/I saver space scarce." },
+        "Aug": { "status": "good", "tip": "Late Aug (28+) sees tundra autumn colors & reopening saver space." },
+        "Sep": { "status": "peak-value", "tip": "Sep 1–8 golden Denali tundra & northern lights before UA nonstop ends Sep 8." },
+        "Oct": { "status": "avoid", "tip": "UA nonstop ended; parks/lodges closed for winter." },
+        "Nov": { "status": "avoid", "tip": "Deep winter dark; 1-stop routing only." },
+        "Dec": { "status": "caution", "tip": "Northern lights trips possible via 1-stop, but sub-zero winter travel." }
+      },
+      "routing": {
+        "primary": "United IAD–ANC Nonstop (737 MAX 8, Daily May 27–Sep 8)",
+        "stops": 0,
+        "localAirport": "IAD",
+        "badge": "Nonstop IAD (Seasonal)"
+      },
+      "liveCash": {
+        "lowTotal": 1552,
+        "highTotal": 1620,
+        "display": "$1,552 UA Nonstop · $1,620 DL 1-stop",
+        "carrierNote": "May 28–Jun 6: $1,552 United Nonstop (7h 44m) / $1,620 Delta 1-stop via MSP",
+        "windowLabel": "May–Jun 2027",
+        "checkedDate": "2026-12-31"
+      },
+      "points": {
+        "economy": {
+          "pts": 60000,
+          "taxes": 22,
+          "program": "Turkish Miles&Smiles (on UA Saver)",
+          "bankSources": ["c1"],
+          "cpp": 2.55,
+          "cppDisplay": "2.55¢ Nonstop Y",
+          "summary": "60,000 Capital One Miles → Turkish + $22.40 for 2 RT nonstop (15k OW each); Avianca LifeMiles backup 50k–60k + ~$122.",
+          "bonusNote": "Avoid United's own dynamic pricing (often 183k+ UR for the same flights!)."
+        },
+        "business": {
+          "pts": 90000,
+          "taxes": 22,
+          "program": "Turkish Miles&Smiles (UA Domestic First)",
+          "bankSources": ["c1"],
+          "cpp": 3.6,
+          "cppDisplay": "3.1¢–4.2¢ First Class",
+          "summary": "90,000 Capital One Miles → Turkish + $22.40 for 2 RT Domestic First on the 7h 44m nonstop (22.5k OW each)!",
+          "bonusNote": "Only 15k more miles per person than Economy — phenomenal value if I-class Saver opens."
+        },
+        "recommendedCabin": "economy",
+        "splitOption": null
+      },
+      "fx": {
+        "currency": "USD",
+        "rate": "1.00",
+        "vs2019Pct": 0.0,
+        "label": "US Domestic (USD)",
+        "dailyCost2Pax": "$280–$420/day",
+        "isTrap": false
+      },
+      "visa": {
+        "status": "domestic",
+        "badge": "US Domestic (Zero Visa)",
+        "details": "US domestic flight — standard REAL ID or passport only; zero international entry or customs formalities.",
+        "watchouts": "None — completely visa-free domestic US travel."
+      },
+      "transferPaths": [
+        "Verify pure public United X (Economy) or I (First) Saver space on united.com using a non-cardholder account (ensuring you don't see UA cardholder-only XN inventory).",
+        "Confirm space shows under Star Alliance Award Search on turkishairlines.com (or via Turkish ticket office email/phone).",
+        "Transfer Capital One Miles (1:1, usually ~24h or instant) to Turkish Miles&Smiles and ticket immediately ($22.40 total taxes)."
+      ],
+      "watchouts": [
+        "While Turkish devalued Hawaii to 25k OW, continental US including Alaska IAD–ANC SURVIVED at 15k Y / 22.5k First!",
+        "Dodge Memorial Day Fri (May 28) & Labor Day Mon (Sep 6) — shifting by 1–2 days unlocks United X/I Saver space.",
+        "Book Alaska rental cars & Denali/Seward lodges early — summer ground costs run $280–$420/day."
+      ],
+      "links": {
+        "googleFlights": "https://www.google.com/travel/flights?q=Flights+to+ANC+from+IAD+roundtrip",
+        "awardSearch": "https://www.united.com/en/us/book-flight/united-reservations",
+        "airlineDirect": "https://www.turkishairlines.com"
+      }
+    },
+    {
+      "id": "hawaii",
+      "rank": 10,
+      "isDarkHorse": false,
+      "name": "Hawaii",
+      "country": "United States",
+      "region": "North America",
+      "airports": ["HNL", "OGG"],
+      "tier": "A",
+      "isFavorite": false,
+      "photo": {
+        "src": "travel/media/hawaii.jpg?v=1",
+        "fallbackUrl": "https://images.unsplash.com/photo-1505852679233-d9fd70aff56d?auto=format&fit=crop&w=1200&h=800&q=80",
+        "alt": "Dramatic emerald green mountain ridges meeting crystal-clear turquoise bays along the Hawaiian coastline",
+        "credit": "Unsplash Contributor (Unsplash License)",
+        "creditUrl": "https://unsplash.com/license"
+      },
+      "verdictType": "points-win",
+      "verdictLabel": "★ Finnair 60k Avios Sweet Spot",
+      "verdictSummary": "Redeem 60,000 Finnair Plus Avios (+$22.40) on American Airlines for 2.42¢–2.81¢/pt Economy (or 152k Lie-Flat J) — confirmed unchanged after Turkish's Hawaii hike!",
+      "sweetSpotWindows": "May 4–14 or Sep 14–24 (Tue–Fri, zero US holidays)",
+      "operatingDaysNote": "AA 1-stop runs daily from DCA/IAD via DFW/PHX/LAX; UA345 IAD–HNL nonstop (767) operates selectively.",
+      "months": {
+        "May": { "status": "peak-value", "tip": "May 4–14 sweet spot — dry trade winds, zero US holidays, 2.42¢+ Finnair CPP." },
+        "Jun": { "status": "caution", "tip": "Summer school vacation surge pushes AA saver space down." },
+        "Jul": { "status": "avoid", "tip": "Peak summer pricing on flights and Oahu/Maui resorts." },
+        "Aug": { "status": "caution", "tip": "Busy through mid-Aug; eases late August." },
+        "Sep": { "status": "peak-value", "tip": "Sep 14–24 calmest beaches, $1,710–$1,784 cash → 2.81¢ Finnair Avios win!" },
+        "Oct": { "status": "good", "tip": "Great shoulder weather & solid midweek saver availability." },
+        "Nov": { "status": "good", "tip": "Early Nov strong value; avoid Thanksgiving week surge." },
+        "Dec": { "status": "avoid", "tip": "Peak winter/Christmas demand and highest hotel rates." }
+      },
+      "routing": {
+        "primary": "AA 1-Stop (DCA/IAD–DFW/PHX/LAX) or UA IAD–HNL Nonstop (767)",
+        "stops": 1,
+        "localAirport": "IAD/DCA",
+        "badge": "1-Stop DCA/IAD (AA Flagship J)"
+      },
+      "liveCash": {
+        "lowTotal": 1474,
+        "highTotal": 1784,
+        "display": "$1,474–$1,527 May · $1,710–$1,784 Sep (1-stop)",
+        "carrierNote": "May: $1,474–$1,527 1-stop ($1,441 2-stop) · Sep: $1,710–$1,784 1-stop ($1,594 2-stop)",
+        "windowLabel": "May & Sep 2027",
+        "checkedDate": "2026-12-31"
+      },
+      "points": {
+        "economy": {
+          "pts": 60000,
+          "taxes": 22,
+          "program": "Finnair Plus Avios (on AA Saver)",
+          "bankSources": ["c1", "ur", "mr"],
+          "cpp": 2.62,
+          "cppDisplay": "2.42¢–2.81¢ (Unchanged!)",
+          "summary": "60,000 Avios + $22.40 total for 2 RT on AA (15k OW each); UA nonstop Saver backup 73.6k–100k UR.",
+          "bonusNote": "Projected Mar 2027 Chase 20% Avios bonus drops cost to 50k UR via BA→AY!"
+        },
+        "business": {
+          "pts": 152000,
+          "taxes": 22,
+          "program": "Finnair Plus Avios (AA Flagship Lie-Flat)",
+          "bankSources": ["c1", "ur", "mr"],
+          "cpp": 3.1,
+          "cppDisplay": "2.6¢–3.6¢ Lie-Flat J",
+          "summary": "152,000 Avios + $22.40 for 2 RT AA Flagship Lie-Flat Business via DFW/ORD/LAX (38k OW each).",
+          "bonusNote": "126.7k Chase UR with projected Mar 2027 20% BA Avios transfer bonus!"
+        },
+        "recommendedCabin": "economy",
+        "splitOption": null
+      },
+      "fx": {
+        "currency": "USD",
+        "rate": "1.00",
+        "vs2019Pct": 0.0,
+        "label": "US Domestic (USD)",
+        "dailyCost2Pax": "$320–$480/day",
+        "isTrap": false
+      },
+      "visa": {
+        "status": "domestic",
+        "badge": "US Domestic (Zero Visa)",
+        "details": "US domestic flight — no passport or visa required beyond standard TSA ID.",
+        "watchouts": "None — completely domestic US travel."
+      },
+      "transferPaths": [
+        "CRITICAL: Verify AA partner saver availability on ba.com or Qantas (NOT aa.com dynamic Web Specials!) before moving points.",
+        "Transfer Capital One (1:1 direct to Finnair Plus) OR Chase UR / Amex MR → British Airways → Link & transfer 1:1 instant to Finnair Plus.",
+        "Open Finnair live chat (or call) with exact AA flight numbers to ticket at 15k OW Econ / 38k OW Business + $5.60/seg."
+      ],
+      "watchouts": [
+        "SKIP Turkish Miles&Smiles for Hawaii — Turkish devalued Hawaii Economy to 25k OW (100k RT for 2).",
+        "aa.com low-mile Web Specials are NOT bookable by Finnair — always confirm on ba.com/Qantas first.",
+        "Only pay cash if a rare flash sale drops under $900 total for 2 adults."
+      ],
+      "links": {
+        "googleFlights": "https://www.google.com/travel/flights?q=Flights+to+HNL+from+WAS+roundtrip",
+        "awardSearch": "https://www.britishairways.com",
+        "airlineDirect": "https://www.finnair.com"
+      }
+    },
+    {
+      "id": "costa-rica",
+      "rank": 11,
+      "isDarkHorse": false,
+      "name": "Costa Rica",
+      "country": "Costa Rica",
+      "region": "Latin America & Caribbean",
+      "airports": ["SJO", "LIR"],
+      "tier": "B",
+      "isFavorite": true,
+      "photo": {
+        "src": "travel/media/costa-rica.jpg?v=1",
+        "fallbackUrl": "https://images.unsplash.com/photo-1745208746272-8d3b979d5f92?auto=format&fit=crop&w=1200&h=800&q=80",
+        "alt": "Arenal Volcano ringed by wispy white clouds rising over lush green tropical rainforest in Costa Rica",
+        "credit": "Unsplash Contributor (Unsplash License)",
+        "creditUrl": "https://unsplash.com/license"
+      },
+      "verdictType": "cash-flip",
+      "verdictLabel": "May Cash + VX · Dec Points",
+      "verdictSummary": "Pay Cash + $300 VX in May ($414 net for 2!) and save 40k–50k points for dry-season Dec 1–12 when cash doubles — watch Costa Rica's −22.5% USD FX trap!",
+      "sweetSpotWindows": "Dec 1–12 (dry season, pre-Xmas) or May 20–28 (green season)",
+      "operatingDaysNote": "UA IAD–SJO flies daily nonstop; UA IAD–LIR seasonal nonstop runs Dec 17–Jan 4 only! Dec Copa/UA awards open Jan 1–18, 2027.",
+      "months": {
+        "May": { "status": "peak-value", "tip": "May 20–27 live $714 cash ($414 net w/ VX!); lush green season w/ sunny mornings." },
+        "Jun": { "status": "good", "tip": "Green season; afternoon showers, fewer crowds, affordable airfare." },
+        "Jul": { "status": "good", "tip": "'Veranillo' (little dry season) mid-July with solid weather." },
+        "Aug": { "status": "caution", "tip": "Increasing Pacific afternoon rains; Caribbean coast stays drier." },
+        "Sep": { "status": "avoid", "tip": "Peak rainy season on Pacific/Arenal ($654–$714 fares but heavy rain)." },
+        "Oct": { "status": "avoid", "tip": "Wettest month on Pacific coast; muddy trails & frequent downpours." },
+        "Nov": { "status": "good", "tip": "Late Nov transition to dry season before holiday rates kick in." },
+        "Dec": { "status": "peak-value", "tip": "Dec 1–12 prime dry season! Cash hits $1.1k–$1.5k → 40k UA / 50k Aeroplan wins!" }
+      },
+      "routing": {
+        "primary": "UA IAD–SJO Nonstop (Daily) or Avianca SAL / Copa PTY 1-Stop",
+        "stops": 0,
+        "localAirport": "IAD",
+        "badge": "Nonstop IAD (SJO)"
+      },
+      "liveCash": {
+        "lowTotal": 654,
+        "highTotal": 733,
+        "display": "$714 May AV 1-stop / $733 UA · $654–$714 Sep–Nov",
+        "carrierNote": "May 20–27: $714 Avianca 1-stop / $733 UA Basic; Dec dry season typically $1,100–$1,500",
+        "windowLabel": "May & Fall 2027",
+        "checkedDate": "2026-12-31"
+      },
+      "points": {
+        "economy": {
+          "pts": 50000,
+          "taxes": 170,
+          "program": "Aeroplan Fixed (AV/Copa) or 40k–60k UA NS",
+          "bankSources": ["aeroplan", "ur", "c1", "mr"],
+          "cpp": 1.09,
+          "cppDisplay": "1.09¢ May (2.2¢+ in Dec!)",
+          "summary": "Aeroplan fixed 50k Y (+$170) or United Saver nonstop 40k–60k UR (+$105) — save for Dec 1–12 when cash doubles!",
+          "bonusNote": "Dec 1–12 awards open Jan 1–18, 2027 (330–337 days out)."
+        },
+        "business": {
+          "pts": 100000,
+          "taxes": 170,
+          "program": "Aeroplan Fixed Partner (AV/Copa)",
+          "bankSources": ["aeroplan", "ur", "c1", "mr"],
+          "cpp": 1.65,
+          "cppDisplay": "~1.65¢ (recliners)",
+          "summary": "100k Aeroplan + ~$170 for 2 RT regional Business (standard recliners on narrowbody — Economy is better value).",
+          "bonusNote": "Skip J unless booking rare widebody/MAX 9 Lie-Flat legs."
+        },
+        "recommendedCabin": "cash",
+        "splitOption": null
+      },
+      "fx": {
+        "currency": "CRC",
+        "rate": "445.8",
+        "vs2019Pct": -22.5,
+        "label": "−22.5% USD — #1 FX Trap!",
+        "dailyCost2Pax": "$260–$380/day",
+        "isTrap": true
+      },
+      "visa": {
+        "status": "visa-free",
+        "badge": "Visa-Free 180d (YF Exempt)",
+        "details": "Both US/CA and Brazilian passports enter visa-free for up to 180 days.",
+        "watchouts": "Yellow Fever certificate is EXEMPT when departing directly from the United States (verify no South America transit)."
+      },
+      "transferPaths": [
+        "May Trip ($714 live): Book via Capital One Travel ($714 − $300 VX = $414 net for 2 = $207/pp!).",
+        "Dec 1–12 Dry Season: Snipe United nonstop Saver (40k–60k Chase UR + $105) or Aeroplan Copa/Avianca (50k + $170) during Jan 7–18 schedule open."
+      ],
+      "watchouts": [
+        "FX TRAP: Costa Rican colón (CRC 445.8) gives −22.5% LESS USD purchasing power than 2019 — dining & excursions rival US prices ($260–$380/day).",
+        "United IAD–LIR (Liberia) nonstop operates Dec 17–Jan 4 ONLY; fly into SJO the rest of the year.",
+        "Avoid Basic Economy if checking bags — compare Avianca/UA carry-on rules before booking."
+      ],
+      "links": {
+        "googleFlights": "https://www.google.com/travel/flights?q=Flights+to+SJO+from+IAD+roundtrip",
+        "awardSearch": "https://www.united.com/en/us/book-flight/united-reservations",
+        "airlineDirect": "https://www.united.com"
+      }
+    },
+    {
+      "id": "peru",
+      "rank": 12,
+      "isDarkHorse": false,
+      "name": "Peru",
+      "country": "Peru",
+      "region": "Latin America & Caribbean",
+      "airports": ["LIM", "CUZ"],
+      "tier": "B",
+      "isFavorite": false,
+      "photo": {
+        "src": "travel/media/peru.jpg?v=1",
+        "fallbackUrl": "https://images.unsplash.com/photo-1529476488885-3159d45ab78b?auto=format&fit=crop&w=1200&h=800&q=80",
+        "alt": "Ancient stone terraces of Machu Picchu emerging from Andean mountain clouds with Huayna Picchu behind, Peru",
+        "credit": "Unsplash Contributor (Unsplash License)",
+        "creditUrl": "https://unsplash.com/license"
+      },
+      "verdictType": "cash-flip",
+      "verdictLabel": "Cash + VX for LIM",
+      "verdictSummary": "Pay Cash + $300 VX ($956 net for 2!) to Lima and buy cheap local Cusco hops; burn Aeroplan (120k–130k Y) ONLY if building a multi-day Bogotá + Cusco stopover.",
+      "sweetSpotWindows": "May 4–28 or Sep 8–Oct 20 (Andean dry season)",
+      "operatingDaysNote": "Avianca IAD–BOG–CUZ flies daily 1-stop (often <24h overnight BOG); UA/Copa fly daily 1-stop into LIM.",
+      "months": {
+        "May": { "status": "peak-value", "tip": "Andean dry season starts, emerald valleys, $1,256 live UA cash!" },
+        "Jun": { "status": "caution", "tip": "Dry weather, but dodge Inti Raymi peak (Jun 24) in Cusco." },
+        "Jul": { "status": "caution", "tip": "Peak crowds; dodge Peru Independence holidays (Jul 28–29)." },
+        "Aug": { "status": "good", "tip": "Clear sunny skies for Machu Picchu, busier trails." },
+        "Sep": { "status": "peak-value", "tip": "Sep 8+ sunny dry Andes, fewer tourists, $1,266 live cash!" },
+        "Oct": { "status": "peak-value", "tip": "Warm shoulder dry season through Oct 20 before rains start." },
+        "Nov": { "status": "caution", "tip": "Transitional afternoon showers begin in Sacred Valley." },
+        "Dec": { "status": "avoid", "tip": "Andean wet season ramps up; cloudier Machu Picchu mornings." }
+      },
+      "routing": {
+        "primary": "UA/Avianca IAD–IAH/BOG–LIM 1-Stop or Avianca IAD–BOG–CUZ 1-Stop",
+        "stops": 1,
+        "localAirport": "IAD",
+        "badge": "1-Stop IAD (IAH / BOG)"
+      },
+      "liveCash": {
+        "lowTotal": 1256,
+        "highTotal": 1306,
+        "display": "$1,256 May UA · $1,266 Sep UA ($1,269–$1,306 AV)",
+        "carrierNote": "May 15–24: $1,256 UA / $1,269 AV (LIM) · Sep 10–19: $1,266 UA / $1,306 AV",
+        "windowLabel": "May & Sep 2027",
+        "checkedDate": "2026-12-31"
+      },
+      "points": {
+        "economy": {
+          "pts": 120000,
+          "taxes": 190,
+          "program": "Aeroplan Fixed (IAD–BOG–CUZ)",
+          "bankSources": ["aeroplan", "ur", "c1", "mr"],
+          "cpp": 0.9,
+          "cppDisplay": "0.90¢ LIM / 1.1¢–1.4¢ CUZ+BOG",
+          "summary": "120k Aeroplan (+$190) directly into CUZ, or 130k w/ multi-day Bogotá stopover (LifeMiles backup 80k–112k).",
+          "bonusNote": "Skip points for LIM-only ($956 net cash w/ VX credit wins easily)."
+        },
+        "business": {
+          "pts": 200000,
+          "taxes": 190,
+          "program": "Aeroplan Fixed Partner (AV/Copa)",
+          "bankSources": ["aeroplan", "ur", "c1", "mr"],
+          "cpp": 1.6,
+          "cppDisplay": "~1.6¢ (verify Lie-Flat)",
+          "summary": "200k Aeroplan + ~$190 for 2 RT J (verify Avianca 787 / Copa MAX 9 Lie-Flat on long legs).",
+          "bonusNote": "Chile Copa MAX 9 J (240k) offers far stronger Lie-Flat value."
+        },
+        "recommendedCabin": "cash",
+        "splitOption": null
+      },
+      "fx": {
+        "currency": "PEN",
+        "rate": "3.51",
+        "vs2019Pct": 6.0,
+        "label": "+6.0% USD vs 2019",
+        "dailyCost2Pax": "$160–$240/day",
+        "isTrap": false
+      },
+      "visa": {
+        "status": "visa-free",
+        "badge": "Visa-Free 183d (Mercosur)",
+        "details": "Both US/CA and Brazilian (Mercosur) passports enter Peru visa-free for up to 183 days.",
+        "watchouts": "Book Machu Picchu Circuit 2 permits & PeruRail/Inca Rail tickets 3–4 months in advance."
+      },
+      "transferPaths": [
+        "Best Play (LIM Cash): Book $1,256–$1,266 UA/AV cash via Capital One Travel ($956 net after $300 VX!) + buy $80–$120 LATAM/SKY domestic Lima–Cusco hops.",
+        "2-in-1 Points Option: Transfer UR/C1/MR → Aeroplan (130k Y + ~$190) for IAD–BOG[multi-day stop]–CUZ on one ticket."
+      ],
+      "watchouts": [
+        "Dodge Cusco's Inti Raymi (June 24) and Peruvian Independence Day (July 28–29) when hotels & trains spike.",
+        "Machu Picchu Circuit 2 (classic panoramic terrace) sells out months ahead — lock permits right after airfare.",
+        "Allow 2 days in the Sacred Valley (lower elevation than Cusco) to acclimatize smoothly."
+      ],
+      "links": {
+        "googleFlights": "https://www.google.com/travel/flights?q=Flights+to+LIM+from+IAD+roundtrip",
+        "awardSearch": "https://www.aircanada.com/aeroplan",
+        "airlineDirect": "https://www.avianca.com"
+      }
+    },
+    {
+      "id": "chile-patagonia",
+      "rank": 13,
+      "isDarkHorse": false,
+      "name": "Chile / Patagonia",
+      "country": "Chile",
+      "region": "Latin America & Caribbean",
+      "airports": ["SCL", "PUQ"],
+      "tier": "S",
+      "isFavorite": false,
+      "photo": {
+        "src": "travel/media/chile-patagonia.jpg?v=1",
+        "fallbackUrl": "https://images.unsplash.com/photo-1715356758153-6d58ae44e8fe?auto=format&fit=crop&w=1200&h=800&q=80",
+        "alt": "Golden sunrise alpenglow illuminating the jagged granite peaks of Torres del Paine above a turquoise glacial lake in Patagonia, Chile",
+        "credit": "Unsplash Contributor (Unsplash License)",
+        "creditUrl": "https://unsplash.com/license"
+      },
+      "verdictType": "business-steal",
+      "verdictLabel": "240k Copa Lie-Flat + 46% FX",
+      "verdictSummary": "Redeem 240k Aeroplan ($0 YQ) for Copa MAX 9 'Dreams' Lie-Flat Business (or AC 787 ~204k post-15%) into Chile's +45.6% FX giant; pay Cash + $300 VX ($1,009 net) in Economy.",
+      "sweetSpotWindows": "Nov 2–23 or Dec 1–14 (O + W Circuits BOTH open Nov 1!)",
+      "operatingDaysNote": "BOOK IAD NOT BWI! Copa MAX 9 Dreams Lie-Flat operates IAD–PTY (CM444/443) + PTY–SCL (CM277/395/475/498). Dec awards open Jan 7–18, 2027.",
+      "months": {
+        "May": { "status": "avoid", "tip": "Patagonia winter — W/O refugios closed, short dark days." },
+        "Jun": { "status": "avoid", "tip": "Deep Austral winter in Torres del Paine." },
+        "Jul": { "status": "avoid", "tip": "Patagonia closed for trekking (Andes ski season near Santiago only)." },
+        "Aug": { "status": "avoid", "tip": "Winter closures across Patagonia." },
+        "Sep": { "status": "caution", "tip": "Spring shoulder; W Circuit partially opens but snow/wind persist." },
+        "Oct": { "status": "good", "tip": "W Circuit open with wildflowers; O Circuit stays closed until Nov 1." },
+        "Nov": { "status": "peak-value", "tip": "BOTH O + W Circuits open Nov 1! Long days, $1,309 cash or 240k Copa J!" },
+        "Dec": { "status": "peak-value", "tip": "Dec 1–14 prime Patagonia summer before Xmas rush (opens Jan 7–18!)." }
+      },
+      "routing": {
+        "primary": "Copa IAD–PTY–SCL 1-Stop (737 MAX 9 Dreams) or AC DCA–YYZ–SCL (787)",
+        "stops": 1,
+        "localAirport": "IAD/DCA",
+        "badge": "1-Stop IAD (MAX 9 Lie-Flat)"
+      },
+      "liveCash": {
+        "lowTotal": 1309,
+        "highTotal": 1463,
+        "display": "$1,309 AV · $1,438 Copa · $1,463 UA (Nov 1-stop)",
+        "carrierNote": "Nov 12–22: $1,309 Avianca (BOG) / $1,438 Copa (PTY) / $1,463 UA (IAH) — 2 adults RT",
+        "windowLabel": "Nov 2027",
+        "checkedDate": "2026-12-31"
+      },
+      "points": {
+        "economy": {
+          "pts": 136000,
+          "taxes": 220,
+          "program": "Aeroplan AC Post-15% (160k Copa Fixed)",
+          "bankSources": ["aeroplan", "ur", "c1", "mr"],
+          "cpp": 0.68,
+          "cppDisplay": "0.68¢ ❌ (Pay Cash in Y!)",
+          "summary": "160k Copa fixed (or ~136k AC floor) loses badly to $1,309 live cash ($1,009 net w/ VX credit) — pay cash in Economy!",
+          "bonusNote": "Add 24,000 Qatar Avios total for 2 RT LATAM SCL–PUQ (Punta Arenas) hops!"
+        },
+        "business": {
+          "pts": 240000,
+          "taxes": 220,
+          "program": "Aeroplan Copa MAX 9 Lie-Flat (Untouched Chart!)",
+          "bankSources": ["aeroplan", "ur", "c1", "mr"],
+          "cpp": 2.4,
+          "cppDisplay": "2.0¢–2.8¢ Lie-Flat J",
+          "summary": "240,000 Aeroplan + ~$220 ($0 YQ) for Copa MAX 9 Dreams Lie-Flat both ways — OR ~204k AC 787 (AC92/93) post-15% floor!",
+          "bonusNote": "North America–South America Aeroplan chart was 100% UNTOUCHED by 2026 hikes."
+        },
+        "recommendedCabin": "business",
+        "splitOption": null
+      },
+      "fx": {
+        "currency": "CLP",
+        "rate": "1,022",
+        "vs2019Pct": 45.6,
+        "label": "+45.6% USD — Sleeper FX Giant!",
+        "dailyCost2Pax": "$200–$300/day",
+        "isTrap": false
+      },
+      "visa": {
+        "status": "visa-free",
+        "badge": "Visa-Free 90d (Mercosur)",
+        "details": "Both US/CA and Brazilian (Mercosur) passports enter Chile visa-free for 90 days.",
+        "watchouts": "Keep the paper PDI tourist card issued at SCL immigration — required to waive Chile's 19% VAT at hotels and to exit!"
+      },
+      "transferPaths": [
+        "Lie-Flat Business: Search aircanada.com for Copa CM444/443 (IAD–PTY) + CM277/395/475/498 (PTY–SCL) on 737 MAX 9 → transfer UR/C1/MR → Aeroplan (240k + ~$220).",
+        "All-AC 787 Alternative: Search logged-in aircanada.com for DCA–YYZ–SCL (AC92/93 787) at ~204k post-15% floor + free bags.",
+        "Patagonia Tag-On: Redeem 24,000 Qatar Avios total for 2 RT LATAM domestic flights SCL–PUQ (or PNT)."
+      ],
+      "watchouts": [
+        "NEVER book Copa from BWI — BWI uses 737-800 recliners; only IAD (CM444/443) gets 737 MAX 9 Dreams Lie-Flat!",
+        "Dec 2027 Copa & AC awards open Jan 7–18, 2027 (330–355 days out) — snipe immediately upon release.",
+        "Reserve Torres del Paine refugios/campsites (Las Torres & Vértice) in spring 2027 when bookings open."
+      ],
+      "links": {
+        "googleFlights": "https://www.google.com/travel/flights?q=Flights+to+SCL+from+IAD+roundtrip",
+        "awardSearch": "https://www.aircanada.com/aeroplan",
+        "airlineDirect": "https://www.copaair.com"
+      }
+    },
+    {
+      "id": "aruba-curacao",
+      "rank": 14,
+      "isDarkHorse": false,
+      "name": "Aruba & Curaçao",
+      "country": "Aruba / Curaçao",
+      "region": "Latin America & Caribbean",
+      "airports": ["AUA", "CUR"],
+      "tier": "A",
+      "isFavorite": false,
+      "photo": {
+        "src": "travel/media/aruba-curacao.jpg?v=1",
+        "fallbackUrl": "https://images.unsplash.com/photo-1761254462343-1f46ef277b9a?auto=format&fit=crop&w=1200&h=800&q=80",
+        "alt": "Tall tropical palm trees framing white sand, moored sailboats, and electric-blue Caribbean waters in Aruba",
+        "credit": "Unsplash Contributor (Unsplash License)",
+        "creditUrl": "https://unsplash.com/license"
+      },
+      "verdictType": "aeroplan-15",
+      "verdictLabel": "★ Aeroplan / UA Points Win",
+      "verdictSummary": "Burn 42.5k–59.5k locked Aeroplan (post-15% AC Sat–Sat) or 40k–60k UR (UA nonstop) for hurricane-free Aruba ($1,868 live NS cash!); pay Cash + VX for Curaçao.",
+      "sweetSpotWindows": "Aug 14–21 or Oct 9–16 (outside hurricane belt!)",
+      "operatingDaysNote": "WARNING: Air Canada YYZ–CUR is WINTER-ONLY (suspended Aug/Oct)! AC DCA–YYZ–AUA runs Sat–Sat year-round; UA IAD–AUA flies daily nonstop w/ Preclearance.",
+      "months": {
+        "May": { "status": "good", "tip": "Warm trade winds, $904–$988 live 1-stop cash, shoulder hotel pricing." },
+        "Jun": { "status": "good", "tip": "Dry sunny weather while northern Caribbean enters storm season." },
+        "Jul": { "status": "good", "tip": "Outside hurricane belt; family summer crowd bumps hotel rates." },
+        "Aug": { "status": "peak-value", "tip": "Aug 14–21 hurricane-free escape! AC DCA–YYZ–AUA Sat–Sat showcase (no AC CUR)." },
+        "Sep": { "status": "peak-value", "tip": "Lowest resort prices of the year ($919 live AUA cash) & outside hurricane belt." },
+        "Oct": { "status": "peak-value", "tip": "Oct 9–16: UA AUA nonstop hits $1,868 → 42.5k–59.5k Aeroplan / 40k–60k UA crushes!" },
+        "Nov": { "status": "good", "tip": "Warm beaches; avoid Thanksgiving week surge." },
+        "Dec": { "status": "caution", "tip": "Early Dec okay; AC YYZ–CUR resumes winter service, but mid-Dec+ prices skyrocket." }
+      },
+      "routing": {
+        "primary": "UA IAD–AUA Nonstop (Daily, US Preclearance) or AC DCA–YYZ–AUA (Sat–Sat)",
+        "stops": 0,
+        "localAirport": "IAD/DCA",
+        "badge": "Nonstop IAD (Preclearance)"
+      },
+      "liveCash": {
+        "lowTotal": 904,
+        "highTotal": 1868,
+        "display": "$988 CUR 1-stop · $904–$1,307 AUA 1-stop · $1,868 UA AUA NS",
+        "carrierNote": "Oct 9–16: CUR $988 1-stop · AUA $1,307 1-stop / $1,868 UA Nonstop ($904–$919 Explore)",
+        "windowLabel": "May–Oct 2027",
+        "checkedDate": "2026-12-31"
+      },
+      "points": {
+        "economy": {
+          "pts": 50000,
+          "taxes": 90,
+          "program": "Aeroplan AC Post-15% (42.5k–59.5k) or UA NS (40k–60k)",
+          "bankSources": ["aeroplan", "ur"],
+          "cpp": 2.6,
+          "cppDisplay": "3.53¢ vs UA NS / 1.4¢–1.9¢ vs 1-stop",
+          "summary": "AC DCA–YYZ–AUA post-15% ~42.5k–59.5k + $50–$90 net (after $50 H2 AC credit + free bags), OR UA IAD–AUA nonstop 40k–60k UR (+$105)!",
+          "bonusNote": "Aruba points crush UA $1,868 nonstop; for Curaçao, use Cash + $300 VX ($688 net!)."
+        },
+        "business": null,
+        "recommendedCabin": "economy",
+        "splitOption": null
+      },
+      "fx": {
+        "currency": "AWG / XCG",
+        "rate": "1.79 (USD-pegged)",
+        "vs2019Pct": 0.0,
+        "label": "USD-Pegged (0.0%)",
+        "dailyCost2Pax": "$260–$380/day",
+        "isTrap": false
+      },
+      "visa": {
+        "status": "visa-free",
+        "badge": "Visa-Free (+Online ED/DI Card)",
+        "details": "Both US/CA and Brazilian passports enter Aruba and Curaçao visa-free for tourism.",
+        "watchouts": "Complete Aruba's online ED Card + $20 sustainability fee (within 7 days) or Curaçao's free Digital Immigration (DI) Card before boarding."
+      },
+      "transferPaths": [
+        "Aeroplan Showcase (AUA): Log into aircanada.com for Sat–Sat DCA–YYZ–AUA to unlock ≥15% AC discount + free 1st bags + $50 H2 AC credit.",
+        "Nonstop Alternative (AUA): Transfer 40k–60k Chase UR → United MileagePlus for IAD–AUA daily nonstop + US Preclearance at AUA.",
+        "Curaçao Cash Flip: Book $988 Avianca/Copa 1-stop via Capital One Travel ($688 net after $300 VX credit)."
+      ],
+      "watchouts": [
+        "Air Canada YYZ–CUR (Curaçao) is WINTER-ONLY (suspended Aug/Oct) — do not plan AC metal to Curaçao in late summer/fall.",
+        "Aruba has US CBP Preclearance at AUA airport — arrive 3 hours early on Saturday returns.",
+        "Both islands are pegged to USD with American-level restaurant pricing ($260–$380/day)."
+      ],
+      "links": {
+        "googleFlights": "https://www.google.com/travel/flights?q=Flights+to+AUA+from+IAD+roundtrip",
+        "awardSearch": "https://www.aircanada.com/aeroplan",
+        "airlineDirect": "https://www.united.com"
+      }
+    },
+    {
+      "id": "south-africa",
+      "rank": 15,
+      "isDarkHorse": false,
+      "name": "South Africa",
+      "country": "South Africa",
+      "region": "Africa & Middle East",
+      "airports": ["CPT", "JNB"],
+      "tier": "B",
+      "isFavorite": false,
+      "photo": {
+        "src": "travel/media/south-africa.jpg?v=1",
+        "fallbackUrl": "https://images.unsplash.com/photo-1705155389585-7ad1e4114094?auto=format&fit=crop&w=1200&h=800&q=80",
+        "alt": "Golden-hour aerial view of Cape Town's Twelve Apostles peaks curving along Camps Bay and the Atlantic Ocean, South Africa",
+        "credit": "Unsplash Contributor (Unsplash License)",
+        "creditUrl": "https://unsplash.com/license"
+      },
+      "verdictType": "cash-flip",
+      "verdictLabel": "Cash + VX (#4 Global FX)",
+      "verdictSummary": "Ethiopian 1-stop cash ($1,949 net after $300 VX) crushes 300k Aeroplan Economy; use points ONLY for United IAD–CPT nonstop Saver (180k UR) or Qatar Qsuite.",
+      "sweetSpotWindows": "Sep 13–Oct 22 (Kruger + Cape overlap!) or Nov 1–19",
+      "operatingDaysNote": "United IAD–CPT 787 nonstop departs Mon / Thu / Sat ONLY; Ethiopian IAD–ADD–CPT runs daily 1-stop.",
+      "months": {
+        "May": { "status": "caution", "tip": "Dry Kruger game viewing begins, but Cape Town enters rainy winter." },
+        "Jun": { "status": "caution", "tip": "Great Kruger safari, cool/wet Cape Town winter." },
+        "Jul": { "status": "caution", "tip": "Peak dry Kruger safari; chilly rainy Cape Town." },
+        "Aug": { "status": "good", "tip": "Superb Kruger wildlife + Hermanus whale season begins." },
+        "Sep": { "status": "peak-value", "tip": "Sep 13+ prime Kruger dry season + Cape Town spring wildflowers & whales!" },
+        "Oct": { "status": "peak-value", "tip": "Best dual Cape + Kruger overlap! $2,249 live ET cash & +25% USD FX!" },
+        "Nov": { "status": "peak-value", "tip": "Warm Cape Town summer beach & winelands ($2,261 ET / $3,437 UA NS)." },
+        "Dec": { "status": "avoid", "tip": "Peak South African holiday season — steep lodge & airfare surges." }
+      },
+      "routing": {
+        "primary": "United IAD–CPT Nonstop (Mon/Thu/Sat) or Ethiopian IAD–ADD–CPT 1-Stop",
+        "stops": 0,
+        "localAirport": "IAD",
+        "badge": "Nonstop IAD (Mon/Thu/Sat)"
+      },
+      "liveCash": {
+        "lowTotal": 2249,
+        "highTotal": 3437,
+        "display": "$2,249–$2,261 ET 1-stop · $3,337–$3,437 UA Nonstop",
+        "carrierNote": "Oct 14–28: $2,249 Ethiopian / $3,337 UA NS · Nov 4–18: $2,261 ET / $3,437 UA NS",
+        "windowLabel": "Oct & Nov 2027",
+        "checkedDate": "2026-12-31"
+      },
+      "points": {
+        "economy": {
+          "pts": 180000,
+          "taxes": 210,
+          "program": "United MileagePlus Nonstop Saver",
+          "bankSources": ["ur"],
+          "cpp": 1.74,
+          "cppDisplay": "1.74¢ vs UA NS (1.13¢ vs ET)",
+          "summary": "180k Chase UR → United (+$210) for 14h25m nonstop IAD–CPT (SKIP 300k Aeroplan Economy at 0.62¢!).",
+          "bonusNote": "Pay Cash + $300 VX ($1,949 net) on Ethiopian 1-stop unless specifically prioritizing UA nonstop."
+        },
+        "business": {
+          "pts": 380000,
+          "taxes": 825,
+          "program": "Qatar Qsuite Avios (380k–480k)",
+          "bankSources": ["ur", "c1", "mr"],
+          "cpp": 2.4,
+          "cppDisplay": "2.4¢+ Qsuite (w/ bonus)",
+          "summary": "380k–480k Avios (292k–369k w/ 30% bonus) + ~$825 for 2 RT Qsuite via Doha.",
+          "bonusNote": "Requires Upside points pool or a 20%–30% Avios transfer bonus."
+        },
+        "recommendedCabin": "cash",
+        "splitOption": null
+      },
+      "fx": {
+        "currency": "ZAR",
+        "rate": "18.06",
+        "vs2019Pct": 25.0,
+        "label": "+25.0% USD — #4 Global FX!",
+        "dailyCost2Pax": "$200–$290/day",
+        "isTrap": false
+      },
+      "visa": {
+        "status": "visa-free",
+        "badge": "Visa-Free 90d (ADD ≤12h Rule!)",
+        "details": "Both US/CA and Brazilian passports enter South Africa visa-free for 90 days (ensure 2 consecutive blank passport pages!).",
+        "watchouts": "CRITICAL: If flying Ethiopian via Addis Ababa (ADD), keep transit ≤12 hours airside OR carry a valid Yellow Fever ICVP vaccine booklet!"
+      },
+      "transferPaths": [
+        "Best Value (Cash): Book $2,249–$2,261 Ethiopian 1-stop via Capital One Travel ($1,949 net after $300 VX!) and splurge on Stellenbosch wine estates & Kruger lodges at +25% FX.",
+        "Nonstop Points Option: Transfer 180k Chase UR → United MileagePlus ONLY when IAD–CPT Saver (45k OW) shows on Mon/Thu/Sat."
+      ],
+      "watchouts": [
+        "CRITICAL: South Africa strictly enforces Yellow Fever rules for Ethiopia transits >12 hours — verify your ADD layover is ≤12h airside or carry an ICVP card!",
+        "United IAD–CPT operates Mon / Thu / Sat outbound ONLY (check exact return days).",
+        "SKIP Aeroplan fixed Economy (300k pts = 0.62¢ CPP) — terrible value after mid-2026 >4,000-mi hikes."
+      ],
+      "links": {
+        "googleFlights": "https://www.google.com/travel/flights?q=Flights+to+CPT+from+IAD+roundtrip",
+        "awardSearch": "https://www.united.com/en/us/book-flight/united-reservations",
+        "airlineDirect": "https://www.ethiopianairlines.com"
+      }
+    },
+    {
+      "id": "morocco",
+      "rank": 16,
+      "isDarkHorse": false,
+      "name": "Morocco",
+      "country": "Morocco",
+      "region": "Africa & Middle East",
+      "airports": ["CMN", "RAK"],
+      "tier": "S",
+      "isFavorite": false,
+      "photo": {
+        "src": "travel/media/morocco.jpg?v=1",
+        "fallbackUrl": "https://images.unsplash.com/photo-1767936925796-7d72eef9e019?auto=format&fit=crop&w=1200&h=800&q=80",
+        "alt": "Historic minaret and terracotta rooftops of Marrakesh framed by palms and the snow-capped Atlas Mountains, Morocco",
+        "credit": "Nichika Sakurai / Unsplash (Unsplash License)",
+        "creditUrl": "https://unsplash.com/license"
+      },
+      "verdictType": "business-steal",
+      "verdictLabel": "240k–250k TAP/RAM Lie-Flat J",
+      "verdictSummary": "Redeem 240k–250k Aeroplan for TAP IAD–LIS[stop]–CMN Lie-Flat (3,967 mi — stays ≤4,000 mi!) or RAM Avios J; pay Cash + $300 VX ($994 May net) in Economy.",
+      "sweetSpotWindows": "May 5–16 (dodge Eid May 16–17!) or Oct 13–Nov 19",
+      "operatingDaysNote": "Royal Air Maroc IAD–CMN 787 nonstop flies Wed / Fri / Sun ONLY (0 Tue nonstops!). TAP IAD–LIS–CMN stays 3,967 mi (≤4k Aeroplan band!).",
+      "months": {
+        "May": { "status": "peak-value", "tip": "May 5–16 warm riad weather & $1,294 TAP cash (dodge Eid al-Adha May 16–17!)." },
+        "Jun": { "status": "caution", "tip": "Marrakesh & Sahara heat climbing rapidly (95°F+)." },
+        "Jul": { "status": "avoid", "tip": "Extreme 105°F+ inland/desert heat." },
+        "Aug": { "status": "avoid", "tip": "Scorching interior & Sahara temperatures." },
+        "Sep": { "status": "good", "tip": "Late Sep cools down for Marrakesh, Fes, and Atlas trekking." },
+        "Oct": { "status": "peak-value", "tip": "Oct 13+ ideal 75°F desert & imperial cities; 240k–250k Lie-Flat J shines!" },
+        "Nov": { "status": "peak-value", "tip": "Crisp blue skies, snow-dusted Atlas peaks, $1,463–$1,553 1-stop cash." },
+        "Dec": { "status": "good", "tip": "Early Dec sunny & quiet (cool desert nights); late Dec holiday surge." }
+      },
+      "routing": {
+        "primary": "TAP IAD–LIS–CMN (3,967 mi!) or Royal Air Maroc IAD–CMN NS (Wed/Fri/Sun)",
+        "stops": 0,
+        "localAirport": "IAD",
+        "badge": "NS IAD (Wed/Fri/Sun) / TAP 1-Stop"
+      },
+      "liveCash": {
+        "lowTotal": 1294,
+        "highTotal": 1788,
+        "display": "$1,294 May TAP · $1,553 Oct AC · $1,736–$1,788 RAM NS",
+        "carrierNote": "May: $1,294 TAP 1-stop / $1,788 RAM NS · Oct: $1,553 AC 1-stop / $1,736–$1,788 RAM NS",
+        "windowLabel": "May & Oct 2027",
+        "checkedDate": "2026-12-31"
+      },
+      "points": {
+        "economy": {
+          "pts": 91000,
+          "taxes": 450,
+          "program": "RAM Avios NS (83k–91k) or TAP Aeroplan (130k)",
+          "bankSources": ["ur", "c1", "mr", "aeroplan"],
+          "cpp": 0.92,
+          "cppDisplay": "0.73¢–0.99¢ ❌ (Pay Cash in Y!)",
+          "summary": "Cash + $300 VX ($994 May / $1,253 Oct net) beats Economy points on both TAP and RAM.",
+          "bonusNote": "Save points for Business Class (2.25¢–2.9¢ CPP!)."
+        },
+        "business": {
+          "pts": 240000,
+          "taxes": 380,
+          "program": "Aeroplan TAP ≤4,000 mi (250k w/ LIS Stop!)",
+          "bankSources": ["aeroplan", "ur", "c1", "mr"],
+          "cpp": 2.55,
+          "cppDisplay": "2.25¢–2.9¢ Lie-Flat J",
+          "summary": "TAP IAD–LIS–CMN (3,967 mi!) = 240k Aeroplan J (250k w/ multi-day Lisbon stopover!) + ~$380, OR RAM Nonstop 787 J via Avios 248k (191k w/ 30% bonus) + ~$550.",
+          "bonusNote": "Avoid AC DCA–YUL–CMN (4,013 mi) — crosses the 4,000-mi Aeroplan cliff by 13 miles!"
+        },
+        "recommendedCabin": "business",
+        "splitOption": null
+      },
+      "fx": {
+        "currency": "MAD",
+        "rate": "10.30",
+        "vs2019Pct": 7.3,
+        "label": "+7.3% USD vs 2019",
+        "dailyCost2Pax": "$170–$250/day",
+        "isTrap": false
+      },
+      "visa": {
+        "status": "visa-free",
+        "badge": "Visa-Free 90d ($0 Fee)",
+        "details": "Both US/CA and Brazilian passports enter Morocco visa-free for 90 days with zero entry fee.",
+        "watchouts": "If adding a Lisbon stopover on TAP, watch Q2 2027 EU ETIAS (€20 per adult)."
+      },
+      "transferPaths": [
+        "2-in-1 Portugal + Morocco J: Search aircanada.com for TAP IAD–LIS[multi-day stop]–CMN (3,967 mi = ≤4,000 mi band!) → 250k Aeroplan + ~$380 ($0 YQ).",
+        "Nonstop 787 J Alternative: Transfer UR/C1/MR → BA/Iberia/Qatar Avios (248k; 191k w/ 30% bonus) for RAM IAD–CMN on Wed/Fri/Sun.",
+        "Economy Cash Play: Book May $1,294 TAP via Capital One Travel ($994 net after $300 VX!)."
+      ],
+      "watchouts": [
+        "Royal Air Maroc IAD–CMN operates Wed / Fri / Sun ONLY — zero Tuesday nonstops!",
+        "Avoid AC DCA–YUL–CMN (4,013 miles) on partner charts, which breaches the 4,000-mi threshold by 13 miles.",
+        "Dodge Eid al-Adha (~May 16–17, 2027) when domestic transport and souks temporarily close."
+      ],
+      "links": {
+        "googleFlights": "https://www.google.com/travel/flights?q=Flights+to+CMN+from+IAD+roundtrip",
+        "awardSearch": "https://www.aircanada.com/aeroplan",
+        "airlineDirect": "https://www.royalairmaroc.com"
+      }
+    },
+    {
+      "id": "montreal-quebec",
+      "rank": 17,
+      "isDarkHorse": true,
+      "name": "Montreal & Quebec City",
+      "country": "Canada",
+      "region": "North America",
+      "airports": ["YUL", "YQB"],
+      "tier": "A",
+      "isFavorite": false,
+      "photo": {
+        "src": "travel/media/montreal-quebec.jpg?v=1",
+        "fallbackUrl": "https://images.unsplash.com/photo-1793806515197-51fe5a21d576?auto=format&fit=crop&w=1200&h=800&q=80",
+        "alt": "Fairmont Le Château Frontenac rising above Old Quebec's historic rooftops and the St. Lawrence River, Canada",
+        "credit": "Unsplash Contributor (Unsplash License)",
+        "creditUrl": "https://unsplash.com/license"
+      },
+      "verdictType": "aeroplan-15",
+      "verdictLabel": "★ 27k Aeroplan Foliage Steal",
+      "verdictSummary": "Burn 20.4k–27.2k locked Aeroplan (+$0–$70 net after AC credits) for peak fall foliage open-jaw DCA–YUL // YQB–YUL–DCA — delivering 2.2¢–4.5¢+ CPP!",
+      "sweetSpotWindows": "Oct 1–9 (return before Canadian Thanksgiving Sun Oct 10!)",
+      "operatingDaysNote": "AC DCA–YUL flies daily nonstop (1h 48m); take VIA Rail Montreal→Quebec City and fly open-jaw YQB–YUL–DCA home.",
+      "months": {
+        "May": { "status": "good", "tip": "Tulip/terrasse season opens; $724–$851 live cash." },
+        "Jun": { "status": "good", "tip": "Montreal Jazz Fest & F1 (watch mid-June F1 hotel spikes!)." },
+        "Jul": { "status": "good", "tip": "Warm summer street festivals and European cafe vibe." },
+        "Aug": { "status": "good", "tip": "Pleasant late summer with lively Old Montreal patios." },
+        "Sep": { "status": "peak-value", "tip": "Crisp weather, $777 live nonstop cash, foliage begins late Sep." },
+        "Oct": { "status": "peak-value", "tip": "Oct 1–9 peak maple foliage! Open-jaw YUL/YQB 27.2k Aeroplan = 2.2¢–4.5¢+!" },
+        "Nov": { "status": "caution", "tip": "Chilly pre-snow stick season." },
+        "Dec": { "status": "good", "tip": "Magical snowy Old Quebec German Christmas Market." }
+      },
+      "routing": {
+        "primary": "AC DCA–YUL Nonstop (1h 48m) + Open-Jaw YQB–YUL–DCA Return",
+        "stops": 0,
+        "localAirport": "DCA",
+        "badge": "Nonstop DCA (1h 48m)"
+      },
+      "liveCash": {
+        "lowTotal": 851,
+        "highTotal": 1600,
+        "display": "$851 AC/UA YUL NS · $1,200–$2,000 YQB Open-Jaw",
+        "carrierNote": "Oct 1–6: $851 AC/UA DCA–YUL nonstop live; YQB foliage cash routinely $1,200–$2,000",
+        "windowLabel": "Oct 2027",
+        "checkedDate": "2026-12-31"
+      },
+      "points": {
+        "economy": {
+          "pts": 27200,
+          "taxes": 70,
+          "program": "Aeroplan 100% AC Post-15% Floor",
+          "bankSources": ["aeroplan", "ur", "c1", "mr"],
+          "cpp": 3.4,
+          "cppDisplay": "2.2¢–4.5¢+ CPP!",
+          "summary": "20.4k floor (YUL RT) or 27.2k floor (open-jaw YUL/YQB; 50.8k median) + $0–$70 net after $50–$100 AC statement credits + free 1st bags!",
+          "bonusNote": "Zero bank points needed — burns locked Aeroplan stash cleanly."
+        },
+        "business": null,
+        "recommendedCabin": "economy",
+        "splitOption": null
+      },
+      "fx": {
+        "currency": "CAD",
+        "rate": "1.44",
+        "vs2019Pct": 8.5,
+        "label": "+8.5% USD vs 2019",
+        "dailyCost2Pax": "$220–$320/day",
+        "isTrap": false
+      },
+      "visa": {
+        "status": "visa-free",
+        "badge": "Visa- & eTA-EXEMPT (US I-551)",
+        "details": "Canadian passport enters directly; partner with Brazilian passport + physical unexpired US Green Card (Form I-551) is Visa- & eTA-exempt.",
+        "watchouts": "Carry physical unexpired US Green Card + Brazilian passport at DCA check-in."
+      },
+      "transferPaths": [
+        "Log into aircanada.com (with Chase Aeroplan card linked) to see automatic ≥15% AC-metal point discount.",
+        "Book multi-city DCA–YUL // YQB–YUL–DCA (27.2k floor + ~$120 taxes minus $50 H2 AC credit = ~$70 net!) with free 1st checked bags.",
+        "Ride scenic VIA Rail (~3h15m) from downtown Montreal to Old Quebec City between flights."
+      ],
+      "watchouts": [
+        "Return by Saturday Oct 9 — Canadian Thanksgiving weekend (Sun Oct 10–Mon Oct 11, 2027) spikes fares and hotel rates.",
+        "Avoid Montreal F1 Grand Prix weekend in June when hotel prices triple.",
+        "US CBP Preclearance at YUL lets you land back at DCA as a domestic arrival."
+      ],
+      "links": {
+        "googleFlights": "https://www.google.com/travel/flights?q=Flights+to+YUL+from+DCA+roundtrip",
+        "awardSearch": "https://www.aircanada.com/aeroplan",
+        "airlineDirect": "https://www.aircanada.com"
+      }
+    },
+    {
+      "id": "colombia",
+      "rank": 18,
+      "isDarkHorse": true,
+      "name": "Colombia",
+      "country": "Colombia",
+      "region": "Latin America & Caribbean",
+      "airports": ["CTG", "BOG"],
+      "tier": "B",
+      "isFavorite": false,
+      "photo": {
+        "src": "travel/media/colombia.jpg?v=1",
+        "fallbackUrl": "https://images.unsplash.com/photo-1729866515900-513ec1b967e6?auto=format&fit=crop&w=1200&h=800&q=80",
+        "alt": "Sunlit cobblestone street lined with vibrant yellow and turquoise colonial facades and bougainvillea in Cartagena, Colombia",
+        "credit": "Ricky Beron (@nacio1966) / Unsplash (Unsplash License)",
+        "creditUrl": "https://unsplash.com/license"
+      },
+      "verdictType": "cash-flip",
+      "verdictLabel": "Pure Cash + $300 VX ($415 Net!)",
+      "verdictSummary": "Never waste points here — live Cartagena fares are $715–$716 across May–Nov, dropping to $415 net ($208/pp!) after your $300 Venture X credit!",
+      "sweetSpotWindows": "Jul–Aug or Dec 1–12 (dry weather; $715 fares May–Nov!)",
+      "operatingDaysNote": "Avianca flies IAD–BOG nonstop daily (5h 25m); Copa/Avianca run daily 1-stop IAD–CTG/MDE.",
+      "months": {
+        "May": { "status": "good", "tip": "$715 live Cartagena cash ($415 net w/ VX!); warm w/ brief showers." },
+        "Jun": { "status": "good", "tip": "Dryer summer stretch in Bogotá & Coffee Axis; cheap cash fares." },
+        "Jul": { "status": "peak-value", "tip": "Prime dry weather across Bogotá, Medellín & Cartagena ($716 CTG / $1,196 BOG)!" },
+        "Aug": { "status": "peak-value", "tip": "Medellín Flower Festival & sunny highland weather ($716 CTG cash)." },
+        "Sep": { "status": "good", "tip": "$716 live Cartagena cash; occasional coastal showers." },
+        "Oct": { "status": "caution", "tip": "Rainier month in Cartagena & Andes (still $716 fares)." },
+        "Nov": { "status": "good", "tip": "$715–$716 Cartagena cash; rains taper mid-November." },
+        "Dec": { "status": "peak-value", "tip": "Dec 1–12 prime dry Caribbean sunshine before Christmas rate surge!" }
+      },
+      "routing": {
+        "primary": "Copa/Avianca IAD–PTY/BOG–CTG 1-Stop or Avianca IAD–BOG Nonstop",
+        "stops": 1,
+        "localAirport": "IAD",
+        "badge": "1-Stop IAD ($715 CTG)"
+      },
+      "liveCash": {
+        "lowTotal": 715,
+        "highTotal": 1196,
+        "display": "$715–$716 Cartagena 1-stop · $1,196 Bogotá ($1,773 AV NS)",
+        "carrierNote": "Cartagena $715–$716 across May, Sep, Oct, Nov; Medellín $837–$861; Bogotá $1,196 1-stop",
+        "windowLabel": "May–Nov 2027",
+        "checkedDate": "2026-12-31"
+      },
+      "points": {
+        "economy": {
+          "pts": 80000,
+          "taxes": 170,
+          "program": "Aeroplan Fixed (AV/Copa)",
+          "bankSources": ["aeroplan", "ur", "c1", "mr"],
+          "cpp": 0.68,
+          "cppDisplay": "0.68¢ ❌ (Pure Cash Win!)",
+          "summary": "Cash + $300 VX ($415 net for 2!) destroys 80k Aeroplan Economy — never burn points on $715 fares.",
+          "bonusNote": "Earn 5x Capital One miles via portal + erase remaining $415 with 41.5k C1 miles if desired."
+        },
+        "business": null,
+        "recommendedCabin": "cash",
+        "splitOption": null
+      },
+      "fx": {
+        "currency": "COP",
+        "rate": "4,280",
+        "vs2019Pct": 5.9,
+        "label": "+5.9% USD vs 2019",
+        "dailyCost2Pax": "$140–$220/day",
+        "isTrap": false
+      },
+      "visa": {
+        "status": "visa-free",
+        "badge": "Visa-Free 90d (USE US PASSPORT!)",
+        "details": "US and Brazilian passports enter Colombia visa-free for 90 days ($0 fee). Complete free Check-MIG online form 24–72h before departure.",
+        "watchouts": "DUAL-CITIZEN TRAP: Enter on US passport ($0) — NOT Canadian passport, which triggers Colombia's ~$65–$85 CAD reciprocity fee!"
+      },
+      "transferPaths": [
+        "Pure Cash Play: Book $715 Cartagena (or $837 Medellín) via Capital One Travel → apply resetting $300 Venture X Travel Credit = $415 net for 2 adults ($208/pp)!",
+        "Optional $0-Cash Hack: Erase the remaining $415 using 41,500 C1 miles via Purchase Eraser after posting."
+      ],
+      "watchouts": [
+        "DUAL-CITIZEN FEE TRAP: Always present the US passport at Colombian immigration ($0) — Canadian passports are charged a ~$65–$85 CAD reciprocity fee!",
+        "Complete Colombia's free Check-MIG form online within 72 hours of both inbound and outbound flights.",
+        "Verify baggage allowance on ultra-cheap Avianca Basic fares before ticketing."
+      ],
+      "links": {
+        "googleFlights": "https://www.google.com/travel/flights?q=Flights+to+CTG+from+IAD+roundtrip",
+        "awardSearch": "https://www.google.com/travel/explore",
+        "airlineDirect": "https://www.copaair.com"
+      }
+    },
+    {
+      "id": "new-zealand",
+      "rank": 19,
+      "isDarkHorse": true,
+      "name": "New Zealand",
+      "country": "New Zealand",
+      "region": "Oceania",
+      "airports": ["AKL"],
+      "tier": "A",
+      "isFavorite": false,
+      "photo": {
+        "src": "travel/media/new-zealand.jpg?v=1",
+        "fallbackUrl": "https://images.unsplash.com/photo-1512017615494-fdf6146235ff?auto=format&fit=crop&w=1200&h=800&q=80",
+        "alt": "Aerial panorama of Queenstown nestled beside turquoise Lake Wakatipu and the Remarkables alpine peaks, New Zealand",
+        "credit": "Unsplash Contributor (Unsplash License)",
+        "creditUrl": "https://unsplash.com/license"
+      },
+      "verdictType": "points-win",
+      "verdictLabel": "160k–220k UA Saver + 24% FX",
+      "verdictSummary": "Redeem United IAD–SFO–AKL 1-stop Saver (160k–220k UR + ~$210) against $3,711 live cash (1.59¢–2.19¢/pt) — STRICTLY avoid Australia transits (TWOV ban for BR passports)!",
+      "sweetSpotWindows": "Nov 1–20 (lupins & spring!) or Dec 2–16 (early summer)",
+      "operatingDaysNote": "United IAD–SFO–AKL runs daily 1-stop (20h 40m). AC YVR–AKL resumes ~Dec 2–3, 2027 (zero AC flights in Nov; 2 stops from DC).",
+      "months": {
+        "May": { "status": "caution", "tip": "Late autumn; South Island alpine passes start getting snow." },
+        "Jun": { "status": "avoid", "tip": "Winter — short days, icy mountain roads, closed Great Walks." },
+        "Jul": { "status": "avoid", "tip": "Mid-winter (skiing in Queenstown only)." },
+        "Aug": { "status": "avoid", "tip": "Winter cold & limited Milford/alpine hiking." },
+        "Sep": { "status": "caution", "tip": "Early spring; unpredictable weather, Great Walks still closed." },
+        "Oct": { "status": "good", "tip": "Great Walks open late Oct; snow-capped peaks & thinner crowds." },
+        "Nov": { "status": "peak-value", "tip": "Prime spring lupins, long daylight, $3,711 1-stop cash → 160k–220k UA Saver wins!" },
+        "Dec": { "status": "peak-value", "tip": "Dec 2–16 warm early summer (AC YVR–AKL resumes Dec 2+); dodge Xmas rush." }
+      },
+      "routing": {
+        "primary": "United / Air NZ IAD–SFO–AKL 1-Stop (20h 40m) — NEVER via Australia!",
+        "stops": 1,
+        "localAirport": "IAD",
+        "badge": "1-Stop IAD (SFO — No AU!)"
+      },
+      "liveCash": {
+        "lowTotal": 3128,
+        "highTotal": 3711,
+        "display": "$3,711 UA/Air NZ 1-stop · $3,128 2-stop",
+        "carrierNote": "Nov 4–18: $3,711 United/Air NZ 1-stop via SFO (20h 40m); $3,128 2-stop (50h 20m)",
+        "windowLabel": "Nov 2027",
+        "checkedDate": "2026-12-31"
+      },
+      "points": {
+        "economy": {
+          "pts": 180000,
+          "taxes": 210,
+          "program": "United MileagePlus Saver (160k–220k UR)",
+          "bankSources": ["ur"],
+          "cpp": 1.95,
+          "cppDisplay": "1.59¢–2.19¢ vs $3,711 NS/1-stop",
+          "summary": "160k–220k Chase UR → United (+ ~$210) for 1-stop IAD–SFO–AKL (or Dec 2+ AC 2-stop ONLY if post-15% drops ≤170k).",
+          "bonusNote": "Saves $3,500+ in live cash while unlocking NZ's 15-year high +23.8% USD FX!"
+        },
+        "business": null,
+        "recommendedCabin": "economy",
+        "splitOption": null
+      },
+      "fx": {
+        "currency": "NZD",
+        "rate": "1.88",
+        "vs2019Pct": 23.8,
+        "label": "+23.8% USD (15-Yr High!)",
+        "dailyCost2Pax": "$220–$320/day",
+        "isTrap": false
+      },
+      "visa": {
+        "status": "online-eta",
+        "badge": "NZeTA + IVL (~$62/pp) · NO AU Transit!",
+        "details": "Both US/CA and Brazilian passports enter NZ visa-free with an online NZeTA + IVL (NZ$117 ≈ $62/pp via mobile app).",
+        "watchouts": "HARD VISA TRAP: Brazilian passports CANNOT transit Australia (SYD/MEL/BNE) without a Subclass 771 Transit Visa — route strictly via SFO, IAH, LAX, DOH, or YVR!"
+      },
+      "transferPaths": [
+        "Best 1-Stop Play: Confirm United Saver (40k–55k OW = 160k–220k RT for 2) on IAD–SFO/IAH–AKL via united.com, then transfer Chase UR (1:1 instant).",
+        "Optional Dec 2+ Backup: Check logged-in aircanada.com for 2-stop DCA–YYZ–YVR–AKL only if post-15% floor drops ≤170k."
+      ],
+      "watchouts": [
+        "HARD VISA TRAP: NEVER book Qantas/Virgin/Air NZ routings transiting Sydney, Melbourne, or Brisbane — Brazil is excluded from Australia's TWOV list!",
+        "Air Canada YVR–AKL has ZERO flights in November (resumes ~Dec 2–3, 2027) and requires 2 stops from DC.",
+        "Apply for NZeTA + IVL via the official NZeTA mobile app (cheaper than web) at least 1 week before travel."
+      ],
+      "links": {
+        "googleFlights": "https://www.google.com/travel/flights?q=Flights+to+AKL+from+IAD+roundtrip",
+        "awardSearch": "https://www.united.com/en/us/book-flight/united-reservations",
+        "airlineDirect": "https://www.airnewzealand.com"
+      }
+    }
+  ],
+  "devaluations": [
+    {
+      "id": "dead-carriers",
+      "title": "Dead Carriers & Phantom DC Routes",
+      "severity": "critical",
+      "effectiveDate": "Late 2026",
+      "impact": "Norse Atlantic Airways (bankrupt Nov/Dec 2026), PLAY Airlines (exited US), Condor BWI–FRA (cut), and LOT IAD–WAW nonstop (non-existent) are completely excluded.",
+      "workaround": "Stick to verified operating DC carriers: Iberia, TAP (LIS + new OPO), Aer Lingus, United, Air Canada, ANA, Air Premia, Qatar, Copa, and Royal Air Maroc."
+    },
+    {
+      "id": "ana-yq-hike",
+      "title": "ANA Jan 1, 2027 Fuel Surcharge (YQ) Hike",
+      "severity": "critical",
+      "effectiveDate": "2027-01-01",
+      "impact": "ANA US–Japan fuel surcharges jump to $452 OW ($1,808 YQ / ~$1,908 total w/ taxes for 2 RT) — completely killing Virgin Atlantic → ANA Economy awards.",
+      "workaround": "Book 100% Air Canada 1-stop (~153k post-15% + ~$240 net) or ANA via Aeroplan ($0 YQ!); only pay Virgin→ANA YQ for nonstop 787 Lie-Flat Business during a 30% bonus."
+    },
+    {
+      "id": "flying-blue-light",
+      "title": "Flying Blue 'Light' Award Fare Split",
+      "severity": "high",
+      "effectiveDate": "2026-09-08",
+      "impact": "Promo Rewards (18.75k Y / 45k J) and baseline Savers (25k Y / 60k J) now book into Light fares — NO checked bags in Y, NO lounge access in J, and strictly non-refundable/non-changeable!",
+      "workaround": "Skip Flying Blue Light unless travel dates are 100% locked (Standard restores flexibility/lounge at +25%–30% more miles, ~75k J)."
+    },
+    {
+      "id": "aeroplan-partner-hikes",
+      "title": "Aeroplan Mid-2026 Partner Chart Hikes (>4,000 mi)",
+      "severity": "high",
+      "effectiveDate": "Mid-2026",
+      "impact": "NA–Atlantic 4,001–6,000 mi jumped 70k→75k J (42.5k Y); NA–Pacific 5,001–7,500 mi jumped 75k→85k J; 7,501–11,000 mi jumped 87.5k→102.5k J.",
+      "workaround": "Target the untouched survivors: NA–Atlantic ≤4,000 mi (TAP LIS/OPO & IAD–LIS–CMN 3,967 mi = STILL 60k J / 32.5k Y!) and NA–South America (Copa MAX 9 = 100% untouched!)."
+    },
+    {
+      "id": "turkish-hawaii-emirates",
+      "title": "Turkish Hawaii Hike & Emirates Transfer Cuts",
+      "severity": "medium",
+      "effectiveDate": "2026",
+      "impact": "Turkish Miles&Smiles hiked Hawaii Economy to 25k OW (100k RT for 2); Chase dropped Emirates while C1 (2:1.5) & Amex (5:4) cut transfer ratios.",
+      "workaround": "Use Finnair Plus Avios (60k RT Y / 152k J + $22.40 — confirmed unchanged!) for AA Hawaii, and keep Turkish strictly for United IAD–ANC Alaska nonstop (60k Y / 90k First!)."
+    },
+    {
+      "id": "uk-apd-lhr-trap",
+      "title": "Virgin Atlantic IAD–LHR UK APD Return Trap",
+      "severity": "medium",
+      "effectiveDate": "April 2027",
+      "impact": "April 2027 UK Band B Air Passenger Duty hits ~$135–$140 Economy / ~$320–$335 Premium & Business on departures FROM London Heathrow, destroying round-trip LHR value.",
+      "workaround": "Book outbound-only IAD→LHR on Virgin (6k Y / 10.5k PE on vseats.io) and return from DUB, MAD, LIS, or AMS to dodge UK departure taxes."
+    }
+  ],
+  "toolsStack": [
+    {
+      "tier": "no-login",
+      "name": "Google Flights Explore",
+      "url": "https://www.google.com/travel/explore",
+      "cost": "$0 · No Login",
+      "role": "Live DC cash baseline scanner (WAS origin, 2 adults)",
+      "tip": "Filter ≤1 stop + 1 carry-on + exclude 'Separate tickets'. Flexible dates cover 6 months; use Specific Dates + Date Grid for Sep–Nov."
+    },
+    {
+      "tier": "no-login",
+      "name": "vseats.io",
+      "url": "https://vseats.io",
+      "cost": "$0 · No Login",
+      "role": "Full-year Virgin Atlantic IAD→LHR dynamic award calendar",
+      "tip": "Instantly spots 6k Economy & 10.5k Premium Economy outbound dates (VS metal only — does not display SAS)."
+    },
+    {
+      "tier": "no-login",
+      "name": "The Flight Deal DC",
+      "url": "https://www.theflightdeal.com/category/flight-deals/dc/",
+      "cost": "$0 · No Login",
+      "role": "DC flash-sale cash alert feed (IAD / DCA / BWI)",
+      "tip": "Watch for sub-$550 Europe, sub-$800 Asia, or sub-$400 LatAm drops to pair with the $300 Venture X credit."
+    },
+    {
+      "tier": "no-login",
+      "name": "Frequent Miler Transfer Bonus Tracker",
+      "url": "https://frequentmiler.com/current-point-transfer-bonuses/",
+      "cost": "$0 · No Login",
+      "role": "Live Chase UR, Cap1, Amex MR & Bilt transfer bonus monitor",
+      "tip": "Check before every transfer — never transfer speculatively without live 2-seat award space."
+    },
+    {
+      "tier": "no-login",
+      "name": "FlightConnections & AeroLOPA",
+      "url": "https://www.aerolopa.com",
+      "cost": "$0 · No Login",
+      "role": "Nonstop route operating-day checks & exact Lie-Flat seat maps",
+      "tip": "Confirm Iberia A321XLR, TAP A321LR throne seats, Copa MAX 9 Dreams, and AC 787 Signature cabins before booking."
+    },
+    {
+      "tier": "free-login",
+      "name": "amex.point.me",
+      "url": "https://amex.point.me",
+      "cost": "$0 via Amex Gold",
+      "role": "#1 free full-year live award search across shared transfer partners",
+      "tip": "Covers Aeroplan, Flying Blue, Iberia/BA Avios, Virgin, ANA, and LifeMiles with step-by-step booking guides."
+    },
+    {
+      "tier": "free-login",
+      "name": "PointsYeah (Free)",
+      "url": "https://www.pointsyeah.com",
+      "cost": "$0 Free Account",
+      "role": "365-day Daydream Explorer & 4-day live award scans",
+      "tip": "Filter strictly to Chase UR, Cap1, Amex MR, and Aeroplan from IAD/DCA with max taxes ≤$250/way."
+    },
+    {
+      "tier": "free-login",
+      "name": "AirCanada.com & United.com (Logged In)",
+      "url": "https://www.aircanada.com/aeroplan",
+      "cost": "$0 Airline Accounts",
+      "role": "Cardholder ≥15% AC pricing (355d out) & pure Star Alliance X/I verification",
+      "tip": "Aeroplan displays your ≥15% discount ONLY when logged in; united.com requires sign-in to view award space (verify pure X/I without XN)."
+    },
+    {
+      "tier": "free-login",
+      "name": "Gondola.ai, Rooms.aero & Points Path",
+      "url": "https://rooms.aero",
+      "cost": "$0 Free Tools",
+      "role": "365-day hotel award calendars & Google Flights cash-vs-points overlay",
+      "tip": "Remember the 0.75× multiplier for 4:3 CSP→Hyatt transfers; pair with AwardWallet to verify instant transfer times."
+    },
+    {
+      "tier": "paid-sniper",
+      "name": "Seats.aero Pro (1-Month Burst)",
+      "url": "https://seats.aero",
+      "cost": "$12.99/mo (1 mo & cancel)",
+      "role": "365-day Lie-Flat Business alerts (Iberia, ANA, Qsuite, TAP) + Rooms.aero Pro",
+      "tip": "Free tier caps at 60 days — activate Pro for a single month only when actively hunting 2 Lie-Flat J seats for May–Dec 2027."
+    }
+  ],
+  "bonusCalendar": [
+    {
+      "window": "Jan 1, 2027 (Monthly Drop)",
+      "program": "Flying Blue Promo Rewards",
+      "banks": ["ur", "c1", "mr"],
+      "projectedBonus": "25% Off Base Awards",
+      "confidence": "Confirmed Monthly Cadence",
+      "impact": "Covers travel through Jun 30, 2027 — check IAD routes immediately (remember Light fare rules!)."
+    },
+    {
+      "window": "Mid-Jan – Feb 2027",
+      "program": "Virgin Atlantic & Avianca LifeMiles",
+      "banks": ["ur", "c1"],
+      "projectedBonus": "30%–40% (UR→VS) · 15% (C1→LM)",
+      "confidence": "High (2-Yr Repeat)",
+      "impact": "Drops Virgin→ANA IAD–HND Business to ~172k–185k UR, IAD→LHR PE to 15k–16k UR, and KE IAD–ICN Y to 114k UR."
+    },
+    {
+      "window": "March 2027 (Highest Value!)",
+      "program": "Avios (BA / Iberia / Aer Lingus / Qatar)",
+      "banks": ["ur"],
+      "projectedBonus": "20% Transfer Bonus",
+      "confidence": "High (Feb/Mar 2025 & Mar 2026 Repeat)",
+      "impact": "Drops IAD–DUB Econ to 43.3k UR, IAD–MAD Split J/Y to 94.2k UR, IAD–MAD Full RT J to 135k UR, and Hawaii Finnair to 50k UR!"
+    },
+    {
+      "window": "April 2027",
+      "program": "Air Canada Aeroplan",
+      "banks": ["ur"],
+      "projectedBonus": "20% Transfer Bonus",
+      "confidence": "Medium-High (Apr 2026 Repeat)",
+      "impact": "Stacks with Chase Aeroplan's permanent ≥15% AC-metal discount for ~29%–32% combined savings on Banff, Quebec & Tokyo!"
+    },
+    {
+      "window": "May – June 2027",
+      "program": "Air France / KLM Flying Blue",
+      "banks": ["ur", "mr"],
+      "projectedBonus": "20%–25% Transfer Bonus",
+      "confidence": "High (Semi-Annual Clockwork)",
+      "impact": "Stacks with spring Promo Rewards for Sep–Nov 2027 Europe trips (upgrade to Standard fare if flexibility or lounge matters)."
+    }
+  ],
+  "checklist": [
+    {
+      "id": "no-fomo-dec31",
+      "phase": "Immediate (Dec 31 – Jan 7)",
+      "urgent": true,
+      "title": "Skip Year-End FOMO Transfers",
+      "detail": "Do not speculatively move bank points before expiring Dec 31 promos — lock exact 2-seat award availability and finish account setups first."
+    },
+    {
+      "id": "merge-aeroplan",
+      "phase": "Immediate (Dec 31 – Jan 7)",
+      "urgent": true,
+      "title": "Merge Duplicate Aeroplan Accounts (~Jan 5 Deadline)",
+      "detail": "Consolidate Air Canada Aeroplan profiles so cardholder 25K status, the ≥15% AC-metal discount, and welcome bonus points link cleanly."
+    },
+    {
+      "id": "check-jan1-promos",
+      "phase": "Immediate (Dec 31 – Jan 7)",
+      "urgent": true,
+      "title": "Check Jan 1 Flying Blue Promos & $50 H1 AC Credit",
+      "detail": "Inspect January 2027 Flying Blue Promo Rewards from IAD (valid thru Jun 30) and confirm your Chase Aeroplan $50 H1 statement credit is active."
+    },
+    {
+      "id": "open-avios-accounts",
+      "phase": "Immediate (Dec 31 – Jan 7)",
+      "urgent": true,
+      "title": "Open Free Iberia Club & British Airways Accounts NOW",
+      "detail": "Create both accounts with identical legal name, DOB, and email so the 30-day BA↔Iberia Avios link rule clears by early Feb 2027 (also open AerClub, Qatar, Finnair, Virgin, and Turkish)."
+    },
+    {
+      "id": "passport-visa-audit",
+      "phase": "Immediate (Dec 31 – Jan 7)",
+      "urgent": true,
+      "title": "Verify Passports, e-Passport Chip & Green Card",
+      "detail": "Confirm passport names match tickets, verify US & Canadian passport validity (US for Colombia $0; CA for Canada), and confirm partner's Brazilian passport has the ICAO e-Passport chip (required for visa-free Japan) alongside physical unexpired US Green Card (Form I-551)."
+    },
+    {
+      "id": "jan-schedule-snipe",
+      "phase": "Booking Windows (Jan – Jun 2027)",
+      "urgent": false,
+      "title": "Snipe Early-Dec 2027 Schedule Open (Jan 7–18)",
+      "detail": "Copa (IAD–PTY–SCL MAX 9 J, Dec Costa Rica) and United (Dec IAD–SJO) open 330–337 days out; Nov 2027 awards (Iberia, ANA, TAP, Qatar) are open right now."
+    },
+    {
+      "id": "lock-may-jun",
+      "phase": "Booking Windows (Jan – Jun 2027)",
+      "urgent": false,
+      "title": "Lock May–June 2027 Trips & Track Fall Cash Alerts",
+      "detail": "Book May–Jun awards (Iberia MAD, Alaska ANC, Hawaii) or live sub-$720 cash deals (Banff $688, Costa Rica $714) in January, and enable Google Flights price tracking for Sep–Nov."
+    },
+    {
+      "id": "vx-mar-reset",
+      "phase": "Booking Windows (Jan – Jun 2027)",
+      "urgent": false,
+      "title": "Deploy Resetting Venture X $300 Credit (~Mar 2, 2027)",
+      "detail": "Confirm +10,000 anniversary miles and the fresh $300 Capital One Travel Credit post, then apply immediately to a Tier B cash winner or boutique hotel."
+    },
+    {
+      "id": "mar-avios-bonus-watch",
+      "phase": "Booking Windows (Jan – Jun 2027)",
+      "urgent": false,
+      "title": "Watch March 2027 Projected 20% Chase Avios Bonus",
+      "detail": "Historically the highest-value transfer window — drops IAD–DUB Econ to 43.3k UR, IAD–MAD Split J/Y to 94.2k UR, and IAD–MAD Full J to 135k UR."
+    },
+    {
+      "id": "banff-shuttle-apr15",
+      "phase": "Pre-Trip Milestones",
+      "urgent": false,
+      "title": "Book Parks Canada Moraine Lake Shuttles (Apr 15, 2027)",
+      "detail": "If selecting Banff, reserve Moraine Lake & Lake Louise Parks Canada shuttles the morning reservations open (private vehicles are banned year-round)."
+    },
+    {
+      "id": "etias-eta-check",
+      "phase": "Pre-Trip Milestones",
+      "urgent": false,
+      "title": "File Online Travel Authorizations (ETIAS / K-ETA / NZeTA / ED)",
+      "detail": "Watch Q2 2027 EU ETIAS launch (€20) for Spain/Portugal; file K-ETA (South Korea), NZeTA+IVL (New Zealand), Check-MIG (Colombia), TDAC (Thailand), or ED/DI Card (Aruba/Curaçao) ahead of departure."
+    }
+  ]
+}
