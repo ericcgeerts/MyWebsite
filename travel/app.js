@@ -2957,7 +2957,7 @@
     initPrintButton();
     loadChecklist();
 
-    fetch('travel/data.json?v=2')
+    fetch('travel/data.json?v=3')
       .then(function (res) {
         if (!res.ok) throw new Error('HTTP ' + res.status);
         return res.json();
