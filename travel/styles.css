@@ -595,8 +595,7 @@ code {
   border-bottom: 1px solid var(--line);
 }
 
-#wallet,
-#combos,
+#evaluator,
 #stopovers,
 #tools {
   background: var(--band);

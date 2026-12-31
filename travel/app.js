@@ -923,27 +923,12 @@
     var grid = document.getElementById('spotlight-grid');
     if (!grid || !state.data) return;
     var plays = state.data.topPlays || [];
-    var pools = computePools();
 
     grid.innerHTML = plays.map(function (play) {
-      var dest = state.destMap[play.id];
-      var affordHtml = '';
-      if (dest) {
-        if (play.category === 'cash-flip') {
-          affordHtml = '<span class="spotlight-afford afford-pill afford-yes">Cash + $300 VX</span>';
-        } else {
-          var cabin = play.category === 'business-steal' ? 'business' : 'economy';
-          var opt = getActiveOption(dest, cabin);
-          var aff = evaluateAffordability(opt, pools);
-          affordHtml = '<span class="spotlight-afford afford-pill ' + aff.cls + '" title="' + esc(aff.tooltip) + '">' + esc(aff.label) + '</span>';
-        }
-      }
-
       return (
         '<article class="spotlight-card" data-category="' + esc(play.category) + '" role="button" tabindex="0" data-open-dest="' + esc(play.id) + '" aria-label="Open playbook for ' + esc(play.title) + '">' +
           '<div class="spotlight-top">' +
             '<span class="spotlight-cat">' + esc(play.categoryLabel) + '</span>' +
-            affordHtml +
           '</div>' +
           '<h3>' + esc(play.title) + '</h3>' +
           '<div class="spotlight-headline">' + esc(play.headline) + '</div>' +
@@ -1722,7 +1707,6 @@
           '</div>' +
 
           '<div class="dest-metrics">' +
-            '<span class="afford-pill ' + aff.cls + '" title="' + esc(aff.tooltip) + '">' + esc(aff.label) + '</span>' +
             '<span class="badge badge-fx-neutral" title="Estimated cents per point">' + esc(opt.cppDisplay || (Number(opt.cpp).toFixed(2) + '\u00a2/pt')) + '</span>' +
             '<span class="visa-pill" title="' + esc(d.visa.details) + '">' + esc(d.visa.badge) + '</span>' +
           '</div>' +
@@ -2078,20 +2062,16 @@
       }),
       row('Economy Points (2 RT)', function (d) {
         var e = d.points.economy;
-        var aff = evaluateAffordability(e, pools);
         return '<strong>' + esc(fmtNum(e.pts)) + ' + ' + esc(fmtUsd(e.taxes)) + '</strong>' +
-          '<div class="compare-cell-badges"><span class="afford-pill ' + aff.cls + '">' + esc(aff.label) + '</span></div>' +
           '<p class="compare-cell-note">' + esc(e.program) + ' &middot; ' + esc(e.cppDisplay) + '</p>';
       }),
       row('Business / Split Points', function (d) {
         if (!d.points.business) return '<small>Economy-best (no J sweet spot)</small>';
         var b = d.points.business;
-        var aff = evaluateAffordability(b, pools);
         var splitHtml = d.points.splitOption
           ? '<p class="compare-cell-note"><strong>Split J/Y:</strong> ' + esc(fmtNum(d.points.splitOption.pts)) + ' + ' + esc(fmtUsd(d.points.splitOption.taxes)) + '</p>'
           : '';
         return '<strong>' + esc(fmtNum(b.pts)) + ' + ' + esc(fmtUsd(b.taxes)) + '</strong>' +
-          '<div class="compare-cell-badges"><span class="afford-pill ' + aff.cls + '">' + esc(aff.label) + '</span></div>' +
           splitHtml +
           '<p class="compare-cell-note">' + esc(b.program) + ' &middot; ' + esc(b.cppDisplay) + '</p>';
       }),
@@ -2217,11 +2197,9 @@
       '<div class="info-box">' +
         '<div class="info-box-head">' +
           '<h4>' + esc(split.label) + '</h4>' +
-          '<span class="afford-pill ' + splitAff.cls + '" title="' + esc(splitAff.tooltip) + '">' + esc(splitAff.label) + '</span>' +
         '</div>' +
         '<p class="info-box-big">' + esc(fmtNum(split.pts)) + ' pts + ' + esc(fmtUsd(split.taxes)) + '</p>' +
         '<p>' + esc(split.summary) + '</p>' +
-        '<div class="drawdown-note">' + esc(splitDraw) + '</div>' +
       '</div>'
     ) : '';
 
@@ -2229,13 +2207,11 @@
       '<div class="info-box">' +
         '<div class="info-box-head">' +
           '<h4>Business / First Award</h4>' +
-          '<span class="afford-pill ' + bizAff.cls + '" title="' + esc(bizAff.tooltip) + '">' + esc(bizAff.label) + '</span>' +
         '</div>' +
         '<p class="info-box-big">' + esc(fmtNum(biz.pts)) + ' pts + ' + esc(fmtUsd(biz.taxes)) + '</p>' +
         '<small>' + esc(biz.program) + ' &middot; <strong>' + esc(biz.cppDisplay) + '</strong></small>' +
         '<p>' + esc(biz.summary) + '</p>' +
         (biz.bonusNote ? '<small>' + esc(biz.bonusNote) + '</small>' : '') +
-        '<div class="drawdown-note">' + esc(bizDraw) + '</div>' +
       '</div>'
     ) : (
       '<div class="info-box">' +
@@ -2287,13 +2263,11 @@
           '<div class="info-box">' +
             '<div class="info-box-head">' +
               '<h4>Economy Award (2 Adults RT)</h4>' +
-              '<span class="afford-pill ' + econAff.cls + '" title="' + esc(econAff.tooltip) + '">' + esc(econAff.label) + '</span>' +
             '</div>' +
             '<p class="info-box-big">' + esc(fmtNum(econ.pts)) + ' pts + ' + esc(fmtUsd(econ.taxes)) + '</p>' +
             '<small>' + esc(econ.program) + ' &middot; <strong>' + esc(econ.cppDisplay) + '</strong></small>' +
             '<p>' + esc(econ.summary) + '</p>' +
             (econ.bonusNote ? '<small>' + esc(econ.bonusNote) + '</small>' : '') +
-            '<div class="drawdown-note">' + esc(econDraw) + '</div>' +
           '</div>' +
 
           splitBoxHtml +
@@ -2947,9 +2921,7 @@
   function bootstrap() {
     initThemeToggle();
     initScrollSpy();
-    initWalletControls();
     initEvaluatorControls();
-    initComboControls();
     initExplorerControls();
     initStopoverControls();
     initCompareControls();
@@ -2969,14 +2941,12 @@
           state.destMap[d.id] = d;
         });
 
-        loadWallet();
         loadFavorites();
         renderHero();
-        renderCardPerks();
         populateRegions();
-        populateComboSelects();
 
         var initialDestId = hydrateStateFromUrl();
+        state.filters.coveredOnly = false;
 
         // Seed Evaluator from first preset
         if (data.evaluatorPresets && data.evaluatorPresets.length > 0) {
@@ -2986,14 +2956,6 @@
           renderEvaluator();
         }
 
-        // Seed Combo Planner from first preset
-        if (data.comboPresets && data.comboPresets.length > 0) {
-          applyComboPreset(data.comboPresets[0].id);
-        } else {
-          renderComboPlanner();
-        }
-
-        syncWalletUI();
         renderSpotlight();
         renderExplorer();
         renderStopovers();

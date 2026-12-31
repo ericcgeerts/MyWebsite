@@ -9,7 +9,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
   <title>2027 Optimal Points &amp; Airfare Guide | Eric Connelly</title>
-  <meta name="description" content="25 global destinations ranked from DC local airports (IAD/DCA/BWI) for May–December 2027 — live cash baselines, award sweet spots, 2-trip planner, stopover hacks, USD FX power, and visa rules.">
+  <meta name="description" content="25 global destinations ranked from DC local airports (IAD/DCA/BWI) for May–December 2027 — live cash baselines, award sweet spots, deal evaluator, stopover hacks, USD FX power, and visa rules.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500;1,6..72,600&display=swap" rel="stylesheet">
@@ -24,8 +24,8 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="travel/styles.css?v=2">
-  <script defer src="travel/app.js?v=3"></script>
+  <link rel="stylesheet" href="travel/styles.css?v=3">
+  <script defer src="travel/app.js?v=4"></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -39,9 +39,7 @@
       </div>
       <nav class="topbar-nav" aria-label="Guide sections">
         <a href="#spotlight">Top Plays</a>
-        <a href="#wallet">Wallet</a>
         <a href="#evaluator">Evaluator</a>
-        <a href="#combos">Combos</a>
         <a href="#explorer">Deals</a>
         <a href="#stopovers">Stopovers</a>
         <a href="#calendar">Calendar</a>
@@ -104,99 +102,7 @@
       </div>
     </section>
 
-    <!-- 2. Interactive Points Wallet (--band) -->
-    <section id="wallet" class="section">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <p class="section-kicker">Currency-Aware Affordability Engine</p>
-            <h2 class="section-title">Interactive Points Wallet</h2>
-            <p class="section-desc">Adjust your balances or scenario presets below. Every destination card, spotlight badge, and 2-trip combo recalculates live while enforcing real transfer rules (locked Aeroplan never falsely covers Avios, Virgin, Turkish, or United awards).</p>
-          </div>
-        </div>
-
-        <div class="wallet-panel">
-          <div class="wallet-scenarios" role="group" aria-label="Wallet scenario presets">
-            <span class="eval-presets-label">Scenarios:</span>
-            <button type="button" class="pill" data-wallet-scenario="baseline">Baseline (Conservative)</button>
-            <button type="button" class="pill" data-wallet-scenario="amex-upside">Amex Upside (+80k MR)</button>
-            <button type="button" class="pill" data-wallet-scenario="no-rio">No Rio Reserve</button>
-            <button type="button" id="wallet-reset" class="btn btn-ghost btn-sm">Reset Defaults</button>
-          </div>
-
-          <div class="wallet-grid">
-            <div class="wallet-input-card">
-              <label for="input-ur">Chase Ultimate Rewards</label>
-              <input id="input-ur" type="number" min="0" max="5000000" step="1000" inputmode="numeric" value="110000" data-wallet-key="ur">
-              <small class="wallet-hint">1:1 Avios, Aeroplan, UA, VS, FB</small>
-            </div>
-            <div class="wallet-input-card">
-              <label for="input-c1">Capital One Miles</label>
-              <input id="input-c1" type="number" min="0" max="5000000" step="1000" inputmode="numeric" value="110000" data-wallet-key="c1">
-              <small class="wallet-hint">1:1 BA, Finnair, Turkish, Aeroplan, VS, LM</small>
-              <small id="c1-reserve-warn" class="wallet-warn" hidden></small>
-            </div>
-            <div class="wallet-input-card">
-              <label for="input-mr">Amex Membership Rewards</label>
-              <input id="input-mr" type="number" min="0" max="5000000" step="1000" inputmode="numeric" value="25000" data-wallet-key="mr">
-              <small class="wallet-hint">1:1 Avios, Aeroplan, VS, FB, LM + point.me</small>
-            </div>
-            <div class="wallet-input-card">
-              <label for="input-aeroplan">Aeroplan Balance (Locked)</label>
-              <input id="input-aeroplan" type="number" min="0" max="5000000" step="1000" inputmode="numeric" value="70000" data-wallet-key="aeroplan">
-              <small class="wallet-hint">Aeroplan-redeemable plays only (&ge;15% AC)</small>
-            </div>
-          </div>
-
-          <div class="wallet-toggles">
-            <label class="toggle-chip" id="chip-rio-reserve">
-              <input type="checkbox" id="toggle-rio-reserve" checked>
-              <span id="label-rio-reserve">Reserve 78k C1 for Jan trip (&minus;78k C1)</span>
-            </label>
-            <label class="toggle-chip" id="chip-spring-earn">
-              <input type="checkbox" id="toggle-spring-earn" checked>
-              <span id="label-spring-earn">Add +72k Spring Organic Earn (+36k UR / +36k C1)</span>
-            </label>
-            <label class="toggle-chip" id="chip-vx-credit">
-              <input type="checkbox" id="toggle-vx-credit">
-              <span id="label-vx-credit">Apply $300 Venture X Credit to Cash (&minus;$300)</span>
-            </label>
-          </div>
-
-          <div class="wallet-summary">
-            <div class="wallet-metric">
-              <span class="metric-label">Bank-Transferable Pool</span>
-              <strong class="metric-val" id="pool-bank">239,000</strong>
-              <small id="pool-bank-breakdown">UR 146k &middot; C1 68k &middot; MR 25k</small>
-            </div>
-            <div class="wallet-metric">
-              <span class="metric-label">Locked Aeroplan Pool</span>
-              <strong class="metric-val" id="pool-aeroplan">70,000</strong>
-              <small>AC &amp; Star Alliance partners only</small>
-            </div>
-            <div class="wallet-metric">
-              <span class="metric-label">Combined Aeroplan-Eligible</span>
-              <strong class="metric-val" id="pool-total">309,000</strong>
-              <small>Bank transferable + locked Aeroplan</small>
-            </div>
-            <div class="wallet-metric">
-              <span class="metric-label" id="pool-covered-label">Covered (Economy)</span>
-              <strong class="metric-val" id="pool-covered-count">0 / 25</strong>
-              <small id="pool-covered-sub">Live currency-aware check</small>
-            </div>
-          </div>
-
-          <div id="wallet-credits-strip" class="wallet-credits-strip" aria-label="Annual travel statement credits">
-            <span class="credit-pill" id="credit-pill-vx">$300 Venture X Travel Credit (Resets Mar 2027)</span>
-            <span class="credit-pill" id="credit-pill-ac">$50 H1 + $50 H2 Chase Aeroplan AC Credits ($100/yr)</span>
-          </div>
-
-          <div id="card-perks-strip" class="card-perks-strip" aria-label="Active card perks"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. Live Points vs. Cash / VX Deal Evaluator (--bg) -->
+    <!-- 2. Live Points vs. Cash / VX Deal Evaluator (--band) -->
     <section id="evaluator" class="section">
       <div class="container">
         <div class="section-head">
@@ -307,111 +213,7 @@
       </div>
     </section>
 
-    <!-- 4. Interactive 2-Trip 2027 Combo Planner (--band) -->
-    <section id="combos" class="section">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <p class="section-kicker">Full-Year Portfolio Optimizer</p>
-            <h2 class="section-title">2-Trip 2027 Combo Planner</h2>
-            <p class="section-desc">Pair a Spring/Summer (H1) getaway with a Fall/Winter (H2) trip across all 25 destinations. Automatically burns locked Aeroplan first, respects single-bank restrictions, applies your $300 Venture X credit once, and audits $50 H1 / $50 H2 AC credits live against your Wallet.</p>
-          </div>
-        </div>
-
-        <div class="combo-panel">
-          <div class="combo-presets-bar">
-            <span class="eval-presets-label">Best 2-Trip Combos:</span>
-            <div id="combo-presets" class="combo-presets pill-group" role="group" aria-label="Curated 2-trip combo presets"></div>
-          </div>
-          <p id="combo-preset-tagline" class="combo-ledger" hidden></p>
-
-          <div class="combo-pickers">
-            <div class="combo-trip-card" id="combo-card-1">
-              <div class="combo-trip-head">
-                <span class="badge badge-biz">Trip 1 &middot; Spring / Summer (H1)</span>
-                <span class="combo-trip-window" id="combo-1-window">May 5&ndash;26</span>
-              </div>
-              <label class="sr-only" for="combo-dest-1">Select Trip 1 destination</label>
-              <select id="combo-dest-1" class="sort-select combo-select"></select>
-
-              <div class="combo-mode-group" id="combo-mode-1" role="group" aria-label="Trip 1 booking mode">
-                <button type="button" data-trip="1" data-mode="economy" class="is-active" aria-pressed="true">Economy Pts</button>
-                <button type="button" data-trip="1" data-mode="business" aria-pressed="false">Business / Split</button>
-                <button type="button" data-trip="1" data-mode="cash" aria-pressed="false">Cash + VX</button>
-              </div>
-
-              <div class="combo-bonus-row">
-                <label for="combo-bonus-1">Transfer Bonus:</label>
-                <select id="combo-bonus-1" class="sort-select sort-select-sm">
-                  <option value="0">0% (Conservative)</option>
-                  <option value="15">+15% Bonus</option>
-                  <option value="20">+20% Bonus (Avios/AC)</option>
-                  <option value="30">+30% Bonus (Virgin)</option>
-                </select>
-              </div>
-
-              <div id="combo-summary-1" class="combo-trip-summary"></div>
-            </div>
-
-            <div class="combo-trip-card" id="combo-card-2">
-              <div class="combo-trip-head">
-                <span class="badge badge-points">Trip 2 &middot; Fall / Winter (H2)</span>
-                <span class="combo-trip-window" id="combo-2-window">Sep 15&ndash;Oct 4</span>
-              </div>
-              <label class="sr-only" for="combo-dest-2">Select Trip 2 destination</label>
-              <select id="combo-dest-2" class="sort-select combo-select"></select>
-
-              <div class="combo-mode-group" id="combo-mode-2" role="group" aria-label="Trip 2 booking mode">
-                <button type="button" data-trip="2" data-mode="economy" class="is-active" aria-pressed="true">Economy Pts</button>
-                <button type="button" data-trip="2" data-mode="business" aria-pressed="false">Business / Split</button>
-                <button type="button" data-trip="2" data-mode="cash" aria-pressed="false">Cash + VX</button>
-              </div>
-
-              <div class="combo-bonus-row">
-                <label for="combo-bonus-2">Transfer Bonus:</label>
-                <select id="combo-bonus-2" class="sort-select sort-select-sm">
-                  <option value="0">0% (Conservative)</option>
-                  <option value="15">+15% Bonus</option>
-                  <option value="20">+20% Bonus (Avios/AC)</option>
-                  <option value="30">+30% Bonus (Virgin)</option>
-                </select>
-              </div>
-
-              <div id="combo-summary-2" class="combo-trip-summary"></div>
-            </div>
-          </div>
-
-          <div id="combo-status-bar" class="combo-status-bar" aria-live="polite"></div>
-
-          <div class="wallet-summary combo-totals">
-            <div class="wallet-metric">
-              <span class="metric-label">Combined Bank Points</span>
-              <strong class="metric-val" id="combo-out-bank">0</strong>
-              <small id="combo-out-bank-sub">UR 0 &middot; C1 0 &middot; MR 0</small>
-            </div>
-            <div class="wallet-metric">
-              <span class="metric-label">Locked Aeroplan Used</span>
-              <strong class="metric-val" id="combo-out-ap">0</strong>
-              <small id="combo-out-ap-sub">of 70,000 locked Aeroplan</small>
-            </div>
-            <div class="wallet-metric">
-              <span class="metric-label">Net Cash Out-of-Pocket</span>
-              <strong class="metric-val" id="combo-out-cash">$0</strong>
-              <small id="combo-out-cash-sub">Includes auto-applied VX &amp; AC credits</small>
-            </div>
-            <div class="wallet-metric">
-              <span class="metric-label">Remaining 2027 Stash</span>
-              <strong class="metric-val" id="combo-out-rem">0</strong>
-              <small id="combo-out-rem-sub">UR / C1 / MR / AP left over</small>
-            </div>
-          </div>
-
-          <div id="combo-ledger" class="combo-ledger"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5. Full Destination Explorer (--bg) -->
+    <!-- 3. Full Destination Explorer (--bg) -->
     <section id="explorer" class="section">
       <div class="container">
         <div class="section-head">
@@ -437,8 +239,6 @@
               <button type="button" class="is-active" data-cabin="economy" aria-pressed="true">Economy</button>
               <button type="button" data-cabin="business" aria-pressed="false">Business / Split J</button>
             </div>
-
-            <button type="button" id="filter-covered" class="pill" aria-pressed="false">Covered Only</button>
 
             <select id="region-select" class="sort-select" aria-label="Filter by region">
               <option value="all">All Regions</option>
