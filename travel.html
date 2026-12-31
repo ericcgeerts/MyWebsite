@@ -9,7 +9,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
   <title>2027 Optimal Points &amp; Airfare Guide | Eric Connelly</title>
-  <meta name="description" content="19 global destinations ranked from DC local airports (IAD/DCA/BWI) for May–December 2027 — live cash baselines, award sweet spots, USD FX power, and visa rules.">
+  <meta name="description" content="25 global destinations ranked from DC local airports (IAD/DCA/BWI) for May–December 2027 — live cash baselines, award sweet spots, 2-trip planner, stopover hacks, USD FX power, and visa rules.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500;1,6..72,600&display=swap" rel="stylesheet">
@@ -24,8 +24,8 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="travel/styles.css?v=1">
-  <script defer src="travel/app.js?v=1"></script>
+  <link rel="stylesheet" href="travel/styles.css?v=2">
+  <script defer src="travel/app.js?v=2"></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -40,9 +40,12 @@
       <nav class="topbar-nav" aria-label="Guide sections">
         <a href="#spotlight">Top Plays</a>
         <a href="#wallet">Wallet</a>
-        <a href="#explorer">Explorer</a>
-        <a href="#calendar">Seasonality</a>
-        <a href="#tools">2027 Intel</a>
+        <a href="#evaluator">Evaluator</a>
+        <a href="#combos">Combos</a>
+        <a href="#explorer">Deals</a>
+        <a href="#stopovers">Stopovers</a>
+        <a href="#calendar">Calendar</a>
+        <a href="#tools">Intel</a>
         <a href="#checklist">Checklist</a>
       </nav>
       <div class="topbar-actions">
@@ -54,16 +57,16 @@
   <main id="main-content">
     <section class="hero" aria-label="Guide overview">
       <div class="hero-media">
-        <img id="hero-img" src="travel/media/hero.jpg?v=1" alt="Dramatic snow-capped coastal peaks illuminated by golden sunrise light above a deep blue sea" width="1600" height="900" fetchpriority="high">
+        <img id="hero-img" src="travel/media/hero.jpg?v=2" alt="Dramatic snow-capped coastal peaks illuminated by golden sunrise light above a deep blue sea" width="1600" height="900" fetchpriority="high">
       </div>
       <div class="hero-scrim" aria-hidden="true"></div>
       <div class="hero-inner">
         <p class="hero-eyebrow" id="hero-eyebrow">IAD &middot; DCA &middot; BWI &middot; May &ndash; December 2027 &middot; 2 Adults</p>
         <h1 class="hero-title" id="hero-title">2027 Optimal Points &amp; Airfare Guide</h1>
-        <p class="hero-subtitle" id="hero-subtitle">19 global destinations ranked from local DC airports &mdash; live cash baselines, award sweet spots, USD FX purchasing power, and visa rules.</p>
+        <p class="hero-subtitle" id="hero-subtitle">25 global destinations ranked from local DC airports &mdash; live cash baselines, award sweet spots, stopover hacks, USD FX purchasing power, and visa rules.</p>
         <div class="hero-stats" id="hero-stats">
           <div class="hero-stat">
-            <strong class="stat-val">19</strong>
+            <strong class="stat-val" id="hero-stat-count">25</strong>
             <span class="stat-label">Ranked Destinations</span>
           </div>
           <div class="hero-stat">
@@ -87,6 +90,7 @@
 
     <div id="app-error" class="container" hidden></div>
 
+    <!-- 1. Executive Summary Spotlight (--bg) -->
     <section id="spotlight" class="section">
       <div class="container">
         <div class="section-head">
@@ -100,17 +104,26 @@
       </div>
     </section>
 
+    <!-- 2. Interactive Points Wallet (--band) -->
     <section id="wallet" class="section">
       <div class="container">
         <div class="section-head">
           <div>
             <p class="section-kicker">Currency-Aware Affordability Engine</p>
             <h2 class="section-title">Interactive Points Wallet</h2>
-            <p class="section-desc">Adjust your balances or planning toggles below. Affordability recalculates live across all 19 destinations while enforcing real transfer rules (locked Aeroplan never falsely covers Avios, Virgin, Turkish, or United awards).</p>
+            <p class="section-desc">Adjust your balances or scenario presets below. Every destination card, spotlight badge, and 2-trip combo recalculates live while enforcing real transfer rules (locked Aeroplan never falsely covers Avios, Virgin, Turkish, or United awards).</p>
           </div>
         </div>
 
         <div class="wallet-panel">
+          <div class="wallet-scenarios" role="group" aria-label="Wallet scenario presets">
+            <span class="eval-presets-label">Scenarios:</span>
+            <button type="button" class="pill" data-wallet-scenario="baseline">Baseline (Conservative)</button>
+            <button type="button" class="pill" data-wallet-scenario="amex-upside">Amex Upside (+80k MR)</button>
+            <button type="button" class="pill" data-wallet-scenario="no-rio">No Rio Reserve</button>
+            <button type="button" id="wallet-reset" class="btn btn-ghost btn-sm">Reset Defaults</button>
+          </div>
+
           <div class="wallet-grid">
             <div class="wallet-input-card">
               <label for="input-ur">Chase Ultimate Rewards</label>
@@ -120,12 +133,13 @@
             <div class="wallet-input-card">
               <label for="input-c1">Capital One Miles</label>
               <input id="input-c1" type="number" min="0" max="5000000" step="1000" inputmode="numeric" value="110000" data-wallet-key="c1">
-              <small class="wallet-hint">1:1 BA, Finnair, Turkish, Aeroplan, VS</small>
+              <small class="wallet-hint">1:1 BA, Finnair, Turkish, Aeroplan, VS, LM</small>
+              <small id="c1-reserve-warn" class="wallet-warn" hidden></small>
             </div>
             <div class="wallet-input-card">
               <label for="input-mr">Amex Membership Rewards</label>
               <input id="input-mr" type="number" min="0" max="5000000" step="1000" inputmode="numeric" value="25000" data-wallet-key="mr">
-              <small class="wallet-hint">1:1 Avios, Aeroplan, VS, FB + point.me</small>
+              <small class="wallet-hint">1:1 Avios, Aeroplan, VS, FB, LM + point.me</small>
             </div>
             <div class="wallet-input-card">
               <label for="input-aeroplan">Aeroplan Balance (Locked)</label>
@@ -147,7 +161,6 @@
               <input type="checkbox" id="toggle-vx-credit">
               <span id="label-vx-credit">Apply $300 Venture X Credit to Cash (&minus;$300)</span>
             </label>
-            <button type="button" id="wallet-reset" class="btn btn-ghost btn-sm">Reset Defaults</button>
           </div>
 
           <div class="wallet-summary">
@@ -168,9 +181,14 @@
             </div>
             <div class="wallet-metric">
               <span class="metric-label" id="pool-covered-label">Covered (Economy)</span>
-              <strong class="metric-val" id="pool-covered-count">0 / 19</strong>
+              <strong class="metric-val" id="pool-covered-count">0 / 25</strong>
               <small id="pool-covered-sub">Live currency-aware check</small>
             </div>
+          </div>
+
+          <div id="wallet-credits-strip" class="wallet-credits-strip" aria-label="Annual travel statement credits">
+            <span class="credit-pill" id="credit-pill-vx">$300 Venture X Travel Credit (Resets Mar 2027)</span>
+            <span class="credit-pill" id="credit-pill-ac">$50 H1 + $50 H2 Chase Aeroplan AC Credits ($100/yr)</span>
           </div>
 
           <div id="card-perks-strip" class="card-perks-strip" aria-label="Active card perks"></div>
@@ -178,11 +196,227 @@
       </div>
     </section>
 
+    <!-- 3. Live Points vs. Cash / VX Deal Evaluator (--bg) -->
+    <section id="evaluator" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Live Redemption Math</p>
+            <h2 class="section-title">Points vs. Cash / VX Deal Evaluator</h2>
+            <p class="section-desc">Enter any live 2-adult cash fare and award quote to calculate true CPP after transfer bonuses, award taxes, 5x Venture X portal earnings on out-of-pocket cash, and the $300 Venture X Travel Credit.</p>
+          </div>
+        </div>
+
+        <div class="eval-panel">
+          <div class="eval-presets-bar">
+            <span class="eval-presets-label">Quick-Fill Real Deals:</span>
+            <div id="eval-presets" class="eval-presets pill-group" role="group" aria-label="Deal evaluator presets"></div>
+          </div>
+
+          <div class="eval-layout">
+            <div class="eval-inputs">
+              <div class="eval-field-grid">
+                <div class="wallet-input-card">
+                  <label for="eval-cash">Live Cash Fare (2 Adults RT, $)</label>
+                  <input id="eval-cash" type="number" min="0" max="50000" step="10" inputmode="numeric" value="1515">
+                  <small class="wallet-hint">Total all-in cash price for 2 adults</small>
+                </div>
+                <div class="wallet-input-card">
+                  <label for="eval-points">Award Points Quote (2 Adults RT)</label>
+                  <input id="eval-points" type="number" min="0" max="2000000" step="1000" inputmode="numeric" value="52000">
+                  <small class="wallet-hint">Total program points before transfer bonus</small>
+                </div>
+                <div class="wallet-input-card">
+                  <label for="eval-taxes">Award Taxes &amp; YQ (2 Adults, $)</label>
+                  <input id="eval-taxes" type="number" min="0" max="10000" step="10" inputmode="numeric" value="240">
+                  <small class="wallet-hint">Total taxes + carrier surcharges for 2</small>
+                </div>
+              </div>
+
+              <div class="eval-bonus-row">
+                <span class="eval-sublabel">Transfer Bonus %</span>
+                <div id="eval-bonus-pills" class="pill-group" role="group" aria-label="Transfer bonus percentage">
+                  <button type="button" class="pill is-active" data-eval-bonus="0" aria-pressed="true">0%</button>
+                  <button type="button" class="pill" data-eval-bonus="15" aria-pressed="false">+15%</button>
+                  <button type="button" class="pill" data-eval-bonus="20" aria-pressed="false">+20%</button>
+                  <button type="button" class="pill" data-eval-bonus="25" aria-pressed="false">+25%</button>
+                  <button type="button" class="pill" data-eval-bonus="30" aria-pressed="false">+30%</button>
+                  <button type="button" class="pill" data-eval-bonus="40" aria-pressed="false">+40%</button>
+                </div>
+              </div>
+
+              <div class="eval-toggle-row">
+                <label class="toggle-chip is-active" id="eval-vx-chip">
+                  <input type="checkbox" id="eval-vx-toggle" checked>
+                  <span>Apply $300 Venture X Credit to Cash (&minus;$300)</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="eval-output" aria-live="polite">
+              <div id="eval-verdict-banner" class="eval-verdict verdict-smash">
+                <div class="eval-verdict-top">
+                  <span id="eval-verdict-badge" class="badge badge-points">&#9733; Smash Points</span>
+                  <span id="eval-raw-cpp" class="eval-raw-note">Raw CPP: 2.45&cent;/pt</span>
+                </div>
+                <div class="eval-cpp-hero">
+                  <strong id="eval-cpp-main" class="tabular">1.88&cent;/pt</strong>
+                  <span id="eval-cpp-caption">True CPP vs. VX Net Cash</span>
+                </div>
+                <div class="eval-gauge" aria-hidden="true">
+                  <div class="eval-gauge-track">
+                    <div id="eval-gauge-fill" class="eval-gauge-fill"></div>
+                    <div class="eval-gauge-marker" style="left: 32.5%" title="1.3¢ Cash/Solid threshold"></div>
+                    <div class="eval-gauge-marker" style="left: 45%" title="1.8¢ Smash Points threshold"></div>
+                  </div>
+                  <div class="eval-gauge-labels">
+                    <span>0&cent; Cash</span>
+                    <span>1.3&cent; Solid</span>
+                    <span>1.8&cent;+ Smash</span>
+                    <span>4.0&cent;+</span>
+                  </div>
+                </div>
+                <p id="eval-verdict-copy" class="eval-verdict-copy"></p>
+              </div>
+
+              <div class="eval-metrics-grid">
+                <div class="wallet-metric">
+                  <span class="metric-label">Effective Bank Points</span>
+                  <strong class="metric-val" id="eval-out-pts">52,000</strong>
+                  <small id="eval-out-pts-sub">0% bonus applied</small>
+                </div>
+                <div class="wallet-metric">
+                  <span class="metric-label">Award Cash Cost</span>
+                  <strong class="metric-val" id="eval-out-taxes">$240</strong>
+                  <small id="eval-out-taxes-sub">Saves $975 vs VX net cash</small>
+                </div>
+                <div class="wallet-metric">
+                  <span class="metric-label">VX Net Cash Outlay</span>
+                  <strong class="metric-val" id="eval-out-vx-cash">$1,215</strong>
+                  <small id="eval-out-vx-sub">$1,515 &minus; $300 VX &middot; +6,075 C1 earn</small>
+                </div>
+                <div class="wallet-metric">
+                  <span class="metric-label">VX Purchase Eraser</span>
+                  <strong class="metric-val" id="eval-out-eraser">121,500 C1</strong>
+                  <small id="eval-out-eraser-sub">Points save 69,500 vs Eraser</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Interactive 2-Trip 2027 Combo Planner (--band) -->
+    <section id="combos" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Full-Year Portfolio Optimizer</p>
+            <h2 class="section-title">2-Trip 2027 Combo Planner</h2>
+            <p class="section-desc">Pair a Spring/Summer (H1) getaway with a Fall/Winter (H2) trip across all 25 destinations. Automatically burns locked Aeroplan first, respects single-bank restrictions, applies your $300 Venture X credit once, and audits $50 H1 / $50 H2 AC credits live against your Wallet.</p>
+          </div>
+        </div>
+
+        <div class="combo-panel">
+          <div class="combo-presets-bar">
+            <span class="eval-presets-label">Best 2-Trip Combos:</span>
+            <div id="combo-presets" class="combo-presets pill-group" role="group" aria-label="Curated 2-trip combo presets"></div>
+          </div>
+          <p id="combo-preset-tagline" class="combo-ledger" hidden></p>
+
+          <div class="combo-pickers">
+            <div class="combo-trip-card" id="combo-card-1">
+              <div class="combo-trip-head">
+                <span class="badge badge-biz">Trip 1 &middot; Spring / Summer (H1)</span>
+                <span class="combo-trip-window" id="combo-1-window">May 5&ndash;26</span>
+              </div>
+              <label class="sr-only" for="combo-dest-1">Select Trip 1 destination</label>
+              <select id="combo-dest-1" class="sort-select combo-select"></select>
+
+              <div class="combo-mode-group" id="combo-mode-1" role="group" aria-label="Trip 1 booking mode">
+                <button type="button" data-trip="1" data-mode="economy" class="is-active" aria-pressed="true">Economy Pts</button>
+                <button type="button" data-trip="1" data-mode="business" aria-pressed="false">Business / Split</button>
+                <button type="button" data-trip="1" data-mode="cash" aria-pressed="false">Cash + VX</button>
+              </div>
+
+              <div class="combo-bonus-row">
+                <label for="combo-bonus-1">Transfer Bonus:</label>
+                <select id="combo-bonus-1" class="sort-select sort-select-sm">
+                  <option value="0">0% (Conservative)</option>
+                  <option value="15">+15% Bonus</option>
+                  <option value="20">+20% Bonus (Avios/AC)</option>
+                  <option value="30">+30% Bonus (Virgin)</option>
+                </select>
+              </div>
+
+              <div id="combo-summary-1" class="combo-trip-summary"></div>
+            </div>
+
+            <div class="combo-trip-card" id="combo-card-2">
+              <div class="combo-trip-head">
+                <span class="badge badge-points">Trip 2 &middot; Fall / Winter (H2)</span>
+                <span class="combo-trip-window" id="combo-2-window">Sep 15&ndash;Oct 4</span>
+              </div>
+              <label class="sr-only" for="combo-dest-2">Select Trip 2 destination</label>
+              <select id="combo-dest-2" class="sort-select combo-select"></select>
+
+              <div class="combo-mode-group" id="combo-mode-2" role="group" aria-label="Trip 2 booking mode">
+                <button type="button" data-trip="2" data-mode="economy" class="is-active" aria-pressed="true">Economy Pts</button>
+                <button type="button" data-trip="2" data-mode="business" aria-pressed="false">Business / Split</button>
+                <button type="button" data-trip="2" data-mode="cash" aria-pressed="false">Cash + VX</button>
+              </div>
+
+              <div class="combo-bonus-row">
+                <label for="combo-bonus-2">Transfer Bonus:</label>
+                <select id="combo-bonus-2" class="sort-select sort-select-sm">
+                  <option value="0">0% (Conservative)</option>
+                  <option value="15">+15% Bonus</option>
+                  <option value="20">+20% Bonus (Avios/AC)</option>
+                  <option value="30">+30% Bonus (Virgin)</option>
+                </select>
+              </div>
+
+              <div id="combo-summary-2" class="combo-trip-summary"></div>
+            </div>
+          </div>
+
+          <div id="combo-status-bar" class="combo-status-bar" aria-live="polite"></div>
+
+          <div class="wallet-summary combo-totals">
+            <div class="wallet-metric">
+              <span class="metric-label">Combined Bank Points</span>
+              <strong class="metric-val" id="combo-out-bank">0</strong>
+              <small id="combo-out-bank-sub">UR 0 &middot; C1 0 &middot; MR 0</small>
+            </div>
+            <div class="wallet-metric">
+              <span class="metric-label">Locked Aeroplan Used</span>
+              <strong class="metric-val" id="combo-out-ap">0</strong>
+              <small id="combo-out-ap-sub">of 70,000 locked Aeroplan</small>
+            </div>
+            <div class="wallet-metric">
+              <span class="metric-label">Net Cash Out-of-Pocket</span>
+              <strong class="metric-val" id="combo-out-cash">$0</strong>
+              <small id="combo-out-cash-sub">Includes auto-applied VX &amp; AC credits</small>
+            </div>
+            <div class="wallet-metric">
+              <span class="metric-label">Remaining 2027 Stash</span>
+              <strong class="metric-val" id="combo-out-rem">0</strong>
+              <small id="combo-out-rem-sub">UR / C1 / MR / AP left over</small>
+            </div>
+          </div>
+
+          <div id="combo-ledger" class="combo-ledger"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Full Destination Explorer (--bg) -->
     <section id="explorer" class="section">
       <div class="container">
         <div class="section-head">
           <div>
-            <p class="section-kicker">19 Global Destinations</p>
+            <p class="section-kicker" id="explorer-kicker">25 Global Destinations</p>
             <h2 class="section-title">Destination Explorer</h2>
             <p class="section-desc">Compare live Dec 31 cash baselines against optimal 2-adult award redemptions, USD FX tailwinds, and entry rules. Pin up to 3 destinations to compare side-by-side.</p>
           </div>
@@ -195,7 +429,7 @@
                 <circle cx="11" cy="11" r="8"></circle>
                 <path d="m21 21-4.3-4.3"></path>
               </svg>
-              <input id="search-input" type="search" placeholder="Search destination, airport (MAD, HND), or program..." aria-label="Search destinations">
+              <input id="search-input" type="search" placeholder="Search destination, airport (MAD, FCO, HND), or program..." aria-label="Search destinations">
               <button type="button" id="search-clear" class="search-clear" aria-label="Clear search" hidden>&times;</button>
             </div>
 
@@ -205,6 +439,10 @@
             </div>
 
             <button type="button" id="filter-covered" class="pill" aria-pressed="false">Covered Only</button>
+
+            <select id="region-select" class="sort-select" aria-label="Filter by region">
+              <option value="all">All Regions</option>
+            </select>
 
             <select id="sort-select" class="sort-select" aria-label="Sort destinations">
               <option value="rank">Sort: Best Overall (Rank)</option>
@@ -217,7 +455,7 @@
 
           <div class="controls-row">
             <div id="strategy-pills" class="pill-group" role="group" aria-label="Filter by strategy">
-              <button type="button" class="pill is-active" data-strategy="all" aria-pressed="true">All 19</button>
+              <button type="button" id="strategy-all-btn" class="pill is-active" data-strategy="all" aria-pressed="true">All 25</button>
               <button type="button" class="pill" data-strategy="points-win" aria-pressed="false">Points Wins</button>
               <button type="button" class="pill" data-strategy="business-steal" aria-pressed="false">Business Steals</button>
               <button type="button" class="pill" data-strategy="aeroplan-15" aria-pressed="false">Aeroplan &ge;15%</button>
@@ -225,14 +463,10 @@
               <button type="button" class="pill" data-strategy="favorites" aria-pressed="false">&#9733; Favorites</button>
             </div>
 
-            <select id="region-select" class="sort-select" aria-label="Filter by region">
-              <option value="all">All Regions</option>
-            </select>
-          </div>
+            <span class="controls-divider" aria-hidden="true"></span>
 
-          <div class="controls-row">
             <div id="month-pills" class="pill-group" role="group" aria-label="Filter by ideal travel month">
-              <button type="button" class="pill is-active" data-month="all" aria-pressed="true">All Months</button>
+              <button type="button" class="pill is-active" data-month="all" aria-pressed="true">All Mos</button>
               <button type="button" class="pill" data-month="May" aria-pressed="false">May</button>
               <button type="button" class="pill" data-month="Jun" aria-pressed="false">Jun</button>
               <button type="button" class="pill" data-month="Jul" aria-pressed="false">Jul</button>
@@ -247,20 +481,44 @@
 
         <div class="results-meta">
           <span id="results-count">Loading destinations&hellip;</span>
-          <button type="button" id="reset-filters-btn" class="btn btn-ghost btn-sm" hidden>Reset Filters</button>
+          <div class="footer-actions">
+            <button type="button" id="copy-view-link" class="btn btn-ghost btn-sm" title="Copy shareable link to current filters">Copy Link</button>
+            <button type="button" id="reset-filters-btn" class="btn btn-ghost btn-sm" hidden>Reset Filters</button>
+          </div>
         </div>
 
         <div id="dest-grid" class="dest-grid" aria-live="polite"></div>
       </div>
     </section>
 
+    <!-- 6. Free & 5k Airline Stopover Hacks (--band) -->
+    <section id="stopovers" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">2 Destinations, 1 Airfare</p>
+            <h2 class="section-title">Free &amp; 5k Airline Stopover Hacks</h2>
+            <p class="section-desc">Stack a free multi-day city break onto a single IAD, DCA, or BWI ticket &mdash; verified 2027 rules for free cash stopovers, +5k Aeroplan awards, and free/subsidized hub hotels.</p>
+          </div>
+          <div id="stopover-filter-pills" class="stopover-filters pill-group" role="group" aria-label="Filter stopover type">
+            <button type="button" class="pill is-active" data-stopover-type="all" aria-pressed="true">All Hacks</button>
+            <button type="button" class="pill" data-stopover-type="free-cash" aria-pressed="false">Free Cash</button>
+            <button type="button" class="pill" data-stopover-type="award" aria-pressed="false">Award Stopover</button>
+            <button type="button" class="pill" data-stopover-type="hotel-perk" aria-pressed="false">Hotel Perks</button>
+          </div>
+        </div>
+        <div id="stopover-grid" class="stopover-grid"></div>
+      </div>
+    </section>
+
+    <!-- 7. Seasonality & Value Heatmap (--bg) -->
     <section id="calendar" class="section">
       <div class="container">
         <div class="section-head">
           <div>
             <p class="section-kicker">May &ndash; December 2027</p>
             <h2 class="section-title">Seasonality &amp; Value Heatmap</h2>
-            <p class="section-desc">Click any month header to filter the Explorer above to destinations with Peak Value or Good conditions that month. Click any destination row to inspect its playbook.</p>
+            <p class="section-desc">Tap any month cell to inspect detailed weather &amp; pricing notes inline. Click any month header to filter the Explorer, or click a destination name to open its playbook.</p>
           </div>
         </div>
         <div class="heatmap-legend" aria-label="Heatmap status legend">
@@ -269,23 +527,26 @@
           <span class="badge hm-caution">Caution</span>
           <span class="badge hm-avoid">Avoid</span>
         </div>
+        <div id="heatmap-readout" class="heatmap-readout" aria-live="polite"></div>
         <div id="heatmap-wrap" class="heatmap-wrap"></div>
       </div>
     </section>
 
+    <!-- 8. 2027 Intelligence Hub (--band) -->
     <section id="tools" class="section">
       <div class="container">
         <div class="section-head">
           <div>
             <p class="section-kicker">2027 Intelligence Hub</p>
-            <h2 class="section-title">Transfer Bonuses, Devaluations &amp; Search Stack</h2>
-            <p class="section-desc">Projected transfer bonus windows, confirmed 2026&ndash;2027 chart landmines to avoid, and the zero-bloat award search stack.</p>
+            <h2 class="section-title">Transfer Bonuses, Devaluations, Pro Hacks &amp; Search Stack</h2>
+            <p class="section-desc">Projected transfer bonus windows, confirmed 2026&ndash;2027 chart landmines, Stage 2 alliance loopholes, and the zero-bloat award search stack.</p>
           </div>
         </div>
 
         <div class="intel-tabs" role="tablist" aria-label="2027 intelligence sections">
-          <button type="button" role="tab" class="is-active" id="tab-bonuses" data-intel-tab="bonuses" aria-selected="true" aria-controls="panel-bonuses">Projected Transfer Bonuses</button>
-          <button type="button" role="tab" id="tab-devals" data-intel-tab="devals" aria-selected="false" aria-controls="panel-devals">2026/2027 Devaluations</button>
+          <button type="button" role="tab" class="is-active" id="tab-bonuses" data-intel-tab="bonuses" aria-selected="true" aria-controls="panel-bonuses">Transfer Bonuses</button>
+          <button type="button" role="tab" id="tab-devals" data-intel-tab="devals" aria-selected="false" aria-controls="panel-devals">Devaluations</button>
+          <button type="button" role="tab" id="tab-hacks" data-intel-tab="hacks" aria-selected="false" aria-controls="panel-hacks">Pro Hacks &amp; Loopholes</button>
           <button type="button" role="tab" id="tab-tools" data-intel-tab="tools" aria-selected="false" aria-controls="panel-tools">Search Tools Stack</button>
         </div>
 
@@ -295,19 +556,23 @@
         <div id="panel-devals" class="intel-panel" role="tabpanel" aria-labelledby="tab-devals" hidden>
           <div id="deval-grid" class="deval-grid"></div>
         </div>
+        <div id="panel-hacks" class="intel-panel" role="tabpanel" aria-labelledby="tab-hacks" hidden>
+          <div id="hacks-grid" class="hacks-grid"></div>
+        </div>
         <div id="panel-tools" class="intel-panel" role="tabpanel" aria-labelledby="tab-tools" hidden>
           <div id="tools-wrap"></div>
         </div>
       </div>
     </section>
 
+    <!-- 9. Persistent Action Checklist + Scratchpad Notes (--bg) -->
     <section id="checklist" class="section">
       <div class="container">
         <div class="section-head">
           <div>
             <p class="section-kicker">Execution Roadmap</p>
             <h2 class="section-title">2027 Action Checklist</h2>
-            <p class="section-desc">Check items off as you execute &mdash; progress persists automatically in your browser. Prioritize immediate account setups so transfer partner links clear before booking windows open.</p>
+            <p class="section-desc">Check items off as you execute &mdash; progress and personal planning notes persist automatically in your browser. Prioritize immediate account setups so transfer partner links clear before booking windows open.</p>
           </div>
         </div>
         <div id="checklist-wrap" class="checklist-wrap"></div>
