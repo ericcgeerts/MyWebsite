@@ -9,7 +9,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
   <title>2027 Optimal Points &amp; Airfare Guide | Eric Connelly</title>
-  <meta name="description" content="25 global destinations ranked from DC local airports (IAD/DCA/BWI) for May–December 2027 — live cash baselines, award sweet spots, deal evaluator, stopover hacks, USD FX power, and visa rules.">
+  <meta name="description" content="14 curated destinations ranked from DC local airports (IAD/DCA/BWI) for May–December 2027 — pure existing points analysis (0% transfer bonuses), live cash baselines, deal evaluator, stopover hacks, USD FX power, and visa rules.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500;1,6..72,600&display=swap" rel="stylesheet">
@@ -25,7 +25,7 @@
     })();
   </script>
   <link rel="stylesheet" href="travel/styles.css?v=3">
-  <script defer src="travel/app.js?v=4"></script>
+  <script defer src="travel/app.js?v=5"></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -61,11 +61,11 @@
       <div class="hero-inner">
         <p class="hero-eyebrow" id="hero-eyebrow">IAD &middot; DCA &middot; BWI &middot; May &ndash; December 2027 &middot; 2 Adults</p>
         <h1 class="hero-title" id="hero-title">2027 Optimal Points &amp; Airfare Guide</h1>
-        <p class="hero-subtitle" id="hero-subtitle">25 global destinations ranked from local DC airports &mdash; live cash baselines, award sweet spots, stopover hacks, USD FX purchasing power, and visa rules.</p>
+        <p class="hero-subtitle" id="hero-subtitle">14 Curated Destinations &middot; Pure Existing Points &middot; 0% Transfer Bonuses &middot; IAD / DCA / BWI</p>
         <div class="hero-stats" id="hero-stats">
           <div class="hero-stat">
-            <strong class="stat-val" id="hero-stat-count">25</strong>
-            <span class="stat-label">Ranked Destinations</span>
+            <strong class="stat-val" id="hero-stat-count">14</strong>
+            <span class="stat-label">Curated Destinations</span>
           </div>
           <div class="hero-stat">
             <strong class="stat-val">&le; 1 Stop</strong>
@@ -94,22 +94,22 @@
         <div class="section-head">
           <div>
             <p class="section-kicker">Executive Summary</p>
-            <h2 class="section-title">7 Highest-Value 2027 Plays</h2>
-            <p class="section-desc">Curated across Economy sweet spots, Lie-Flat Business steals, Chase Aeroplan &ge;15% discounts, and Venture X cash flips. Click any card for the full playbook.</p>
+            <h2 class="section-title">6 Highest-Value Pure-Points Plays</h2>
+            <p class="section-desc">Curated across our 14-destination shortlist at 0% transfer bonuses and raw live cash &mdash; covering Economy sweet spots, Lie-Flat Business steals, and Chase Aeroplan &ge;15% discounts. Click any card for the full playbook.</p>
           </div>
         </div>
         <div id="spotlight-grid" class="spotlight-grid" aria-live="polite"></div>
       </div>
     </section>
 
-    <!-- 2. Live Points vs. Cash / VX Deal Evaluator (--band) -->
+    <!-- 2. Live Points vs. Cash Deal Evaluator (--band) -->
     <section id="evaluator" class="section">
       <div class="container">
         <div class="section-head">
           <div>
             <p class="section-kicker">Live Redemption Math</p>
-            <h2 class="section-title">Points vs. Cash / VX Deal Evaluator</h2>
-            <p class="section-desc">Enter any live 2-adult cash fare and award quote to calculate true CPP after transfer bonuses, award taxes, 5x Venture X portal earnings on out-of-pocket cash, and the $300 Venture X Travel Credit.</p>
+            <h2 class="section-title">Points vs. Cash Deal Evaluator</h2>
+            <p class="section-desc">Enter any live 2-adult cash fare and award quote to calculate clean pure-points CPP after award taxes &mdash; defaulted to 0% transfer bonuses with optional promo pills if a live bonus appears.</p>
           </div>
         </div>
 
@@ -124,23 +124,23 @@
               <div class="eval-field-grid">
                 <div class="wallet-input-card">
                   <label for="eval-cash">Live Cash Fare (2 Adults RT, $)</label>
-                  <input id="eval-cash" type="number" min="0" max="50000" step="10" inputmode="numeric" value="1515">
-                  <small class="wallet-hint">Total all-in cash price for 2 adults</small>
+                  <input id="eval-cash" type="number" min="0" max="50000" step="10" inputmode="numeric" value="2571">
+                  <small class="wallet-hint">Total all-in raw cash price for 2 adults</small>
                 </div>
                 <div class="wallet-input-card">
                   <label for="eval-points">Award Points Quote (2 Adults RT)</label>
-                  <input id="eval-points" type="number" min="0" max="2000000" step="1000" inputmode="numeric" value="52000">
-                  <small class="wallet-hint">Total program points before transfer bonus</small>
+                  <input id="eval-points" type="number" min="0" max="2000000" step="1000" inputmode="numeric" value="153000">
+                  <small class="wallet-hint">Total program points before any bonus</small>
                 </div>
                 <div class="wallet-input-card">
                   <label for="eval-taxes">Award Taxes &amp; YQ (2 Adults, $)</label>
-                  <input id="eval-taxes" type="number" min="0" max="10000" step="10" inputmode="numeric" value="240">
+                  <input id="eval-taxes" type="number" min="0" max="10000" step="10" inputmode="numeric" value="250">
                   <small class="wallet-hint">Total taxes + carrier surcharges for 2</small>
                 </div>
               </div>
 
               <div class="eval-bonus-row">
-                <span class="eval-sublabel">Transfer Bonus %</span>
+                <span class="eval-sublabel">Optional Transfer Bonus %</span>
                 <div id="eval-bonus-pills" class="pill-group" role="group" aria-label="Transfer bonus percentage">
                   <button type="button" class="pill is-active" data-eval-bonus="0" aria-pressed="true">0%</button>
                   <button type="button" class="pill" data-eval-bonus="15" aria-pressed="false">+15%</button>
@@ -150,24 +150,17 @@
                   <button type="button" class="pill" data-eval-bonus="40" aria-pressed="false">+40%</button>
                 </div>
               </div>
-
-              <div class="eval-toggle-row">
-                <label class="toggle-chip is-active" id="eval-vx-chip">
-                  <input type="checkbox" id="eval-vx-toggle" checked>
-                  <span>Apply $300 Venture X Credit to Cash (&minus;$300)</span>
-                </label>
-              </div>
             </div>
 
             <div class="eval-output" aria-live="polite">
-              <div id="eval-verdict-banner" class="eval-verdict verdict-smash">
+              <div id="eval-verdict-banner" class="eval-verdict verdict-solid">
                 <div class="eval-verdict-top">
-                  <span id="eval-verdict-badge" class="badge badge-points">&#9733; Smash Points</span>
-                  <span id="eval-raw-cpp" class="eval-raw-note">Raw CPP: 2.45&cent;/pt</span>
+                  <span id="eval-verdict-badge" class="badge badge-biz">Solid Points Value</span>
+                  <span id="eval-raw-cpp" class="eval-raw-note">0% transfer bonus baseline</span>
                 </div>
                 <div class="eval-cpp-hero">
-                  <strong id="eval-cpp-main" class="tabular">1.88&cent;/pt</strong>
-                  <span id="eval-cpp-caption">True CPP vs. VX Net Cash</span>
+                  <strong id="eval-cpp-main" class="tabular">1.52&cent;/pt</strong>
+                  <span id="eval-cpp-caption">Pure-Points CPP vs. Live Cash</span>
                 </div>
                 <div class="eval-gauge" aria-hidden="true">
                   <div class="eval-gauge-track">
@@ -187,24 +180,24 @@
 
               <div class="eval-metrics-grid">
                 <div class="wallet-metric">
-                  <span class="metric-label">Effective Bank Points</span>
-                  <strong class="metric-val" id="eval-out-pts">52,000</strong>
+                  <span class="metric-label">Effective Points</span>
+                  <strong class="metric-val" id="eval-out-pts">153,000</strong>
                   <small id="eval-out-pts-sub">0% bonus applied</small>
                 </div>
                 <div class="wallet-metric">
-                  <span class="metric-label">Award Cash Cost</span>
-                  <strong class="metric-val" id="eval-out-taxes">$240</strong>
-                  <small id="eval-out-taxes-sub">Saves $975 vs VX net cash</small>
+                  <span class="metric-label">Award Taxes &amp; YQ</span>
+                  <strong class="metric-val" id="eval-out-taxes">$250</strong>
+                  <small id="eval-out-taxes-sub">Saves $2,321 vs live cash</small>
                 </div>
                 <div class="wallet-metric">
-                  <span class="metric-label">VX Net Cash Outlay</span>
-                  <strong class="metric-val" id="eval-out-vx-cash">$1,215</strong>
-                  <small id="eval-out-vx-sub">$1,515 &minus; $300 VX &middot; +6,075 C1 earn</small>
+                  <span class="metric-label">Live Cash Fare</span>
+                  <strong class="metric-val" id="eval-out-cash">$2,571</strong>
+                  <small id="eval-out-cash-sub">$1,286/pp all-in raw cash</small>
                 </div>
                 <div class="wallet-metric">
-                  <span class="metric-label">VX Purchase Eraser</span>
-                  <strong class="metric-val" id="eval-out-eraser">121,500 C1</strong>
-                  <small id="eval-out-eraser-sub">Points save 69,500 vs Eraser</small>
+                  <span class="metric-label">Max Pts for 1.5&cent;/pt</span>
+                  <strong class="metric-val" id="eval-out-breakeven">154,733</strong>
+                  <small id="eval-out-breakeven-sub">Beats 1.5&cent;/pt target</small>
                 </div>
               </div>
             </div>
@@ -218,9 +211,9 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <p class="section-kicker" id="explorer-kicker">25 Global Destinations</p>
+            <p class="section-kicker" id="explorer-kicker">14 Curated Destinations</p>
             <h2 class="section-title">Destination Explorer</h2>
-            <p class="section-desc">Compare live Dec 31 cash baselines against optimal 2-adult award redemptions, USD FX tailwinds, and entry rules. Pin up to 3 destinations to compare side-by-side.</p>
+            <p class="section-desc">Compare raw live Dec 31 cash baselines against optimal 2-adult pure-points redemptions (0% transfer bonuses), USD FX tailwinds, and entry rules. Pin up to 3 destinations to compare side-by-side.</p>
           </div>
         </div>
 
@@ -255,11 +248,11 @@
 
           <div class="controls-row">
             <div id="strategy-pills" class="pill-group" role="group" aria-label="Filter by strategy">
-              <button type="button" id="strategy-all-btn" class="pill is-active" data-strategy="all" aria-pressed="true">All 25</button>
+              <button type="button" id="strategy-all-btn" class="pill is-active" data-strategy="all" aria-pressed="true">All 14</button>
               <button type="button" class="pill" data-strategy="points-win" aria-pressed="false">Points Wins</button>
               <button type="button" class="pill" data-strategy="business-steal" aria-pressed="false">Business Steals</button>
               <button type="button" class="pill" data-strategy="aeroplan-15" aria-pressed="false">Aeroplan &ge;15%</button>
-              <button type="button" class="pill" data-strategy="cash-flip" aria-pressed="false">Cash + VX Flips</button>
+              <button type="button" class="pill" data-strategy="cash-flip" aria-pressed="false">Cash Beats Pts</button>
               <button type="button" class="pill" data-strategy="favorites" aria-pressed="false">&#9733; Favorites</button>
             </div>
 
@@ -339,7 +332,7 @@
           <div>
             <p class="section-kicker">2027 Intelligence Hub</p>
             <h2 class="section-title">Transfer Bonuses, Devaluations, Pro Hacks &amp; Search Stack</h2>
-            <p class="section-desc">Projected transfer bonus windows, confirmed 2026&ndash;2027 chart landmines, Stage 2 alliance loopholes, and the zero-bloat award search stack.</p>
+            <p class="section-desc">Optional transfer bonus windows (all guide CPPs assume 0% baseline), confirmed 2026&ndash;2027 chart landmines, alliance loopholes, and the zero-bloat award search stack.</p>
           </div>
         </div>
 

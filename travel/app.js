@@ -2,14 +2,12 @@
   'use strict';
 
   var STORAGE_THEME = 'travel-theme';
-  var STORAGE_WALLET = 'travel-wallet-v1';
   var STORAGE_CHECKLIST = 'travel-checklist-v1';
   var STORAGE_FAVORITES = 'travel-favorites-v1';
   var STORAGE_NOTES = 'travel-notes-v2';
 
   var MONTHS = ['May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   var MAX_COMPARE = 3;
-  var CLOSE_THRESHOLD = 35000;
   var FOCUSABLE_SELECTOR = 'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
 
   var ICON_SUN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>';
@@ -44,37 +42,20 @@
   var state = {
     data: null,
     destMap: Object.create(null),
-    wallet: {
-      ur: 110000,
-      c1: 110000,
-      mr: 25000,
-      aeroplan: 70000,
-      rioReserve: true,
-      springEarn: true,
-      useVxCredit: false
-    },
     filters: {
       search: '',
       strategy: 'all',
       region: 'all',
       month: 'all',
       cabin: 'economy',
-      coveredOnly: false,
       sort: 'rank'
     },
     evaluator: {
-      cash: 1515,
-      points: 52000,
-      taxes: 240,
+      cash: 2571,
+      points: 153000,
+      taxes: 250,
       bonus: 0,
-      useVx: true,
       activePreset: null
-    },
-    combo: {
-      activePreset: null,
-      tagline: '',
-      trip1: { destId: 'spain', mode: 'business', bonus: 20 },
-      trip2: { destId: 'banff', mode: 'economy', bonus: 0 }
     },
     stopoverType: 'all',
     heatmapSelection: { destId: null, month: null },
@@ -234,7 +215,6 @@
       if (f.region && f.region !== 'all') params.set('region', f.region);
       if (f.month && f.month !== 'all') params.set('month', f.month);
       if (f.sort && f.sort !== 'rank') params.set('sort', f.sort);
-      if (f.coveredOnly) params.set('covered', '1');
       if (f.search && f.search.trim()) params.set('q', f.search.trim());
       if (state.openDetailId) params.set('dest', state.openDetailId);
 
@@ -284,15 +264,6 @@
       if (sort && validSorts.indexOf(sort) !== -1) {
         state.filters.sort = sort;
         if (sortSelect) sortSelect.value = sort;
-      }
-
-      if (params.get('covered') === '1') {
-        state.filters.coveredOnly = true;
-        var covBtn = document.getElementById('filter-covered');
-        if (covBtn) {
-          covBtn.classList.add('is-active');
-          covBtn.setAttribute('aria-pressed', 'true');
-        }
       }
 
       var q = params.get('q');
@@ -427,84 +398,7 @@
     renderHeatmap();
   }
 
-  /* ── Wallet & Currency-Aware Affordability Engine ────────── */
-
-  function getDefaultWallet() {
-    var dw = (state.data && state.data.defaultWallet) || {};
-    var toggles = dw.toggles || {};
-    return {
-      ur: Number(dw.ur) || 110000,
-      c1: Number(dw.c1) || 110000,
-      mr: Number(dw.mr) || 25000,
-      aeroplan: Number(dw.aeroplan) || 70000,
-      rioReserve: toggles.rioReserve ? Boolean(toggles.rioReserve.defaultOn) : true,
-      springEarn: toggles.springEarn ? Boolean(toggles.springEarn.defaultOn) : true,
-      useVxCredit: false
-    };
-  }
-
-  function loadWallet() {
-    var defaults = getDefaultWallet();
-    var raw = safeStorageGet(STORAGE_WALLET);
-    if (!raw) {
-      state.wallet = defaults;
-      return;
-    }
-    try {
-      var parsed = JSON.parse(raw);
-      state.wallet = {
-        ur: Math.max(0, Number(parsed.ur != null ? parsed.ur : defaults.ur) || 0),
-        c1: Math.max(0, Number(parsed.c1 != null ? parsed.c1 : defaults.c1) || 0),
-        mr: Math.max(0, Number(parsed.mr != null ? parsed.mr : defaults.mr) || 0),
-        aeroplan: Math.max(0, Number(parsed.aeroplan != null ? parsed.aeroplan : defaults.aeroplan) || 0),
-        rioReserve: typeof parsed.rioReserve === 'boolean' ? parsed.rioReserve : defaults.rioReserve,
-        springEarn: typeof parsed.springEarn === 'boolean' ? parsed.springEarn : defaults.springEarn,
-        useVxCredit: typeof parsed.useVxCredit === 'boolean' ? parsed.useVxCredit : defaults.useVxCredit
-      };
-    } catch (e) {
-      state.wallet = defaults;
-    }
-  }
-
-  function saveWallet() {
-    safeStorageSet(STORAGE_WALLET, JSON.stringify(state.wallet));
-  }
-
-  function computePools() {
-    var dw = (state.data && state.data.defaultWallet) || {};
-    var rioCost = Number(dw.rioReserveC1) || 78000;
-    var springTotal = Number(dw.springEarnBank) || 72000;
-    var springUr = (dw.toggles && dw.toggles.springEarn && Number(dw.toggles.springEarn.deltaUr)) || Math.round(springTotal / 2);
-    var springC1 = (dw.toggles && dw.toggles.springEarn && Number(dw.toggles.springEarn.deltaC1)) || (springTotal - springUr);
-
-    var w = state.wallet;
-    var baseUr = Math.max(0, Number(w.ur) || 0);
-    var baseC1 = Math.max(0, Number(w.c1) || 0);
-    var baseMr = Math.max(0, Number(w.mr) || 0);
-    var baseAero = Math.max(0, Number(w.aeroplan) || 0);
-
-    var effUr = baseUr + (w.springEarn ? springUr : 0);
-    var effC1 = Math.max(0, baseC1 - (w.rioReserve ? rioCost : 0)) + (w.springEarn ? springC1 : 0);
-    var effMr = baseMr;
-    var bankPool = baseUr + Math.max(0, baseC1 - (w.rioReserve ? rioCost : 0)) + baseMr + (w.springEarn ? springTotal : 0);
-    var aeroplanPool = baseAero;
-    var combinedPool = bankPool + aeroplanPool;
-    var vxCredit = Number(dw.vxCredit) || 300;
-    var acCredit = Number(dw.acCredit) || 100;
-
-    return {
-      ur: effUr,
-      c1: effC1,
-      mr: effMr,
-      aeroplan: aeroplanPool,
-      bankPool: bankPool,
-      combinedPool: combinedPool,
-      vxCredit: vxCredit,
-      acCredit: acCredit,
-      rioCost: rioCost,
-      c1BelowRio: Boolean(w.rioReserve && baseC1 < rioCost)
-    };
-  }
+  /* ── Option & Cash Helpers ───────────────────────────────── */
 
   function getActiveOption(dest, cabin) {
     var pts = dest.points || {};
@@ -571,311 +465,13 @@
     };
   }
 
-  /**
-   * Currency-aware affordability check:
-   * Sums ONLY eligible balances listed in option.bankSources.
-   * Locked Aeroplan ONLY counts when 'aeroplan' is in bankSources.
-   */
-  function evaluateAffordability(option, pools) {
-    var sources = Array.isArray(option.bankSources) && option.bankSources.length
-      ? option.bankSources
-      : ['ur', 'c1', 'mr'];
-
-    var usesAeroplan = sources.indexOf('aeroplan') !== -1;
-    var eligible = 0;
-    var sourceNames = [];
-
-    for (var i = 0; i < sources.length; i++) {
-      var s = sources[i];
-      if (s === 'aeroplan') eligible += pools.aeroplan;
-      else if (s === 'ur') eligible += pools.ur;
-      else if (s === 'c1') eligible += pools.c1;
-      else if (s === 'mr') eligible += pools.mr;
-      sourceNames.push(CURRENCY_LABELS[s] || s.toUpperCase());
-    }
-
-    var needed = Number(option.pts) || 0;
-    var deficit = Math.max(0, needed - eligible);
-    var sourceTag = sourceNames.join(' + ');
-    var restrictedNote = (!usesAeroplan && sources.length < 3) ? (' ' + sourceTag) : '';
-
-    if (deficit === 0) {
-      return {
-        status: 'yes',
-        cls: 'afford-yes',
-        label: 'Covered',
-        deficit: 0,
-        eligible: eligible,
-        tooltip: 'Eligible pool ' + fmtNum(eligible) + ' (' + sourceTag + ') covers ' + fmtNum(needed) + ' pts'
-      };
-    }
-    if (deficit <= CLOSE_THRESHOLD) {
-      return {
-        status: 'close',
-        cls: 'afford-close',
-        label: 'Close (+' + fmtPtsShort(deficit) + restrictedNote + ')',
-        deficit: deficit,
-        eligible: eligible,
-        tooltip: 'Eligible pool ' + fmtNum(eligible) + ' (' + sourceTag + ') is ' + fmtNum(deficit) + ' pts short of ' + fmtNum(needed)
-      };
-    }
-    return {
-      status: 'no',
-      cls: 'afford-no',
-      label: 'Needs +' + fmtPtsShort(deficit) + restrictedNote,
-      deficit: deficit,
-      eligible: eligible,
-      tooltip: 'Eligible pool ' + fmtNum(eligible) + ' (' + sourceTag + ') needs ' + fmtNum(deficit) + ' more pts for ' + fmtNum(needed)
-    };
-  }
-
-  /**
-   * Deterministic single-option drawdown helper for Playbook modal transparency.
-   * Burns locked Aeroplan first if eligible, then largest eligible bank balances.
-   */
-  function describeSingleDrawdown(option, pools) {
-    var sources = Array.isArray(option.bankSources) && option.bankSources.length
-      ? option.bankSources
-      : ['ur', 'c1', 'mr'];
-    var rem = { ur: pools.ur, c1: pools.c1, mr: pools.mr, aeroplan: pools.aeroplan };
-    var need = Number(option.pts) || 0;
-    var drawParts = [];
-
-    if (sources.indexOf('aeroplan') !== -1 && rem.aeroplan > 0 && need > 0) {
-      var takeAp = Math.min(rem.aeroplan, need);
-      rem.aeroplan -= takeAp;
-      need -= takeAp;
-      drawParts.push(fmtPtsShort(takeAp) + ' Locked AP');
-    }
-
-    var bankSources = sources.filter(function (s) { return s !== 'aeroplan'; });
-    bankSources.sort(function (a, b) { return (rem[b] || 0) - (rem[a] || 0); });
-    for (var i = 0; i < bankSources.length && need > 0; i++) {
-      var key = bankSources[i];
-      var avail = rem[key] || 0;
-      if (avail <= 0) continue;
-      var take = Math.min(avail, need);
-      rem[key] -= take;
-      need -= take;
-      drawParts.push(fmtPtsShort(take) + ' ' + CURRENCY_LABELS[key]);
-    }
-
-    if (need > 0) {
-      var eligTag = sources.map(function (s) { return CURRENCY_LABELS[s] || s; }).join(' + ');
-      return 'Short ' + fmtNum(need) + ' pts across eligible sources (' + eligTag + ').';
-    }
-    return 'Suggested draw: ' + drawParts.join(' + ') + ' \u2192 leaves ' +
-      fmtPtsShort(rem.ur) + ' UR \u00b7 ' + fmtPtsShort(rem.c1) + ' C1 \u00b7 ' + fmtPtsShort(rem.mr) + ' MR \u00b7 ' + fmtPtsShort(rem.aeroplan) + ' AP.';
-  }
-
-  function getLiveCashView(dest, pools) {
+  function getLiveCashView(dest) {
     var low = Number(dest.liveCash.lowTotal) || 0;
-    if (state.wallet.useVxCredit) {
-      var netLow = Math.max(0, low - pools.vxCredit);
-      return {
-        headline: fmtUsd(netLow) + ' net',
-        note: 'Raw ' + fmtUsd(low) + ' \u2212 $' + pools.vxCredit + ' VX \u00b7 ' + dest.liveCash.windowLabel,
-        netLow: netLow,
-        rawLow: low
-      };
-    }
     return {
       headline: fmtUsd(low),
       note: dest.liveCash.display,
-      netLow: low,
       rawLow: low
     };
-  }
-
-  function syncWalletUI() {
-    var w = state.wallet;
-    var pools = computePools();
-
-    var inputs = [
-      ['input-ur', w.ur],
-      ['input-c1', w.c1],
-      ['input-mr', w.mr],
-      ['input-aeroplan', w.aeroplan]
-    ];
-    for (var i = 0; i < inputs.length; i++) {
-      var el = document.getElementById(inputs[i][0]);
-      if (el && document.activeElement !== el) {
-        el.value = String(inputs[i][1]);
-      }
-    }
-
-    var warnEl = document.getElementById('c1-reserve-warn');
-    if (warnEl) {
-      if (pools.c1BelowRio) {
-        warnEl.hidden = false;
-        warnEl.textContent = 'C1 balance is below the ' + fmtPtsShort(pools.rioCost) + ' Rio reserve (pre-earn C1 clamped to 0).';
-      } else {
-        warnEl.hidden = true;
-        warnEl.textContent = '';
-      }
-    }
-
-    var togglePairs = [
-      ['toggle-rio-reserve', 'chip-rio-reserve', w.rioReserve],
-      ['toggle-spring-earn', 'chip-spring-earn', w.springEarn],
-      ['toggle-vx-credit', 'chip-vx-credit', w.useVxCredit]
-    ];
-    for (var j = 0; j < togglePairs.length; j++) {
-      var cb = document.getElementById(togglePairs[j][0]);
-      var chip = document.getElementById(togglePairs[j][1]);
-      if (cb) cb.checked = togglePairs[j][2];
-      if (chip) chip.classList.toggle('is-active', togglePairs[j][2]);
-    }
-
-    var elBank = document.getElementById('pool-bank');
-    var elBankSub = document.getElementById('pool-bank-breakdown');
-    var elAero = document.getElementById('pool-aeroplan');
-    var elTotal = document.getElementById('pool-total');
-    var elCovCount = document.getElementById('pool-covered-count');
-    var elCovLabel = document.getElementById('pool-covered-label');
-    var elCovSub = document.getElementById('pool-covered-sub');
-
-    if (elBank) elBank.textContent = fmtNum(pools.bankPool);
-    if (elBankSub) {
-      elBankSub.textContent = 'UR ' + fmtPtsShort(pools.ur) + ' \u00b7 C1 ' + fmtPtsShort(pools.c1) + ' \u00b7 MR ' + fmtPtsShort(pools.mr);
-    }
-    if (elAero) elAero.textContent = fmtNum(pools.aeroplan);
-    if (elTotal) elTotal.textContent = fmtNum(pools.combinedPool);
-
-    var vxPill = document.getElementById('credit-pill-vx');
-    var acPill = document.getElementById('credit-pill-ac');
-    if (vxPill) vxPill.textContent = fmtUsd(pools.vxCredit) + ' Venture X Travel Credit (Resets Mar 2027)';
-    if (acPill) {
-      var halfAc = Math.round(pools.acCredit / 2);
-      acPill.textContent = fmtUsd(halfAc) + ' H1 + ' + fmtUsd(halfAc) + ' H2 Chase Aeroplan AC Credits (' + fmtUsd(pools.acCredit) + '/yr)';
-    }
-
-    if (state.data && state.data.destinations) {
-      var covered = 0;
-      var close = 0;
-      var dests = state.data.destinations;
-      for (var k = 0; k < dests.length; k++) {
-        var opt = getActiveOption(dests[k], state.filters.cabin);
-        var aff = evaluateAffordability(opt, pools);
-        if (aff.status === 'yes') covered++;
-        else if (aff.status === 'close') close++;
-      }
-      if (elCovLabel) {
-        elCovLabel.textContent = 'Covered (' + (state.filters.cabin === 'business' ? 'Business / Split' : 'Economy') + ')';
-      }
-      if (elCovCount) elCovCount.textContent = covered + ' / ' + dests.length;
-      if (elCovSub) {
-        elCovSub.textContent = close > 0 ? (close + ' more within 35k pts') : 'Currency-aware check active';
-      }
-    }
-  }
-
-  function renderCardPerks() {
-    var container = document.getElementById('card-perks-strip');
-    if (!container || !state.data || !state.data.defaultWallet) return;
-    var perks = state.data.defaultWallet.cardPerks || [];
-    container.innerHTML = perks.map(function (p) {
-      return '<div class="perk-pill"><strong>' + esc(p.name) + '</strong><span>' + esc(p.tag) + '</span></div>';
-    }).join('');
-  }
-
-  function applyWalletScenario(scenario) {
-    var def = getDefaultWallet();
-    if (scenario === 'baseline') {
-      state.wallet = def;
-    } else if (scenario === 'amex-upside') {
-      state.wallet = {
-        ur: def.ur,
-        c1: def.c1,
-        mr: def.mr + 80000,
-        aeroplan: def.aeroplan,
-        rioReserve: def.rioReserve,
-        springEarn: def.springEarn,
-        useVxCredit: state.wallet.useVxCredit
-      };
-    } else if (scenario === 'no-rio') {
-      state.wallet.rioReserve = false;
-    }
-    var btns = document.querySelectorAll('[data-wallet-scenario]');
-    for (var i = 0; i < btns.length; i++) {
-      var active = btns[i].getAttribute('data-wallet-scenario') === scenario;
-      btns[i].classList.toggle('is-active', active);
-      btns[i].setAttribute('aria-pressed', String(active));
-    }
-    saveWallet();
-    onWalletChanged();
-  }
-
-  function initWalletControls() {
-    var inputIds = ['input-ur', 'input-c1', 'input-mr', 'input-aeroplan'];
-    for (var i = 0; i < inputIds.length; i++) {
-      var el = document.getElementById(inputIds[i]);
-      if (!el) continue;
-      el.addEventListener('input', function (e) {
-        var key = e.target.getAttribute('data-wallet-key');
-        var val = Math.max(0, Math.min(5000000, parseInt(e.target.value, 10) || 0));
-        state.wallet[key] = val;
-        clearActiveScenarioPills();
-        saveWallet();
-        onWalletChanged();
-      });
-    }
-
-    var toggleMap = [
-      ['toggle-rio-reserve', 'rioReserve'],
-      ['toggle-spring-earn', 'springEarn'],
-      ['toggle-vx-credit', 'useVxCredit']
-    ];
-    for (var j = 0; j < toggleMap.length; j++) {
-      (function (id, key) {
-        var cb = document.getElementById(id);
-        if (!cb) return;
-        cb.addEventListener('change', function () {
-          state.wallet[key] = cb.checked;
-          clearActiveScenarioPills();
-          saveWallet();
-          onWalletChanged();
-        });
-      })(toggleMap[j][0], toggleMap[j][1]);
-    }
-
-    var scenBtns = document.querySelectorAll('[data-wallet-scenario]');
-    for (var s = 0; s < scenBtns.length; s++) {
-      scenBtns[s].addEventListener('click', function (e) {
-        applyWalletScenario(e.currentTarget.getAttribute('data-wallet-scenario'));
-      });
-    }
-
-    var resetBtn = document.getElementById('wallet-reset');
-    if (resetBtn) {
-      resetBtn.addEventListener('click', function () {
-        state.wallet = getDefaultWallet();
-        clearActiveScenarioPills();
-        saveWallet();
-        onWalletChanged();
-      });
-    }
-  }
-
-  function clearActiveScenarioPills() {
-    var btns = document.querySelectorAll('[data-wallet-scenario]');
-    for (var i = 0; i < btns.length; i++) {
-      btns[i].classList.remove('is-active');
-      btns[i].setAttribute('aria-pressed', 'false');
-    }
-  }
-
-  function onWalletChanged() {
-    syncWalletUI();
-    renderSpotlight();
-    renderComboPlanner();
-    renderExplorer();
-    if (!document.getElementById('compare-modal').hidden) {
-      renderCompareModalContent();
-    }
-    if (state.openDetailId && !document.getElementById('detail-modal').hidden) {
-      renderDetailModal(state.openDetailId);
-    }
   }
 
   /* ── Hero & Spotlight ────────────────────────────────────── */
@@ -912,7 +508,7 @@
     }
     if (elUpdated && meta.updated) elUpdated.textContent = meta.updated;
     if (elCount) elCount.textContent = String(totalDests);
-    if (elKicker) elKicker.textContent = totalDests + ' Global Destinations';
+    if (elKicker) elKicker.textContent = totalDests + ' Curated Destinations';
     if (elAllBtn) elAllBtn.textContent = 'All ' + totalDests;
     if (elFooter && meta.routingRule) {
       elFooter.textContent = (meta.title || '2027 Travel Guide') + ' \u00b7 ' + totalDests + ' Destinations \u00b7 Updated ' + (meta.updated || '2026-12-31') + ' \u00b7 ' + meta.routingRule + '.';
@@ -943,7 +539,7 @@
     }).join('');
   }
 
-  /* ── Upgrade 1: Live Points vs. Cash / VX Deal Evaluator ─── */
+  /* ── Live Pure-Points vs. Cash Deal Evaluator ────────────── */
 
   function renderEvaluatorPresets() {
     var wrap = document.getElementById('eval-presets');
@@ -963,7 +559,6 @@
     state.evaluator.points = Number(found.points) || 0;
     state.evaluator.taxes = Number(found.taxes) || 0;
     state.evaluator.bonus = Number(found.bonus) || 0;
-    state.evaluator.useVx = Boolean(found.useVx);
     state.evaluator.activePreset = found.id;
     syncEvaluatorInputs();
     renderEvaluatorPresets();
@@ -975,40 +570,27 @@
     var elCash = document.getElementById('eval-cash');
     var elPts = document.getElementById('eval-points');
     var elTax = document.getElementById('eval-taxes');
-    var elVx = document.getElementById('eval-vx-toggle');
-    var elVxChip = document.getElementById('eval-vx-chip');
 
     if (elCash && document.activeElement !== elCash) elCash.value = String(ev.cash);
     if (elPts && document.activeElement !== elPts) elPts.value = String(ev.points);
     if (elTax && document.activeElement !== elTax) elTax.value = String(ev.taxes);
-    if (elVx) elVx.checked = ev.useVx;
-    if (elVxChip) elVxChip.classList.toggle('is-active', ev.useVx);
 
     syncPillGroup('#eval-bonus-pills', 'data-eval-bonus', String(ev.bonus));
   }
 
   function renderEvaluator() {
     var ev = state.evaluator;
-    var vxCredit = (state.data && state.data.defaultWallet && Number(state.data.defaultWallet.vxCredit)) || 300;
-
     var cash = Math.max(0, Number(ev.cash) || 0);
     var points = Math.max(0, Number(ev.points) || 0);
     var taxes = Math.max(0, Number(ev.taxes) || 0);
     var bonusPct = Math.max(0, Number(ev.bonus) || 0);
-    var useVx = Boolean(ev.useVx);
 
     var effectivePts = bonusPct > 0 ? Math.ceil(points / (1 + bonusPct / 100)) : points;
     var ptsSavedByBonus = Math.max(0, points - effectivePts);
-    var vxApplied = useVx ? Math.min(vxCredit, cash) : 0;
-    var vxNetCash = Math.max(0, cash - vxApplied);
-    var vxPortalMiles = Math.round(vxNetCash * 5);
-    var eraserMiles = Math.round(vxNetCash * 100);
-
-    var rawCpp = effectivePts > 0 ? ((cash - taxes) / effectivePts) * 100 : 0;
-    var activeCash = useVx ? vxNetCash : cash;
-    var activeCpp = effectivePts > 0 ? ((activeCash - taxes) / effectivePts) * 100 : 0;
-    var netSavingsVsCash = activeCash - taxes;
-    var eraserDiff = eraserMiles - effectivePts;
+    var netSavingsVsCash = cash - taxes;
+    var cpp = effectivePts > 0 ? ((cash - taxes) / effectivePts) * 100 : 0;
+    var maxPtsAt15 = netSavingsVsCash > 0 ? Math.floor((netSavingsVsCash / 0.015)) : 0;
+    var diffVs15 = maxPtsAt15 - effectivePts;
 
     var banner = document.getElementById('eval-verdict-banner');
     var badge = document.getElementById('eval-verdict-badge');
@@ -1021,30 +603,29 @@
     var verdictClass = 'verdict-neutral';
     var badgeClass = 'badge-fx-neutral';
     var badgeText = 'Enter Cash & Points';
-    var copyText = 'Enter a live 2-adult cash fare and award points quote to evaluate true cents per point.';
+    var copyText = 'Enter a live 2-adult cash fare and award points quote to evaluate pure-points cents per point.';
 
     if (effectivePts > 0 && cash > 0) {
-      if (taxes >= activeCash) {
+      if (taxes >= cash) {
         verdictClass = 'verdict-trap';
         badgeClass = 'badge-fx-trap';
         badgeText = 'Avoid Points \u2014 Tax Trap!';
-        copyText = 'Award taxes (' + fmtUsd(taxes) + ') equal or exceed your ' + (useVx ? 'VX net ' : '') + 'cash fare (' + fmtUsd(activeCash) + '). Pay cash via Capital One Travel (+' + fmtNum(vxPortalMiles) + ' C1 miles) instead of burning points!';
-      } else if (activeCpp >= 1.8) {
+        copyText = 'Award taxes (' + fmtUsd(taxes) + ') equal or exceed your raw live cash fare (' + fmtUsd(cash) + '). Buy cash instead of burning points!';
+      } else if (cpp >= 1.8) {
         verdictClass = 'verdict-smash';
         badgeClass = 'badge-points';
         badgeText = '\u2605 Smash Points';
-        copyText = 'Elite redemption at ' + activeCpp.toFixed(2) + '\u00a2/pt! Beats ' + (useVx ? 'VX net cash' : 'live cash') + ' by ' + fmtUsd(netSavingsVsCash) + ' and ' +
-          (eraserDiff > 0 ? ('saves ' + fmtNum(eraserDiff) + ' miles vs. C1 Purchase Eraser.') : 'maximizes your transferable points.');
-      } else if (activeCpp >= 1.3) {
+        copyText = 'Elite pure-points redemption at ' + cpp.toFixed(2) + '\u00a2/pt! Saves ' + fmtUsd(netSavingsVsCash) + ' in cash for ' + fmtNum(effectivePts) + ' effective points.';
+      } else if (cpp >= 1.3) {
         verdictClass = 'verdict-solid';
         badgeClass = 'badge-biz';
         badgeText = 'Solid Points Value';
-        copyText = 'Respectable ' + activeCpp.toFixed(2) + '\u00a2/pt return (saves ' + fmtUsd(netSavingsVsCash) + ' cash). Good redemption to conserve cash, or pay cash if hoarding points for 2.5\u00a2+ Lie-Flat Business.';
+        copyText = 'Clean ' + cpp.toFixed(2) + '\u00a2/pt return (saves ' + fmtUsd(netSavingsVsCash) + ' vs live cash). Strong pure-points play to conserve cash.';
       } else {
         verdictClass = 'verdict-cash';
         badgeClass = 'badge-cash';
-        badgeText = 'Pay Cash / Use VX Credit';
-        copyText = 'Below 1.3\u00a2/pt threshold (' + activeCpp.toFixed(2) + '\u00a2/pt). Pay ' + fmtUsd(vxNetCash) + ' net' + (useVx ? ' after $' + vxApplied + ' VX' : '') + ' (+' + fmtNum(vxPortalMiles) + ' C1 portal miles) and save transferable points for 2\u00a2\u20133.5\u00a2 plays.';
+        badgeText = 'Cash Beats Points';
+        copyText = 'Below 1.3\u00a2/pt (' + cpp.toFixed(2) + '\u00a2/pt). Paying ' + fmtUsd(cash) + ' raw cash (' + fmtUsd(cash / 2) + '/pp) beats burning ' + fmtNum(effectivePts) + ' points \u2014 save points for 2\u00a2\u20133.5\u00a2 plays.';
       }
     }
 
@@ -1056,16 +637,18 @@
       badge.textContent = badgeText;
     }
     if (rawNote) {
-      rawNote.textContent = (effectivePts > 0 && cash > 0) ? ('Raw CPP (no VX): ' + rawCpp.toFixed(2) + '\u00a2/pt') : 'Raw CPP: \u2014';
+      rawNote.textContent = bonusPct > 0
+        ? ('With +' + bonusPct + '% live transfer bonus')
+        : '0% transfer bonus baseline';
     }
     if (cppMain) {
-      cppMain.textContent = (effectivePts > 0 && cash > 0) ? (activeCpp.toFixed(2) + '\u00a2/pt') : '\u2014';
+      cppMain.textContent = (effectivePts > 0 && cash > 0) ? (cpp.toFixed(2) + '\u00a2/pt') : '\u2014';
     }
     if (cppCap) {
-      cppCap.textContent = useVx ? 'True CPP vs. VX Net Cash' : 'True CPP vs. Raw Cash';
+      cppCap.textContent = 'Pure-Points CPP vs. Live Cash';
     }
     if (fill) {
-      var pct = (effectivePts > 0 && cash > 0) ? Math.max(0, Math.min(100, (activeCpp / 4.0) * 100)) : 0;
+      var pct = (effectivePts > 0 && cash > 0) ? Math.max(0, Math.min(100, (cpp / 4.0) * 100)) : 0;
       fill.style.width = pct.toFixed(1) + '%';
     }
     if (copy) copy.textContent = copyText;
@@ -1074,34 +657,36 @@
     var elPtsSub = document.getElementById('eval-out-pts-sub');
     var elTax = document.getElementById('eval-out-taxes');
     var elTaxSub = document.getElementById('eval-out-taxes-sub');
-    var elVxCash = document.getElementById('eval-out-vx-cash');
-    var elVxSub = document.getElementById('eval-out-vx-sub');
-    var elEraser = document.getElementById('eval-out-eraser');
-    var elEraserSub = document.getElementById('eval-out-eraser-sub');
+    var elCash = document.getElementById('eval-out-cash');
+    var elCashSub = document.getElementById('eval-out-cash-sub');
+    var elBreak = document.getElementById('eval-out-breakeven');
+    var elBreakSub = document.getElementById('eval-out-breakeven-sub');
 
     if (elPts) elPts.textContent = fmtNum(effectivePts);
     if (elPtsSub) {
       elPtsSub.textContent = bonusPct > 0
-        ? ('+' + bonusPct + '% bonus saves ' + fmtNum(ptsSavedByBonus) + ' bank pts')
+        ? ('+' + bonusPct + '% bonus saves ' + fmtNum(ptsSavedByBonus) + ' pts')
         : '0% bonus applied';
     }
     if (elTax) elTax.textContent = fmtUsd(taxes);
     if (elTaxSub) {
       elTaxSub.textContent = netSavingsVsCash >= 0
-        ? ('Saves ' + fmtUsd(netSavingsVsCash) + ' vs ' + (useVx ? 'VX net' : 'raw') + ' cash')
+        ? ('Saves ' + fmtUsd(netSavingsVsCash) + ' vs live cash')
         : ('Costs ' + fmtUsd(Math.abs(netSavingsVsCash)) + ' MORE than cash!');
     }
-    if (elVxCash) elVxCash.textContent = fmtUsd(vxNetCash);
-    if (elVxSub) {
-      elVxSub.textContent = useVx
-        ? (fmtUsd(cash) + ' \u2212 ' + fmtUsd(vxApplied) + ' VX \u00b7 +' + fmtNum(vxPortalMiles) + ' C1 (5x)')
-        : ('No VX credit \u00b7 +' + fmtNum(vxPortalMiles) + ' C1 (5x portal)');
+    if (elCash) elCash.textContent = fmtUsd(cash);
+    if (elCashSub) {
+      elCashSub.textContent = fmtUsd(cash / 2) + '/pp all-in raw cash';
     }
-    if (elEraser) elEraser.textContent = fmtNum(eraserMiles) + ' C1';
-    if (elEraserSub) {
-      elEraserSub.textContent = eraserDiff >= 0
-        ? ('Points save ' + fmtNum(eraserDiff) + ' vs Eraser')
-        : ('Eraser beats points by ' + fmtNum(Math.abs(eraserDiff)) + ' C1');
+    if (elBreak) elBreak.textContent = fmtNum(maxPtsAt15);
+    if (elBreakSub) {
+      if (effectivePts <= 0 || cash <= 0) {
+        elBreakSub.textContent = 'Target cap for 1.5\u00a2/pt';
+      } else if (diffVs15 >= 0) {
+        elBreakSub.textContent = 'Beats 1.5\u00a2/pt by ' + fmtNum(diffVs15) + ' pts';
+      } else {
+        elBreakSub.textContent = fmtNum(Math.abs(diffVs15)) + ' pts over 1.5\u00a2 cap';
+      }
     }
   }
 
@@ -1113,7 +698,6 @@
     state.evaluator.points = Number(opt.pts) || 0;
     state.evaluator.taxes = Number(opt.taxes) || 0;
     state.evaluator.bonus = 0;
-    state.evaluator.useVx = true;
     state.evaluator.activePreset = null;
 
     closeModal('detail-modal');
@@ -1165,381 +749,6 @@
         renderEvaluator();
       });
     }
-
-    var vxToggle = document.getElementById('eval-vx-toggle');
-    var vxChip = document.getElementById('eval-vx-chip');
-    if (vxToggle) {
-      vxToggle.addEventListener('change', function () {
-        state.evaluator.useVx = vxToggle.checked;
-        state.evaluator.activePreset = null;
-        if (vxChip) vxChip.classList.toggle('is-active', vxToggle.checked);
-        renderEvaluatorPresets();
-        renderEvaluator();
-      });
-    }
-  }
-
-  /* ── Upgrade 2: Interactive 2-Trip 2027 Combo Planner ────── */
-
-  function populateComboSelects() {
-    if (!state.data || !state.data.destinations) return;
-    var optionsHtml = state.data.destinations.map(function (d) {
-      return '<option value="' + esc(d.id) + '">#' + esc(d.rank) + ' ' + esc(d.name) + ' (' + esc(d.airports.join('/')) + ')</option>';
-    }).join('');
-    var s1 = document.getElementById('combo-dest-1');
-    var s2 = document.getElementById('combo-dest-2');
-    if (s1) s1.innerHTML = optionsHtml;
-    if (s2) s2.innerHTML = optionsHtml;
-  }
-
-  function renderComboPresets() {
-    var wrap = document.getElementById('combo-presets');
-    var tagEl = document.getElementById('combo-preset-tagline');
-    if (!wrap || !state.data) return;
-    var presets = state.data.comboPresets || [];
-    wrap.innerHTML = presets.map(function (p) {
-      var active = state.combo.activePreset === p.id;
-      return '<button type="button" class="pill' + (active ? ' is-active' : '') + '" data-combo-preset="' + esc(p.id) + '" aria-pressed="' + String(active) + '">' + esc(p.label) + '</button>';
-    }).join('');
-    if (tagEl) {
-      if (state.combo.tagline) {
-        tagEl.hidden = false;
-        tagEl.textContent = state.combo.tagline;
-      } else {
-        tagEl.hidden = true;
-        tagEl.textContent = '';
-      }
-    }
-  }
-
-  function applyComboPreset(presetId) {
-    var presets = (state.data && state.data.comboPresets) || [];
-    var found = presets.find(function (p) { return p.id === presetId; });
-    if (!found) return;
-    state.combo.activePreset = found.id;
-    state.combo.tagline = found.tagline || '';
-    state.combo.trip1 = {
-      destId: found.trip1.destId,
-      mode: found.trip1.mode,
-      bonus: Number(found.trip1.bonus) || 0
-    };
-    state.combo.trip2 = {
-      destId: found.trip2.destId,
-      mode: found.trip2.mode,
-      bonus: Number(found.trip2.bonus) || 0
-    };
-    renderComboPresets();
-    renderComboPlanner();
-  }
-
-  function buildComboTripSpec(tripCfg, slotNum) {
-    var d = state.destMap[tripCfg.destId] || (state.data && state.data.destinations && state.data.destinations[0]);
-    if (!d) return null;
-
-    var mode = tripCfg.mode;
-    if (mode === 'business' && !d.points.business) {
-      mode = 'economy';
-      tripCfg.mode = 'economy';
-    }
-
-    var acCashCarrier = (d.verdictType === 'aeroplan-15') || /\bair canada\b|\bac\b/i.test((d.liveCash && d.liveCash.carrierNote) || '');
-
-    if (mode === 'cash') {
-      return {
-        slot: slotNum,
-        dest: d,
-        mode: 'cash',
-        bonus: 0,
-        basePts: 0,
-        rawCash: Number(d.liveCash.lowTotal) || 0,
-        taxes: 0,
-        sources: [],
-        bankSources: [],
-        usesAeroplan: false,
-        acEligible: acCashCarrier,
-        acAlreadyNetted: false,
-        label: 'Cash + VX (' + d.liveCash.windowLabel + ')'
-      };
-    }
-
-    var opt = getActiveOption(d, mode === 'business' ? 'business' : 'economy');
-    var sources = Array.isArray(opt.bankSources) ? opt.bankSources.slice() : ['ur', 'c1', 'mr'];
-    var usesAp = sources.indexOf('aeroplan') !== -1;
-    var acNetted = /after\s+\$?50|ac credit/i.test((opt.summary || '') + ' ' + (opt.bonusNote || ''));
-
-    return {
-      slot: slotNum,
-      dest: d,
-      mode: mode,
-      bonus: Number(tripCfg.bonus) || 0,
-      basePts: Number(opt.pts) || 0,
-      rawCash: 0,
-      taxes: Number(opt.taxes) || 0,
-      sources: sources,
-      bankSources: sources.filter(function (s) { return s !== 'aeroplan'; }),
-      usesAeroplan: usesAp,
-      acEligible: usesAp,
-      acAlreadyNetted: acNetted,
-      label: opt.cabinLabel + ' \u00b7 ' + opt.program
-    };
-  }
-
-  function renderComboPlanner() {
-    if (!state.data || !state.data.destinations) return;
-    var pools = computePools();
-    var spec1 = buildComboTripSpec(state.combo.trip1, 1);
-    var spec2 = buildComboTripSpec(state.combo.trip2, 2);
-    if (!spec1 || !spec2) return;
-
-    var specs = [spec1, spec2];
-    for (var i = 0; i < specs.length; i++) {
-      var sp = specs[i];
-      var num = sp.slot;
-      var sel = document.getElementById('combo-dest-' + num);
-      var win = document.getElementById('combo-1-window'.replace('1', String(num)));
-      var bon = document.getElementById('combo-bonus-' + num);
-      var modeGroup = document.getElementById('combo-mode-' + num);
-
-      if (sel) sel.value = sp.dest.id;
-      if (win) win.textContent = sp.dest.sweetSpotWindows;
-      if (bon) {
-        bon.value = String(sp.bonus);
-        bon.disabled = sp.mode === 'cash';
-      }
-      if (modeGroup) {
-        var mBtns = modeGroup.querySelectorAll('[data-mode]');
-        for (var m = 0; m < mBtns.length; m++) {
-          var mVal = mBtns[m].getAttribute('data-mode');
-          var isBizDisabled = mVal === 'business' && !sp.dest.points.business;
-          mBtns[m].disabled = isBizDisabled;
-          var active = mVal === sp.mode;
-          mBtns[m].classList.toggle('is-active', active);
-          mBtns[m].setAttribute('aria-pressed', String(active));
-        }
-      }
-    }
-
-    // Smart Most-Restricted-First Currency Allocation
-    var rem = { ur: pools.ur, c1: pools.c1, mr: pools.mr, aeroplan: pools.aeroplan };
-    var used = { ur: 0, c1: 0, mr: 0, aeroplan: 0 };
-    var tripResults = Object.create(null);
-    var deficits = [];
-
-    // Identify any exclusively required single-bank currency for the other trip
-    var ordered = specs.slice().sort(function (a, b) {
-      var aLen = a.mode === 'cash' ? 99 : a.bankSources.length;
-      var bLen = b.mode === 'cash' ? 99 : b.bankSources.length;
-      return (aLen - bLen) || (a.slot - b.slot);
-    });
-
-    for (var t = 0; t < ordered.length; t++) {
-      var trip = ordered[t];
-      var other = ordered[t === 0 ? 1 : 0];
-      var otherExclusive = (other && other.mode !== 'cash' && other.bankSources.length === 1) ? other.bankSources[0] : null;
-
-      var draw = { ur: 0, c1: 0, mr: 0, aeroplan: 0 };
-      var shortPts = 0;
-      var bankRequired = 0;
-
-      if (trip.mode !== 'cash') {
-        var lockedUsed = 0;
-        if (trip.usesAeroplan && rem.aeroplan > 0) {
-          lockedUsed = Math.min(rem.aeroplan, trip.basePts);
-          rem.aeroplan -= lockedUsed;
-          used.aeroplan += lockedUsed;
-          draw.aeroplan = lockedUsed;
-        }
-
-        // Transfer bonus applies strictly to bank-transferred points, NEVER locked Aeroplan
-        var progRem = Math.max(0, trip.basePts - lockedUsed);
-        bankRequired = trip.bonus > 0 ? Math.ceil(progRem / (1 + trip.bonus / 100)) : progRem;
-        var needBank = bankRequired;
-
-        var candidates = trip.bankSources.slice();
-        candidates.sort(function (a, b) {
-          var aReserved = a === otherExclusive ? 1 : 0;
-          var bReserved = b === otherExclusive ? 1 : 0;
-          if (aReserved !== bReserved) return aReserved - bReserved;
-          return (rem[b] || 0) - (rem[a] || 0);
-        });
-
-        for (var c = 0; c < candidates.length && needBank > 0; c++) {
-          var bk = candidates[c];
-          var avail = rem[bk] || 0;
-          if (avail <= 0) continue;
-          var take = Math.min(avail, needBank);
-          rem[bk] -= take;
-          used[bk] += take;
-          draw[bk] += take;
-          needBank -= take;
-        }
-
-        if (needBank > 0) {
-          shortPts = needBank;
-          var tag = trip.bankSources.map(function (k) { return CURRENCY_LABELS[k]; }).join('/');
-          deficits.push({
-            slot: trip.slot,
-            name: trip.dest.name,
-            pts: shortPts,
-            tag: tag
-          });
-        }
-      }
-
-      tripResults[trip.slot] = {
-        spec: trip,
-        draw: draw,
-        bankRequired: bankRequired,
-        shortPts: shortPts
-      };
-    }
-
-    // Auto-Applied Credits (Strict Anti-Double-Counting)
-    var cashTripTotal = (spec1.mode === 'cash' ? spec1.rawCash : 0) + (spec2.mode === 'cash' ? spec2.rawCash : 0);
-    var vxApplied = Math.min(pools.vxCredit, cashTripTotal);
-    var halfAc = Math.round(pools.acCredit / 2);
-
-    var acH1Applied = (spec1.acEligible && !spec1.acAlreadyNetted)
-      ? Math.min(halfAc, spec1.mode === 'cash' ? spec1.rawCash : spec1.taxes)
-      : 0;
-    var acH2Applied = (spec2.acEligible && !spec2.acAlreadyNetted)
-      ? Math.min(halfAc, spec2.mode === 'cash' ? spec2.rawCash : spec2.taxes)
-      : 0;
-
-    var rawOutlay = (spec1.mode === 'cash' ? spec1.rawCash : spec1.taxes) +
-      (spec2.mode === 'cash' ? spec2.rawCash : spec2.taxes);
-    var netCashOutlay = Math.max(0, rawOutlay - vxApplied - acH1Applied - acH2Applied);
-
-    // Render per-trip summary boxes
-    for (var s = 1; s <= 2; s++) {
-      var res = tripResults[s];
-      var sumEl = document.getElementById('combo-summary-' + s);
-      if (!sumEl) continue;
-      var tr = res.spec;
-      if (tr.mode === 'cash') {
-        sumEl.innerHTML =
-          '<div><strong>' + esc(fmtUsd(tr.rawCash)) + ' raw cash</strong> &middot; ' + esc(tr.label) + '</div>' +
-          '<div>0 points burned &mdash; preserves transferable stash' + (tr.acEligible ? ' (AC credit eligible)' : '') + '.</div>';
-      } else {
-        var drawChips = [];
-        if (res.draw.aeroplan > 0) drawChips.push(fmtPtsShort(res.draw.aeroplan) + ' Locked AP');
-        if (res.draw.ur > 0) drawChips.push(fmtPtsShort(res.draw.ur) + ' UR');
-        if (res.draw.c1 > 0) drawChips.push(fmtPtsShort(res.draw.c1) + ' C1');
-        if (res.draw.mr > 0) drawChips.push(fmtPtsShort(res.draw.mr) + ' MR');
-        var totalUsedTrip = res.draw.aeroplan + res.draw.ur + res.draw.c1 + res.draw.mr;
-        var bonusStr = tr.bonus > 0 ? (' (w/ +' + tr.bonus + '% bank bonus)') : '';
-        var drawText = drawChips.length ? ('Draws: ' + drawChips.join(' + ')) : 'Insufficient eligible points';
-        var shortText = res.shortPts > 0 ? (' <span class="badge badge-fx-trap">Short ' + fmtPtsShort(res.shortPts) + '</span>') : '';
-        sumEl.innerHTML =
-          '<div><strong>' + esc(fmtNum(totalUsedTrip + res.shortPts)) + ' pts' + esc(bonusStr) + ' + ' + esc(fmtUsd(tr.taxes)) + '</strong>' + shortText + '</div>' +
-          '<div>' + esc(tr.label) + '</div>' +
-          '<div>' + esc(drawText) + (tr.acAlreadyNetted ? ' \u00b7 AC $50 already netted in taxes' : '') + '</div>';
-      }
-    }
-
-    // Status bar
-    var totalDeficit = deficits.reduce(function (acc, d) { return acc + d.pts; }, 0);
-    var statusBar = document.getElementById('combo-status-bar');
-    if (statusBar) {
-      if (totalDeficit === 0) {
-        statusBar.className = 'combo-status-bar status-yes';
-        statusBar.innerHTML = '<strong>\u2713 Fully Covered by Your Live 2027 Wallet!</strong><span>Both ' + esc(spec1.dest.name) + ' &amp; ' + esc(spec2.dest.name) + ' fit with ' + esc(fmtNum(rem.ur + rem.c1 + rem.mr + rem.aeroplan)) + ' pts left over.</span>';
-      } else if (totalDeficit <= CLOSE_THRESHOLD) {
-        statusBar.className = 'combo-status-bar status-close';
-        statusBar.innerHTML = '<strong>Close \u2014 Short ' + esc(fmtNum(totalDeficit)) + ' pts</strong><span>' + esc(deficits.map(function (d) { return 'Trip ' + d.slot + ' (' + d.name + '): +' + fmtPtsShort(d.pts) + ' ' + d.tag; }).join(' \u00b7 ')) + '</span>';
-      } else {
-        statusBar.className = 'combo-status-bar status-no';
-        statusBar.innerHTML = '<strong>Over Budget by ' + esc(fmtNum(totalDeficit)) + ' pts</strong><span>' + esc(deficits.map(function (d) { return 'Trip ' + d.slot + ' (' + d.name + '): +' + fmtPtsShort(d.pts) + ' ' + d.tag; }).join(' \u00b7 ')) + '</span>';
-      }
-    }
-
-    var totalBankUsed = used.ur + used.c1 + used.mr;
-    var totalRem = rem.ur + rem.c1 + rem.mr + rem.aeroplan;
-
-    var elBank = document.getElementById('combo-out-bank');
-    var elBankSub = document.getElementById('combo-out-bank-sub');
-    var elAp = document.getElementById('combo-out-ap');
-    var elApSub = document.getElementById('combo-out-ap-sub');
-    var elCash = document.getElementById('combo-out-cash');
-    var elCashSub = document.getElementById('combo-out-cash-sub');
-    var elRem = document.getElementById('combo-out-rem');
-    var elRemSub = document.getElementById('combo-out-rem-sub');
-    var elLedger = document.getElementById('combo-ledger');
-
-    if (elBank) elBank.textContent = fmtNum(totalBankUsed);
-    if (elBankSub) elBankSub.textContent = 'UR ' + fmtPtsShort(used.ur) + ' \u00b7 C1 ' + fmtPtsShort(used.c1) + ' \u00b7 MR ' + fmtPtsShort(used.mr);
-    if (elAp) elAp.textContent = fmtNum(used.aeroplan);
-    if (elApSub) elApSub.textContent = 'of ' + fmtNum(pools.aeroplan) + ' locked Aeroplan';
-    if (elCash) elCash.textContent = fmtUsd(netCashOutlay);
-
-    var creditNotes = [];
-    if (vxApplied > 0) creditNotes.push('\u2212' + fmtUsd(vxApplied) + ' VX Credit');
-    else creditNotes.push('$' + pools.vxCredit + ' VX Credit preserved for hotels!');
-    if (acH1Applied > 0) creditNotes.push('\u2212' + fmtUsd(acH1Applied) + ' H1 AC Credit');
-    if (acH2Applied > 0) creditNotes.push('\u2212' + fmtUsd(acH2Applied) + ' H2 AC Credit');
-    if (spec1.acAlreadyNetted || spec2.acAlreadyNetted) creditNotes.push('AC $50 already netted in listed award taxes');
-
-    if (elCashSub) elCashSub.textContent = creditNotes.join(' \u00b7 ');
-    if (elRem) elRem.textContent = fmtNum(totalRem);
-    if (elRemSub) elRemSub.textContent = 'UR ' + fmtPtsShort(rem.ur) + ' \u00b7 C1 ' + fmtPtsShort(rem.c1) + ' \u00b7 MR ' + fmtPtsShort(rem.mr) + ' \u00b7 AP ' + fmtPtsShort(rem.aeroplan);
-    if (elLedger) {
-      elLedger.innerHTML =
-        '<span><strong>Credit Audit:</strong> Raw fares/taxes ' + esc(fmtUsd(rawOutlay)) + ' &rarr; Net ' + esc(fmtUsd(netCashOutlay)) + '</span>' +
-        '<span>&middot;</span>' +
-        '<span>Locked Aeroplan burned before bank transfers; single-bank trips allocated first.</span>';
-    }
-  }
-
-  function initComboControls() {
-    var presetsWrap = document.getElementById('combo-presets');
-    if (presetsWrap) {
-      presetsWrap.addEventListener('click', function (e) {
-        var btn = e.target.closest('[data-combo-preset]');
-        if (!btn) return;
-        applyComboPreset(btn.getAttribute('data-combo-preset'));
-      });
-    }
-
-    for (var s = 1; s <= 2; s++) {
-      (function (slot) {
-        var key = 'trip' + slot;
-        var sel = document.getElementById('combo-dest-' + slot);
-        if (sel) {
-          sel.addEventListener('change', function () {
-            state.combo[key].destId = sel.value;
-            state.combo.activePreset = null;
-            state.combo.tagline = '';
-            renderComboPresets();
-            renderComboPlanner();
-          });
-        }
-
-        var modeGroup = document.getElementById('combo-mode-' + slot);
-        if (modeGroup) {
-          modeGroup.addEventListener('click', function (e) {
-            var btn = e.target.closest('[data-mode]');
-            if (!btn || btn.disabled) return;
-            state.combo[key].mode = btn.getAttribute('data-mode');
-            if (state.combo[key].mode === 'cash') state.combo[key].bonus = 0;
-            state.combo.activePreset = null;
-            state.combo.tagline = '';
-            renderComboPresets();
-            renderComboPlanner();
-          });
-        }
-
-        var bon = document.getElementById('combo-bonus-' + slot);
-        if (bon) {
-          bon.addEventListener('change', function () {
-            state.combo[key].bonus = parseInt(bon.value, 10) || 0;
-            state.combo.activePreset = null;
-            state.combo.tagline = '';
-            renderComboPresets();
-            renderComboPlanner();
-          });
-        }
-      })(s);
-    }
   }
 
   /* ── Explorer Filtering, Sorting & Rendering ─────────────── */
@@ -1567,12 +776,11 @@
       f.strategy !== 'all' ||
       f.region !== 'all' ||
       f.month !== 'all' ||
-      f.coveredOnly ||
       f.sort !== 'rank'
     );
   }
 
-  function getFilteredDestinations(pools) {
+  function getFilteredDestinations() {
     var f = state.filters;
     var q = f.search.trim().toLowerCase();
 
@@ -1604,12 +812,6 @@
           d.points && d.points.business && d.points.business.program
         ].join(' ').toLowerCase();
         if (haystack.indexOf(q) === -1) return false;
-      }
-
-      if (f.coveredOnly) {
-        var opt = getActiveOption(d, f.cabin);
-        var aff = evaluateAffordability(opt, pools);
-        if (aff.status !== 'yes') return false;
       }
 
       return true;
@@ -1644,11 +846,10 @@
     return 'badge-fx-neutral';
   }
 
-  function renderDestinationCard(d, pools) {
+  function renderDestinationCard(d) {
     var cabin = state.filters.cabin;
     var opt = getActiveOption(d, cabin);
-    var aff = evaluateAffordability(opt, pools);
-    var cash = getLiveCashView(d, pools);
+    var cash = getLiveCashView(d);
     var vBadgeCls = VERDICT_BADGE_CLASS[d.verdictType] || 'badge-points';
     var fBadgeCls = fxBadgeClass(d.fx);
     var isFav = isDestinationFavorite(d.id);
@@ -1695,7 +896,7 @@
 
           '<div class="price-split">' +
             '<div class="price-col">' +
-              '<span class="price-label">' + (state.wallet.useVxCredit ? 'Cash Net (w/ VX)' : 'Live Dec 31 Cash') + '</span>' +
+              '<span class="price-label">Live Dec 31 Cash</span>' +
               '<strong class="price-val">' + esc(cash.headline) + '</strong>' +
               '<span class="price-note" title="' + esc(d.liveCash.carrierNote) + '">' + esc(cash.note) + '</span>' +
             '</div>' +
@@ -1707,7 +908,7 @@
           '</div>' +
 
           '<div class="dest-metrics">' +
-            '<span class="badge badge-fx-neutral" title="Estimated cents per point">' + esc(opt.cppDisplay || (Number(opt.cpp).toFixed(2) + '\u00a2/pt')) + '</span>' +
+            '<span class="badge badge-fx-neutral" title="Estimated cents per point (0% bonus)">' + esc(opt.cppDisplay || (Number(opt.cpp).toFixed(2) + '\u00a2/pt')) + '</span>' +
             '<span class="visa-pill" title="' + esc(d.visa.details) + '">' + esc(d.visa.badge) + '</span>' +
           '</div>' +
         '</div>' +
@@ -1729,14 +930,12 @@
     var resetBtn = document.getElementById('reset-filters-btn');
     if (!grid || !state.data) return;
 
-    var pools = computePools();
-    var filtered = getFilteredDestinations(pools);
+    var filtered = getFilteredDestinations();
     var total = state.data.destinations.length;
 
     if (countEl) {
       var parts = ['Showing ' + filtered.length + ' of ' + total + ' destinations'];
       if (state.filters.month !== 'all') parts.push('Good/Peak in ' + state.filters.month);
-      if (state.filters.coveredOnly) parts.push('Covered by wallet');
       countEl.textContent = parts.join(' \u00b7 ');
     }
     if (resetBtn) {
@@ -1747,7 +946,7 @@
       grid.innerHTML = (
         '<div class="empty-state">' +
           '<h3>No destinations match these filters</h3>' +
-          '<p>Try clearing your search query, switching cabin class, or turning off Covered Only.</p>' +
+          '<p>Try clearing your search query or switching strategy and month filters.</p>' +
           '<button type="button" class="btn btn-primary btn-sm" id="empty-reset-btn">Reset All Filters</button>' +
         '</div>'
       );
@@ -1759,7 +958,7 @@
     }
 
     grid.innerHTML = filtered.map(function (d) {
-      return renderDestinationCard(d, pools);
+      return renderDestinationCard(d);
     }).join('');
     bindImageFallback(grid);
   }
@@ -1769,23 +968,17 @@
     state.filters.strategy = 'all';
     state.filters.region = 'all';
     state.filters.month = 'all';
-    state.filters.coveredOnly = false;
     state.filters.sort = 'rank';
 
     var searchInput = document.getElementById('search-input');
     var searchClear = document.getElementById('search-clear');
     var regionSelect = document.getElementById('region-select');
     var sortSelect = document.getElementById('sort-select');
-    var covBtn = document.getElementById('filter-covered');
 
     if (searchInput) searchInput.value = '';
     if (searchClear) searchClear.hidden = true;
     if (regionSelect) regionSelect.value = 'all';
     if (sortSelect) sortSelect.value = 'rank';
-    if (covBtn) {
-      covBtn.classList.remove('is-active');
-      covBtn.setAttribute('aria-pressed', 'false');
-    }
 
     syncPillGroup('#strategy-pills', 'data-strategy', 'all');
     syncPillGroup('#month-pills', 'data-month', 'all');
@@ -1833,18 +1026,6 @@
         if (cabin === state.filters.cabin) return;
         state.filters.cabin = cabin;
         syncPillGroup('.cabin-switch', 'data-cabin', cabin);
-        syncUrlState();
-        syncWalletUI();
-        renderExplorer();
-      });
-    }
-
-    var covBtn = document.getElementById('filter-covered');
-    if (covBtn) {
-      covBtn.addEventListener('click', function () {
-        state.filters.coveredOnly = !state.filters.coveredOnly;
-        covBtn.classList.toggle('is-active', state.filters.coveredOnly);
-        covBtn.setAttribute('aria-pressed', String(state.filters.coveredOnly));
         syncUrlState();
         renderExplorer();
       });
@@ -1918,7 +1099,7 @@
     }
   }
 
-  /* ── Upgrade 3: Free & 5k Airline Stopover Hacks ─────────── */
+  /* ── Free & 5k Airline Stopover Hacks ────────────────────── */
 
   function renderStopovers() {
     var grid = document.getElementById('stopover-grid');
@@ -2023,7 +1204,6 @@
   function renderCompareModalContent() {
     var sheet = document.getElementById('compare-modal-sheet');
     if (!sheet) return;
-    var pools = computePools();
     var dests = state.compareIds.map(function (id) { return state.destMap[id]; }).filter(Boolean);
 
     if (dests.length === 0) {
@@ -2056,8 +1236,8 @@
         var cls = VERDICT_BADGE_CLASS[d.verdictType] || 'badge-points';
         return '<span class="badge ' + cls + '">' + esc(d.verdictLabel) + '</span><p class="compare-cell-note">' + esc(d.verdictSummary) + '</p>';
       }),
-      row(state.wallet.useVxCredit ? 'Live Cash (w/ $300 VX)' : 'Live Dec 31 Cash (2 RT)', function (d) {
-        var c = getLiveCashView(d, pools);
+      row('Live Dec 31 Cash (2 RT)', function (d) {
+        var c = getLiveCashView(d);
         return '<strong>' + esc(c.headline) + '</strong><p class="compare-cell-note">' + esc(d.liveCash.display) + '</p>';
       }),
       row('Economy Points (2 RT)', function (d) {
@@ -2159,23 +1339,13 @@
     var sheet = document.getElementById('detail-modal-sheet');
     if (!d || !sheet) return;
 
-    var pools = computePools();
-    var cash = getLiveCashView(d, pools);
+    var cash = getLiveCashView(d);
     var vBadgeCls = VERDICT_BADGE_CLASS[d.verdictType] || 'badge-points';
     var fBadgeCls = fxBadgeClass(d.fx);
 
     var econ = d.points.economy;
-    var econAff = evaluateAffordability(econ, pools);
-    var econDraw = describeSingleDrawdown(econ, pools);
-
     var biz = d.points.business;
-    var bizAff = biz ? evaluateAffordability(biz, pools) : null;
-    var bizDraw = biz ? describeSingleDrawdown(biz, pools) : '';
-
     var split = d.points.splitOption;
-    var splitOptObj = (split && biz) ? { pts: split.pts, bankSources: biz.bankSources } : null;
-    var splitAff = splitOptObj ? evaluateAffordability(splitOptObj, pools) : null;
-    var splitDraw = splitOptObj ? describeSingleDrawdown(splitOptObj, pools) : '';
 
     var monthStripHtml = MONTHS.map(function (m) {
       var info = (d.months && d.months[m]) || { status: 'caution', tip: '' };
@@ -2216,7 +1386,7 @@
     ) : (
       '<div class="info-box">' +
         '<h4>Business Class Note</h4>' +
-        '<p>No Business Class award sweet spot recommended here &mdash; prioritize Economy points or Cash + $300 VX.</p>' +
+        '<p>No Business Class award sweet spot recommended here &mdash; prioritize Economy points or raw live cash.</p>' +
       '</div>'
     );
 
@@ -2239,7 +1409,7 @@
 
       '<div class="modal-body">' +
         '<div class="info-box">' +
-          '<h4>2027 Verdict &amp; Optimal Timing</h4>' +
+          '<h4>2027 Pure-Points Verdict &amp; Optimal Timing</h4>' +
           '<p>' + esc(d.verdictSummary) + '</p>' +
           '<small><strong>Sweet-Spot Windows:</strong> ' + esc(d.sweetSpotWindows) + ' &mdash; ' + esc(d.operatingDaysNote) + '</small>' +
         '</div>' +
@@ -2253,11 +1423,7 @@
             '<p class="info-box-big">' + esc(cash.headline) + '</p>' +
             '<small>' + esc(d.liveCash.display) + '</small>' +
             '<p>' + esc(d.liveCash.carrierNote) + '</p>' +
-            '<small>' +
-              (state.wallet.useVxCredit
-                ? 'Reflects &minus;$' + pools.vxCredit + ' Venture X credit (raw baseline ' + esc(fmtUsd(d.liveCash.lowTotal)) + ').'
-                : 'With $' + pools.vxCredit + ' Venture X credit: <strong>' + esc(fmtUsd(Math.max(0, d.liveCash.lowTotal - pools.vxCredit))) + ' net</strong>.') +
-            '</small>' +
+            '<small>Raw 2-adult all-in baseline (' + esc(fmtUsd(cash.rawLow / 2)) + '/pp &middot; 0% bonus comparison).</small>' +
           '</div>' +
 
           '<div class="info-box">' +
@@ -2468,7 +1634,6 @@
         return;
       }
 
-      // Focus trap inside open modal
       if (e.key === 'Tab' && activeModal) {
         var sheet = activeModal.querySelector('.modal-sheet');
         if (!sheet) return;
@@ -2627,7 +1792,6 @@
       }
     }
 
-    // Pre-populate Cell Inspector with #1 destination's top peak month if none selected yet
     if (!state.heatmapSelection.destId && state.data.destinations.length > 0) {
       var firstDest = state.data.destinations[0];
       var peakM = MONTHS.find(function (m) {
@@ -2836,7 +2000,7 @@
           '<label for="checklist-notes">Personal 2027 Trip Planning Notes</label>' +
           '<span id="checklist-notes-status" class="checklist-notes-status">' + (state.notesText ? 'Saved locally in this browser' : 'Auto-saves to browser localStorage') + '</span>' +
         '</div>' +
-        '<textarea id="checklist-notes" placeholder="Jot down target flight numbers, award hold deadlines, transfer bonus dates, or hotel shortlists (stays private on this device)...">' + esc(state.notesText) + '</textarea>' +
+        '<textarea id="checklist-notes" placeholder="Jot down target flight numbers, award hold deadlines, or hotel shortlists (stays private on this device)...">' + esc(state.notesText) + '</textarea>' +
       '</div>'
     );
 
@@ -2929,7 +2093,7 @@
     initPrintButton();
     loadChecklist();
 
-    fetch('travel/data.json?v=3')
+    fetch('travel/data.json?v=4')
       .then(function (res) {
         if (!res.ok) throw new Error('HTTP ' + res.status);
         return res.json();
@@ -2946,9 +2110,7 @@
         populateRegions();
 
         var initialDestId = hydrateStateFromUrl();
-        state.filters.coveredOnly = false;
 
-        // Seed Evaluator from first preset
         if (data.evaluatorPresets && data.evaluatorPresets.length > 0) {
           applyEvaluatorPreset(data.evaluatorPresets[0].id);
         } else {
