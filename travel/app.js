@@ -3,7 +3,7 @@
 
   var STORAGE_THEME = 'travel-theme';
   var STORAGE_CHECKLIST = 'travel-checklist-v1';
-  var STORAGE_FAVORITES = 'travel-favorites-v1';
+  var STORAGE_FAVORITES = 'travel-favorites-v2';
   var STORAGE_NOTES = 'travel-notes-v2';
 
   var MONTHS = ['May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -56,7 +56,9 @@
     japan: 'japan.html',
     hawaii: 'hawaii.html',
     'south-korea': 'korea.html',
-    alaska: 'alaska.html'
+    alaska: 'alaska.html',
+    netherlands: 'europe.html',
+    france: 'europe.html'
   };
 
   var state = {
@@ -2519,7 +2521,7 @@
       openDrawerForHash(window.location.hash, false);
     });
 
-    fetch('travel/data.json?v=6')
+    fetch('travel/data.json?v=7')
       .then(function (res) {
         if (!res.ok) throw new Error('HTTP ' + res.status);
         return res.json();

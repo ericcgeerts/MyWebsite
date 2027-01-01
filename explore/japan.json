@@ -1,7 +1,7 @@
 {
   "slug": "japan",
   "title": "Japan",
-  "eyebrow": "2027 Visual Trip Planner · May 2027 · 12–13 Nights · 10 PTO Days",
+  "eyebrow": "2027 Visual Trip Planner · May 2027 · ~7 PTO Days · ~10 Nights",
   "subtitle": "Your core May 2027 decisions are locked in — DisneySea, USJ Donkey Kong Country, NPB baseball, a luxury onsen ryokan night, and the Golden Route + local gems. Now dial in the 7 neighborhood, rhythm, food, and experience choices that shape the exact day-by-day plan.",
   "heroPhoto": {
     "src": "explore/media/japan/hero.jpg",
@@ -10,12 +10,12 @@
   },
   "stats": [
     {
-      "value": "12–13 Nights",
-      "label": "10 PTO Days · Memorial Day May 31"
+      "value": "~7 PTO / ~10 Nights",
+      "label": "May 2027 Sweet Spot (Flexible Dates · Post-Golden Week)"
     },
     {
-      "value": "May 10 – Jun 3",
-      "label": "Post-Golden Week · Pre-Rainy · Peak NPB"
+      "value": "Tokyo · Hakone · Kyoto · Osaka",
+      "label": "~5d Tokyo · 1n Hakone Ryokan · Kyoto & Osaka"
     },
     {
       "value": "162 JPY/USD",
@@ -34,7 +34,7 @@
   "lockedDecisions": [
     {
       "label": "Timing",
-      "value": "May 2027 (Memorial Day stretch — 12–13 nights / 10 PTO; nails NPB baseball & dodges Golden Week/rainy season)"
+      "value": "May 2027 (~10 nights / ~7 PTO sweet spot — flexible dates, ~5 days Tokyo + Hakone + Kyoto + Osaka)"
     },
     {
       "label": "Theme Parks",
@@ -119,14 +119,14 @@
       "id": "J2",
       "kicker": "Decision 02 · Overnight Detour Worth It?",
       "title": "Golden Route (3 Bases) vs. +1 Night Hiroshima & Miyajima",
-      "subtitle": "With 2 full theme-park days (DisneySea + USJ) and 1 ryokan night already locked into 12–13 nights, decide whether to stay relaxed on 3 city bases or push west for Hiroshima & Miyajima.",
+      "subtitle": "With 2 full theme-park days (DisneySea + USJ) and 1 ryokan night already locked into ~10 nights (~5 days Tokyo + Hakone + Kyoto + Osaka), decide whether to stay relaxed on 3 city bases or push west for Hiroshima & Miyajima.",
       "multiSelect": false,
       "options": [
         {
           "id": "golden-route-3base",
           "badge": "Reddit Sweet Spot · Zero Burnout",
           "title": "Relaxed 3-Base Golden Route + Easy Day Trips",
-          "tagline": "Tokyo (4–5n) → Hakone (1n) → Kyoto (4n) → Osaka (3n) with zero-hotel-change hops to Nara, Uji, and Himeji/Kobe.",
+          "tagline": "Tokyo (~4–5n) → Hakone Ryokan (1n) → Kyoto (2–3n) → Osaka (2–3n) with zero-hotel-change hops to Nara, Uji, and Himeji/Kobe.",
           "photo": "explore/media/japan/hero.jpg",
           "photoAlt": "Quiet stone lane and glowing street lanterns framing Kyoto's Yasaka Pagoda at daybreak",
           "highlights": [
@@ -151,7 +151,7 @@
             "Take the ropeway or hike up Mt. Misen for panoramic views over the Seto Inland Sea islands.",
             "Pair with a convenient en-route stop at Himeji Castle on the return ride back to Osaka using station luggage lockers."
           ],
-          "watchout": "What you trade: on 12–13 nights with DisneySea, USJ, and Hakone locked in, adding Hiroshima/Miyajima trims 1 Kyoto hidden-gem day (like Kurama-to-Kibune) and adds ~6 hours of transit + 1 extra hotel move.",
+          "watchout": "What you trade: on ~10 nights (~7 PTO) with DisneySea, USJ, and Hakone locked in, adding Hiroshima/Miyajima trims 1 Kyoto/Osaka day (like Kurama-to-Kibune) and adds ~6 hours of transit + 1 extra hotel move.",
           "costNote": "Adds ~$260–$320 in extra Sanyo Shinkansen + ferry fares for 2 adults plus 1 extra hotel transition."
         }
       ]
@@ -672,8 +672,8 @@
     }
   ],
   "sampleFlow": {
-    "title": "Sample 13-Night May 2027 Golden Route + 4 Splurges Flow (10 PTO Days)",
-    "note": "Anchored around Memorial Day (Mon May 31, 2027 = 0 PTO!) so 10 PTO days unlock 13 full nights on the ground (e.g., May 19/20–Jun 2/3) with zero backtracking. Swap Night 5 Hakone for Kinosaki Onsen (between Kyoto & Osaka) if you choose the 7-bathhouse canal town, or trim Kurama-to-Kibune + Day 13 morning if adding 1-night Hiroshima/Miyajima.",
+    "title": "Sample ~10-Night May 2027 Golden Route + 4 Splurges Flow (~7 PTO Days)",
+    "note": "Flexible May 2027 ~10-night / ~7 PTO sweet spot (e.g., leveraging Memorial Day Mon May 31 = 0 PTO) built around ~5 days Tokyo + 1n Hakone Ryokan + Kyoto + Osaka — days below also include bonus optional stretch ideas if you extend a couple extra nights! Swap Hakone for Kinosaki Onsen (between Kyoto & Osaka) if you choose the 7-bathhouse canal town.",
     "days": [
       {
         "day": "Day 1",

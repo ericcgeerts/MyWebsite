@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "2027 Optimal Points & Airfare Guide",
-    "subtitle": "9 Finalists · Big 4 Priority Playbooks · Wave 3 Seats.aero Pro Live Dates · Zero Fluff",
+    "subtitle": "9 Finalists · Top 4 Priority Playbooks · Wave 3 Seats.aero Pro Live Dates · Zero Fluff",
     "updated": "2027-01-01",
     "targetWindow": "May 2027 – December 2027",
     "party": "2 Adults (US/CA Dual Citizen + Partner w/ BR Passport & US Green Card)",
@@ -10,7 +10,7 @@
       "DCA",
       "BWI"
     ],
-    "routingRule": "9 finalists (Big 4 Priority + 5 Elite Contenders) · Nonstop or ≤1-stop from IAD/DCA/BWI · Wave 3 Seats.aero Pro live dates · 0% transfer bonuses",
+    "routingRule": "9 finalists (Top 4 Priority + 5 Elite Contenders) · Nonstop or ≤1-stop from IAD/DCA/BWI · Wave 3 Seats.aero Pro live dates · 0% transfer bonuses",
     "heroPhoto": {
       "src": "travel/media/hero.jpg?v=2",
       "fallbackUrl": "https://images.unsplash.com/photo-1759675795062-a657fcb278b1?auto=format&fit=crop&w=1600&h=900&q=85",
@@ -61,7 +61,7 @@
     },
     {
       "id": "alaska",
-      "isPriority": true,
+      "isPriority": false,
       "category": "points-win",
       "categoryLabel": "Top Pick · 2027 Denali",
       "title": "Alaska — Full 92-Mile Denali Reopening (Summer 2027!)",
@@ -74,15 +74,15 @@
     },
     {
       "id": "netherlands",
-      "isPriority": false,
+      "isPriority": true,
       "category": "business-steal",
-      "categoryLabel": "Eurostar Open-Jaw J",
-      "title": "Netherlands + Paris Eurostar Open-Jaw (BRU/AMS Tax Dodge)",
-      "headline": "240k Live SN516 Direct J ($0 YQ) · 237k Paris+BRU Open-Jaw J · Live 44k AMS→IAD J (Aug 24!)",
-      "bonusHeadline": "NEVER fly home from LHR or CDG J! Dodge €120 French TSBA & UK APD via BRU/AMS rail",
+      "categoryLabel": "Top Pick · Open-Jaw Lie-Flat J",
+      "title": "Netherlands & Paris (Europe) — Eurostar Open-Jaw J",
+      "headline": "237k Paris (CDG) + 3h20m Eurostar + BRU/AMS Open-Jaw J · 240k Live SN516 Direct J ($0 YQ) · Live 44k AMS J",
+      "bonusHeadline": "NEVER fly home from LHR or CDG J! Dodge €120 French TSBA (~$566/pp) & UK APD (~$330/pp) via BRU/AMS rail",
       "cpp": "2.54¢–3.92¢/pt",
       "window": "May–Aug (SN J) · Oct 3–25 (AMS/CDG)",
-      "summary": "25+ live May–Aug Direct IAD↔BRU 60k J dates ($0 YQ, 2h10m–2h45m rail to Amsterdam) + Wave 3 live 44k Virgin AMS→IAD J (Aug 24) + 237k Paris+BRU Eurostar Open-Jaw (Virgin IAD→CDG J out + Aeroplan SN516 home) slashing ~$750–$900 in CDG/LHR J taxes!",
+      "summary": "Fly into Paris (IAD→CDG), ride the 3h20m Eurostar to Amsterdam/Brussels, and fly home from BRU (25+ live May–Aug SN516 60k $0-YQ J dates) or AMS (Wave 3 live 44k Virgin J Aug 24) — slashing ~$750–$900 in CDG/LHR J departure taxes!",
       "secondaryIds": [
         "france"
       ]
@@ -664,9 +664,9 @@
     },
     {
       "id": "alaska",
-      "rank": 4,
-      "isPriority": true,
-      "priorityBadge": "Top Pick · 2027 Denali",
+      "rank": 5,
+      "isPriority": false,
+      "priorityBadge": null,
       "isDarkHorse": false,
       "name": "Alaska",
       "country": "United States",
@@ -676,7 +676,7 @@
         "FAI"
       ],
       "tier": "S",
-      "isFavorite": true,
+      "isFavorite": false,
       "photo": {
         "src": "travel/media/alaska.jpg?v=2",
         "fallbackUrl": "https://images.unsplash.com/photo-1565073182887-6bcefbe225b1?auto=format&fit=crop&w=1200&h=800&q=80",
@@ -840,19 +840,20 @@
     },
     {
       "id": "netherlands",
-      "rank": 5,
-      "isPriority": false,
-      "priorityBadge": null,
+      "rank": 4,
+      "isPriority": true,
+      "priorityBadge": "Top Pick · Open-Jaw Lie-Flat J",
       "isDarkHorse": false,
-      "name": "Netherlands",
-      "country": "Netherlands",
+      "name": "Netherlands & Paris (Europe)",
+      "country": "Netherlands & France",
       "region": "Europe",
       "airports": [
         "AMS",
+        "CDG",
         "BRU"
       ],
       "tier": "S",
-      "isFavorite": false,
+      "isFavorite": true,
       "photo": {
         "src": "travel/media/belgium-netherlands.jpg?v=4",
         "fallbackUrl": "https://images.unsplash.com/photo-1512470876302-972faa2aa9a4?auto=format&fit=crop&w=1200&h=800&q=80",
@@ -861,21 +862,21 @@
         "creditUrl": "https://unsplash.com/license"
       },
       "verdictType": "business-steal",
-      "verdictLabel": "Live 240k BRU J · 44k AMS J!",
-      "verdictSummary": "Best live zero-YQ Europe Lie-Flat J gateway: 25+ May–Aug Direct IAD↔BRU SN516 dates at 60k OW J (240k RT / 185k Mixed, $0 YQ; 2h10m–2h45m rail to Amsterdam) + Wave 3 live 44k Virgin AMS→IAD J (Aug 24!) & 48k Oct Direct AMS Economy!",
-      "sweetSpotWindows": "May–Aug (25+ live SN516 60k J dates + breezy 72°F summer; Aug 24 live 44k AMS J!) · Oct 3–25 (AMS 12k Y / 55.5k–58.5k J)",
-      "operatingDaysNote": "KLM flies IAD–AMS daily year-round; Brussels Airlines SN516 IAD–BRU (3,892 mi ≤4k Aeroplan Band 1!) runs late Mar–late Oct. Rail BRU Airport→Amsterdam takes 1 quick airport hop + Eurocity Direct/Eurostar (2h10m–2h45m total, €30–€45 advance).",
+      "verdictLabel": "237k Paris+AMS OJ J · 240k BRU J",
+      "verdictSummary": "Best live Europe Lie-Flat J open-jaw: fly into Paris (IAD→CDG), take the 3h20m high-speed Eurostar to Amsterdam/Brussels, and fly home from BRU (25+ live May–Aug SN516 60k $0-YQ J dates) or AMS (Wave 3 live 44k Virgin J Aug 24) — NEVER fly home from LHR or CDG J (saves ~$750–$900 in €120 French TSBA & UK APD taxes)!",
+      "sweetSpotWindows": "May–Aug (25+ live SN516 60k J dates + breezy 72°F summer; Aug 24 live 44k AMS J!) · Oct 3–25 (AMS/CDG 12k Y & 55.5k–58.5k J)",
+      "operatingDaysNote": "AF/UA fly IAD–CDG & KLM flies IAD–AMS daily year-round; Brussels Airlines SN516 IAD–BRU (3,892 mi ≤4k Aeroplan Band 1!) runs late Mar–late Oct. High-speed Eurostar links Paris Gare du Nord→Amsterdam Centraal in 3h20m (1h22m to Brussels Midi); BRU Airport→Amsterdam takes 2h10m–2h45m total (€30–€45 advance).",
       "tripBlueprint": {
-        "idealLength": "8–10 Nights (6–8 PTO Days; easy Paris+Amsterdam Eurostar combo)",
-        "bestWindow": "Early May (Keukenhof tulip tail thru mid-May), Jul–Aug (breezy 72°F + 25+ live SN516 60k J!), or Oct 3–25 (live 48k AMS Y + autumn canals)",
-        "routePlan": "Base in Haarlem (15m train) or Utrecht (27m) to dodge Amsterdam's ~37% hotel tax + day trips to Amsterdam canals/Rijksmuseum, Delft (55m), Kinderdijk & Giethoorn via contactless OV-pay",
-        "groundBudget2Pax": "$240–$350/day outside central AMS ($320–$450/day inside AMS after 2027 21% VAT + 16% tourist tax!)",
-        "keyDeadlines": "Book Eurocity Direct/Eurostar BRU→AMS & Paris→AMS 2–3 mo out (€20–€45 Saver); reserve Anne Frank House 6 wks prior (Tuesdays 10am CET); watch Q2 2027 €20 EU ETIAS"
+        "idealLength": "8–10 Nights (6–8 PTO Days — Paris 4n + 3h20m Eurostar + Amsterdam/Haarlem 4–5n Open-Jaw)",
+        "bestWindow": "Early May (Keukenhof tulip tail thru mid-May + spring Paris cafés), Jul–Aug (breezy 72°F + 25+ live SN516 60k J!), or Oct 3–25 (live 48k AMS/CDG Y + autumn canals)",
+        "routePlan": "Fly into Paris (IAD→CDG, 4n) → 3h20m Eurostar (Paris→Amsterdam Centraal; 1h22m to Brussels) → base in Haarlem (15m) or Utrecht (27m) to dodge Amsterdam's ~37% hotel tax + Delft/Kinderdijk via OV-pay → fly home from BRU (SN516 $0 YQ) or AMS (44k–55.5k VS J) — NEVER fly home from LHR or CDG J!",
+        "groundBudget2Pax": "$250–$360/day (Paris boutiques + Haarlem/Utrecht base; central AMS hits $320–$450/day after 2027 21% VAT + 16% tourist tax!)",
+        "keyDeadlines": "Book 3h20m Eurostar Paris→Amsterdam (€35–€75) & BRU→AMS rail 2–4 mo out; reserve Anne Frank House 6 wks prior (Tuesdays 10am CET) & Louvre/Eiffel timed slots; watch Q2 2027 €20 EU ETIAS"
       },
       "months": {
         "May": {
           "status": "peak-value",
-          "tip": "LIVE Direct IAD↔BRU SN516 60k J (May 4/26 out; May 4/9/13/18/25–27 ret, $0 YQ) + Keukenhof tulip tail thru mid-May!"
+          "tip": "LIVE Direct IAD↔BRU SN516 60k J (May 4/26 out; May 4/9/13/18/25–27 ret, $0 YQ) + May CDG 40k LM Direct + Keukenhof tulip tail thru mid-May!"
         },
         "Jun": {
           "status": "peak-value",
@@ -891,32 +892,32 @@
         },
         "Sep": {
           "status": "good",
-          "tip": "Wave 3 live Sep 2 Virgin AMS→IAD 58.5k J; pleasant late-summer cycling weather."
+          "tip": "Wave 3 live Sep 2 Virgin AMS→IAD 58.5k J; pleasant late-summer cycling & Paris café weather."
         },
         "Oct": {
           "status": "peak-value",
-          "tip": "LIVE Virgin Direct IAD↔AMS 12k Y (Oct 3–21, 9 seats) + Oct 6 AMS→IAD 55.5k J + Oct 25 IAD→AMS 58.5k J + AP 1-stop 75k J!"
+          "tip": "LIVE Virgin Direct IAD↔AMS & CDG 12k Y (Oct 3–21, 9 seats) + Oct 25 AF51 CDG 58.5k J + Oct 6 AMS→IAD 55.5k J + AP 1-stop 75k J!"
         },
         "Nov": {
           "status": "caution",
-          "tip": "Cooler canal weather; SN516 pauses (Nov 1–2 LM Direct 40k Y / Oct 31–Nov 16 AP BRU 40k Y); check AC DCA–YUL–AMS."
+          "tip": "Cooler canal weather; SN516 pauses (Nov 1–2 LM Direct 40k Y / Oct 31–Nov 16 AP BRU 40k Y); check AC DCA–YUL–AMS/CDG."
         },
         "Dec": {
           "status": "good",
-          "tip": "Amsterdam Light Festival canals & cozy brown cafés; KLM nonstop & AC YUL 1-stop run year-round."
+          "tip": "Amsterdam Light Festival canals & Paris holiday lights; KLM/AF nonstops & AC YUL 1-stop run year-round."
         }
       },
       "routing": {
-        "primary": "Brussels Airlines SN516 Direct IAD↔BRU (≤4,000 mi! + 2h10m–2h45m Rail) or KLM Direct IAD↔AMS",
+        "primary": "Open-Jaw: IAD→CDG (Paris) + 3h20m Eurostar + BRU/AMS→IAD Home (SN516 $0 YQ or Virgin AMS J) — NEVER Home ex-LHR/CDG J!",
         "stops": 0,
         "localAirport": "IAD",
-        "badge": "Direct IAD (AMS / BRU $0 YQ Rail Gateway)"
+        "badge": "Direct IAD (CDG In · BRU/AMS Home Tax Dodge)"
       },
       "liveCash": {
         "lowTotal": 1150,
         "highTotal": 1650,
         "display": "$1,150–$1,650 Economy · $6,400–$8,400 Lie-Flat J",
-        "carrierNote": "KLM IAD–AMS & Brussels Airlines IAD–BRU nonstop; Lie-Flat Business retail routinely $6,400–$8,400 for 2 adults RT",
+        "carrierNote": "AF/UA IAD–CDG, KLM IAD–AMS & Brussels Airlines IAD–BRU nonstops; Lie-Flat Business retail routinely $6,400–$8,400 for 2 adults RT",
         "windowLabel": "May–Aug & Oct 2027",
         "checkedDate": "2026-12-31"
       },
@@ -924,10 +925,20 @@
         "checkedDate": "2026-12-31",
         "source": "Seats.aero Pro Wave 1–3 (≥2 seats)",
         "hasLiveDates": true,
-        "shortCallout": "Live: 25+ May–Aug SN516 BRU 60k J ($0 YQ) · Wave 3 Aug 24 AMS 44k J · Oct 3–21 12k Y",
+        "shortCallout": "Live: 237k Paris (CDG) + 3h20m Eurostar + BRU/AMS OJ J · 25+ SN516 60k J · Aug 24 44k AMS J",
         "sampleTrips": [
           {
-            "label": "Play #1 — Zero-YQ Direct Lie-Flat J via BRU Rail Gateway (25+ Live Dates!)",
+            "label": "Play #1 — 237k Paris (IAD→CDG) + 3h20m Eurostar + BRU/AMS Open-Jaw J (Tax Dodge!)",
+            "outbound": "IAD→CDG DIRECT (Air France AF51 via Virgin 58.5k/pp + $284.39, live Oct 25 9 seats, bypasses FB Light! — or May/Jul AP 1-stop 75k J / 40k LM Direct Y)",
+            "returnFlight": "3h20m Eurostar Paris→Amsterdam (1h22m→Brussels) + Aeroplan SN516 Direct BRU→IAD J (60k/pp, $0 YQ, 25+ live May–Aug dates) OR Virgin AMS→IAD J (44k Aug 24 / 55.5k Oct 6)!",
+            "program": "Virgin Atlantic (CDG Out) + Aeroplan SN516 / Virgin (BRU/AMS Ret)",
+            "totalPts2Pax": "237,000 pts (BRU ret) / 205k–228k (AMS ret)",
+            "totalTaxes2Pax": "~$710 USD (saves ~$750–$900 vs CDG/LHR J ret!)",
+            "cabin": "Business",
+            "notes": "GOLDEN EUROPE RULE: NEVER fly home from CDG J (~$566/pp w/ France's €120 TSBA luxury jet tax) or LHR J (~$320–$335/pp UK APD)! Exiting via BRU ($0 YQ) or AMS dodges both tax bombs."
+          },
+          {
+            "label": "Play #2 — Zero-YQ Direct Lie-Flat J via BRU Rail Gateway (25+ Live Dates!)",
             "outbound": "May 4/26; Jun 24/29; Jul 8/11/14/19–22/26–29; Aug 3–5/8–9/11–12/15–19/22–23/26 — IAD→BRU DIRECT (SN516, 60k/pp + CA$81.20, 2 seats)",
             "returnFlight": "May 4/9/13/18/25–27; Jun 7/15; Jul 1/13; Aug 10/12/24–25 — BRU→IAD DIRECT (SN, 60k J / 32.5k Y, $0 YQ)",
             "program": "Air Canada Aeroplan (Fixed ≤4,000 mi Band)",
@@ -937,14 +948,14 @@
             "notes": "Saves $1,150–$1,450 vs KLM YQ! Take 1 quick BRU Airport IC train (17m Midi / 30m Antwerp) → Eurocity Direct (2h08m to AMS Zuid, €20–€37) or Eurostar (1h50m to Centraal, €30–€45)."
           },
           {
-            "label": "Play #2 — Year-Round AMS Direct & Wave 3 44k–58.5k J (Bypasses FB Light!)",
-            "outbound": "Oct 3–21 IAD→AMS Direct 12k/pp Y (9 seats) · Oct 25 IAD→AMS 1-stop 58.5k/pp J · AP 1-stop 75k J Jul 19–Oct 25",
+            "label": "Play #3 — Year-Round AMS/CDG Direct & Wave 3 44k–58.5k J (Bypasses FB Light!)",
+            "outbound": "Oct 3–21 IAD→AMS or IAD→CDG Direct 12k/pp Y (9 seats) · Oct 25 IAD→AMS/CDG 58.5k/pp J · AP 1-stop 75k J Jul 19–Oct 25",
             "returnFlight": "Wave 3 NEW FLOOR: Aug 24 AMS→IAD 44k/pp J (Virgin)! Also Oct 6 (55.5k J), Sep 2 (58.5k J), Aug 25 (59k J), Jun 24 Direct FB 60k J",
             "program": "Virgin Atlantic Flying Club (Bypasses FB Light!)",
             "totalPts2Pax": "48,000 pts (Oct Y) / 194k–205k pts (J)",
             "totalTaxes2Pax": "~$750–$900 (Y) / ~$1,250–$1,550 (J)",
             "cabin": "Business",
-            "notes": "Pairs cleanly with Paris Virgin IAD→CDG J + Eurostar → return home from BRU (SN516 $0 YQ) or AMS (44k–55.5k Virgin J)!"
+            "notes": "Bypasses Flying Blue's unbundled Business Light fare (keeps J lounge + checked bags) and pairs cleanly with a Paris→Eurostar→AMS/BRU open-jaw!"
           }
         ]
       },
@@ -952,7 +963,7 @@
         "economy": {
           "pts": 48000,
           "taxes": 750,
-          "program": "Virgin→KLM Direct AMS (48k Oct 3–21) · Aeroplan SN Direct BRU (130k, $0 YQ)",
+          "program": "Virgin→KLM/AF Direct AMS/CDG (48k Oct 3–21) · Aeroplan SN Direct BRU (130k, $0 YQ)",
           "bankSources": [
             "ur",
             "mr",
@@ -960,14 +971,14 @@
             "aeroplan"
           ],
           "cpp": 1.88,
-          "cppDisplay": "1.65¢–3.13¢ VS AMS (48k) · 1.08¢ AP BRU Y",
-          "summary": "Live Oct 3–21 Virgin→KLM Direct IAD↔AMS runs 48k pts RT (9 seats, bypasses Flying Blue Light, keeps checked bags!) — or 130k Aeroplan + ~$235 ($0 YQ) via BRU.",
-          "bonusNote": "Nov–Dec backup: logged-in 100% AC DCA–YUL–AMS (≤4k mi, ≥15% off + YUL Preclearance)."
+          "cppDisplay": "1.65¢–3.13¢ VS AMS/CDG (48k) · 1.08¢ AP BRU Y",
+          "summary": "Live Oct 3–21 Virgin→KLM/AF Direct IAD↔AMS or IAD→CDG / AMS→IAD open-jaw runs 48k pts RT (9 seats, bypasses Flying Blue Light, keeps checked bags!) — or 130k Aeroplan + ~$235 ($0 YQ) via BRU.",
+          "bonusNote": "Nov–Dec backup: logged-in 100% AC DCA–YUL–AMS/CDG (≤4k mi, ≥15% off + YUL Preclearance)."
         },
         "business": {
-          "pts": 240000,
-          "taxes": 260,
-          "program": "Aeroplan SN516 BRU Direct J (240k, $0 YQ) · Virgin AMS J (44k–58.5k OW)",
+          "pts": 237000,
+          "taxes": 710,
+          "program": "237k Paris+BRU Eurostar Open-Jaw J · 240k SN516 BRU Direct J ($0 YQ) · 44k–58.5k VS AMS J",
           "bankSources": [
             "aeroplan",
             "ur",
@@ -975,9 +986,9 @@
             "c1"
           ],
           "cpp": 2.96,
-          "cppDisplay": "2.54¢–3.38¢ SN516 Direct J ($0 YQ) · 2.71¢–3.90¢ VS AMS J",
-          "summary": "240k Aeroplan + ~$235–$280 ($0 YQ!) across 25+ live May–Aug Direct IAD↔BRU dates (+2h10m–2h45m rail to Amsterdam) — OR Wave 3 live 44k–58.5k OW Virgin AMS J (keeps J lounge + bags!).",
-          "bonusNote": "Paris+Amsterdam Eurostar Open-Jaw (237k): Virgin IAD→CDG J out + Eurostar + Aeroplan BRU→IAD SN516 J home!"
+          "cppDisplay": "2.54¢–3.38¢ SN516 Direct J ($0 YQ) · 2.71¢–3.92¢ Open-Jaw / VS AMS J",
+          "summary": "Fly Virgin IAD→CDG J out + 3h20m Eurostar Paris→Amsterdam/Brussels + Aeroplan BRU→IAD SN516 J ($0 YQ) or Virgin AMS→IAD J (44k–55.5k) home — OR 240k RT SN516 IAD↔BRU ($0 YQ across 25+ live May–Aug dates)!",
+          "bonusNote": "NEVER fly home from CDG J (~$566/pp w/ €120 TSBA) or LHR J (~$320–$335/pp UK APD) — open-jawing home from BRU/AMS saves ~$750–$900!"
         },
         "recommendedCabin": "business",
         "splitOption": {
@@ -992,24 +1003,24 @@
         "rate": "0.948",
         "vs2019Pct": 6.2,
         "label": "+6.2% USD (Watch 37% AMS Tax!)",
-        "dailyCost2Pax": "$240–$350/day (Haarlem/Utrecht)",
+        "dailyCost2Pax": "$250–$360/day (Paris + Haarlem/Utrecht)",
         "isTrap": false
       },
       "visa": {
         "status": "visa-free",
         "badge": "Visa-Free 90d (Watch ETIAS)",
-        "details": "US/CA and Brazilian passports enter the Netherlands & Belgium (Schengen) visa-free up to 90 days.",
+        "details": "US/CA and Brazilian passports enter France, the Netherlands & Belgium (Schengen) visa-free up to 90 days.",
         "watchouts": "Watch Q2 2027 EU ETIAS launch (€20 online authorization per adult before departure)."
       },
       "transferPaths": [
-        "Play #1 (Live Zero-YQ J — 240k RT / 185k Mixed): Confirm live SN516 IAD↔BRU dates on aircanada.com (60k J / 32.5k Y OW, $0 YQ), then transfer UR/MR/C1 (all 1:1 instant) + book €20–€45 rail to Amsterdam.",
-        "Play #2 (Direct AMS via Virgin): Book live Oct 3–21 Direct 12k Y or Wave 3 Aug 24 44k J / Oct 6 55.5k J on virginatlantic.com (UR/MR/C1 via Virgin Red 1:1 instant — bypasses FB Light!).",
-        "Play #3 (Paris+Amsterdam Eurostar Open-Jaw 237k): Fly Virgin IAD→CDG J + Eurostar → Amsterdam/Brussels + Aeroplan BRU→IAD SN516 J ($0 YQ) — NEVER fly home from LHR or CDG J!"
+        "Play #1 (Paris + 3h20m Eurostar + BRU/AMS Open-Jaw J — 237k): Fly Virgin IAD→CDG J out (UR/MR/C1 via Virgin Red 1:1 instant) → 3h20m Eurostar Paris→Amsterdam (1h22m→Brussels) → Aeroplan BRU→IAD SN516 J ($0 YQ) or Virgin AMS→IAD J (44k–55.5k) home. NEVER fly home from LHR or CDG J (dodges €120 French TSBA ~$566/pp & ~$330/pp UK APD)!",
+        "Play #2 (Live Zero-YQ Direct BRU J — 240k RT / 185k Mixed): Confirm live SN516 IAD↔BRU dates on aircanada.com (60k J / 32.5k Y OW, $0 YQ), then transfer UR/MR/C1 (all 1:1 instant) + book €20–€45 rail to Amsterdam.",
+        "Play #3 (Direct AMS/CDG via Virgin): Book live Oct 3–21 Direct 12k Y (48k RT) or Wave 3 Aug 24 44k J / Oct 6 55.5k J on virginatlantic.com (UR/MR/C1 1:1 instant — bypasses Flying Blue Light!)."
       ],
       "watchouts": [
+        "NEVER FLY HOME FROM LHR OR CDG IN BUSINESS: Departing CDG in J triggers France's steep €120 TSBA aviation tax (~$566/pp total taxes), while LHR J triggers ~$320–$335/pp UK APD. Always open-jaw home from BRU ($0 YQ SN516) or AMS!",
         "2027 AMSTERDAM HOTEL TAX BOMB: Dutch hotel VAT jumped to 21% AND Amsterdam tourist tax rose 12.5%→16% on Jan 1, 2027 (~37% total tax!). Base in Haarlem (15m train) or Utrecht (27m) for 30–45% lower bills + contactless OV-pay!",
-        "BRU Airport Rail Reality: Neither Eurostar nor Eurocity Direct leaves BRU Airport — budget 2h10m–2h45m total (17m IC train to Midi or 30m to Antwerp + fast train to Amsterdam).",
-        "Aeroplan Contamination Rule: Book SN516 strictly as pure Brussels Airlines nonstop from IAD (seasonal late Mar–late Oct; 0 Oct direct cached)."
+        "BRU Airport Rail Reality & Aeroplan Rule: Neither Eurostar nor Eurocity Direct leaves BRU Airport (budget 2h10m–2h45m total via Midi/Antwerp), and book SN516 strictly as pure Brussels Airlines nonstop from IAD (late Mar–late Oct)."
       ],
       "links": {
         "googleFlights": "https://www.google.com/travel/flights?q=Flights+to+AMS+from+IAD+roundtrip",

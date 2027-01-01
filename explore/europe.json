@@ -1,0 +1,683 @@
+{
+  "slug": "europe",
+  "title": "Europe: Paris & Amsterdam",
+  "eyebrow": "2027 Visual Trip Planner · Open-Jaw Eurostar · 5–7 PTO Days · 8–10 Nights",
+  "subtitle": "Two of Europe's electric capitals linked by a 3h 20m city-center Eurostar — engineered to dodge London's UK APD and Paris's Business departure tax while packing in open-air canal boats, natural wine bars, vintage lanes, and optional Ghent/Bruges or London-In twists.",
+  "heroPhoto": {
+    "src": "explore/media/europe/hero.jpg",
+    "alt": "The Eiffel Tower rising above the Seine River and arched stone bridges under a soft pastel twilight sky in Paris",
+    "credit": "Unsplash · Eiffel Tower & Seine Twilight"
+  },
+  "stats": [
+    {
+      "value": "8–10 Nights",
+      "label": "5 PTO (May 21–30 + May 31 Off) or 7 PTO"
+    },
+    {
+      "value": "3h 20m Rail",
+      "label": "Direct City-Center Eurostar Paris ↔ AMS"
+    },
+    {
+      "value": "$750–$900+ Saved",
+      "label": "Dodge LHR UK APD & CDG Business Tax"
+    },
+    {
+      "value": "48k Y · 237k J",
+      "label": "Live Direct Economy or Lie-Flat Business"
+    }
+  ],
+  "callout": {
+    "badge": "2027 Tax-Dodge & Open-Jaw Breakthrough",
+    "title": "NEVER Fly Home From London (LHR) — Or Business Home From Paris (CDG)!",
+    "body": "Two brutal European departure taxes quietly ambush travelers on the way home: departing London (LHR) triggers UK Air Passenger Duty (~$135–$140/pp Economy and ~$320–$335/pp Business + UK surcharges), while departing Paris (CDG) in Business triggers France's TSBA aviation tax (€120/pp J + fees/YQ = ~$566/pp, or ~$1,132 for two!). The cracked open-jaw play: fly INTO Paris (IAD→CDG Virgin Direct 58.5k J) or Brussels (IAD→BRU Brussels Airlines SN516 Direct 60k J, 25+ live May–Aug dates), ride the 3h 20m direct Eurostar between Paris and Amsterdam, and fly HOME from Brussels (SN516 60k J, ~CA$81 tax, $0 YQ!) or Amsterdam (Virgin live 44k J Aug 24 / 55.5k–59k J Sep–Oct) — saving $750–$900+ in departure taxes! Bonus 3-city rule: if you EVER add London, fly INTO LHR (zero UK APD outbound!) → Eurostar to Paris (2h 16m) → Eurostar to Amsterdam (3h 20m) → home from BRU/AMS. Entry note: US & Brazilian passports stay 90 days Schengen visa-free; watch for the €20 ETIAS launch (expected Q2 2027 with transitional grace period), plus a UK ETA if entering London."
+  },
+  "questions": [
+    {
+      "id": "E1",
+      "kicker": "Decision 01 · Route Shape & Open-Jaw Play",
+      "title": "Which High-Speed Rail Open-Jaw Route Excites You Most?",
+      "subtitle": "Every route below eliminates airport backtracking by flying into one European gateway, riding downtown-to-downtown high-speed trains, and flying home from a low-tax exit airport.",
+      "multiSelect": false,
+      "options": [
+        {
+          "id": "paris-amsterdam-openjaw",
+          "badge": "Top Pick · Best Pace & Tax Dodge",
+          "title": "Classic 2-City Open-Jaw: Paris (4n) + Amsterdam (4n)",
+          "tagline": "Unrushed 4+4 split linked by a seamless 3h 20m direct Eurostar — fly into Paris (CDG) and home from low-tax Brussels (BRU) or Amsterdam (AMS).",
+          "photo": "explore/media/europe/amsterdam-canals.jpg",
+          "photoAlt": "Historic gabled Dutch canal houses and warm golden streetlights reflected across a tranquil Amsterdam canal at twilight",
+          "highlights": [
+            "Zero airport hopping mid-trip: step onto Eurostar at Paris Gare du Nord and step off 3h 20m later right in central Amsterdam Centraal.",
+            "Fits cleanly inside just 5 PTO days (8 nights on the ground) with zero hotel-switching exhaustion — enough time for slow cafés and late wine bars.",
+            "Dodges both UK APD and Paris's ~$566/pp Business departure tax by exiting via Brussels ($0 YQ SN516) or Amsterdam.",
+            "Easy bonus: squeeze a 4-hour Ghent Graslei waffle & canal stop right on your train ride down to Brussels Airport (BRU)!"
+          ],
+          "watchout": "Flying home from Brussels Airport (BRU) requires one quick transfer from Eurocity Direct/Eurostar (Brussels-Midi or Antwerp-Centraal → BRU airport IC train, ~2h 10m–2h 45m total from Amsterdam) — allow a relaxed buffer before departure.",
+          "costNote": "Eurostar Paris→Amsterdam starts at €35–€45/pp when booked 4–6 months ahead (avoid €140+ last-minute fares!)."
+        },
+        {
+          "id": "paris-amsterdam-belgium",
+          "badge": "Fairytale Finale · Needs 7 PTO",
+          "title": "Paris (4n) + Amsterdam (3–4n) + Ghent/Bruges Finale (1–2n)",
+          "tagline": "Turn your tax-smart Brussels Airport exit into a magical medieval finale — glowing guildhalls, canal reflections, Belgian frites, and Trappist beer.",
+          "photo": "explore/media/europe/bruges-ghent.jpg",
+          "photoAlt": "Illuminated medieval Belgian guildhalls and clock tower mirrored perfectly in the dark tranquil water of Ghent's Graslei canal at night",
+          "highlights": [
+            "Unlocks the storybook medieval Europe contrast alongside cosmopolitan Paris and canal-ring Amsterdam.",
+            "Reddit overwhelmingly favors Ghent for an overnight or half-day stop: vibrant university-city energy, zero cruise-ship congestion, and directly on the fast train line to BRU Airport.",
+            "Bruges sits just 25 minutes further west if you want pure postcard romance after day-trippers clear out at 5:00 PM.",
+            "Waking up in Ghent puts you just a 1-hour direct intercity train away from Brussels Airport (BRU) for your $0 YQ SN516 flight home!"
+          ],
+          "watchout": "Best with 7 PTO days (10 nights on the ground) — cramming 3 hotel bases into 8 nights trims precious evenings from Paris and Amsterdam.",
+          "costNote": "Belgian boutique hotels run $135–$200/nt (way cheaper than central Amsterdam's ~37% taxed rates!) + €15–€20 direct train to BRU."
+        },
+        {
+          "id": "london-paris-amsterdam-3city",
+          "badge": "3-City Express · Zero UK APD Inbound",
+          "title": "3-City Eurostar: Fly INTO London (LHR) → Paris → Amsterdam",
+          "tagline": "The ONLY tax-smart way to do London + Paris + Amsterdam: fly INTO LHR ($0 UK APD!), ride Eurostar under the English Channel, and exit via BRU/AMS.",
+          "photo": "explore/media/europe/london-thames.jpg",
+          "photoAlt": "Iconic Tower Bridge illuminated in crisp blue-hour twilight spanning the glassy River Thames in London",
+          "highlights": [
+            "Bypasses 100% of UK Air Passenger Duty ($135–$335/pp!) because UK APD applies ONLY to flights departing the UK, never arrivals!",
+            "Live award steal: Virgin Atlantic IAD→LHR Direct Economy drops as low as 6k pts/pp (+$156.69, 9 seats) in May & Oct!",
+            "Seamless city-center rail spine: 2h 16m Eurostar London St Pancras → Paris Gare du Nord, then 3h 20m Paris → Amsterdam Centraal.",
+            "Pairs London pubs, Borough Market, and free world-class museums with Parisian wine bars and Amsterdam canals in one unforgettable loop."
+          ],
+          "watchout": "Fast-paced! Needs 7–9 PTO days (10–12 nights) to avoid feeling like a train-station marathon, requires a UK ETA before arrival, and St Pancras Eurostar requires passport control 60–75 min before boarding.",
+          "costNote": "Two Eurostar legs total ~$100–$150/pp booked 4–6 months ahead + UK ETA fee (~£16/pp)."
+        },
+        {
+          "id": "italy-rail-openjaw-context",
+          "badge": "Mediterranean Pivot · New 2027 Nonstops",
+          "title": "Alternative Pivot: Italy High-Speed Rail (Milan/Venice → Rome)",
+          "tagline": "Trade Northern Europe canals for Renaissance art, Dolomites/Como, and pasta — flying into MXP/VCE, riding Frecciarossa south, and flying home from FCO.",
+          "photo": "explore/media/europe/eurostar-rail.jpg",
+          "photoAlt": "Sleek European high-speed train poised beneath a grand glass-arched railway station roof ready for intercity travel",
+          "highlights": [
+            "Brand-new 2027 DC nonstops: United launches IAD–MXP (Milan, May 28–Oct 20) alongside seasonal IAD–VCE (Venice) and daily IAD–FCO (Rome, incl. Star Alliance ITA Airways).",
+            "Live 48k RT Virgin Economy (6–9 seats May & Oct, bags included!) to FCO/MXP — PLUS 8 live Jul–Aug Milan Business dates at 58.5k J (161k Split J/Y for cool Dolomites & Como!).",
+            "Zero backtracking via blazing-fast Frecciarossa/Italo rail: Venice→Florence (2h 15m, €15–€25) + Florence→Rome (1h 15m, €15–€19) booked 2–6 months ahead.",
+            "Incredible food-to-dollar value and dramatically lower hotel taxes than Amsterdam's 37% combined 2027 tax hit."
+          ],
+          "watchout": "Skip Rome and Florence in peak Jul–Aug heat (95–100°F+ — save summer Italy strictly for Lake Como & the Dolomites, and target May or October for the classic rail spine!).",
+          "costNote": "Advance Frecciarossa tickets total just €30–€45/pp across Venice/Milan→Florence→Rome (vs. €100+ walk-up!)."
+        }
+      ]
+    },
+    {
+      "id": "E2",
+      "kicker": "Decision 02 · Flights, Cabins & Tax-Dodge Math",
+      "title": "How Do You Want to Fly Across the Atlantic?",
+      "subtitle": "All three plays below are built from live 2027 DC-area (IAD/DCA/BWI) award space and specifically engineered to avoid London APD, Paris J departure taxes, and Flying Blue's no-bag Light fares.",
+      "multiSelect": false,
+      "options": [
+        {
+          "id": "lieflat-business-openjaw",
+          "badge": "Cracked Business Steal · $0 YQ Home",
+          "title": "Lie-Flat Business Both Ways (237k–240k RT Direct)",
+          "tagline": "Arrive rested in a full flat bed — fly into Paris (58.5k) or Brussels (60k), and fly home from $0-YQ Brussels (60k) or Amsterdam (44k–59k).",
+          "photo": "explore/media/europe/lieflat-business.jpg",
+          "photoAlt": "Swept widebody aircraft wing gliding smoothly above soft white clouds beneath a deep twilight sky on a transatlantic crossing",
+          "highlights": [
+            "Brussels Airlines SN516 Direct (IAD↔BRU, ≤4,000-mi Aeroplan Band 1): wide open across 25+ live May–Aug dates at 60k OW J with ~CA$81 tax and $0 fuel surcharges!",
+            "Paris Open-Jaw J (237k RT): fly Virgin Direct IAD→CDG (58.5k J + ~$284, bypasses FB Light!) + return SN516 Direct BRU→IAD (60k J, $0 YQ) — saves ~$750–$900 vs. flying J out of CDG!",
+            "Amsterdam Business return bonus: Virgin Atlantic AMS→IAD drops as low as 44k J (Aug 24) and 55.5k–59k J (Sep–Oct).",
+            "Turns a 5-PTO European sprint into a luxury trip where you actually sleep 6 hours on the overnight eastbound flight."
+          ],
+          "watchout": "Brussels Airlines SN516 direct award space is strongest May–Aug (late Mar–late Oct seasonal); for late Oct–Dec trips, open-jaw home from AMS or Madrid (Iberia 40.5k J) instead.",
+          "costNote": "240k Aeroplan RT + ~$235–$280 total taxes for two ($0 YQ!) OR 237k split Virgin+Aeroplan + ~$710 total."
+        },
+        {
+          "id": "mixed-cabin-j-out-y-home",
+          "badge": "Smartest Value Hack · 185k RT",
+          "title": "Mixed Cabin: Lie-Flat Overnight Out + Economy Home (185k RT)",
+          "tagline": "Spend points where sleep actually matters (the overnight flight to Europe), then coast home awake in daytime Economy and save 55,000 points!",
+          "photo": "explore/media/europe/eurostar-rail.jpg",
+          "photoAlt": "Sleek international rail and travel connection symbolizing seamless mixed-cabin European logistics",
+          "highlights": [
+            "Eastbound flights from IAD depart early evening and land at 7–8 AM European time — lie-flat J outbound saves your entire Day 1 from zombie jet lag.",
+            "Westbound daytime flights home (BRU/AMS→IAD) are easy movie-and-snack flights where Economy feels totally fine.",
+            "Live Brussels Airlines SN516 Mixed J/Y totals just 185,000 Aeroplan RT for two (60k J out + 32.5k Y back, $0 YQ, ~CA$81/pp tax!).",
+            "Keeps 55,000+ extra points in your pocket for a future Hawaii, Alaska, or Asia redemption."
+          ],
+          "watchout": "Confirm both outbound J and return Y seats are live before transferring bank points, and factor ~2h 10m–2h 45m door-to-door rail between Amsterdam and BRU Airport.",
+          "costNote": "185k Aeroplan RT + ~$235–$280 total for two adults ($0 YQ) — unbeatable points-per-hour-of-sleep ratio."
+        },
+        {
+          "id": "ultra-low-economy-48k",
+          "badge": "Ultra-Low Points · 48k RT Direct",
+          "title": "Direct Economy Steal (48k RT Virgin — Bags Included!)",
+          "tagline": "Fly direct IAD↔CDG or IAD↔AMS for just 12,000 points each way — keeping a huge points stash intact while bypassing Flying Blue's Light baggage trap.",
+          "photo": "explore/media/europe/hero.jpg",
+          "photoAlt": "Golden twilight over the Eiffel Tower and Seine River welcoming travelers arriving direct into Paris",
+          "highlights": [
+            "Live 12k/pp Virgin Atlantic awards on Air France/KLM direct IAD↔CDG/AMS (6–9 seats wide open across Oct 3–21, plus May shoulder pockets!).",
+            "Huge hidden perk: booking AF/KLM Economy through Virgin Atlantic bypasses Flying Blue's restrictive Light fare — keeping free checked bags!",
+            "Pair IAD→CDG outbound with AMS→IAD return (direct both ways!) so you never even need to detour down to Brussels Airport.",
+            "Leaves almost your entire points balance untouched for a second big trip in 2027."
+          ],
+          "watchout": "Virgin Atlantic passes Air France/KLM carrier surcharges (~$750–$950 total taxes/fees for 2 RT) — always compare against raw cash fares first so you net ≥1.5¢/pt, and expect an upright overnight eastbound flight.",
+          "costNote": "48,000 Virgin pts + ~$750–$950 total for 2 adults RT (compare with cash sales before transferring!)."
+        }
+      ]
+    },
+    {
+      "id": "E3",
+      "kicker": "Decision 03 · 2027 Timing & PTO Window",
+      "title": "Which 2027 Window Fits Your PTO & Weather Vibe Best?",
+      "subtitle": "Paris and Amsterdam transform dramatically between blooming late-May 9:30 PM sunsets and crisp golden-leaf October shoulder season.",
+      "multiSelect": false,
+      "options": [
+        {
+          "id": "may-5pto-memorial",
+          "badge": "Best PTO Leverage · 5 PTO = 8 Nights",
+          "title": "Late May Memorial Day Sprint (Fri May 21 Eve → Sun May 30)",
+          "tagline": "Burn just 5 PTO days for 8 full nights in Europe, 9:30 PM golden sunsets along the Seine, and Memorial Day Monday at home to recover!",
+          "photo": "explore/media/europe/hero.jpg",
+          "photoAlt": "Warm spring twilight glow behind the Eiffel Tower and Seine River bridges in May",
+          "highlights": [
+            "Elite PTO math: fly out Fri May 21 evening, return Sun May 30 afternoon, and take Mon May 31 (Memorial Day = 0 PTO) to unpack and beat jet lag.",
+            "Peak terrace weather (64–73°F): outdoor Parisian bistro seating, Canal Saint-Martin picnics, and open-air Amsterdam canal boats shine brightest.",
+            "Sunlight lasts until ~9:30–9:45 PM in late May — practically giving you 3 extra sightseeing hours every single day.",
+            "Wide-open live Brussels Airlines SN516 60k J / 32.5k Y space throughout May 2027."
+          ],
+          "watchout": "Late May is popular across Europe (French Ascension/Pentecost holidays can tighten hotel rates) — book Eurostar 4–6 months ahead and lock Anne Frank House tickets exactly 6 weeks prior.",
+          "costNote": "5 PTO days · Peak spring hotel demand (pair with Haarlem/Utrecht hack to save $400–$700 on Amsterdam nights!)."
+        },
+        {
+          "id": "may-7pto-10nights",
+          "badge": "Sweet-Spot Pace · 7 PTO = 10 Nights",
+          "title": "Extended May 10-Night Window (Wed May 19 Eve → Sun May 30)",
+          "tagline": "Spend 2 extra PTO days to unlock an overnight in Ghent/Bruges, a Versailles or Haarlem day trip, or a 3-city London-In loop without rushing.",
+          "photo": "explore/media/europe/bruges-ghent.jpg",
+          "photoAlt": "Evening canal reflections along Ghent's illuminated medieval guildhalls rewarding a slower 10-night European itinerary",
+          "highlights": [
+            "Still lands home Sun May 30 with Mon May 31 Memorial Day recovery — zero wasted weekend transitions.",
+            "Eliminates the #1 regret on 8-night multi-city Europe trips: wishing you had one slow morning with zero museum reservations.",
+            "Comfortably fits 4n Paris + 4n Amsterdam + 2n Ghent/Bruges (or 3n London + 4n Paris + 3n Amsterdam).",
+            "Midweek Wednesday outbound departures often unlock better award availability and cheaper Eurostar fares."
+          ],
+          "watchout": "Uses 7 PTO days (leaving fewer PTO days for a second big trip in 2027) and adds 2 nights of European hotel & dining spend (~$500–$700).",
+          "costNote": "7 PTO days · Midweek departure lowers both flight award friction and Eurostar ticket pricing."
+        },
+        {
+          "id": "october-shoulder-2027",
+          "badge": "Peak Award Space · Crisp Autumn",
+          "title": "October 2027 Shoulder Season (Golden Leaves & 48k Y / 58.5k J)",
+          "tagline": "Sweater-weather romance, golden canal-side trees, cozy brown cafés, lighter museum lines, and the widest live Paris/Amsterdam award space of the year.",
+          "photo": "explore/media/europe/amsterdam-canals.jpg",
+          "photoAlt": "Warm glowing streetlights reflecting off a calm Amsterdam canal on a crisp autumn evening",
+          "highlights": [
+            "Wide-open live Oct 3–21 Virgin Direct Economy (12k OW = 48k RT, 9 seats!) PLUS live Oct 25 IAD→CDG 58.5k Direct J and Oct 6 AMS→IAD 55.5k J!",
+            "Noticeably lighter lines at Musée d'Orsay, Sainte-Chapelle, Le Marais wine bars, and Amsterdam's Rijksmuseum vs. late spring.",
+            "Cozy autumn magic: glowing brown cafés with hot bitterballen, red wine in dim Parisian bistros, and crisp 55–62°F walking weather.",
+            "Pair with Columbus/Indigenous Peoples' Day (Mon Oct 11, 2027) for extra PTO leverage."
+          ],
+          "watchout": "Earlier sunsets (~6:30–7:00 PM), higher chance of crisp Dutch drizzle (pack stylish rain layers!), and Brussels Airlines SN516 direct award space winds down by late October (use AMS→IAD Virgin J or 1-stop AP instead).",
+          "costNote": "Best overall award availability + 15–25% softer hotel rates than late May."
+        }
+      ]
+    },
+    {
+      "id": "E4",
+      "kicker": "Decision 04 · Amsterdam Base & The 2027 37% Hotel Tax Catch",
+      "title": "Canal Ring Splurge vs. Haarlem / Utrecht Tax Hack?",
+      "subtitle": "Huge 2027 catch: Amsterdam hiked its municipal tourist tax from 12.5% → 16% on Jan 1, 2027 ON TOP OF the Netherlands' 21% hotel VAT (~37% combined hotel tax!). Decide whether walk-out-the-door magic beats a 15–27 min OV-pay rail commute.",
+      "multiSelect": false,
+      "options": [
+        {
+          "id": "central-amsterdam-jordaan",
+          "badge": "Walk-Out-The-Door Magic",
+          "title": "Stay Inside Amsterdam (Jordaan / De Pijp / Canal Ring)",
+          "tagline": "Step straight out your boutique door onto postcard canals, morning bakery runs, and midnight brown-café strolls with zero train rides home.",
+          "photo": "explore/media/europe/amsterdam-canals.jpg",
+          "photoAlt": "Classic Dutch canal houses glowing along the water in central Amsterdam's historic canal ring",
+          "highlights": [
+            "Zero commute friction: walk back to drop off shopping bags, take an afternoon power nap, or wander quiet canals at midnight.",
+            "Jordaan delivers storybook gabled lanes and hidden courtyard hofjes; De Pijp brings trendy 20s nightlife, cafés, and Albert Cuyp Market.",
+            "Super easy morning roll-outs for early Anne Frank House slots, museum openings, and the free NDSM Wharf ferry.",
+            "Worth it on a short 3–4 night Amsterdam stay if convenience and late-night spontaneity top your priority list."
+          ],
+          "watchout": "Brutal 2027 tax sting: 21% Dutch VAT + 16% Amsterdam tourist tax (~37% combined!) pushes even modest central boutiques to $280–$420/nt all-in (and tiny historic staircases!).",
+          "costNote": "$280–$420/nt all-in incl. ~37% combined hotel taxes (~$400–$700 more over 4 nights than Haarlem/Utrecht)."
+        },
+        {
+          "id": "haarlem-15m-rail-hack",
+          "badge": "Smartest 2027 Tax Hack · 15m Train",
+          "title": "Base in Haarlem (15-Min Direct NS Train via OV-Pay)",
+          "tagline": "Reddit's beloved 'mini-Amsterdam' — gorgeous cobblestones, a brewery inside a medieval church, 30–45% lower all-in hotel bills, and 15 min to Centraal.",
+          "photo": "explore/media/europe/haarlem-utrecht.jpg",
+          "photoAlt": "Historic brick Dutch canal houses and quiet tree-lined waterway illustrating authentic Dutch towns just minutes from Amsterdam",
+          "highlights": [
+            "Dodges Amsterdam's 16% city tax bomb, slashing all-in nightly hotel bills by 30–45% while giving you larger, quieter boutique rooms.",
+            "Effortless transit: NS trains run every 10 minutes and reach Amsterdam Centraal in just 15 minutes — just tap your credit card/Apple Pay (OV-pay) at the gate!",
+            "Awesome neighborhood charm of its own: Grote Markt square, Frans Hals Museum, and craft beer inside Jopenkerk (a converted 1910 church!).",
+            "Only 20 minutes to Zandvoort North Sea dunes and easy rail connections to Schiphol (AMS) or south to Belgium."
+          ],
+          "watchout": "Less spontaneous for midday hotel naps during Amsterdam sightseeing, and after 12:30 AM trains thin out to hourly night service (~$10–$12 RT rail/pp/day).",
+          "costNote": "$165–$240/nt all-in (+ ~$22/day for two on OV-pay trains) — nets $350–$650 saved over 4 nights!"
+        },
+        {
+          "id": "utrecht-27m-wharves",
+          "badge": "Zero-Tourist Vibe · Wharf Cafés",
+          "title": "Base in Utrecht (27-Min Direct Train · Two-Level Canals)",
+          "tagline": "Young university-city buzz, unique water-level medieval wharf-cellar dining along the Oudegracht, much lower hotel taxes, and zero tourist traps.",
+          "photo": "explore/media/europe/amsterdam-bikes.jpg",
+          "photoAlt": "Classic Dutch bicycles parked along a canal bridge overlooking colorful brick rowhouses reflected in the water",
+          "highlights": [
+            "Utrecht's Oudegracht is unlike anywhere else in Europe: two-level canals where centuries-old vaulted wharf cellars now host candlelit wine bars and cafés right at water level.",
+            "Vibrant, youthful local Dutch atmosphere without the bachelor-party or Dam Square crowds.",
+            "Fast 27-minute frequent direct NS trains into Amsterdam Centraal (tap-to-pay OV-pay) — and Utrecht is the Netherlands' central rail hub heading south toward Antwerp/Brussels!",
+            "Stretches your lodging budget much further while giving you a genuinely distinct second Dutch city."
+          ],
+          "watchout": "Adds ~55 minutes round-trip rail time on days you spend purely in Amsterdam — best if you plan 2 full Amsterdam days + 1–2 relaxed Utrecht/Delft days.",
+          "costNote": "$160–$230/nt all-in (+ ~$32/day for two on OV-pay trains) — saves ~$350–$600 over 4 nights."
+        }
+      ]
+    },
+    {
+      "id": "E5",
+      "kicker": "Decision 05 · Paris Neighborhood Personality",
+      "title": "Where Should We Stay in Paris? (Sets Your Nighttime Mood!)",
+      "subtitle": "Skip staying right under the Eiffel Tower (sleepy and overpriced at night) — r/ParisTravelGuide overwhelmingly recommends these three walkable districts for couples in their 20s.",
+      "multiSelect": false,
+      "options": [
+        {
+          "id": "paris-le-marais",
+          "badge": "20s Couple #1 Pick",
+          "title": "Le Marais & Haut-Marais (3rd / 4th Arr.)",
+          "tagline": "Cobblestone medieval lanes, curated vintage fashion, sunlit Place des Vosges coffees, Rue des Rosiers falafel, and Paris's hottest natural wine bars.",
+          "photo": "explore/media/europe/paris-marais.jpg",
+          "photoAlt": "Charming sunlit Parisian patisserie and bistro storefront with striped awning, chalkboard menus, and sidewalk cafe tables",
+          "highlights": [
+            "Unbeatable central walkability: stroll to Notre-Dame, Île Saint-Louis, the Seine, Louvre, and Bastille with zero long Metro rides.",
+            "Peak 20-something style: North Marais (Haut-Marais) packs independent vintage stores, specialty coffee roasters, and Marché des Enfants Rouges.",
+            "Walk home from iconic natural wine spots like Septime La Cave and Le Siffleur de Ballons without worrying about late-night Ubers.",
+            "Feels electric and lived-in both day and night — never sterile or suburban."
+          ],
+          "watchout": "Most sought-after neighborhood in Paris, meaning boutique rooms run smaller and $30–$70/nt pricier than the 10th/11th — book 4–5 months out for best May value.",
+          "costNote": "$220–$320/nt for stylish Parisian boutique hotels in the 3rd/4th."
+        },
+        {
+          "id": "paris-canal-saint-martin",
+          "badge": "Indie Local Energy · Eurostar Hack",
+          "title": "Canal Saint-Martin / Oberkampf (10th / 11th Arr.)",
+          "tagline": "Bohemian iron footbridges, golden-hour wine picnics along the water, legendary bakeries, and a 10-minute walk straight to your Eurostar at Gare du Nord!",
+          "photo": "explore/media/europe/europe-food.jpg",
+          "photoAlt": "Flaky golden French butter croissant alongside hot cafe creme and fresh juice on a Parisian cafe table",
+          "highlights": [
+            "Where young Parisians actually hang out: zero tourist-menu hawkers, packed with indie bakeries (Du Pain et des Idées!), craft coffee, and killer natural wine bars.",
+            "Home to Le Verre Volé, Les Enfants Sauvages, eclectic Le Comptoir Général, and waterfront terrace Point Éphémère.",
+            "Massive Eurostar logistics win: walk 10–12 minutes to Gare du Nord on Day 5 morning with zero taxi traffic stress!",
+            "Better boutique room sizes and 15–25% lower nightly rates than Le Marais or Saint-Germain."
+          ],
+          "watchout": "Slightly further (20–25 min Metro) from the Eiffel Tower and Musée d'Orsay, and the blocks immediately hugging Gare du Nord station itself are gritty (stay right by the canal locks or Oberkampf instead!).",
+          "costNote": "$175–$250/nt for crisp boutique stays near the canal — best value-to-cool ratio in Paris."
+        },
+        {
+          "id": "paris-saint-germain-latin",
+          "badge": "Classic Left Bank Romance",
+          "title": "Saint-Germain-des-Prés & Latin Quarter (5th / 6th Arr.)",
+          "tagline": "Timeless movie-set Paris: literary sidewalk cafés, jazz cellars, Luxembourg Gardens, and walkable sunset strolls past Musée d'Orsay to the Eiffel Tower.",
+          "photo": "explore/media/europe/hero.jpg",
+          "photoAlt": "Pastel sunset sky over the Seine River and Eiffel Tower viewed from Paris's classic riverbanks",
+          "highlights": [
+            "Unmatched classic Left Bank beauty: golden limestone facades, Seine bouquinistes bookstalls, Luxembourg Gardens, and Rue Mouffetard market street.",
+            "Walk straight to Musée d'Orsay, Sainte-Chapelle, Shakespeare & Company, and golden-hour Eiffel views along Pont Alexandre III.",
+            "Romantic, refined evening energy with historic brasseries, tucked-away wine bistros, and intimate jazz clubs.",
+            "Direct RER B rail connection straight from CDG Airport right into Saint-Michel Notre-Dame (~35 min, ~€13/pp)."
+          ],
+          "watchout": "Quieter and slightly older/posher vibe after 10 PM than Canal Saint-Martin or Oberkampf, and prime Saint-Germain (6th) hotels carry top-tier price tags.",
+          "costNote": "$210–$340/nt (Latin Quarter 5th runs ~20% more affordable than prime 6th Arr.)."
+        }
+      ]
+    },
+    {
+      "id": "E6",
+      "kicker": "Decision 06 · 20s-Couple Experiences & Hidden Gems",
+      "title": "Pick Every Experience, Neighborhood & Day Trip You Want Woven In!",
+      "subtitle": "Vetted across r/ParisTravelGuide, r/Amsterdam, and r/travel for couples in their 20s — tap every must-do vibe so we build the exact day-by-day rhythm around your favorites.",
+      "multiSelect": true,
+      "options": [
+        {
+          "id": "small-open-canal-boat",
+          "badge": "Reddit #1 Amsterdam Pick",
+          "title": "Small Open-Air Electric Canal Boat (Those Dam Boat Guys / Captain Jack)",
+          "tagline": "Ditch the 70-seat glass tourist barges — grab wine, Dutch cheese, and stroopwafels for a 10-person BYOB electric boat drifting through tiny back canals.",
+          "photo": "explore/media/europe/amsterdam-canals.jpg",
+          "photoAlt": "Glowing gabled canal houses lining a serene narrow Amsterdam canal best explored from a small open-air boat",
+          "highlights": [
+            "Unanimous r/Amsterdam consensus: small open-air skippers (10–12 max) fit under tiny bridges and feel like hanging out with funny local friends.",
+            "Those Dam Boat Guys are BYOB (bring cold wine/beer/snacks!) with hilarious, irreverent storytelling; Captain Jack and Classic Boat Tours offer cozy open-sloep alternatives.",
+            "Book a golden-hour 6:00–7:30 PM May sailing when historic brick facades turn glowing amber.",
+            "Zero canned multilingual loudspeaker headsets or foggy glass windows blocking your photos."
+          ],
+          "watchout": "Small open boats have no onboard restroom (hit a café beforehand!) and fill up 2–3 weeks ahead for May golden-hour slots.",
+          "costNote": "~€25–€35/pp (~$60–$75 for two) + €15 for a bottle of wine and market Gouda."
+        },
+        {
+          "id": "orsay-over-louvre",
+          "badge": "Art Without Burnout",
+          "title": "Musée d'Orsay Clock Hall + Sainte-Chapelle (Over Louvre Crowds)",
+          "tagline": "Van Gogh, Monet, and Degas inside a jaw-dropping Beaux-Arts railway station — plus Sainte-Chapelle's kaleidoscope stained glass in half the time.",
+          "photo": "explore/media/europe/paris-museums.jpg",
+          "photoAlt": "Soaring Beaux-Arts vaulted glass roof and iconic giant golden clock inside Paris's Musée d'Orsay main nave",
+          "highlights": [
+            "Reddit's #1 Paris museum hack for couples: Orsay is breathtaking, deeply curated, and genuinely enjoyable in 2.5–3 hours without the Louvre's marathon exhaustion.",
+            "Snap the iconic silhouette view through the giant 5th-floor Beaux-Arts clock overlooking Montmartre and the Seine.",
+            "Pair with timed morning entry at Sainte-Chapelle (15-min walk along the Seine) when sunlight sets 1,113 Gothic stained-glass panels ablaze.",
+            "Still want the Louvre? Book the late Wednesday/Friday evening slot for lighter crowds and twilight Pyramid photos!"
+          ],
+          "watchout": "Pre-book timed-entry tickets 3–4 weeks ahead for BOTH Musée d'Orsay and Sainte-Chapelle — walk-up queues regularly exceed 90 minutes in May.",
+          "costNote": "Musée d'Orsay ~€16/pp · Sainte-Chapelle ~€13/pp (~$65 total for two)."
+        },
+        {
+          "id": "marais-canal-wine-night",
+          "badge": "Peak 20s Paris Night",
+          "title": "Le Marais Vintage Thrifting + Canal Saint-Martin Sunset Picnic & Wine Bars",
+          "tagline": "Hunt curated French vintage racks by afternoon, spread warm baguette & Comté along the canal at dusk, then bar-hop natural wine caves.",
+          "photo": "explore/media/europe/paris-marais.jpg",
+          "photoAlt": "Intimate Parisian sidewalk bistro and patisserie storefront capturing Le Marais and Canal Saint-Martin cafe culture",
+          "highlights": [
+            "Afternoon: wander Haut-Marais vintage shops (Free'P'Star, Thanx God I'm a V.I.P., Kilo Shop), Place des Vosges, and grab falafel on Rue des Rosiers.",
+            "Golden hour: pick up crusty baguette, aged Comté, strawberries, and a €15 natural wine bottle to sit dangling your feet over Canal Saint-Martin just like local 20-somethings.",
+            "Nightcap: squeeze into no-reservation legends Septime La Cave, Le Verre Volé, Les Enfants Sauvages, or visually wild Le Comptoir Général.",
+            "Zero stiff dress codes, zero overpriced tourist menus — pure modern Parisian magic."
+          ],
+          "watchout": "Septime La Cave is tiny and takes zero reservations (arrive right around 5:30–6:00 PM), and bring a simple corkscrew/bottle opener for your canal picnic!",
+          "costNote": "Canal picnic ~$25 total for two · Natural wine bar glasses & small plates ~$50–$80."
+        },
+        {
+          "id": "jordaan-ndsm-ijhallen",
+          "badge": "Local Soul + Free Ferry",
+          "title": "Jordaan, Nine Streets, De Pijp & Free Ferry to NDSM Wharf (IJ-Hallen)",
+          "tagline": "Stroll Nine Streets boutiques and hidden courtyards, eat molten stroopwafels at Albert Cuyp, then ferry free to Amsterdam's gritty street-art shipyard.",
+          "photo": "explore/media/europe/amsterdam-bikes.jpg",
+          "photoAlt": "Bicycles lined up along a charming Amsterdam canal bridge with colorful gabled rowhouses reflected below",
+          "highlights": [
+            "Walk the Nine Streets (De Negen Straatjes) and quiet Jordaan courtyard hofjes in the morning before crowds peak.",
+            "Hit De Pijp's Albert Cuyp Market for hot fresh-pressed stroopwafels and crispy kibbeling, then sip beers in a centuries-old brown café.",
+            "Board the 100% FREE 14-minute GVB ferry right behind Amsterdam Centraal to gritty NDSM Wharf: huge street-art murals, STRAAT Museum, and sunset beers at Pllek beach bar.",
+            "Check the calendar for IJ-Hallen (Europe's biggest flea market, held on select weekends inside NDSM's colossal shipyard halls!)."
+          ],
+          "watchout": "Skip renting bikes in hectic central Dam Square traffic if you're nervous riders — walking + trams cover central Amsterdam effortlessly (save casual biking for quiet Vondelpark or Haarlem dunes!).",
+          "costNote": "Free GVB ferry · Market snacks & NDSM drinks ~$35–$55 for two (IJ-Hallen entry ~€6/pp if dates align)."
+        },
+        {
+          "id": "anne-frank-museum-anchor",
+          "badge": "6-Week Tuesday Ticket Drop!",
+          "title": "Anne Frank House + Rijksmuseum / Van Gogh Museum",
+          "tagline": "Anchor Amsterdam with its most unforgettable historical experience plus Rembrandt's Night Watch and Van Gogh's luminous masterpieces.",
+          "photo": "explore/media/europe/haarlem-utrecht.jpg",
+          "photoAlt": "Historic Dutch brick canal architecture evoking Amsterdam's Golden Age and wartime canal-house history",
+          "highlights": [
+            "Anne Frank House is universally cited as the single most moving hour in Amsterdam — especially powerful paired with the quiet Jordaan neighborhood right outside.",
+            "Museumplein sits a breezy tram ride south: see Rembrandt's colossal Night Watch & Vermeer's Milkmaid at the Rijksmuseum and Sunflowers at the Van Gogh Museum.",
+            "Choose ONE big art museum (Rijksmuseum OR Van Gogh) alongside Anne Frank so you never hit museum burnout.",
+            "Follow with an afternoon stroll through leafy Vondelpark right next door."
+          ],
+          "watchout": "CRITICAL TICKET RULE: Anne Frank House tickets release STRICTLY on annefrank.org every Tuesday at 10:00 AM CET (4:00 AM ET!) for dates exactly 6 weeks out and sell out in minutes. Never buy third-party 'tours' — they do NOT include entry!",
+          "costNote": "Anne Frank ~€16/pp · Rijksmuseum/Van Gogh ~€22–€25/pp (~$85–$90 total for two)."
+        },
+        {
+          "id": "ghent-bruges-bru-stop",
+          "badge": "Zero-Detour Belgium Bonus",
+          "title": "Ghent (or Bruges) Half-Day Stop En Route to BRU Airport",
+          "tagline": "Stash suitcases in automated station lockers, wander fairytale Flemish guildhalls with Belgian waffles & beer, then train direct to Brussels Airport!",
+          "photo": "explore/media/europe/bruges-ghent.jpg",
+          "photoAlt": "Medieval Flemish stepped-gable guildhalls glowing along Ghent's waterfront canal en route to Brussels Airport",
+          "highlights": [
+            "Turns your tax-smart BRU Airport exit into a bonus third country with almost zero extra travel hassle.",
+            "Reddit's half-day verdict: Ghent beats Bruges on tight schedules — closer to the direct rail spine, livelier local energy, Gravensteen medieval castle, and iconic Graslei waterfront.",
+            "Both Gent-Sint-Pieters and Brugge stations have automated card-pay SNCB luggage lockers (€5–€14.50/24h for large suitcases).",
+            "Direct intercity trains run straight from Ghent (1h) or Bruges (1h 30m) right into Brussels Airport-Zaventem's basement terminal!"
+          ],
+          "watchout": "If flying home from BRU the same afternoon, leave Amsterdam early (7:30–8:00 AM) or — even smoother — spend your final night in Ghent so you have zero flight-day stress!",
+          "costNote": "SNCB luggage locker ~€10–€14.50 · Direct Ghent→BRU Airport train ~€17/pp (incl. airport Diabolo fee)."
+        }
+      ]
+    }
+  ],
+  "mustDos": [
+    {
+      "id": "those-dam-boat-guys",
+      "category": "Amsterdam & Canals",
+      "title": "Small Open-Air Electric Canal Cruise (Those Dam Boat Guys)",
+      "location": "Jordaan / Canal Ring, Amsterdam",
+      "photo": "explore/media/europe/amsterdam-canals.jpg",
+      "photoAlt": "Golden hour reflections along Amsterdam's historic gabled canal houses viewed from water level",
+      "verdict": "#1 Amsterdam Couple Experience",
+      "summary": "Glide beneath stone arched bridges in a whisper-quiet 10-person open-air electric boat — bring your own cold wine, Gouda cheese, and stroopwafels while a hilarious local skipper steers into quiet back canals big barges can't reach.",
+      "redditTip": "Skip the 70-seat enclosed glass-top 'cattle car' cruises completely! Book Those Dam Boat Guys (or Captain Jack / Classic Boat Tours) 2–3 weeks out for a golden-hour sailing, hit a restroom beforehand (no boat toilet!), and grab cold drinks at Albert Heijn 15 min before boarding.",
+      "cost": "~$60–$75 total for two (+ BYOB drinks & snacks)"
+    },
+    {
+      "id": "canal-saint-martin-picnic",
+      "category": "Food & Nightlife",
+      "title": "Canal Saint-Martin Sunset Picnic & Natural Wine Crawl",
+      "location": "10th & 11th Arrondissements, Paris",
+      "photo": "explore/media/europe/paris-marais.jpg",
+      "photoAlt": "Warm sunlit Parisian cafe and bistro terrace embodying neighborhood aperitif culture",
+      "verdict": "Peak 20-Something Paris Night",
+      "summary": "Do Paris the way young locals actually live it: spread warm baguette, aged Comté, and natural wine along the iron-bridged canal locks at golden hour, then bar-hop legendary natural wine caves nearby.",
+      "redditTip": "Pick up pastries earlier at Du Pain et des Idées, then head to Le Verre Volé, Les Enfants Sauvages, or tiny no-res Septime La Cave (show up at 5:30 PM to snag counter space) — and cap the night with a cocktail inside visually wild Le Comptoir Général!",
+      "cost": "~$25 canal picnic · ~$50–$80 natural wine bar night"
+    },
+    {
+      "id": "musee-dorsay-clock",
+      "category": "Paris & Culture",
+      "title": "Musée d'Orsay Beaux-Arts Hall & Impressionist Masterpieces",
+      "location": "Left Bank (7th Arr.), Paris",
+      "photo": "explore/media/europe/paris-museums.jpg",
+      "photoAlt": "Sunlit vaulted glass nave and giant golden station clock inside Paris's Musée d'Orsay",
+      "verdict": "Crushes Louvre Fatigue",
+      "summary": "Housed inside a soaring 1900 Beaux-Arts train station along the Seine, Orsay packs Van Gogh's Starry Night Over the Rhône, Monet's water lilies, and Renoir into a manageable, jaw-dropping 2.5-hour visit.",
+      "redditTip": "Pre-book timed tickets 3–4 weeks ahead and head straight up to Level 5 first for the Impressionists and the famous giant clock window before tour groups climb up. Afterward, cross the pedestrian Passerelle Léopold-Sédar-Senghor into the Tuileries!",
+      "cost": "~€16/pp (~$35 total for two)"
+    },
+    {
+      "id": "le-marais-vintage-falafel",
+      "category": "Paris & Culture",
+      "title": "Le Marais Vintage Thrifting, Place des Vosges & Rue des Rosiers",
+      "location": "3rd & 4th Arrondissements, Paris",
+      "photo": "explore/media/europe/paris-marais.jpg",
+      "photoAlt": "Charming French patisserie and boutique facade along a cobblestone Parisian street",
+      "verdict": "Best Afternoon Stroll in Paris",
+      "summary": "Wander Paris's oldest planned square (Place des Vosges) with a takeaway café crème, raid North Marais curated vintage racks and concept stores, and split an overflowing pita on lively Rue des Rosiers.",
+      "redditTip": "Skip waiting 45 min at L'As du Fallafel if the line wraps the block — Miznon or Chez Hanna right nearby hit just as hard (and remember most Jewish Quarter falafel spots close Friday afternoon through Saturday for Shabbat!).",
+      "cost": "Free wandering · ~$20–$30 for two falafel & coffees"
+    },
+    {
+      "id": "eiffel-seine-twilight",
+      "category": "Paris & Culture",
+      "title": "Seine Riverbanks, Pont Alexandre III & Eiffel Tower Sparkle",
+      "location": "7th & 8th Arrondissements, Paris",
+      "photo": "explore/media/europe/hero.jpg",
+      "photoAlt": "The Eiffel Tower silhouetted in pastel pink-and-cobalt dusk light along the Seine River in Paris",
+      "verdict": "Zero-Cost Pure Magic",
+      "summary": "Skip paying €30+ to wait in Eiffel Tower elevator queues — the best view of Paris INCLUDES the Eiffel Tower! Stroll gilded Pont Alexandre III at dusk and watch the 5-minute hourly diamond sparkle from the Seine quays or Trocadéro.",
+      "redditTip": "The Eiffel Tower sparkles for 5 minutes on the top of every hour after sunset (~10 PM & 11 PM in late May!). Watch from Port Debilly or Square Rapp (zero street-tout crowds compared to Champ de Mars!) with a takeaway bottle of wine.",
+      "cost": "Free (or ~$18/pp for a twilight Vedettes du Pont Neuf Seine cruise)"
+    },
+    {
+      "id": "anne-frank-house",
+      "category": "Amsterdam & Canals",
+      "title": "Anne Frank House & Quiet Jordaan Courtyard Hofjes",
+      "location": "Prinsengracht / Jordaan, Amsterdam",
+      "photo": "explore/media/europe/haarlem-utrecht.jpg",
+      "photoAlt": "Historic brick Dutch canal houses reflecting along a quiet tree-lined waterway",
+      "verdict": "Unforgettable Emotional Anchor",
+      "summary": "Step behind the hinged bookcase into the actual Secret Annex on Prinsengracht, then decompress immediately afterward in the Jordaan's tranquil hidden 17th-century almshouse courtyards (hofjes) and cozy cafés.",
+      "redditTip": "Set a hard alarm! Tickets drop ONLY on official annefrank.org every Tuesday at 10:00 AM CET (4:00 AM ET) for dates exactly 6 weeks out and sell out in minutes. Ignore third-party walking tours claiming entry — they stop outside the door!",
+      "cost": "~€16/pp (~$35 total for two · official site only)"
+    },
+    {
+      "id": "jordaan-de-pijp-ndsm",
+      "category": "Amsterdam & Canals",
+      "title": "Nine Streets, De Pijp Market & Free Ferry to NDSM Wharf",
+      "location": "Nine Streets, De Pijp & Amsterdam Noord",
+      "photo": "explore/media/europe/amsterdam-bikes.jpg",
+      "photoAlt": "Row of Dutch bicycles parked on an iron bridge over a bright Amsterdam canal framed by gabled houses",
+      "verdict": "Best Non-Tourist Amsterdam Loop",
+      "summary": "Contrast postcard Nine Streets boutiques and Albert Cuyp street food with Amsterdam's edgy creative side — a 100% free ferry ride across the IJ harbor to industrial-chic NDSM Wharf's massive murals and waterfront bars.",
+      "redditTip": "Catch the free blue-and-white GVB ferry directly behind Amsterdam Centraal (runs every 15 min, 14-min ride). Check ijhallen.nl before your trip — if your weekend hits Europe's largest flea market at NDSM, go early Saturday morning!",
+      "cost": "Free ferry · ~$25–$45 for market snacks & waterfront drinks"
+    },
+    {
+      "id": "eurostar-city-center-hop",
+      "category": "Rail & Day Trips",
+      "title": "3h 20m Direct Eurostar City-Center Hop (Paris ↔ Amsterdam)",
+      "location": "Paris Gare du Nord ↔ Amsterdam Centraal",
+      "photo": "explore/media/europe/eurostar-rail.jpg",
+      "photoAlt": "Sleek high-speed Eurostar train standing on a grand glass-roofed European station platform",
+      "verdict": "Zero Airport Hassle · 186 MPH",
+      "summary": "Skip two airport commutes, liquid baggies, and flight delays — walk onto a direct high-speed Eurostar train with coffee and croissants in hand and watch French fields and Dutch windmills blur past at 300 km/h.",
+      "redditTip": "Continental Eurostar tickets (Paris↔Amsterdam) open 4–6 months ahead starting at €35–€45 OW before spiking to €140+ inside 60 days! Midweek Tue–Wed trains are cheapest, and unlike London trains, Paris↔Amsterdam has ZERO passport check (arrive just 20 min early).",
+      "cost": "€35–€65/pp booked 4–6 months ahead (~$80–$145 for two)"
+    },
+    {
+      "id": "ghent-bruges-bru-stop",
+      "category": "Rail & Day Trips",
+      "title": "Ghent Graslei (or Bruges) Stop En Route to $0-YQ BRU Home",
+      "location": "Ghent / Bruges, Belgium (1h–1.5h direct train to BRU)",
+      "photo": "explore/media/europe/bruges-ghent.jpg",
+      "photoAlt": "Illuminated stepped-gable guildhalls of Ghent reflected cleanly across the dark waters of the Graslei canal",
+      "verdict": "3rd Country Bonus · Zero Detour",
+      "summary": "Turn your tax-dodging Brussels Airport departure into a fairytale Belgian finale: stash luggage at Gent-Sint-Pieters station, wander Graslei's medieval guildhalls with hot frites and Belgian beer, then train direct into BRU terminal.",
+      "redditTip": "For a 4–6 hour stop, Reddit strongly picks Ghent over Bruges (less detour, livelier student energy, easier tram into Graslei). Automated SNCB lockers take tap cards (€5–€14.50/24h); if you have 10 nights, spend your final night right in Ghent!",
+      "cost": "~$50–$85 total for two (lockers, train to BRU, waffles & beers)"
+    },
+    {
+      "id": "rijsttafel-brown-cafe",
+      "category": "Food & Nightlife",
+      "title": "Indonesian Rijsttafel Feast & Dutch Brown Café Bitterballen",
+      "location": "Jordaan, Canal Ring & De Pijp, Amsterdam",
+      "photo": "explore/media/europe/europe-food.jpg",
+      "photoAlt": "Fresh flaky croissant and warm cafe drinks symbolizing Europe's indulgent neighborhood cafe and dining traditions",
+      "verdict": "Amsterdam's True Culinary Star",
+      "summary": "Forget bland tourist pancakes — Amsterdam's undisputed must-eat meal is an Indonesian Rijsttafel ('rice table') of 15–20 fiery, aromatic small dishes, preceded by molten bitterballen and draft pilsner in a centuries-old dark-wood brown café.",
+      "redditTip": "Reserve Tempo Doeloe, Sampurna, or Blauw 2–3 weeks out for Rijsttafel. In a brown café (Café Hoppe, Café 't Smalle, or Café Chris), ALWAYS bite bitterballen slowly and blow first — the gravy ragout center stays molten lava hot!",
+      "cost": "Brown café drinks & bitterballen ~$25 · Rijsttafel ~$75–$105 for two"
+    }
+  ],
+  "trapsToSkip": [
+    {
+      "trap": "Flying Home From London (LHR) on Points or Cash",
+      "swap": "Fly INTO London (LHR = $0 UK APD!) & Fly HOME From Brussels (BRU) or Amsterdam (AMS)",
+      "why": "UK Air Passenger Duty slams departures OUT of London with ~$135–$140/pp in Economy and ~$320–$335/pp in Business (+ heavy UK carrier surcharges). Flying INTO LHR triggers ZERO UK APD!"
+    },
+    {
+      "trap": "Flying Business Class Home From Paris (CDG→IAD)",
+      "swap": "Fly INTO Paris (58.5k J) & Return via Brussels (SN516 60k J, $0 YQ) or Amsterdam (44k–59k J)",
+      "why": "France's TSBA solidarity tax (€120/pp long-haul J) stacked with Paris fees and Air France YQ hits ~$566/pp (~$1,132 for two!) departing CDG. Exiting via BRU (~CA$81 tax, $0 YQ) saves $750–$900+!"
+    },
+    {
+      "trap": "Giant Enclosed Glass-Top Canal Barges & Dam Square / Champs-Élysées Restaurants",
+      "swap": "10-Person Open-Air Electric Boats (Those Dam Boat Guys) + Jordaan / Le Marais / Canal St-Martin",
+      "why": "70-seat glass barges feel like floating cattle cars with canned audio, while restaurants facing Champs-Élysées or Dam Square serve microwaved tourist-trap menus at double local prices."
+    },
+    {
+      "trap": "Paying 37% Amsterdam Hotel Tax Blindly & Missing the Anne Frank 6-Week Drop",
+      "swap": "Compare Haarlem (15m OV-Pay) / Utrecht (27m) + Set Tuesday 10 AM CET Alarm on annefrank.org",
+      "why": "Amsterdam's city tax jumped 12.5% → 16% on Jan 1, 2027 on top of 21% Dutch hotel VAT (~37% combined!). Meanwhile, Anne Frank tickets vanish minutes after Tuesday 10 AM CET (6 weeks out) and third-party 'tours' never include entry."
+    },
+    {
+      "trap": "Booking Flying Blue Light Economy Awards or Last-Minute Eurostar Tickets",
+      "swap": "Book AF/KLM via Virgin Atlantic (12k OW, Bags Included!) & Lock Eurostar 4–6 Months Ahead",
+      "why": "Booking 12k Y / 58.5k J via Virgin bypasses Flying Blue's strict Light fare (keeping checked bags!). Likewise, Eurostar Paris↔Amsterdam starts at €35–€45 at release and surges to €140–€190+ inside 60 days."
+    }
+  ],
+  "foodHits": [
+    {
+      "dish": "Flaky Morning Croissants, Pistachio Escargot & Café Crème",
+      "where": "Du Pain et des Idées (Canal St-Martin) · Mamiche · Boulangerie Utopie (Marais)",
+      "note": "Order a warm pistachio-chocolate escargot at Du Pain et des Idées before 10 AM and eat it fresh along the canal locks (~€4–€8 total)."
+    },
+    {
+      "dish": "Parisian Natural Wine & Small-Plate Caves",
+      "where": "Septime La Cave · Le Verre Volé · Les Enfants Sauvages · Le Siffleur de Ballons",
+      "note": "Low-intervention French bottles, creamy burrata, charcuterie, and zero pretension — arrive early (~5:30 PM) for tiny no-reservation Septime La Cave."
+    },
+    {
+      "dish": "Classic French Bistro Steak-Frites & Rue des Rosiers Falafel",
+      "where": "Bistrot Paul Bert / Bouillon Chartier (Paris) · L'As du Fallafel / Miznon (Le Marais)",
+      "note": "Pair one iconic candlelit bistro dinner (reserve Paul Bert 3–4 weeks out!) with an effortless €9 loaded falafel pita walking Le Marais."
+    },
+    {
+      "dish": "Indonesian Rijsttafel ('Rice Table') Feast",
+      "where": "Tempo Doeloe · Sampurna · Blauw (Amsterdam)",
+      "note": "Amsterdam's #1 culinary highlight: 15–20 aromatic small plates of rendang, satay, sambal beans, and fragrant rice rooted in Dutch-Indonesian history (~€40–€50/pp)."
+    },
+    {
+      "dish": "Fresh Caramel Stroopwafels & Brown Café Bitterballen",
+      "where": "Original Stroopwafels (Albert Cuyp Market, De Pijp) · Café Hoppe / Café 't Smalle (Jordaan)",
+      "note": "Skip dry souvenir tins for a warm, gooey market stroopwafel — then duck into a 300-year-old dark-wood brown café for draft beer and molten bitterballen with sharp mustard."
+    },
+    {
+      "dish": "Belgian Frites, Liège Waffles & Trappist Ales (Bonus Stop!)",
+      "where": "Graslei Waterfront & Dulle Griet (Ghent) · or Jopenkerk Church-Brewery (Haarlem)",
+      "note": "Twice-fried crispy Belgian frites with Andalouse sauce and world-class abbey ales right along Ghent's medieval canals before hopping the 1h direct train to BRU Airport."
+    }
+  ],
+  "sampleFlow": {
+    "title": "Sample 8-Night May 2027 Paris + Amsterdam Open-Jaw Eurostar Flow (Just 5 PTO Days!)",
+    "note": "Engineered around Memorial Day (Mon May 31, 2027 = 0 PTO!) so just 5 PTO days (Fri May 21 eve → Sun May 30) unlock 8 full nights on the ground + a Monday recovery day at home. Have 7 PTO days (Wed May 19 eve → Sun May 30 = 10 nights)? Add 1 overnight in Ghent/Bruges + a relaxed Haarlem/Utrecht or Versailles day — or fly INTO London (LHR, $0 UK APD) for a 3-city Eurostar sprint! For October 2027, this exact same 8-night spine pairs live 48k RT Virgin Economy or 58.5k Paris J + 55.5k AMS J.",
+    "days": [
+      {
+        "day": "Day 0 (Fri Eve)",
+        "title": "Overnight Eastbound Flight: IAD → Paris (CDG) or Brussels (BRU)",
+        "detail": "Depart Dulles Friday evening after work — ideally in lie-flat Business (Virgin Direct IAD→CDG 58.5k J or Brussels Airlines SN516 Direct IAD→BRU 60k J, $0 YQ!) so you sleep 6 hours and hit Paris energized Saturday morning."
+      },
+      {
+        "day": "Day 1 (Sat)",
+        "title": "Arrive Paris → Le Marais Café Crème, Seine Quays & Eiffel Sparkle",
+        "detail": "Drop bags in Le Marais or Canal Saint-Martin, fight jet lag outdoors across Place des Vosges and Île Saint-Louis (Berthillon sorbet!), stroll Pont Alexandre III at golden hour, and watch the 10 PM Eiffel Tower diamond sparkle from Port Debilly."
+      },
+      {
+        "day": "Day 2 (Sun)",
+        "title": "Musée d'Orsay Clock Hall, Sainte-Chapelle & Classic Bistro Dinner",
+        "detail": "Morning timed entry at Sainte-Chapelle's blazing stained glass, cross the Seine to Musée d'Orsay (hit 5th-floor Impressionists & the giant clock first!), wander Saint-Germain bookshops and Luxembourg Gardens, and celebrate at a classic French bistro (Bistrot Paul Bert or lively Bouillon)."
+      },
+      {
+        "day": "Day 3 (Mon)",
+        "title": "Haut-Marais Vintage Thrifting + Canal Saint-Martin Sunset Picnic & Wine Bars",
+        "detail": "Morning pistachio escargot at Du Pain et des Idées, browse independent vintage boutiques and Rue des Rosiers falafel in Le Marais, then grab crusty baguette, Comté, and natural wine for a sunset picnic on Canal Saint-Martin before bar-hopping Septime La Cave, Le Verre Volé, and Le Comptoir Général."
+      },
+      {
+        "day": "Day 4 (Tue)",
+        "title": "Montmartre Dawn Lanes, Louvre Twilight Pyramid (or Versailles) & Paris Finale",
+        "detail": "Walk Sacré-Cœur and hidden Montmartre backstreets early before tour groups wake, spend the afternoon sipping terrace wine (or take an optional RER C half-day to Versailles Gardens), and enjoy a relaxed farewell Parisian dinner."
+      },
+      {
+        "day": "Day 5 (Wed)",
+        "title": "3h 20m Direct Eurostar Paris → Amsterdam + Golden-Hour Open Canal Boat!",
+        "detail": "Board morning Eurostar at Paris Gare du Nord (just 20 min ahead — zero passport queue!), glide straight into Amsterdam Centraal at 186 mph, check in (Jordaan/De Pijp OR 15-min OV-pay hop to tax-saving Haarlem!), and celebrate arrival on a 6:30 PM BYOB open-air electric boat with Those Dam Boat Guys."
+      },
+      {
+        "day": "Day 6 (Thu)",
+        "title": "Anne Frank House, Nine Streets, Jordaan Hofjes & Indonesian Rijsttafel",
+        "detail": "Morning timed entry at Anne Frank House (booked 6 weeks prior on Tuesday 10 AM CET!), stroll quiet Jordaan courtyard hofjes and Nine Streets indie boutiques, grab afternoon beer and molten bitterballen at Café Hoppe, and feast on a 15-dish Indonesian Rijsttafel dinner."
+      },
+      {
+        "day": "Day 7 (Fri)",
+        "title": "Rijksmuseum / Van Gogh, De Pijp Stroopwafels & Free NDSM Wharf Ferry",
+        "detail": "Morning Museumplein anchor (pick Rijksmuseum OR Van Gogh so you don't burn out!), walk into De Pijp for warm fresh-pressed stroopwafels at Albert Cuyp Market, then hop the free 14-min GVB ferry behind Centraal for street art, STRAAT Museum, and sunset beers on the water at NDSM Wharf (or IJ-Hallen flea market on select weekends!)."
+      },
+      {
+        "day": "Day 8 (Sat)",
+        "title": "Haarlem / Utrecht Day Trip (or Slow Canal Wandering) & Final Night",
+        "detail": "Tap your card on OV-pay for an effortless 15-min ride to Haarlem (Grote Markt + craft beer inside Jopenkerk church) or 27-min ride to Utrecht's two-level Oudegracht wharf-cellar cafés — or ride south this evening to sleep overnight in Ghent!"
+      },
+      {
+        "day": "Day 9 (Sun)",
+        "title": "Bonus Ghent Half-Day Stop → Direct $0-YQ Flight Home (BRU/AMS → IAD!)",
+        "detail": "Option A (BRU Tax-Dodge Winner): take morning Eurocity Direct/Eurostar south, stash bags in Gent-Sint-Pieters station lockers for Belgian waffles & medieval Graslei canals, then ride the 1h direct train to BRU for your $0-YQ Brussels Airlines SN516 direct flight home! Option B: fly direct AMS→IAD (Virgin 44k–59k J / 12k Y) — land Sunday evening with Memorial Day Monday off at home!"
+      }
+    ]
+  },
+  "links": {
+    "travelGuideDest": "travel.html",
+    "googleFlights": "https://www.google.com/travel/flights?q=Flights+to+PAR+from+WAS+roundtrip"
+  }
+}
