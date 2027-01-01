@@ -866,7 +866,8 @@
             '<a class="btn btn-primary" href="' + esc(cfg.optionsUrl) + '">Explore Options &amp; Photos &rarr;</a>' +
             '<a class="btn btn-hero-secondary" href="' + esc(flightsUrl) + '">Flights &amp; Points &rarr;</a>' +
             ((slug === 'japan' || slug === 'hawaii')
-              ? '<a class="btn btn-hero-secondary" href="skincare.html#' + esc(slug) + '">Skincare &amp; Head Spas &rarr;</a>'
+              ? '<a class="btn btn-hero-secondary" href="skincare.html#' + esc(slug) + '">Skincare &amp; Head Spas &rarr;</a>' +
+                '<a class="btn btn-hero-secondary" href="budget.html">Real Budget &rarr;</a>'
               : '') +
           '</div>' +
         '</div>' +

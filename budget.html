@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#FAF8F3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#131210" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+  <title>2027 Real Budget — Japan vs. Hawaii | Travel Guide</title>
+  <meta name="description" content="Interactive 2027 Japan vs. Hawaii live budget explorer with verified May 2027 hotel quotes, rental cars, taxes, tips, and every itemized activity for 2 adults.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500;1,6..72,600&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('travel-theme');
+        var theme = (saved === 'light' || saved === 'dark')
+          ? saved
+          : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.dataset.theme = theme;
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="explore/budget.css?v=1">
+  <script defer src="explore/budget.js?v=1"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="topbar-back" href="travel.html">&larr; Travel Guide</a>
+      <nav class="dest-tabs" aria-label="Travel pages">
+        <a class="dest-tab" href="itinerary.html?dest=japan">Japan Itinerary</a>
+        <a class="dest-tab" href="itinerary.html?dest=hawaii">Hawaii Itinerary</a>
+        <a class="dest-tab" href="skincare.html">Skincare</a>
+        <a class="dest-tab is-active" href="budget.html" aria-current="page">2027 Budget</a>
+      </nav>
+      <div class="topbar-actions">
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Switch color theme" title="Toggle light / dark theme"></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="budget-hero">
+      <div class="budget-shell">
+        <p class="hero-eyebrow">Live-Verified Pricing &middot; Jan 1, 2027 Audit &middot; 2 Adults (USD)</p>
+        <h1 class="hero-title">2027 Real Budget &mdash; Japan vs. Hawaii</h1>
+        <p class="hero-subtitle">Live-Verified May 2027 Hotels, Rental Cars, Taxes, Tips &amp; Every Itemized Activity (2 Adults, USD)</p>
+        <div class="hero-meta-strip" aria-label="Pricing assumptions">
+          <span class="meta-chip">FX Baseline: <strong>162.5 JPY/USD</strong></span>
+          <span class="meta-chip">Hawaii Taxes: <strong>18.712% Hotel &middot; 4.712% GET &middot; 20% Tips</strong></span>
+          <span class="meta-chip">Japan Taxes: <strong>0% Tipping &middot; Apr 2027 3% Tokyo Tax Incl.</strong></span>
+        </div>
+      </div>
+    </section>
+
+    <div id="budget-root" class="budget-shell">
+      <div class="status-card">
+        <h2>Loading live budget explorer&hellip;</h2>
+        <p>Calculating verified May 2027 hotel quotes, rental cars, taxes, and itemized activities.</p>
+      </div>
+    </div>
+
+    <noscript>
+      <div class="budget-shell">
+        <div class="status-card">
+          <h2>JavaScript Required</h2>
+          <p>Enable JavaScript to use the interactive 2027 Japan vs. Hawaii live budget explorer.</p>
+        </div>
+      </div>
+    </noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-meta">2027 Real Budget Explorer &middot; Live-Verified Jan 1, 2027 (2 Adults, USD &middot; Public Award Ranges Only)</p>
+      <div class="footer-actions">
+        <a href="travel.html" class="btn btn-ghost btn-sm">&larr; Travel Guide</a>
+        <a href="itinerary.html?dest=japan" class="btn btn-ghost btn-sm">Japan</a>
+        <a href="itinerary.html?dest=hawaii" class="btn btn-ghost btn-sm">Hawaii</a>
+        <button type="button" id="print-budget-btn" class="btn btn-ghost btn-sm">Print Budget</button>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

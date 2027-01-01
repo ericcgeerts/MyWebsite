@@ -1,0 +1,886 @@
+{
+  "meta": {
+    "title": "2027 Real Budget — Japan vs. Hawaii",
+    "subtitle": "Live-Verified May 2027 Hotels, Rental Cars, Taxes, Tips & Every Itemized Activity (2 Adults, USD)",
+    "verifiedDate": "January 1, 2027",
+    "fxRate": "162.5 JPY/USD",
+    "travelers": 2,
+    "tiers": [
+      {
+        "id": "value",
+        "label": "Value Stylish",
+        "shortLabel": "Value Stylish",
+        "tagline": "Smart boutique picks, carry-on & rail arbitrage"
+      },
+      {
+        "id": "target",
+        "label": "Realistic Target",
+        "shortLabel": "Realistic Target",
+        "tagline": "Audited sweet spot — nightly sit-downs & top thrills"
+      },
+      {
+        "id": "splurge",
+        "label": "Upgraded Splurge",
+        "shortLabel": "Upgraded Splurge",
+        "tagline": "Design flagship stays, private onsen & VIP upgrades"
+      }
+    ]
+  },
+  "categoryMeta": [
+    { "key": "lodging", "label": "Lodging", "colorVar": "--bar-lodging" },
+    { "key": "food", "label": "Food & Drinks", "colorVar": "--bar-food" },
+    { "key": "activities", "label": "Tours & Parks", "colorVar": "--bar-activities" },
+    { "key": "transit", "label": "Transit & Cars", "colorVar": "--bar-transit" },
+    { "key": "flightsMisc", "label": "Flights & Misc", "colorVar": "--bar-misc" },
+    { "key": "addons", "label": "Optional Add-Ons", "colorVar": "--bar-addons" }
+  ],
+  "whyHawaiiCostsMore": [
+    {
+      "stat": "18.712%",
+      "title": "Hawaii Act 96 Hotel Tax + Resort Fees",
+      "detail": "Hawaii stacks 11% State TAT + 3% County TAT + 4.712% GET on rooms, mandatory resort fees, and condo cleaning fees — vs. ~$60 total municipal hotel taxes across 10 nights in Japan."
+    },
+    {
+      "stat": "+24.7%",
+      "title": "20% Tips + 4.712% GET Every Meal & Tour",
+      "detail": "Every Hawaii sit-down dinner, bar, boat tour, UTV ride, and head spa adds 4.712% GET + 18%–20% gratuity (plus 4% surcharge at Merriman's). Japan has 0% tipping and tax-included menus."
+    },
+    {
+      "stat": "$1,151 vs. $663",
+      "title": "Rental Cars, $5.60/gal Gas & $8/day RMVST",
+      "detail": "Hawaii requires airport rental cars (35%–51% tax stack incl. 2027's $8/day RMVST), $5.45–$5.65/gal fuel across 500+ Big Island miles, and $30–$60/night parking — vs. $663 all-in rail/Suica in Japan."
+    },
+    {
+      "stat": "162.5 ¥/$",
+      "title": "Historic Yen Buying Power + Tax-Free Refunds",
+      "detail": "At 162.5 JPY/USD, a full A5 Kobe beef lunch or counter Edomae omakase costs $87–$166 for two — and Japan's Nov 2026 airport tax-free refund returns ~7.5%–9.09% net on shopping & skincare."
+    }
+  ],
+  "trips": {
+    "japan": {
+      "id": "japan",
+      "name": "Japan",
+      "nights": 10,
+      "dates": "May 20–30, 2027",
+      "route": "Tokyo 3n → Hakone 1n → Kyoto 2n → Osaka 3n → Tokyo 1n",
+      "pointsRange": "153k–190k pts",
+      "pointsMid": 171500,
+      "cashAirfareSaved": "$2,600–$3,250",
+      "itineraryHref": "itinerary.html?dest=japan",
+      "accent": "cobalt",
+      "tiers": {
+        "value": {
+          "lodgingBase": 1803,
+          "flights": 250,
+          "transit": 635,
+          "food": 1950,
+          "activitiesBase": 765,
+          "misc": 255,
+          "lodgingSummary": "all day place 4n ($890) · Suimeisou half-board ($298) · Resol Kyoto 2n ($270) · The Bridge Osaka 3n ($345)",
+          "foodNote": "Swaps Omakase to Sushi Tokyo Ten ($87), Toritake ($85), Gogyo Kyoto ($161)"
+        },
+        "target": {
+          "lodgingBase": 2208,
+          "flights": 280,
+          "transit": 663,
+          "food": 2057,
+          "activitiesBase": 765,
+          "misc": 284,
+          "lodgingSummary": "all day place / Shibuya Stream 4n ($960) · Suimeisou half-board + kashikiri ($338) · Cross Kyoto 2n ($500) · The Flag Osaka 3n ($410)",
+          "foodNote": "10 curated sit-down dinners w/ 4 drinks/night, Osaka food tour, Omakase & A5 Kobe lunches"
+        },
+        "splurge": {
+          "lodgingBase": 2493,
+          "flights": 300,
+          "transit": 735,
+          "food": 2350,
+          "activitiesBase": 884,
+          "misc": 415,
+          "lodgingSummary": "sequence MIYASHITA PARK 4n ($1,115) · Ten-yu Balcony Onsen ($675 w/ toggle) · Ace Hotel Kyoto 2n ($740 w/ toggle) · Cross Osaka 3n ($540)",
+          "foodNote": "Upgrades to Mishima-tei dinner (+$86), Magellan's seasonal, Mouriya top A5 Kobe & extra cocktails"
+        }
+      },
+      "toggles": [
+        {
+          "id": "jp-shopping",
+          "label": "Shopping & Thrifting",
+          "amount": 468,
+          "amountLabel": "$468 net",
+          "category": "addons",
+          "note": "$500 gross thrifting, PARCO & MEGA DonKi minus ~$32 net Nov 2026 airport tax-free refund (~70% eligible).",
+          "defaults": { "value": true, "target": true, "splurge": true }
+        },
+        {
+          "id": "jp-headspa",
+          "label": "Rabbicour / Kuu Head Spa ×2",
+          "amount": 219,
+          "amountLabel": "$219",
+          "category": "addons",
+          "note": "2× Rabbicour Ginza 90m Premium wet head spa w/ toshin-yoku (¥17,800/pp = ¥35,600; alt Osaka Kuu $249–$305).",
+          "defaults": { "value": true, "target": true, "splurge": true }
+        },
+        {
+          "id": "jp-color",
+          "label": "R Dresser Duo Color Analysis",
+          "amount": 258,
+          "amountLabel": "$258",
+          "category": "addons",
+          "note": "16-season English duo session (¥22,000 − ¥1,000 duo discount × 2 = ¥42,000; $129/pp).",
+          "defaults": { "value": false, "target": false, "splurge": true }
+        },
+        {
+          "id": "jp-skincare",
+          "label": "@cosme / Shin-Okubo Skincare Haul",
+          "amount": 230,
+          "amountLabel": "$230 net",
+          "category": "addons",
+          "note": "$250 gross J-Beauty & K-Beauty haul minus ~$20 net airport tax-free refund (40%–60% under US retail).",
+          "defaults": { "value": true, "target": true, "splurge": true }
+        },
+        {
+          "id": "jp-sumo",
+          "label": "Grand Sumo Finals (Day 14)",
+          "amount": 117,
+          "amountLabel": "$117",
+          "category": "activities",
+          "note": "Official face value Chair B/C + English Pia fee (¥19,000 for 2). Warning: resellers mark up to $220–$500+.",
+          "defaults": { "value": true, "target": true, "splurge": true }
+        },
+        {
+          "id": "jp-usj-ep7",
+          "label": "USJ Express 7 vs. Express 4",
+          "amount": 99,
+          "amountLabel": "+$99",
+          "category": "activities",
+          "note": "Upgrades Thu May 27 Donkey Kong Express 4 ($194) to Express 7 ($293; Studio + EP7 = $409 total).",
+          "defaults": { "value": false, "target": true, "splurge": true }
+        },
+        {
+          "id": "jp-tenyu",
+          "label": "Private Balcony Onsen: Hakone Ten-yu",
+          "amount": 337,
+          "amountLabel": "+$337",
+          "category": "lodging",
+          "note": "Upgrades Suimeisou half-board + kashikiri ($338) to Ten-yu private balcony natural onsen + dinner & bfast ($675).",
+          "defaults": { "value": false, "target": false, "splurge": true }
+        },
+        {
+          "id": "jp-ace-kyoto",
+          "label": "Ace Hotel Kyoto Upgrade (2 Nights)",
+          "amount": 240,
+          "amountLabel": "+$240",
+          "category": "lodging",
+          "note": "Upgrades Cross Hotel Kyoto ($500/2n) to Kengo Kuma's Ace Hotel Kyoto ($740/2n).",
+          "defaults": { "value": false, "target": false, "splurge": true }
+        }
+      ],
+      "hotelQuotes": [
+        {
+          "leg": "Tokyo Start (3n · May 20–23) + Final Night (1n · May 29–30)",
+          "options": [
+            {
+              "name": "all day place shibuya",
+              "nightly": "$215–$235/nt",
+              "stay": "$890–$960 (4n)",
+              "otaNote": "Super/Agoda/Expedia · Room-only ($250 w/ bfast)",
+              "activeTiers": ["value", "target"]
+            },
+            {
+              "name": "Shibuya Stream Hotel (4★)",
+              "nightly": "$210–$268/nt",
+              "stay": "$960 (4n target)",
+              "otaNote": "Klook/Vio/Expedia · Direct Shibuya Station access",
+              "activeTiers": ["target"]
+            },
+            {
+              "name": "sequence MIYASHITA PARK",
+              "nightly": "$262–$291/nt",
+              "stay": "$1,115 (4n)",
+              "otaNote": "Official member ($262 start, $291 Sat) · 2 PM checkout",
+              "activeTiers": ["splurge"]
+            },
+            {
+              "name": "Tokyu Stay Shinjuku",
+              "nightly": "$273–$319/nt",
+              "stay": "$1,100–$1,280 (4n)",
+              "otaNote": "trivago/Booking · In-room washer/dryer",
+              "activeTiers": []
+            }
+          ]
+        },
+        {
+          "leg": "Hakone (1n · May 23–24 · Sun Night)",
+          "options": [
+            {
+              "name": "Hakone Suimeisou (Half-Board)",
+              "nightly": "$298/nt",
+              "stay": "$298 (T1) · $338 w/ kashikiri (T2)",
+              "otaNote": "Booking.com incl. kaiseki dinner + breakfast!",
+              "activeTiers": ["value", "target"]
+            },
+            {
+              "name": "Hakone Kowakien Ten-yu",
+              "nightly": "$646–$683/nt",
+              "stay": "$675 (1n half-board)",
+              "otaNote": "Private balcony natural onsen + dinner & breakfast",
+              "activeTiers": ["splurge"],
+              "toggleId": "jp-tenyu"
+            },
+            {
+              "name": "Tokinoyu Setsugetsuka",
+              "nightly": "$241–$307/nt",
+              "stay": "$253 room-only ($464+ w/ meals)",
+              "otaNote": "3 free outdoor kashikiri mineral baths + free ramen",
+              "activeTiers": []
+            },
+            {
+              "name": "Tensui Saryo",
+              "nightly": "$174–$218/nt",
+              "stay": "$184–$243 (room / bfast)",
+              "otaNote": "Travelko/Expedia · Modern Gora couples' ryokan",
+              "activeTiers": []
+            }
+          ]
+        },
+        {
+          "leg": "Kyoto (2n · May 24–26)",
+          "options": [
+            {
+              "name": "Hotel Resol Kawaramachi-Sanjo",
+              "nightly": "$124–$135/nt",
+              "stay": "$270 (2n)",
+              "otaNote": "JAPANiCAN/Trip/Klook · Central walkable base",
+              "activeTiers": ["value"]
+            },
+            {
+              "name": "Cross Hotel Kyoto",
+              "nightly": "$234–$250/nt",
+              "stay": "$500 (2n)",
+              "otaNote": "Official member · 1 block from Pontocho Alley",
+              "activeTiers": ["target"]
+            },
+            {
+              "name": "Good Nature Hotel Kyoto",
+              "nightly": "$266–$281/nt",
+              "stay": "$540–$562 (2n)",
+              "otaNote": "Klook/Vio/Agoda · Organic design boutique",
+              "activeTiers": []
+            },
+            {
+              "name": "Ace Hotel Kyoto",
+              "nightly": "$290–$370/nt",
+              "stay": "$740 (2n)",
+              "otaNote": "Klook/Expedia/Official · Kengo Kuma design icon",
+              "activeTiers": ["splurge"],
+              "toggleId": "jp-ace-kyoto"
+            }
+          ]
+        },
+        {
+          "leg": "Osaka (3n · May 26–29)",
+          "options": [
+            {
+              "name": "The Bridge Hotel Shinsaibashi",
+              "nightly": "$97–$115/nt",
+              "stay": "$345 (3n)",
+              "otaNote": "Trip/Booking · Free lobby drinks, ice cream & ramen",
+              "activeTiers": ["value"]
+            },
+            {
+              "name": "Hotel The Flag Shinsaibashi",
+              "nightly": "$131–$138/nt",
+              "stay": "$410 (3n)",
+              "otaNote": "Agoda/Klook/Booking · Quiet polished boutique",
+              "activeTiers": ["target"]
+            },
+            {
+              "name": "Cross Hotel Osaka",
+              "nightly": "$162–$183/nt",
+              "stay": "$540 (3n)",
+              "otaNote": "Official/Expedia · Steps to Dotonbori & Amerikamura",
+              "activeTiers": ["splurge"]
+            }
+          ]
+        }
+      ],
+      "ledgers": {
+        "flights": {
+          "summary": "153k–190k pts RT + low $0-YQ taxes (saves $2,600–$3,250 cash)",
+          "items": [
+            {
+              "name": "Air Canada Aeroplan (Option A — Hero Pick)",
+              "unit": "153k–187k pts + $0 YQ",
+              "cost": { "value": 250, "target": 280, "splurge": 300 },
+              "note": "Free 1st checked bag, US CBP preclearance in Canada, incl. CA$7 eTA buffer if needed.",
+              "tag": "Primary"
+            },
+            {
+              "name": "Alt Live Seats: Flying Blue KLM + AC / LifeMiles",
+              "unit": "156.5k–190k pts (info)",
+              "cost": null,
+              "note": "KLM via AMS adds ~$385–$435 in EU/carrier taxes (~$665–$715 RT); LifeMiles SWISS/Austrian + AC stays ~$227–$275."
+            }
+          ]
+        },
+        "transit": {
+          "summary": "SmartEX Hikari + Nozomi ($309 RT — saves $306 vs. 7-Day JR Pass!)",
+          "items": [
+            {
+              "name": "Shinkansen 1: Odawara → Kyoto (Hikari Reserved D&E)",
+              "unit": "¥12,100/pp × 2 (¥24,200)",
+              "cost": { "value": 149, "target": 149, "splurge": 149 },
+              "note": "Hayatoku 21 is Nozomi-only and does NOT stop at Odawara; book regular SmartEX Hikari.",
+              "tag": "Audit Fix"
+            },
+            {
+              "name": "Shinkansen 2: Shin-Osaka → Shinagawa/Tokyo (Nozomi)",
+              "unit": "¥12,980/pp Hayatoku 21 (reg ¥14,720)",
+              "cost": { "value": 160, "target": 160, "splurge": 181 },
+              "note": "Book 21–30d out on SmartEX to save ¥3,480 ($21). Regular fare shown in T3."
+            },
+            {
+              "name": "Hakone 2-Day Freepass + Romancecar OW",
+              "unit": "¥7,100 + ¥1,150 e-Romancecar × 2",
+              "cost": { "value": 100, "target": 101, "splurge": 101 },
+              "note": "Post-hike Freepass covers ropeway, pirate ship & buses. Odawara pass option saves $1–$2."
+            },
+            {
+              "name": "Kansai Loop (Inari/Uji/Nara) + Kyoto → Osaka JR",
+              "unit": "¥1,640 + ¥580 × 2 (¥4,440)",
+              "cost": { "value": 27, "target": 27, "splurge": 27 },
+              "note": "Tap Apple Wallet Suica/ICOCA directly; no reservations needed."
+            },
+            {
+              "name": "Day 9 Himeji + Kobe Rail (RT from Osaka)",
+              "unit": "Shinkansen ¥5,080/pp (JR Rapid $36 T1)",
+              "cost": { "value": 36, "target": 63, "splurge": 71 },
+              "note": "T1 takes 63m JR Special Rapid ($36); T2 unreserved Shinkansen ($63); T3 reserved ($71)."
+            },
+            {
+              "name": "Airport Rail (HND RT) + 10-Day Urban Suica/ICOCA",
+              "unit": "HND ¥2,400 + Suica ¥24,000",
+              "cost": { "value": 163, "target": 163, "splurge": 206 },
+              "note": "HND RT is just $15 for 2! T3 includes NRT N'EX RT / taxi buffer (+$43)."
+            }
+          ]
+        },
+        "food": {
+          "summary": "0% tipping · 10% tax included in menu prices · 4 drinks/dinner",
+          "items": [
+            {
+              "name": "N1 Yakitori Toriyoshi (Nakameguro)",
+              "unit": "Course + otoshi + 4 drinks (¥17,500)",
+              "cost": { "value": 85, "target": 108, "splurge": 108 },
+              "note": "T1 swaps to Toritake Shibuya ($85); Toriyoshi runs $98–$123 w/ drinks."
+            },
+            {
+              "name": "N2 Magellan's (Tokyo DisneySea)",
+              "unit": "¥8,000/pp course + 4 wines (¥24,000)",
+              "cost": { "value": 148, "target": 148, "splurge": 175 },
+              "note": "T3 upgrades to Seasonal Course (¥12,000/pp)."
+            },
+            {
+              "name": "N3 Yakiniku Ushigoro (Shinjuku-Sanchome)",
+              "unit": "Standard course + 10% svc + 4 drinks",
+              "cost": { "value": 172, "target": 172, "splurge": 197 },
+              "note": "¥28,000 realistic (do not confuse w/ Ushigoro S at ¥20k–¥31k/pp)."
+            },
+            {
+              "name": "N4 Hakone Ryokan Kaiseki (Drinks Only)",
+              "unit": "4 sake/beers (kaiseki in room rate)",
+              "cost": { "value": 25, "target": 25, "splurge": 28 },
+              "note": "Multi-course kaiseki dinner & Japanese breakfast included in half-board lodging."
+            },
+            {
+              "name": "N5 Pontocho Alley + N6 Kyoto Farewell & Speakeasy",
+              "unit": "Pontocho $86 + Hafuu Honten & Bar $197",
+              "cost": { "value": 247, "target": 283, "splurge": 369 },
+              "note": "Trap: Mishima-tei dinner is $238–$290 alone! T2 picks Hafuu Honten; T3 upgrades to Mishima-tei (+$86).",
+              "tag": "Price Trap"
+            },
+            {
+              "name": "N7 Guided Old Town Osaka Food/Izakaya Tour",
+              "unit": "MagicalTrip / Pinpoint Traveler (¥30,060)",
+              "cost": { "value": 185, "target": 185, "splurge": 218 },
+              "note": "Covers full Night 7 dinner & drinks across hidden Shinsekai/Namba spots."
+            },
+            {
+              "name": "N8–N10 Osaka & Final Night Tokyo Dinners",
+              "unit": "Mizuno $58 + Harukoma $68 + Kaikaya $108",
+              "cost": { "value": 234, "target": 234, "splurge": 261 },
+              "note": "Okonomiyaki/takoyaki, Tenma sushi/izakaya & Kaikaya by the Sea w/ 4 drinks/night."
+            },
+            {
+              "name": "Day 3 Tokyo Omakase Lunch + Day 9 A5 Kobe Beef Lunch",
+              "unit": "Omakase $135 + Kobe $166 (lunch arbitrage)",
+              "cost": { "value": 253, "target": 301, "splurge": 344 },
+              "note": "Sushi Tokyo Ten is ¥5,500/pp ($87 w/ sake in T1)! Avoid Sushi Sho Issekisanchou ($246–$394).",
+              "tag": "Lunch Arbitrage"
+            },
+            {
+              "name": "Casual Lunches, Uji Matcha, Kizu Market, Breakfasts & Konbini",
+              "unit": "7 lunches + 8 bfasts + 10d cafes/Jingu beer",
+              "cost": { "value": 601, "target": 601, "splurge": 650 },
+              "note": "Includes Uji ($34), Kizu ($34), theme-park meals ($224), breakfasts ($79), konbini ($148) & Jingu stadium beers ($82)."
+            }
+          ]
+        },
+        "activities": {
+          "summary": "Core $765 + USJ EP7 (+$99) + Sumo ($117) = $981 in T2",
+          "items": [
+            {
+              "name": "Tokyo DisneySea 1-Day Passport + 3 Stacked DPAs",
+              "unit": "¥10,400/pp + 3 DPAs (¥32,800)",
+              "cost": { "value": 202, "target": 202, "splurge": 214 },
+              "note": "Reflects Oct 2026 ticket hike (¥8,900–¥12,400). Frozen, Rapunzel & Peter Pan DPAs.",
+              "tag": "Oct 2026 Hike"
+            },
+            {
+              "name": "USJ Osaka 1-Day Studio Pass + Express Pass 4 Base",
+              "unit": "¥9,400 + ¥15,800 × 2 (¥50,400)",
+              "cost": { "value": 310, "target": 310, "splurge": 310 },
+              "note": "Thu May 27 post-Golden Week rates save ~$130 vs. peak. Toggle EP7 (+$99) above for 7 rides."
+            },
+            {
+              "name": "NPB Baseball (Yakult Swallows at Meiji Jingu)",
+              "unit": "Infield S/A seats ¥5,700/pp × 2",
+              "cost": { "value": 70, "target": 70, "splurge": 78 },
+              "note": "Sat May 22; stadium beers & bentos budgeted separately in Food."
+            },
+            {
+              "name": "teamLab Borderless + Shibuya Sky Sunset Slot",
+              "unit": "¥4,000/pp + ¥3,400/pp sunset × 2",
+              "cost": { "value": 91, "target": 91, "splurge": 94 },
+              "note": "Includes verified Shibuya Sky 15:00+ sunset surcharge (¥3,400 vs. ¥2,700 daytime)."
+            },
+            {
+              "name": "Hakone Open-Air Museum + Himeji Castle & Koko-en",
+              "unit": "¥1,800/pp + ¥2,600/pp × 2",
+              "cost": { "value": 54, "target": 54, "splurge": 54 },
+              "note": "Reflects Himeji's Mar 1, 2026 non-resident hike from ¥1,050 to ¥2,600/pp.",
+              "tag": "Mar 2026 Hike"
+            },
+            {
+              "name": "Kyoto, Uji & Nara Temples + Gekkeikan Sake Museum",
+              "unit": "Kiyomizu, Gekkeikan, Byodoin+Hall, Todai-ji",
+              "cost": { "value": 38, "target": 38, "splurge": 38 },
+              "note": "¥6,200 total (includes Phoenix Hall interior & Nara deer crackers; Gekkeikan is cashless)."
+            },
+            {
+              "name": "T3 Buffer: Authorized Sumo Tour / Peak Weekend Cushion",
+              "unit": "Only in Tier 3 Splurge",
+              "cost": { "value": 0, "target": 0, "splurge": 96 },
+              "note": "Covers Klook/JTB authorized Sumo package delta if official Pia drop sells out."
+            }
+          ]
+        },
+        "misc": {
+          "summary": "Catches NEW Tokyo Apr 1, 2027 3% hotel tax & Power-Up Band hike",
+          "items": [
+            {
+              "name": "Municipal Lodging & Onsen Taxes (Paid On-Site!)",
+              "unit": "Tokyo 3% + Kyoto + Osaka + Hakone",
+              "cost": { "value": 51, "target": 60, "splurge": 65 },
+              "note": "NEW Apr 1, 2027 Tokyo 3% tax (≥¥13k/pp) + Kyoto Mar 2026 5-tier hike + Osaka + ¥150 Hakone.",
+              "tag": "Apr 2027 Tax"
+            },
+            {
+              "name": "USJ Power-Up Bands (×2)",
+              "unit": "¥4,900/pp × 2 (¥9,800)",
+              "cost": { "value": 60, "target": 60, "splurge": 60 },
+              "note": "Hiked from ¥4,200 to ¥4,900/pp in 2026 (optional for Super Nintendo World mini-games)."
+            },
+            {
+              "name": "Yamato Takkyubin Luggage Forwarding (Size 160 × 2)",
+              "unit": "¥3,160/bag × 2 (1 leg T1/T2; 2 legs T3)",
+              "cost": { "value": 39, "target": 39, "splurge": 78 },
+              "note": "Tokyo → Kyoto hands-free for Hakone; T3 adds 2nd leg Osaka → Final Tokyo."
+            },
+            {
+              "name": "Ubigi Japan 10GB eSIMs (×2) + Lockers & Laundry",
+              "unit": "$16.50 × 2 + ¥4,400 lockers/laundry",
+              "cost": { "value": 60, "target": 60, "splurge": 60 },
+              "note": "30-day 5G eSIMs ($33) + station coin lockers & mid-trip hotel laundry ($27)."
+            },
+            {
+              "name": "Travel Insurance (2 Adults, 11 Days)",
+              "unit": "GeoBlue/IMG med-only vs. Faye comp",
+              "cost": { "value": 45, "target": 65, "splurge": 152 },
+              "note": "Medical-only ($45–$65) for T1/T2; comprehensive trip-cancel (Faye $152) in T3."
+            },
+            {
+              "name": "Free AI Skin Scans (SK-II & SHISEIDO Ginza 1F/2F)",
+              "unit": "¥0 walk-in (optional)",
+              "cost": { "value": 0, "target": 0, "splurge": 0 },
+              "note": "Complimentary English-friendly skin diagnostics; paid head spa & haul controlled by toggles above."
+            }
+          ]
+        }
+      }
+    },
+    "hawaii": {
+      "id": "hawaii",
+      "name": "Hawaii",
+      "nights": 9,
+      "dates": "May 8–17, 2027 (Flexible)",
+      "route": "Oʻahu Waikīkī 4n → HNL→KOA → Kona 4n → Volcano 1n",
+      "pointsRange": "60k–82k pts",
+      "pointsMid": 71000,
+      "cashAirfareSaved": "$1,400–$2,000",
+      "itineraryHref": "itinerary.html?dest=hawaii",
+      "accent": "emerald",
+      "tiers": {
+        "value": {
+          "lodgingBase": 2038,
+          "flights": 172,
+          "transit": 908,
+          "food": 1715,
+          "activitiesBase": 904,
+          "misc": 90,
+          "lodgingSummary": "Surfjack 4n ($787, $0 resort fee) · Royal Kona 4n ($946) · Volcano House 1n ($305)",
+          "foodNote": "Condo breakfast ($180) + poke/shrimp lunches ($465) + 8 dinners w/ 3 casual nights ($1,070)"
+        },
+        "target": {
+          "lodgingBase": 2679,
+          "flights": 202,
+          "transit": 1151,
+          "food": 2260,
+          "activitiesBase": 1004,
+          "misc": 100,
+          "lodgingSummary": "Surfjack / Wayfinder 4n ($945 avg; $787 Surfjack!) · Outrigger Kona 4n ($1,380) · Volcano House / Kīlauea 1n ($354)",
+          "foodNote": "Full Dining Hall of Fame (8 sit-down dinners + Bar Leather Apron), poke lunches & Kona coffee w/ GET + 20% tip"
+        },
+        "splurge": {
+          "lodgingBase": 3771,
+          "flights": 202,
+          "transit": 1328,
+          "food": 2750,
+          "activitiesBase": 1229,
+          "misc": 395,
+          "lodgingSummary": "Halepuna Waikiki 4n ($1,557) · Courtyard / Outrigger Oceanfront 4n ($1,637) · Volcano Village Lodge 1n ($577)",
+          "foodNote": "Upgrades Night 8 to CanoeHouse (+$190) + resort breakfasts & poolside cocktails (+$300)"
+        }
+      },
+      "toggles": [
+        {
+          "id": "hi-headspa-1",
+          "label": "1× J Salon Head Spa + DonKi Haul",
+          "amount": 343,
+          "amountLabel": "$343",
+          "category": "addons",
+          "note": "J Salon 75–90m Japanese head spa ($149 + 4.712% GET + 20% tip = $186) + $157 DonKi K-Beauty haul + $0 OPATRA AI scan.",
+          "defaults": { "value": true, "target": true, "splurge": true }
+        },
+        {
+          "id": "hi-headspa-2",
+          "label": "2nd J Salon Head Spa",
+          "amount": 186,
+          "amountLabel": "+$186",
+          "category": "addons",
+          "note": "Adds 2nd adult at J Salon Kakaʻako ($149 base + 4.712% GET + 20% tip = $185.82).",
+          "defaults": { "value": false, "target": false, "splurge": true }
+        },
+        {
+          "id": "hi-fairwind-am",
+          "label": "Captain Cook Fair Wind II Morning vs. PM",
+          "amount": 120,
+          "amountLabel": "+$120",
+          "category": "activities",
+          "note": "Upgrades 3.5-hr afternoon sail ($334) to 4.5-hr glassier morning bay + hot BBQ lunch ($454). Promo Morning10 saves ~$40!",
+          "defaults": { "value": false, "target": true, "splurge": true }
+        },
+        {
+          "id": "hi-manta",
+          "label": "Big Island Manta Boat (1 Swim + 1 Observer)",
+          "amount": 258,
+          "amountLabel": "$258",
+          "category": "activities",
+          "note": "Sea Paradise Hoku Nui ($130 swimmer + $65 ride-along observer + GET + $2 DLNR + tip = $245–$271). Saves $75 vs. initial est.!",
+          "defaults": { "value": true, "target": true, "splurge": true }
+        },
+        {
+          "id": "hi-kualoa",
+          "label": "Kualoa Ranch 2-Hr UTV Raptor",
+          "amount": 383,
+          "amountLabel": "$383",
+          "category": "activities",
+          "note": "Official 2-Hr rate is $154.95/pp ($309.90 + 4.712% GET + 18–20% tip = $380–$386; 3-Hr Deluxe is +$112).",
+          "defaults": { "value": true, "target": true, "splurge": true }
+        },
+        {
+          "id": "hi-maunalani",
+          "label": "5★ Mauna Lani Splurge Resort (3n Upgrade)",
+          "amount": 2446,
+          "amountLabel": "+$2,446",
+          "category": "lodging",
+          "note": "Upgrades Kona boutique stay to 3 nights at 5★ Mauna Lani, Auberge Resorts (~$4,083 all-in; pushes T3 lodging to $6,217).",
+          "defaults": { "value": false, "target": false, "splurge": false }
+        },
+        {
+          "id": "hi-parking-info",
+          "label": "Waikīkī Parking Trap Avoidance Check",
+          "amount": 0,
+          "amountLabel": "Saves $480+",
+          "category": "info",
+          "infoOnly": true,
+          "note": "Already baked in! Staying car-free on Oʻahu Days 1–2 and renting only Days 3–4 avoids $45–$73/night parking & airport surcharges.",
+          "defaults": { "value": true, "target": true, "splurge": true }
+        }
+      ],
+      "hotelQuotes": [
+        {
+          "leg": "Oʻahu — Waikīkī (4n · May 8–12 · All-In w/ 18.712% Tax & Fees)",
+          "options": [
+            {
+              "name": "The Surfjack Hotel & Swim Club",
+              "nightly": "$166/nt base ($0 resort fee!)",
+              "stay": "$787 Official ($1,078 Expedia)",
+              "otaNote": "$0 resort fee! Parking $45/d (only 1n needed)",
+              "activeTiers": ["value", "target"]
+            },
+            {
+              "name": "Wayfinder Waikiki",
+              "nightly": "$215–$238/nt w/ fees",
+              "stay": "$1,023–$1,099 (4n)",
+              "otaNote": "Resort fee bundled · Boho pool & speakeasy",
+              "activeTiers": ["target"]
+            },
+            {
+              "name": "The Laylow, Autograph Collection",
+              "nightly": "$257–$297/nt w/ fees",
+              "stay": "$1,219–$1,409 (4n)",
+              "otaNote": "Resort fee bundled · Valet extra (~$68–$73/d)",
+              "activeTiers": []
+            },
+            {
+              "name": "Halepuna Waikiki by Halekulani",
+              "nightly": "$295–$328/nt w/ fees",
+              "stay": "$1,401–$1,557 (4n)",
+              "otaNote": "Boutique luxury · Parking $60/d",
+              "activeTiers": ["splurge"]
+            }
+          ]
+        },
+        {
+          "leg": "Big Island — Kailua-Kona / Keauhou (4n · May 12–16)",
+          "options": [
+            {
+              "name": "Royal Kona Resort",
+              "nightly": "$180–$199/nt w/ fees",
+              "stay": "$854–$946 (4n)",
+              "otaNote": "Official/Expedia · Parking $25/d",
+              "activeTiers": ["value"]
+            },
+            {
+              "name": "Outrigger Kona Resort & Spa",
+              "nightly": "$277–$304/nt w/ fees",
+              "stay": "$1,316–$1,444 (4n; $1,380 mid)",
+              "otaNote": "Steps to manta pier + Rays on the Bay · Park ~$31.50/d",
+              "activeTiers": ["target"]
+            },
+            {
+              "name": "Courtyard King Kamehameha Kona",
+              "nightly": "$314–$345/nt w/ fees",
+              "stay": "$1,489–$1,637 (4n)",
+              "otaNote": "Central Kailua Bay beachfront · Free cancel $1,637",
+              "activeTiers": ["splurge"]
+            },
+            {
+              "name": "Mauna Lani, Auberge Resorts (5★)",
+              "nightly": "$1,147/nt w/ fees",
+              "stay": "$5,444 (4n) · $4,083 (3n splurge)",
+              "otaNote": "Free self-parking · Toggle +$2,446 above to model 3n stay!",
+              "activeTiers": [],
+              "toggleId": "hi-maunalani"
+            }
+          ]
+        },
+        {
+          "leg": "Big Island — Volcano Village (1n · May 16–17)",
+          "options": [
+            {
+              "name": "Volcano House (Crater Rim)",
+              "nightly": "$250–$299/nt base",
+              "stay": "$294–$354 (1n)",
+              "otaNote": "Free parking · Directly on Kīlauea caldera rim",
+              "activeTiers": ["value", "target"]
+            },
+            {
+              "name": "Kīlauea Lodge",
+              "nightly": "$312/nt base",
+              "stay": "~$370 (1n)",
+              "otaNote": "Free parking · Books fast (check dates early)",
+              "activeTiers": ["target"]
+            },
+            {
+              "name": "Volcano Village Lodge (Luxury)",
+              "nightly": "$486–$503/nt base",
+              "stay": "$577–$597 (1n)",
+              "otaNote": "Free parking · Rainforest luxury cedar cottages",
+              "activeTiers": ["splurge"]
+            }
+          ]
+        }
+      ],
+      "ledgers": {
+        "flights": {
+          "summary": "60k–82k pts RT + $22.40 TSA + cash HNL→KOA (saves $1,400–$2,000)",
+          "items": [
+            {
+              "name": "Mainland ↔ Hawaii Open-Jaw Award Taxes (WAS→HNL / KOA→WAS)",
+              "unit": "$5.60 × 2 dirs × 2 adults",
+              "cost": { "value": 22, "target": 22, "splurge": 22 },
+              "note": "60k Finnair→AA or 82k KrisFlyer→UA ($0 YQ). Backup LifeMiles adds $50–$100 partner fees.",
+              "tag": "Domestic"
+            },
+            {
+              "name": "Inter-Island 1-Way Cash Hop (HNL → KOA)",
+              "unit": "$75–$90/pp × 2 (carry-on only)",
+              "cost": { "value": 150, "target": 180, "splurge": 180 },
+              "note": "Avoid checked bag trap ($200–$240 across trip; SW raised mainland 1st bag to $45 in Apr 2026!).",
+              "tag": "$0 Bag Rule"
+            }
+          ]
+        },
+        "transit": {
+          "summary": "Live KAYAK quotes: KOA SUV $344–$376 · HNL 2d $132–$143 (incl. $8/d RMVST!)",
+          "items": [
+            {
+              "name": "Oʻahu Airport + Car-Free Honolulu Ubers (Days 1–2)",
+              "unit": "HNL RT $80–$100 + 6 city hops $105–$132",
+              "cost": { "value": 185, "target": 208, "splurge": 232 },
+              "note": "Audit fix: adds Day 1–2 Honolulu Ubers (Kaimukī, ʻIolani, Bishop, Helena's, Ala Moana, J Salon, BLA).",
+              "tag": "Audit Fix"
+            },
+            {
+              "name": "Oʻahu 2-Day Rental Car + 1n Waikīkī Parking + Gas",
+              "unit": "Live KAYAK HNL $132–$143 · Waikīkī $170",
+              "cost": { "value": 235, "target": 252, "splurge": 288 },
+              "note": "Includes 2027 $8/day Act 237 RMVST + 4.712% GET + 1n parking ($45–$60) + ~$32 gas ($5.45/gal). Hui Prius is $293 all-in."
+            },
+            {
+              "name": "Big Island 5-Day Rental Car (KOA ↔ KOA, $0 OW Fee)",
+              "unit": "Live KAYAK Hertz SUV $344–$376 (audit buf $460)",
+              "cost": { "value": 390, "target": 460, "splurge": 510 },
+              "note": "Includes 35%–51% KOA airport fee stack (11.11% concession + $40 RMVST + CFC + GET). Primary CDW via card = $0.",
+              "tag": "2027 $8/d RMVST"
+            },
+            {
+              "name": "Big Island Gas (~510–550 mi @ $5.60/gal)",
+              "unit": "17–20 gal (Kona, Kohala, HVNP, Hilo, Saddle Rd)",
+              "cost": { "value": 98, "target": 105, "splurge": 110 },
+              "note": "Audit fix: true full-island route mileage is ~510–550 mi (vs. 400 mi rough estimate)."
+            },
+            {
+              "name": "Big Island Overnight Parking (4n Kona; Volcano Free)",
+              "unit": "$0 condo · $31.50/d Outrigger · $55/d valet",
+              "cost": { "value": 0, "target": 126, "splurge": 188 },
+              "note": "Volcano Village & HVNP lodges include free parking."
+            }
+          ]
+        },
+        "food": {
+          "summary": "All tabs include 4.712% GET + 20% tip (1.247×; Merriman's 1.289× w/ 4% surcharge)",
+          "items": [
+            {
+              "name": "N1 Mud Hen Water + N3 Fête (Oʻahu)",
+              "unit": "Mud Hen $147 + Fête $177 (2 entrees, app, 2 drinks ea)",
+              "cost": { "value": 240, "target": 324, "splurge": 324 },
+              "note": "Kaimukī modern Hawaiian & Chinatown James Beard brasserie."
+            },
+            {
+              "name": "N2 Merriman's Honolulu + Bar Leather Apron",
+              "unit": "Merriman's $197 (+4% surch.) + BLA $90 (2-drink min)",
+              "cost": { "value": 210, "target": 287, "splurge": 287 },
+              "note": "Audit fix: Bar Leather Apron enforces strict 2-drink minimum per guest ($90–$115 all-in).",
+              "tag": "2-Drink Min"
+            },
+            {
+              "name": "N5 Umekes + N6 Jackie Rey's + N8 Kona Sunset Dinner",
+              "unit": "Umekes $125 + Jackie Rey's $162 + Kona $150 (T3 CanoeHouse $340)",
+              "cost": { "value": 310, "target": 437, "splurge": 627 },
+              "note": "Audit fix: adds previously omitted Night 8 dinner & realistic Umekes poke nachos + drinks."
+            },
+            {
+              "name": "N7 Merriman's Waimea + N9 Kīlauea Lodge / The Rim",
+              "unit": "Merriman's $222 (+4% surch.) + Kīlauea Lodge $182",
+              "cost": { "value": 310, "target": 404, "splurge": 404 },
+              "note": "Upcountry flagship + Volcano fireplace dinner (entrees $48–$52 + 20% svc/tip)."
+            },
+            {
+              "name": "9 Daytime Lunches, Fresh Poke, Helena's & Shave Ice",
+              "unit": "Helena's $94 + Ono/Da Poke/Suisan/Shrimp + treats $88",
+              "cost": { "value": 465, "target": 523, "splurge": 523 },
+              "note": "Helena's Hawaiian Food is Day 2 Lunch (Tue–Fri only!). Day 6 lunch included on Fair Wind II."
+            },
+            {
+              "name": "Breakfasts & Kona Coffee / Açaí Bowls (9 Mornings)",
+              "unit": "T1 $20/d · T2 $31.50/d · T3 $65/d resort",
+              "cost": { "value": 180, "target": 285, "splurge": 585 },
+              "note": "Kona latte $6.50–$8.50; açaí bowls $14–$16. T3 covers sit-down resort breakfasts & pool drinks."
+            }
+          ]
+        },
+        "activities": {
+          "summary": "Core $1,004 + Fair Wind AM (+$120) + Manta ($258) + Kualoa ($383) = $1,765 in T2",
+          "items": [
+            {
+              "name": "Toa Luau (Waimea Valley + Falls Included ±7 Days)",
+              "unit": "Silver $359 · Gold $437 · VIP $519 (w/ GET + tip)",
+              "cost": { "value": 359, "target": 437, "splurge": 519 },
+              "note": "Evening Gold includes 2 drinks, rows 3–4, Waimea botanical garden & Samoan fire-knife finale."
+            },
+            {
+              "name": "Fair Wind II Catamaran Base (Afternoon 3.5-Hr Sail)",
+              "unit": "$130/pp + GET + $2 DLNR + tip",
+              "cost": { "value": 325, "target": 334, "splurge": 348 },
+              "note": "50-ft luxury catamaran w/ optical view boards & stairs. Toggle Morning (+$120) above for 4.5-hr sail + BBQ."
+            },
+            {
+              "name": "6 Itinerary Parks & Museums (All Tariffs Audited!)",
+              "unit": "ʻIolani $56–$68 · Bishop $68–$78 · Byodo-In $26 · Puʻuhonua $20 · HVNP $30 · ʻAkaka $20",
+              "cost": { "value": 220, "target": 233, "splurge": 242 },
+              "note": "Audit fix: adds Puʻuhonua ($20), ʻAkaka Falls ($20) & Byodo-In's updated $10/pp + $6 parking rate.",
+              "tag": "Audit Fix"
+            },
+            {
+              "name": "T3 Upgrade: Kualoa Ranch 3-Hr Deluxe UTV Delta",
+              "unit": "Only in Tier 3 (+$120 over 2-Hr UTV)",
+              "cost": { "value": 0, "target": 0, "splurge": 120 },
+              "note": "Upgrades 2-Hr UTV Raptor ($383 toggle) to the 3-Hr Deluxe Raptor tour (~$495–$503 all-in)."
+            }
+          ]
+        },
+        "misc": {
+          "summary": "$0 domestic card insurance · Act 104 reef-safe mineral SPF · T3 spa upgrade",
+          "items": [
+            {
+              "name": "Reef-Safe Mineral Sunscreen (Act 104) & Trip Misc",
+              "unit": "Mineral SPF + Kualoa locker + housekeeping tips",
+              "cost": { "value": 90, "target": 100, "splurge": 125 },
+              "note": "Hawaii bans oxybenzone/octinoxate; buy zinc/titanium SPF."
+            },
+            {
+              "name": "Travel Insurance & Domestic Health Coverage",
+              "unit": "$0 (CSP trip protections + US health plan)",
+              "cost": { "value": 0, "target": 0, "splurge": 0 },
+              "note": "Optional 3rd-party/CFAR policy adds $300–$600 if desired; standard US 5G roaming = $0."
+            },
+            {
+              "name": "NARA Hawaii OPATRA DOME PRO AI Skin Scan",
+              "unit": "$0 complimentary w/ consultation",
+              "cost": { "value": 0, "target": 0, "splurge": 0 },
+              "note": "Ala Moana Level 3. Paid J Salon head spa(s) & DonKi haul controlled by toggles above."
+            },
+            {
+              "name": "T3 Wellness Upgrade: Korean Facial + Expanded DonKi Haul",
+              "unit": "Only in Tier 3 (Facial $165 + extra haul $105)",
+              "cost": { "value": 0, "target": 0, "splurge": 270 },
+              "note": "Brings T3 total beauty & wellness to $799 (2 head spas + Korean facial + $262 DonKi haul)."
+            }
+          ]
+        }
+      }
+    }
+  }
+}
