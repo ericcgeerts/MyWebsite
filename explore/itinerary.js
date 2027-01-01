@@ -3,7 +3,7 @@
 
   var STORAGE_THEME = 'travel-theme';
   var ROUTE_MAPS_URL = 'explore/route-maps.json?v=2';
-  var JAPAN_DAYS_URL = 'explore/japan-days.json?v=1';
+  var JAPAN_DAYS_URL = 'explore/japan-days.json?v=2';
 
   var JP_ESRI_TILES = {
     lightBase: 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}',
@@ -1933,7 +1933,7 @@
       } catch (e) {}
     }
 
-    /* Dedicated Magazine Experience for Japan (fetches explore/japan-days.json?v=1) */
+    /* Dedicated Magazine Experience for Japan (fetches explore/japan-days.json?v=2) */
     if (resolved === 'japan') {
       if (japanDaysCache) {
         renderJapanMagazine(japanDaysCache);

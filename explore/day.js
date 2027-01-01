@@ -2,7 +2,7 @@
   'use strict';
 
   var STORAGE_THEME = 'travel-theme';
-  var JAPAN_DAYS_URL = 'explore/japan-days.json?v=1';
+  var JAPAN_DAYS_URL = 'explore/japan-days.json?v=2';
 
   var ESRI_TILES = {
     lightBase: 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}',
