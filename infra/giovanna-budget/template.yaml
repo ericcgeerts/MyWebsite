@@ -200,17 +200,20 @@ Resources:
 
             const recentTransactions = [];
             if (Array.isArray(p.recentTransactions)) {
-              for (const tx of p.recentTransactions.slice(0, 15)) {
+              for (const tx of p.recentTransactions.slice(0, 150)) {
                 if (!tx || typeof tx !== "object") continue;
                 const merchant = cleanStr(tx.merchant, 60);
                 const category = cleanStr(tx.category, 60);
+                const categoryId = cleanStr(tx.categoryId, 40);
                 const date = cleanStr(tx.date, 10);
                 const amount = Number(tx.amount);
                 if (!merchant || !DATE_RE.test(date) || !Number.isFinite(amount)) continue;
+                if (categoryId && allowedIds.size > 0 && !allowedIds.has(categoryId)) continue;
                 recentTransactions.push({
                   date,
                   merchant,
                   category,
+                  categoryId,
                   amount: Math.round(amount * 100) / 100,
                   pending: Boolean(tx.pending),
                 });
@@ -244,11 +247,11 @@ Resources:
                 if (!verifyToken(getHeader(event?.headers, "x-budget-hook-token"))) {
                   return json(401, { error: "Unauthorized" });
                 }
-                if (typeof event?.body !== "string" || event.body.length > 32768) {
+                if (typeof event?.body !== "string" || event.body.length > 98304) {
                   return json(400, { error: "Invalid body" });
                 }
                 const buf = Buffer.from(event.body, event.isBase64Encoded ? "base64" : "utf8");
-                if (buf.length > 16384) return json(400, { error: "Payload too large" });
+                if (buf.length > 65536) return json(400, { error: "Payload too large" });
                 let parsed;
                 try { parsed = JSON.parse(buf.toString("utf8")); } catch { return json(400, { error: "Invalid JSON" }); }
                 const validated = validatePayload(parsed);

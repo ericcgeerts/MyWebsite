@@ -122,11 +122,12 @@ const recentTransactions = rawTxns
     if (isAmexMonthlyDunkinCredit(tx)) return false;
     return true;
   })
-  .slice(0, 12)
+  .slice(0, 150)
   .map((tx) => ({
     date: String(tx.date || "").slice(0, 10),
     merchant: String(tx.merchant || "Purchase"),
     category: idToLabel[tx.category_id] || nameToLabel[tx.category] || String(tx.category || ""),
+    categoryId: String(tx.category_id || ""),
     amount: Math.round(-Number(tx.amount || 0) * 100) / 100,
     pending: Boolean(tx.pending),
   }));
