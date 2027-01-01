@@ -54,7 +54,7 @@
     },
     {
       "label": "Hawaii Dining Hall of Fame Every Night",
-      "value": "Helena's Hawaiian Food (Tue–Fri, closes 7:30 PM), Mud Hen Water, Fête, Merriman's Honolulu, Bar Leather Apron, Umekes, Merriman's Waimea, plus Da Poke Shack, Suisan Fish Market & Foodland/Tamura's poke"
+      "value": "Helena's Hawaiian Food (Tue–Fri, closes 7:30 PM), Mud Hen Water, Fête, Merriman's Honolulu, Bar Leather Apron, Katsumidori Sushi Tokyo / Omakase by Aung, Izakaya Shiono (Kona), Umekes, Merriman's Waimea, plus Da Poke Shack, Suisan & Foodland poke"
     },
     {
       "label": "Points Flights & Honest Audited Budget",
@@ -498,6 +498,11 @@
       "note": "Same $140–$200 price as Waikīkī tourist chains, 10× the flavor — book 30 days ahead (Merriman's HNL is steps from J Salon!)."
     },
     {
+      "dish": "Honolulu & Kona Sushi Circuit (Value to Omakase)",
+      "where": "Katsumidori Sushi Tokyo · Mitch's Fish Market · Omakase by Aung / Murayama · Izakaya Shiono (Kona)",
+      "note": "Oʻahu: Katsumidori at Prince Waikiki (~$95–$130 for 2, #1 casual/mid-range value), Mitch's near HNL (~$110–$140 warehouse off-the-boat fish), or modern 20s-friendly Omakase by Aung (~$280–$380) / Sushi Murayama (~$450–$550; reserve weeks ahead — Sushi Sho is $400+/pp ultra-splurge). Big Island: Izakaya Shiono on Pawai Place (old Aliʻi Dr closed! ~$135–$175 for famous Shiono Special Boats; backup: Sushi Cocoro; beach picnics: KTA Super Stores!)."
+    },
+    {
       "dish": "Big Island Legends: Waimea Farm-to-Table & Kona Seafood",
       "where": "Merriman's Waimea (1988 Flagship) · Umekes Fish Market · Jackie Rey's",
       "note": "Hero culinary splurge at Merriman's Waimea (~$215) plus lively Kona poke nachos & fresh catch at Umekes (~$85)."
@@ -546,7 +551,7 @@
         "bullets": [
           {
             "label": "Arrival",
-            "text": "Deplane carry-on only ($0 bag fees) and Uber (~$35) straight to The Surfjack ($0 resort fee!) or Wayfinder — skip the airport rental car to save $480–$590 across Days 1–2."
+            "text": "Deplane carry-on only ($0 bag fees) and Uber (~$35) straight to The Surfjack ($0 resort fee!) or Wayfinder — skip the airport rental car to save $480–$590 across Days 1–2. (Arriving hungry before 2 PM? Swing 5 min from HNL to zero-frills warehouse legend Mitch's Fish Market & Sushi [~$110–$140 for 2] for straight-off-the-boat fish!)"
           },
           {
             "label": "Afternoon",
@@ -554,7 +559,7 @@
           },
           {
             "label": "Dinner",
-            "text": "Uber 10 min into foodie Kaimukī for Dining Hall of Fame Dinner #1 at Mud Hen Water (~$145 for 2)."
+            "text": "Uber 10 min into foodie Kaimukī for Dining Hall of Fame Dinner #1 at Mud Hen Water (~$145 for 2) — or stay right in Waikīkī for ultra-fresh Tokyo-chain nigiri & rolls at Katsumidori Sushi Tokyo (Prince Waikiki, ~$95–$130 for 2)."
           },
           {
             "label": "Tip",
@@ -614,7 +619,7 @@
           },
           {
             "label": "Dinner",
-            "text": "James Beard Chef Robynne Maii's Chinatown brasserie Fête (~$160 for 2; reserve 30d out) + snow-fine Waiola Shave Ice."
+            "text": "James Beard Chef Robynne Maii's Chinatown brasserie Fête (~$160 for 2; reserve 30d out) — OR swap in Honolulu's best sushi: Katsumidori Sushi Tokyo at Prince Waikiki (~$95–$130 value) or a modern 20s-friendly omakase splurge at Omakase by Aung (~$280–$380, hip-hop/R&B + engaging chef) / Sushi Murayama (~$450–$550; reserve weeks ahead!) + Waiola Shave Ice."
           },
           {
             "label": "Tip",
@@ -662,7 +667,7 @@
         "bullets": [
           {
             "label": "Morning",
-            "text": "Return your 2-day Oʻahu car and fly a 45-min cash hop HNL→KOA ($140–$180 for 2, carry-on only = $0 bag fees). Pick up your 5-day Big Island rental car (Costco/Autoslash + primary CDW)."
+            "text": "Return your 2-day Oʻahu car and fly a 45-min cash hop HNL→KOA ($140–$180 for 2, carry-on only = $0 bag fees; flying afternoon? Hit Mitch's Fish Market & Sushi right near HNL before security!). Pick up your 5-day Big Island rental car (Costco/Autoslash + primary CDW)."
           },
           {
             "label": "Lunch",
@@ -747,8 +752,8 @@
         "base": "Kona, Big Island",
         "photo": "explore/media/hawaii/hawaii-poke.jpg",
         "photoAlt": "Fresh Hawaiian ahi tuna poke bowl served with avocado and limu seaweed",
-        "title": "Relaxed Kona Coast, Foodland Poke & Built-In Weather Buffer Day",
-        "detail": "Sleep in with zero alarm, browse Kona's farmers market, eat unbeatable Foodland fresh ahi poke bowls, keep today open as a weather buffer, and celebrate your final Kona sunset oceanfront.",
+        "title": "Relaxed Kona Coast, Foodland/KTA Picnic & Izakaya Shiono Sushi Night",
+        "detail": "Sleep in with zero alarm, browse Kona's farmers market, grab Foodland poke or KTA Super Stores daily sushi (by Chef Shiono's team), keep the afternoon as a weather buffer, and feast on Shiono Special Boats at Izakaya Shiono (Pawai Place).",
         "bullets": [
           {
             "label": "Morning",
@@ -756,7 +761,7 @@
           },
           {
             "label": "Lunch",
-            "text": "Grab unbeatable fresh-never-frozen Hawaiian-style ahi poke bowls from Foodland or Tamura's fish counter (~$15–$18/bowl)."
+            "text": "Grab unbeatable fresh-never-frozen Hawaiian-style ahi poke bowls from Foodland (~$15–$18/bowl) or fresh daily beach-picnic sushi from KTA Super Stores (supplied by Chef Shiono's team!)."
           },
           {
             "label": "Afternoon",
@@ -764,7 +769,7 @@
           },
           {
             "label": "Dinner",
-            "text": "Celebrate your final Kona sunset oceanfront at CanoeHouse (Mauna Lani splurge), Beach Tree, or Huggo's right over the waves."
+            "text": "Centerpiece Kona Sushi Night at Izakaya Shiono on Pawai Place 'Brewery Block' (old Aliʻi Dr location closed! Reserve ahead; ~$135–$175 for 2) for famous Shiono Special Boats & local sashimi/nigiri. Local family-run backup: Sushi Cocoro (Aliʻi Drive); luxury T3 splurge alt: CanoeHouse (Mauna Lani)."
           }
         ]
       },

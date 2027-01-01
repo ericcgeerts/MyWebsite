@@ -558,7 +558,7 @@
           "activitiesBase": 1229,
           "misc": 395,
           "lodgingSummary": "Halepuna Waikiki 4n ($1,557) · Courtyard / Outrigger Oceanfront 4n ($1,637) · Volcano Village Lodge 1n ($577)",
-          "foodNote": "Upgrades Night 8 to CanoeHouse (+$190) + resort breakfasts & poolside cocktails (+$300)"
+          "foodNote": "Upgrades Night 8 to CanoeHouse (+$190), adds resort breakfasts/cocktails (+$300) & defaults ON Honolulu Omakase Upgrade (+$240)"
         }
       },
       "toggles": [
@@ -606,6 +606,15 @@
           "category": "activities",
           "note": "Official 2-Hr rate is $154.95/pp ($309.90 + 4.712% GET + 18–20% tip = $380–$386; 3-Hr Deluxe is +$112).",
           "defaults": { "value": true, "target": true, "splurge": true }
+        },
+        {
+          "id": "hi-omakase",
+          "label": "Honolulu Omakase Upgrade: Omakase by Aung / Murayama",
+          "amount": 240,
+          "amountLabel": "+$240",
+          "category": "food",
+          "note": "Clean net upgrade over a standard $150 Waikīkī dinner — Omakase by Aung (~$280–$380 for 2) or Sushi Murayama (~$450–$550 for 2) w/ GET + 20% tip (Sushi Sho is $400+/pp ultra-splurge); reserve weeks ahead.",
+          "defaults": { "value": false, "target": false, "splurge": true }
         },
         {
           "id": "hi-maunalani",
@@ -784,9 +793,9 @@
           "items": [
             {
               "name": "N1 Mud Hen Water + N3 Fête (Oʻahu)",
-              "unit": "Mud Hen $147 + Fête $177 (2 entrees, app, 2 drinks ea)",
+              "unit": "Mud Hen $147 + Fête $177 (easy swap: Katsumidori Sushi Tokyo ~$95–$130)",
               "cost": { "value": 240, "target": 324, "splurge": 324 },
-              "note": "Kaimukī modern Hawaiian & Chinatown James Beard brasserie."
+              "note": "Kaimukī modern Hawaiian & Chinatown James Beard brasserie — or swap in Katsumidori Sushi Tokyo (Prince Waikiki) / Mitch's near HNL (~$110–$140), or toggle Honolulu Omakase Upgrade (+$240) above."
             },
             {
               "name": "N2 Merriman's Honolulu + Bar Leather Apron",
@@ -796,10 +805,10 @@
               "tag": "2-Drink Min"
             },
             {
-              "name": "N5 Umekes + N6 Jackie Rey's + N8 Kona Sunset Dinner",
-              "unit": "Umekes $125 + Jackie Rey's $162 + Kona $150 (T3 CanoeHouse $340)",
+              "name": "N5 Umekes + N6 Jackie Rey's + N8 Izakaya Shiono (Kona Sushi Boat & Sashimi)",
+              "unit": "Umekes $125 + Jackie Rey's $162 + Izakaya Shiono $150 (T3 CanoeHouse $340)",
               "cost": { "value": 310, "target": 437, "splurge": 627 },
-              "note": "Audit fix: adds previously omitted Night 8 dinner & realistic Umekes poke nachos + drinks."
+              "note": "Chef Kenichi Shiono's flagship on Pawai Place 'Brewery Block' (old Aliʻi Dr closed! ~$135–$175 for 2 w/ GET+tip; reserve ahead; backup: Sushi Cocoro)."
             },
             {
               "name": "N7 Merriman's Waimea + N9 Kīlauea Lodge / The Rim",
@@ -809,9 +818,9 @@
             },
             {
               "name": "9 Daytime Lunches, Fresh Poke, Helena's & Shave Ice",
-              "unit": "Helena's $94 + Ono/Da Poke/Suisan/Shrimp + treats $88",
+              "unit": "Helena's $94 + Ono/Da Poke/Suisan/KTA sushi/Shrimp + treats $88",
               "cost": { "value": 465, "target": 523, "splurge": 523 },
-              "note": "Helena's Hawaiian Food is Day 2 Lunch (Tue–Fri only!). Day 6 lunch included on Fair Wind II."
+              "note": "Helena's Hawaiian Food is Day 2 Lunch (Tue–Fri only!). Day 6 lunch included on Fair Wind II; KTA Super Stores stocks Chef Shiono's daily picnic sushi in Kona."
             },
             {
               "name": "Breakfasts & Kona Coffee / Açaí Bowls (9 Mornings)",

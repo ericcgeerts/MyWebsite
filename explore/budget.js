@@ -112,10 +112,11 @@
     var trip = DATA.trips[tripKey];
     var tierData = trip.tiers[state.tier];
     var lodging = tierData.lodgingBase;
+    var food = tierData.food;
     var activities = tierData.activitiesBase;
     var addons = 0;
     var toggleSum = 0;
-    var activeToggleNotes = { lodging: [], activities: [], addons: [] };
+    var activeToggleNotes = { lodging: [], food: [], activities: [], addons: [] };
 
     trip.toggles.forEach(function (t) {
       if (t.infoOnly) return;
@@ -124,6 +125,9 @@
         if (t.category === 'lodging') {
           lodging += t.amount;
           activeToggleNotes.lodging.push(t.label + ' (+' + fmtUSD(t.amount) + ')');
+        } else if (t.category === 'food') {
+          food += t.amount;
+          activeToggleNotes.food.push(t.label + ' (+' + fmtUSD(t.amount) + ')');
         } else if (t.category === 'activities') {
           activities += t.amount;
           activeToggleNotes.activities.push(t.label + ' (+' + fmtUSD(t.amount) + ')');
@@ -136,7 +140,6 @@
 
     var flights = tierData.flights;
     var transit = tierData.transit;
-    var food = tierData.food;
     var misc = tierData.misc;
     var flightsMisc = flights + misc;
     var total = lodging + food + activities + transit + flightsMisc + addons;
@@ -365,7 +368,9 @@
     }).join('');
 
     var extraNote = '';
-    if (ledgerKey === 'activities' && calc.activeToggleNotes.activities.length > 0) {
+    if (ledgerKey === 'food' && calc.activeToggleNotes.food.length > 0) {
+      extraNote = '<div class="drawer-toggle-note"><strong>Active Dining Upgrades Included:</strong> ' + esc(calc.activeToggleNotes.food.join(' · ')) + '</div>';
+    } else if (ledgerKey === 'activities' && calc.activeToggleNotes.activities.length > 0) {
       extraNote = '<div class="drawer-toggle-note"><strong>Active Activity Toggles Included:</strong> ' + esc(calc.activeToggleNotes.activities.join(' · ')) + '</div>';
     } else if (ledgerKey === 'misc' && calc.activeToggleNotes.addons.length > 0) {
       extraNote = '<div class="drawer-toggle-note"><strong>Active Shopping &amp; Beauty Toggles Included Above:</strong> ' + esc(calc.activeToggleNotes.addons.join(' · ')) + ' (Total Add-Ons: ' + fmtUSD(calc.addons) + ')</div>';
@@ -729,7 +734,7 @@
 
   function boot() {
     initTheme();
-    fetch('explore/budget-data.json?v=1')
+    fetch('explore/budget-data.json?v=2')
       .then(function (res) {
         if (!res.ok) throw new Error('HTTP ' + res.status);
         return res.json();

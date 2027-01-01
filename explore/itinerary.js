@@ -20,7 +20,7 @@
     hawaii: {
       slug: 'hawaii',
       label: 'Hawaii',
-      jsonUrl: 'explore/hawaii.json?v=6',
+      jsonUrl: 'explore/hawaii.json?v=7',
       optionsUrl: 'hawaii.html',
       travelId: 'hawaii'
     },
