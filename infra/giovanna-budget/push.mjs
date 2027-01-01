@@ -23,17 +23,20 @@ if (!fs.existsSync(cfgPath)) {
   process.exit(1);
 }
 
-const { apiUrl, token } = JSON.parse(fs.readFileSync(cfgPath, "utf8"));
+const stripBom = (s) => s.replace(/^\uFEFF/, "");
+
+const { apiUrl, token } = JSON.parse(stripBom(fs.readFileSync(cfgPath, "utf8")));
 if (!apiUrl || !token) {
   console.error("Hook config must include apiUrl and token.");
   process.exit(1);
 }
 
 const inputArg = process.argv[2] || "-";
-const raw =
+const raw = stripBom(
   inputArg === "-"
     ? fs.readFileSync(0, "utf8")
-    : fs.readFileSync(inputArg, "utf8");
+    : fs.readFileSync(inputArg, "utf8")
+);
 
 // Validate JSON locally before sending
 const payload = JSON.parse(raw);
