@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "month": "2027-01",
   "monthLabel": "January 2027",
-  "updatedAt": "2027-01-01T13:50:00-05:00",
+  "updatedAt": "2027-01-01T13:59:00-05:00",
   "source": "Monarch Money",
   "currency": "USD",
   "groups": [
@@ -69,7 +69,7 @@
       "label": "Entertainment & Recreation",
       "group": "shared",
       "variability": "flexible",
-      "budget": 150.0,
+      "budget": 100.0,
       "spent": 0.0,
       "note": "Movies, outings & shared fun"
     },
@@ -79,7 +79,7 @@
       "label": "Furniture & Housewares",
       "group": "shared",
       "variability": "flexible",
-      "budget": 50.0,
+      "budget": 80.0,
       "spent": 0.0,
       "note": "Home decor, wall calendar, kitchenware, frames & organizers"
     },
@@ -99,9 +99,9 @@
       "label": "Gifts",
       "group": "funds",
       "variability": "non_monthly",
-      "budget": 30.0,
+      "budget": 100.0,
       "spent": 0.0,
-      "note": "Birthdays & small gifts"
+      "note": "Birthdays & gifts ($50 each)"
     }
   ],
   "recentTransactions": []
