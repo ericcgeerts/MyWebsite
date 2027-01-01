@@ -18,31 +18,22 @@
     'cash-flip': 'badge-cash'
   };
 
-  var VISUAL_PLANNER_URLS = {
-    japan: 'japan.html',
-    hawaii: 'hawaii.html',
-    'south-korea': 'korea.html',
-    netherlands: 'europe.html',
-    france: 'europe.html',
-    alaska: 'alaska.html'
-  };
+  var TOP2_IDS = ['japan', 'hawaii'];
+  var VIEW_MODES = ['top2', 'top4', 'expanded'];
 
-  var PLANNER_JSON_MAP = {
-    japan: 'explore/japan.json?v=4',
-    hawaii: 'explore/hawaii.json?v=4',
-    'south-korea': 'explore/korea.json?v=4',
-    netherlands: 'explore/europe.json?v=3',
-    france: 'explore/europe.json?v=3',
-    alaska: 'explore/alaska.json?v=3'
+  var PLANNER_SLUG_MAP = {
+    japan: 'japan',
+    hawaii: 'hawaii',
+    'south-korea': 'korea',
+    netherlands: 'europe',
+    france: 'europe',
+    alaska: 'alaska'
   };
-
-  var plannerCache = Object.create(null);
-  var plannerInflight = Object.create(null);
 
   var state = {
     data: null,
     destMap: Object.create(null),
-    viewMode: 'top4',
+    viewMode: 'top2',
     filters: {
       search: '',
       strategy: 'all',
@@ -197,10 +188,13 @@
     }
   }
 
-  /* ── View Mode (Top 4 vs Expanded All 9) ─────────────────── */
+  /* ── View Mode (Top 2 vs Top 4 vs All 9) ─────────────────── */
 
   function getScopeDestinations() {
     var all = (state.data && state.data.destinations) || [];
+    if (state.viewMode === 'top2') {
+      return all.filter(function (d) { return TOP2_IDS.indexOf(d.id) !== -1; });
+    }
     if (state.viewMode === 'top4') {
       return all.filter(function (d) { return Boolean(d.isPriority); });
     }
@@ -208,37 +202,51 @@
   }
 
   function syncViewChrome() {
-    var isTop4 = state.viewMode === 'top4';
+    var mode = state.viewMode;
+    var isExpanded = mode === 'expanded';
+    var isTop2 = mode === 'top2';
+    var isTop4 = mode === 'top4';
     var allDests = (state.data && state.data.destinations) || [];
     var scopeDests = getScopeDestinations();
     var totalCount = allDests.length || 9;
-    var topCount = scopeDests.length || 4;
+    var scopeCount = scopeDests.length || (isTop2 ? 2 : (isTop4 ? 4 : totalCount));
 
+    var tabTop2 = document.getElementById('view-tab-top2');
     var tabTop4 = document.getElementById('view-tab-top4');
     var tabAll = document.getElementById('view-tab-all');
+    if (tabTop2) {
+      tabTop2.classList.toggle('is-active', isTop2);
+      tabTop2.setAttribute('aria-selected', String(isTop2));
+    }
     if (tabTop4) {
       tabTop4.classList.toggle('is-active', isTop4);
       tabTop4.setAttribute('aria-selected', String(isTop4));
     }
     if (tabAll) {
-      tabAll.classList.toggle('is-active', !isTop4);
-      tabAll.setAttribute('aria-selected', String(!isTop4));
+      tabAll.classList.toggle('is-active', isExpanded);
+      tabAll.setAttribute('aria-selected', String(isExpanded));
     }
 
     var elSub = document.getElementById('hero-subtitle');
     if (elSub) {
-      elSub.textContent = (isTop4 ? topCount : totalCount) + ' Finalists \u00b7 Click any tile for Flights & Itinerary \u00b7 One more click for Options';
+      elSub.textContent = (isTop2
+        ? '2 Top Finalists \u00b7 Click a tile for Flights & Essentials \u00b7 Full Itinerary & Options in 1 click'
+        : (isTop4
+          ? scopeCount + ' Top Finalists \u00b7 Click any tile for Flights & Essentials \u00b7 Full Itinerary & Options in 1 click'
+          : totalCount + ' All Finalists \u00b7 Filter by cabin, points, cash, or month \u00b7 Full Itinerary & Options in 1 click'));
     }
 
     var elCount = document.getElementById('hero-stat-count');
     var elCountLabel = document.getElementById('hero-stat-label');
     if (elCount) {
-      elCount.textContent = isTop4
-        ? (topCount + ' Top Finalists')
-        : (totalCount + ' All Finalists');
+      elCount.textContent = isTop2
+        ? (scopeCount + ' Top Finalists')
+        : (isTop4 ? (scopeCount + ' Top Finalists') : (totalCount + ' All Finalists'));
     }
     if (elCountLabel) {
-      elCountLabel.textContent = isTop4 ? 'Priority Shortlist' : 'Full 2027 Matrix';
+      elCountLabel.textContent = isTop2
+        ? 'Japan & Hawaii'
+        : (isTop4 ? 'Priority Shortlist' : 'Full 2027 Matrix');
     }
 
     var elHead = document.getElementById('explorer-head');
@@ -249,23 +257,34 @@
     var elAllBtn = document.getElementById('strategy-all-btn');
     var elPriorityBtn = document.getElementById('strategy-priority-btn');
     var elExpandBanner = document.getElementById('expand-banner');
+    var elExpandText = document.getElementById('expand-banner-text');
+    var elExpandTop4Btn = document.getElementById('expand-to-top4-btn');
+    var elExpandAllBtn = document.getElementById('expand-to-all-btn');
 
-    if (elHead) elHead.hidden = isTop4;
-    if (elControls) elControls.hidden = isTop4;
-    if (elResultsMeta) elResultsMeta.hidden = isTop4;
+    if (elHead) elHead.hidden = !isExpanded;
+    if (elControls) elControls.hidden = !isExpanded;
+    if (elResultsMeta) elResultsMeta.hidden = !isExpanded;
     if (elKicker) elKicker.textContent = totalCount + ' Finalist Destinations';
     if (elExpTitle) elExpTitle.textContent = 'All ' + totalCount + ' Destinations';
     if (elAllBtn) elAllBtn.textContent = 'All ' + totalCount;
-    if (elPriorityBtn) elPriorityBtn.hidden = isTop4;
-    if (elExpandBanner) elExpandBanner.hidden = !isTop4;
+    if (elPriorityBtn) elPriorityBtn.hidden = !isExpanded;
+
+    if (elExpandBanner) elExpandBanner.hidden = isExpanded;
+    if (elExpandText) {
+      elExpandText.innerHTML = isTop2
+        ? 'Showing your <strong>Top 2</strong> (Japan &amp; Hawaii).'
+        : 'Showing your <strong>Top 4</strong> (Japan, Hawaii, South Korea, Netherlands &amp; Paris).';
+    }
+    if (elExpandTop4Btn) elExpandTop4Btn.hidden = !isTop2;
+    if (elExpandAllBtn) elExpandAllBtn.textContent = 'View All ' + totalCount + ' \u2192';
   }
 
   function setViewMode(mode) {
-    var nextMode = mode === 'expanded' ? 'expanded' : 'top4';
+    var nextMode = VIEW_MODES.indexOf(mode) !== -1 ? mode : 'top2';
     if (nextMode === state.viewMode) return;
     state.viewMode = nextMode;
 
-    if (nextMode === 'top4' && state.filters.strategy === 'priority') {
+    if (nextMode !== 'expanded' && state.filters.strategy === 'priority') {
       state.filters.strategy = 'all';
       syncPillGroup('#strategy-pills', 'data-strategy', 'all');
     }
@@ -286,13 +305,21 @@
       });
       tabList.addEventListener('keydown', function (e) {
         if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
-        var tabs = tabList.querySelectorAll('[data-view-mode]');
-        if (tabs.length < 2) return;
         e.preventDefault();
-        var nextMode = state.viewMode === 'top4' ? 'expanded' : 'top4';
+        var curIdx = VIEW_MODES.indexOf(state.viewMode);
+        if (curIdx === -1) curIdx = 0;
+        var delta = e.key === 'ArrowRight' ? 1 : -1;
+        var nextMode = VIEW_MODES[(curIdx + delta + VIEW_MODES.length) % VIEW_MODES.length];
         setViewMode(nextMode);
         var targetBtn = tabList.querySelector('[data-view-mode="' + nextMode + '"]');
         if (targetBtn) targetBtn.focus();
+      });
+    }
+
+    var expandTop4Btn = document.getElementById('expand-to-top4-btn');
+    if (expandTop4Btn) {
+      expandTop4Btn.addEventListener('click', function () {
+        setViewMode('top4');
       });
     }
 
@@ -311,7 +338,9 @@
     try {
       var params = new URLSearchParams();
       var f = state.filters;
-      if (state.viewMode === 'expanded') {
+      if (state.viewMode === 'top4') {
+        params.set('view', 'top4');
+      } else if (state.viewMode === 'expanded') {
         params.set('view', 'expanded');
         if (f.cabin && f.cabin !== 'economy') params.set('cabin', f.cabin);
         if (f.strategy && f.strategy !== 'all') params.set('strategy', f.strategy);
@@ -332,7 +361,7 @@
     try {
       var params = new URLSearchParams(window.location.search);
       var view = params.get('view');
-      state.viewMode = view === 'expanded' ? 'expanded' : 'top4';
+      state.viewMode = (view === 'top4' || view === 'expanded') ? view : 'top2';
       populateRegions();
 
       var cabin = params.get('cabin');
@@ -344,7 +373,7 @@
       var strategy = params.get('strategy');
       var validStrategies = ['all', 'priority', 'live-dates', 'points-win', 'business-steal', 'aeroplan-15', 'cash-flip', 'favorites'];
       if (strategy && validStrategies.indexOf(strategy) !== -1) {
-        if (state.viewMode === 'top4' && strategy === 'priority') {
+        if (state.viewMode !== 'expanded' && strategy === 'priority') {
           state.filters.strategy = 'all';
         } else {
           state.filters.strategy = strategy;
@@ -562,7 +591,7 @@
     if (elUpdated && meta.updated) elUpdated.textContent = meta.updated;
     syncViewChrome();
     if (elFooter) {
-      elFooter.textContent = '2027 Travel Guide \u00b7 4 Top Finalists (' + totalDests + ' All) \u00b7 Updated ' + (meta.updated || '2027-01-01') + ' \u00b7 IAD / DCA / BWI.';
+      elFooter.textContent = '2027 Travel Guide \u00b7 Top 2 Finalists (Japan & Hawaii \u00b7 ' + totalDests + ' All) \u00b7 Updated ' + (meta.updated || '2027-01-01') + ' \u00b7 IAD / DCA / BWI.';
     }
   }
 
@@ -600,7 +629,7 @@
   }
 
   function getFilteredDestinations() {
-    if (state.viewMode === 'top4') {
+    if (state.viewMode !== 'expanded') {
       return getScopeDestinations().slice().sort(function (a, b) {
         return a.rank - b.rank;
       });
@@ -672,7 +701,7 @@
   }
 
   function renderDestinationCard(d) {
-    var cabin = state.viewMode === 'top4' ? 'economy' : state.filters.cabin;
+    var cabin = state.viewMode !== 'expanded' ? 'economy' : state.filters.cabin;
     var opt = getActiveOption(d, cabin);
     var cash = getLiveCashView(d);
     var vBadgeCls = VERDICT_BADGE_CLASS[d.verdictType] || 'badge-points';
@@ -691,7 +720,7 @@
     var cppVal = Number(opt.cpp) ? (Number(opt.cpp).toFixed(2) + '\u00a2/pt') : '';
 
     return (
-      '<article class="dest-card' + (d.isPriority ? ' is-priority' : '') + '" data-dest-id="' + esc(d.id) + '" data-open-dest="' + esc(d.id) + '" tabindex="0" aria-label="Open Flights and Itinerary for ' + esc(d.name) + '">' +
+      '<article class="dest-card' + (d.isPriority ? ' is-priority' : '') + '" data-dest-id="' + esc(d.id) + '" data-open-dest="' + esc(d.id) + '" tabindex="0" aria-label="Open Flights and Summary for ' + esc(d.name) + '">' +
         '<div class="dest-photo-wrap">' +
           '<img class="dest-photo is-loading" loading="lazy" decoding="async" width="1200" height="800" src="' + esc(d.photo.src) + '" data-fallback="' + esc(d.photo.fallbackUrl || '') + '" alt="' + esc(d.photo.alt) + '">' +
           '<div class="photo-overlay-top">' +
@@ -734,7 +763,7 @@
         '</div>' +
 
         '<div class="dest-footer">' +
-          '<button type="button" class="card-open-link" data-open-dest="' + esc(d.id) + '">Flights &amp; Itinerary &rarr;</button>' +
+          '<button type="button" class="card-open-link" data-open-dest="' + esc(d.id) + '">Flights &amp; Summary &rarr;</button>' +
           '<label class="compare-check' + (isCompared ? ' is-active' : '') + '">' +
             '<input type="checkbox" data-compare-toggle="' + esc(d.id) + '"' + (isCompared ? ' checked' : '') + (compareDisabled ? ' disabled' : '') + '>' +
             '<span>' + (isCompared ? 'Pinned' : 'Compare') + '</span>' +
@@ -750,13 +779,14 @@
     var resetBtn = document.getElementById('reset-filters-btn');
     if (!grid || !state.data) return;
 
-    var isTop4 = state.viewMode === 'top4';
-    grid.classList.toggle('is-top4', isTop4);
+    var isExpanded = state.viewMode === 'expanded';
+    grid.classList.toggle('is-top2', state.viewMode === 'top2');
+    grid.classList.toggle('is-top4', state.viewMode === 'top4');
 
     var filtered = getFilteredDestinations();
     var total = getScopeDestinations().length;
 
-    if (countEl && !isTop4) {
+    if (countEl && isExpanded) {
       var parts = ['Showing ' + filtered.length + ' of ' + total + ' destinations'];
       if (state.filters.strategy === 'priority') parts.push('Top 4 Priority finalists');
       if (state.filters.strategy === 'live-dates') parts.push('Seats.aero Pro live dates');
@@ -764,7 +794,7 @@
       countEl.textContent = parts.join(' \u00b7 ');
     }
     if (resetBtn) {
-      resetBtn.hidden = isTop4 || !hasActiveFilters();
+      resetBtn.hidden = !isExpanded || !hasActiveFilters();
     }
 
     if (filtered.length === 0) {
@@ -924,125 +954,36 @@
     }
   }
 
-  /* ── Planner JSON Loader & Saved Itinerary Renderer ──────── */
+  /* ── LAYER 2: Minimalist 4-Block Flights & Essentials Modal ── */
 
-  function fetchPlannerData(destId) {
-    var jsonUrl = PLANNER_JSON_MAP[destId];
-    if (!jsonUrl) return Promise.resolve(null);
-    if (plannerCache[jsonUrl]) return Promise.resolve(plannerCache[jsonUrl]);
-    if (plannerInflight[jsonUrl]) return plannerInflight[jsonUrl];
-
-    var req = fetch(jsonUrl)
-      .then(function (res) {
-        if (!res.ok) throw new Error('HTTP ' + res.status);
-        return res.json();
-      })
-      .then(function (json) {
-        plannerCache[jsonUrl] = json;
-        delete plannerInflight[jsonUrl];
-        return json;
-      })
-      .catch(function () {
-        delete plannerInflight[jsonUrl];
-        return null;
-      });
-
-    plannerInflight[jsonUrl] = req;
-    return req;
-  }
-
-  function renderPlannerItineraryHtml(planner, plannerUrl) {
-    if (!planner) return '';
-    var locked = Array.isArray(planner.lockedDecisions) ? planner.lockedDecisions : [];
-    var flow = planner.sampleFlow || null;
-    var days = flow && Array.isArray(flow.days) ? flow.days : [];
-    if (locked.length === 0 && days.length === 0) return '';
-
-    var isFinal = Boolean(flow && flow.isFinalized);
-    var statusBadgeHtml = isFinal
-      ? '<span class="badge badge-points itinerary-status-badge">&check; Finalized Itinerary</span>'
-      : (plannerUrl
-          ? '<a class="badge badge-biz itinerary-status-badge itinerary-status-link" href="' + esc(plannerUrl) + '">Sample Itinerary (Customize in Options &rarr;)</a>'
-          : '<span class="badge badge-biz itinerary-status-badge">Sample Itinerary</span>');
-
-    var lockedHtml = '';
-    if (locked.length > 0) {
-      lockedHtml = (
-        '<div class="locked-decisions-box">' +
-          '<div class="locked-decisions-head">' +
-            '<h4>Locked-In Trip Choices (' + locked.length + ')</h4>' +
-            '<span class="badge badge-points">&check; Confirmed</span>' +
-          '</div>' +
-          '<dl class="locked-decisions-grid">' +
-            locked.map(function (item) {
-              return (
-                '<div class="locked-decision-item">' +
-                  '<dt>' + esc(item.label) + '</dt>' +
-                  '<dd>' + esc(item.value) + '</dd>' +
-                '</div>'
-              );
-            }).join('') +
-          '</dl>' +
-        '</div>'
-      );
-    }
-
-    var daysHtml = '';
-    if (days.length > 0) {
-      daysHtml = (
-        '<div class="itinerary-days-wrap">' +
-          '<div class="itinerary-head">' +
-            '<div class="itinerary-head-top">' +
-              statusBadgeHtml +
-              '<span class="itinerary-day-count">' + days.length + ' Days</span>' +
-            '</div>' +
-            (flow && flow.title ? '<h4 class="itinerary-title">' + esc(flow.title) + '</h4>' : '') +
-            (flow && flow.note ? '<p class="itinerary-note">' + esc(flow.note) + '</p>' : '') +
-          '</div>' +
-          '<ol class="itinerary-days">' +
-            days.map(function (step) {
-              return (
-                '<li class="itinerary-day">' +
-                  '<div class="itinerary-day-head">' +
-                    '<span class="itinerary-day-pill">' + esc(step.day) + '</span>' +
-                    '<h5 class="itinerary-day-title">' + esc(step.title) + '</h5>' +
-                  '</div>' +
-                  '<p class="itinerary-day-detail">' + esc(step.detail) + '</p>' +
-                '</li>'
-              );
-            }).join('') +
-          '</ol>' +
-        '</div>'
-      );
-    }
-
-    var bottomCtaHtml = plannerUrl ? (
-      '<div class="itinerary-cta-bar">' +
-        '<div class="itinerary-cta-copy">' +
-          '<strong>' + (isFinal ? 'Want to revisit photos, food hits &amp; hotel options?' : 'Want to pick your favorites &amp; customize this flow?') + '</strong>' +
-          '<span>Browse curated photo cards, Reddit tips, traps to skip &amp; neighborhood picks.</span>' +
-        '</div>' +
-        '<a class="btn btn-primary" href="' + esc(plannerUrl) + '">Customize &amp; See All Possible Options &rarr;</a>' +
-      '</div>'
-    ) : '';
-
-    return (
-      '<div class="itinerary-panel' + (isFinal ? ' is-finalized' : '') + '">' +
-        lockedHtml +
-        daysHtml +
-        bottomCtaHtml +
-      '</div>'
-    );
-  }
-
-  /* ── LAYER 2: Flights + Itinerary Blow-Up Modal ──────────── */
-
-  function renderLiveSeatsPanel(dest) {
-    var ls = dest.liveSeats;
-    if (!ls) return '';
-
+  function renderBestFlightsBlock(dest) {
+    var ls = dest.liveSeats || {};
     var hasLive = Boolean(ls.hasLiveDates);
     var trips = Array.isArray(ls.sampleTrips) ? ls.sampleTrips : [];
+    var econ = dest.points && dest.points.economy;
+    var biz = dest.points && dest.points.business;
+
+    var bestPointsParts = [];
+    if (econ) {
+      bestPointsParts.push(fmtPtsShort(econ.pts) + ' + ' + fmtUsd(econ.taxes) + ' Econ');
+    }
+    if (biz && biz.pts) {
+      var bizTag = (dest.points && dest.points.splitOption) ? 'Split J/Y' : 'Biz';
+      bestPointsParts.push(fmtPtsShort(biz.pts) + ' + ' + fmtUsd(biz.taxes) + ' ' + bizTag);
+    }
+
+    var summaryBarHtml = (
+      '<div class="flights-summary-bar">' +
+        '<div class="flights-summary-col">' +
+          '<span class="flights-summary-kicker">Live Cash Baseline (2 Pax)</span>' +
+          '<span class="flights-summary-val">' + esc(dest.liveCash ? dest.liveCash.display : '') + '</span>' +
+        '</div>' +
+        '<div class="flights-summary-col">' +
+          '<span class="flights-summary-kicker">Best Points (2 Pax RT)</span>' +
+          '<span class="flights-summary-val">' + esc(bestPointsParts.join(' \u00b7 ')) + '</span>' +
+        '</div>' +
+      '</div>'
+    );
 
     var tripsHtml = trips.map(function (t) {
       var cBadge = cabinBadgeClass(t.cabin);
@@ -1065,58 +1006,29 @@
           '<div class="live-trip-stats">' +
             '<span>Program: <strong>' + esc(t.program) + '</strong></span>' +
             '<span>2-Pax Points: <strong>' + esc(t.totalPts2Pax) + '</strong></span>' +
-            '<span>2-Pax Taxes: <strong>' + esc(t.totalTaxes2Pax) + '</strong></span>' +
+            '<span>Taxes: <strong>' + esc(t.totalTaxes2Pax) + '</strong></span>' +
           '</div>' +
           (t.notes ? '<p class="live-trip-notes">' + esc(t.notes) + '</p>' : '') +
         '</div>'
       );
     }).join('');
 
+    var fallbackCallout = !tripsHtml && ls.shortCallout
+      ? '<p class="live-seats-callout">' + esc(ls.shortCallout) + '</p>'
+      : '';
+
     return (
-      '<section class="live-seats-panel' + (hasLive ? '' : ' is-check-direct') + '" aria-label="Live Seats.aero Pro verified dates">' +
+      '<section class="live-seats-panel' + (hasLive ? '' : ' is-check-direct') + '" aria-label="Best Flights and Points">' +
         '<div class="live-seats-header">' +
           '<h3 class="live-seats-title">' +
             '<span class="live-dot ' + (hasLive ? 'is-live' : 'is-check') + '" aria-hidden="true"></span>' +
-            (hasLive ? 'Live Seats.aero Pro 2027 Verified Dates' : 'Direct Airline Search Guidance (0 Cached in Seats.aero)') +
+            'Best Flights &amp; Points' +
           '</h3>' +
           '<span class="live-seats-meta">' + esc(ls.source || 'Seats.aero Pro') + ' &middot; Checked ' + esc(ls.checkedDate || '2026-12-31') + '</span>' +
         '</div>' +
-        '<p class="live-seats-callout">' + esc(ls.shortCallout) + '</p>' +
+        summaryBarHtml +
+        fallbackCallout +
         (tripsHtml ? '<div class="live-trip-list">' + tripsHtml + '</div>' : '') +
-      '</section>'
-    );
-  }
-
-  function renderTripBlueprintPanel(dest) {
-    var bp = dest.tripBlueprint;
-    if (!bp) return '';
-
-    var rows = [
-      { label: 'Ideal Length', value: bp.idealLength },
-      { label: 'Best Window', value: bp.bestWindow },
-      { label: 'Route Plan', value: bp.routePlan },
-      { label: 'Ground Budget (2 Pax)', value: bp.groundBudget2Pax },
-      { label: 'Key Deadlines', value: bp.keyDeadlines }
-    ].filter(function (r) { return Boolean(r.value); });
-
-    if (rows.length === 0) return '';
-
-    var rowsHtml = rows.map(function (r) {
-      return (
-        '<div class="blueprint-row">' +
-          '<dt class="blueprint-label">' + esc(r.label) + '</dt>' +
-          '<dd class="blueprint-val">' + esc(r.value) + '</dd>' +
-        '</div>'
-      );
-    }).join('');
-
-    return (
-      '<section class="blueprint-panel" aria-label="2027 Trip Blueprint">' +
-        '<div class="blueprint-header">' +
-          '<h3 class="blueprint-title">2027 Trip Blueprint</h3>' +
-          (dest.priorityBadge ? '<span class="priority-pill">' + esc(dest.priorityBadge) + '</span>' : '<span class="blueprint-kicker">Executive Briefing</span>') +
-        '</div>' +
-        '<dl class="blueprint-list">' + rowsHtml + '</dl>' +
       '</section>'
     );
   }
@@ -1126,18 +1038,13 @@
     var sheet = document.getElementById('detail-modal-sheet');
     if (!d || !sheet) return;
 
-    var cash = getLiveCashView(d);
     var vBadgeCls = VERDICT_BADGE_CLASS[d.verdictType] || 'badge-points';
     var fBadgeCls = fxBadgeClass(d.fx);
     var isFav = isDestinationFavorite(d.id);
     var isCompared = state.compareIds.indexOf(d.id) !== -1;
-    var plannerUrl = VISUAL_PLANNER_URLS[d.id] || '';
-    var plannerJsonUrl = PLANNER_JSON_MAP[d.id] || '';
-    var cachedPlanner = plannerJsonUrl ? plannerCache[plannerJsonUrl] : null;
-
-    var econ = d.points.economy;
-    var biz = d.points.business;
-    var split = d.points.splitOption;
+    var plannerSlug = PLANNER_SLUG_MAP[d.id] || '';
+    var itineraryUrl = plannerSlug ? ('itinerary.html?dest=' + encodeURIComponent(plannerSlug)) : '';
+    var optionsUrl = plannerSlug ? (plannerSlug + '.html') : '';
 
     var monthStripHtml = MONTHS.map(function (m) {
       var info = (d.months && d.months[m]) || { status: 'caution', tip: '' };
@@ -1155,44 +1062,20 @@
     }) || 'May';
     var defaultMonthInfo = (d.months && d.months[defaultMonth]) || { status: 'good', tip: '' };
 
-    var splitBoxHtml = split ? (
-      '<div class="info-box">' +
-        '<div class="info-box-head">' +
-          '<h4>Split-Cabin J/Y Option</h4>' +
-          '<span class="badge badge-cash">Split J/Y</span>' +
-        '</div>' +
-        '<p class="info-box-big">' + esc(fmtNum(split.pts)) + ' pts + ' + esc(fmtUsd(split.taxes)) + '</p>' +
-        '<small><strong>' + esc(split.label) + '</strong></small>' +
-        '<p>' + esc(split.summary) + '</p>' +
-      '</div>'
-    ) : '';
+    var topWatchouts = (d.watchouts || []).slice(0, 3);
+    var windowText = d.sweetSpotWindows || (d.liveCash && d.liveCash.windowLabel) || '';
+    var windowSub = (d.liveCash && d.liveCash.windowLabel && d.sweetSpotWindows) ? d.liveCash.windowLabel : '';
+    var visaSub = (d.visa && d.visa.watchouts) ? d.visa.watchouts : '';
 
-    var bizBoxHtml = biz ? (
-      '<div class="info-box">' +
-        '<div class="info-box-head">' +
-          '<h4>Business Points (2 Adults RT)</h4>' +
-          '<span class="badge badge-biz">Lie-Flat / J</span>' +
-        '</div>' +
-        '<p class="info-box-big">' + esc(fmtNum(biz.pts)) + ' pts + ' + esc(fmtUsd(biz.taxes)) + '</p>' +
-        '<small>' + esc(biz.program) + ' &middot; <strong>' + esc(biz.cppDisplay) + '</strong></small>' +
-        '<p>' + esc(biz.summary) + '</p>' +
-        (biz.bonusNote ? '<small>' + esc(biz.bonusNote) + '</small>' : '') +
-      '</div>'
-    ) : (
-      '<div class="info-box">' +
-        '<h4>Business Points Note</h4>' +
-        '<p>No Business Class award sweet spot recommended here &mdash; prioritize Economy points or raw live cash.</p>' +
-      '</div>'
-    );
-
+    /* Block 1: Single Clean Top Action Bar (Zero Bottom Duplication) */
     var topActionStripHtml = (
-      '<div class="modal-action-strip" role="region" aria-label="Quick destination actions">' +
+      '<div class="modal-action-strip" role="region" aria-label="Destination actions">' +
         '<div class="modal-action-primary">' +
-          (plannerUrl
-            ? '<a class="btn btn-primary modal-options-cta" href="' + esc(plannerUrl) + '">Explore Possible Options &amp; Photos &rarr;</a>'
-            : '<button type="button" class="btn btn-primary modal-options-cta" data-scroll-modal="modal-itinerary-section">Jump to Trip Blueprint &darr;</button>') +
-          (plannerUrl
-            ? '<button type="button" class="btn btn-ghost btn-sm" data-scroll-modal="modal-itinerary-section">Saved Itinerary &darr;</button>'
+          (itineraryUrl
+            ? '<a class="btn btn-primary modal-itinerary-cta" href="' + esc(itineraryUrl) + '">View Full Itinerary &rarr;</a>'
+            : '') +
+          (optionsUrl
+            ? '<a class="btn" href="' + esc(optionsUrl) + '">Explore Options &amp; Photos &rarr;</a>'
             : '') +
         '</div>' +
         '<div class="modal-action-flights">' +
@@ -1202,20 +1085,44 @@
       '</div>'
     );
 
-    var itinerarySlotHtml = '';
-    if (plannerJsonUrl) {
-      itinerarySlotHtml = cachedPlanner
-        ? renderPlannerItineraryHtml(cachedPlanner, plannerUrl)
-        : '<div class="itinerary-loading" aria-live="polite">Loading saved day-by-day itinerary&hellip;</div>';
-    }
+    /* Block 3: Essential Practicals (Compact 3-Column Strip) */
+    var practicalsHtml = (
+      '<section class="practicals-strip" aria-label="Essential practicals">' +
+        '<div class="practical-card">' +
+          '<h4 class="practical-kicker">Best Window</h4>' +
+          '<p class="practical-main">' + esc(windowText) + '</p>' +
+          (windowSub ? '<p class="practical-sub">' + esc(windowSub) + '</p>' : '') +
+        '</div>' +
+        '<div class="practical-card">' +
+          '<h4 class="practical-kicker">USD FX &amp; Ground Cost</h4>' +
+          '<p class="practical-main">' + esc(d.fx.label) + '</p>' +
+          '<p class="practical-sub">' + esc(d.fx.dailyCost2Pax) + '</p>' +
+        '</div>' +
+        '<div class="practical-card">' +
+          '<h4 class="practical-kicker">Visa &amp; Entry</h4>' +
+          '<p class="practical-main">' + esc(d.visa.badge) + '</p>' +
+          (visaSub ? '<p class="practical-sub">' + esc(visaSub) + '</p>' : '') +
+        '</div>' +
+      '</section>'
+    );
+
+    /* Block 4: Top 3 Watch-Outs + Interactive May–Dec Seasonality + Subtle Footer */
+    var watchoutsHtml = topWatchouts.length > 0 ? (
+      '<div class="info-box">' +
+        '<h4>Top ' + topWatchouts.length + ' Watch-Outs</h4>' +
+        '<ul class="watchout-list">' + topWatchouts.map(function (w) {
+          return '<li>' + esc(w) + '</li>';
+        }).join('') + '</ul>' +
+      '</div>'
+    ) : '';
 
     sheet.innerHTML = (
       '<div class="modal-hero">' +
         '<img src="' + esc(d.photo.src) + '" data-fallback="' + esc(d.photo.fallbackUrl || '') + '" alt="' + esc(d.photo.alt) + '" width="1200" height="800">' +
-        '<button type="button" class="modal-close" data-close-modal="detail-modal" aria-label="Close destination playbook">&times;</button>' +
+        '<button type="button" class="modal-close" data-close-modal="detail-modal" aria-label="Close destination summary">&times;</button>' +
         '<div class="modal-hero-content">' +
           '<div class="modal-hero-badges">' +
-            '<span class="modal-hero-rank">#' + esc(d.rank) + ' &middot; Tier ' + esc(d.tier) + ' &middot; ' + esc(d.region) + '</span>' +
+            '<span class="modal-hero-rank">#' + esc(d.rank) + ' &middot; ' + esc(d.region) + '</span>' +
             '<span class="badge ' + vBadgeCls + '">' + esc(d.verdictLabel) + '</span>' +
             '<span class="badge ' + fBadgeCls + '">' + esc(d.fx.label) + '</span>' +
             '<span class="visa-pill">' + esc(d.visa.badge) + '</span>' +
@@ -1233,114 +1140,21 @@
       topActionStripHtml +
 
       '<div class="modal-body">' +
-        /* Section A: Flights & Points Playbook */
-        '<div class="modal-part-head">' +
-          '<span class="modal-part-kicker">Section A</span>' +
-          '<h3>Flights &amp; Points Playbook</h3>' +
-        '</div>' +
+        renderBestFlightsBlock(d) +
+        practicalsHtml +
+        watchoutsHtml +
 
-        renderLiveSeatsPanel(d) +
-
-        '<div class="info-box">' +
-          '<h4>2027 Pure-Points Verdict &amp; Optimal Timing</h4>' +
-          '<p>' + esc(d.verdictSummary) + '</p>' +
-          '<small><strong>Sweet-Spot Windows:</strong> ' + esc(d.sweetSpotWindows) + '</small>' +
-        '</div>' +
-
-        '<div>' +
-          '<div class="modal-section-head">' +
-            '<h3>Full Cabin &amp; Live Cash Breakdown (2 Adults RT)</h3>' +
-          '</div>' +
-          '<div class="modal-grid">' +
-            '<div class="info-box">' +
-              '<div class="info-box-head">' +
-                '<h4>Live Cash Baseline</h4>' +
-                '<span class="badge badge-fx-neutral">' + esc(d.liveCash.windowLabel) + '</span>' +
-              '</div>' +
-              '<p class="info-box-big">' + esc(cash.headline) + '</p>' +
-              '<small>' + esc(d.liveCash.display) + '</small>' +
-              '<p>' + esc(d.liveCash.carrierNote) + '</p>' +
-              '<small>Raw 2-adult all-in baseline (' + esc(fmtUsd(cash.rawLow / 2)) + '/pp &middot; 0% transfer bonuses).</small>' +
-            '</div>' +
-
-            '<div class="info-box">' +
-              '<div class="info-box-head">' +
-                '<h4>Economy Points</h4>' +
-                '<span class="badge badge-points">Economy</span>' +
-              '</div>' +
-              '<p class="info-box-big">' + esc(fmtNum(econ.pts)) + ' pts + ' + esc(fmtUsd(econ.taxes)) + '</p>' +
-              '<small>' + esc(econ.program) + ' &middot; <strong>' + esc(econ.cppDisplay) + '</strong></small>' +
-              '<p>' + esc(econ.summary) + '</p>' +
-              (econ.bonusNote ? '<small>' + esc(econ.bonusNote) + '</small>' : '') +
-            '</div>' +
-
-            bizBoxHtml +
-            splitBoxHtml +
-          '</div>' +
-        '</div>' +
-
-        '<div class="modal-grid">' +
-          '<div class="info-box">' +
-            '<h4>Step-by-Step Transfer Paths</h4>' +
-            '<ol class="path-list">' + (d.transferPaths || []).map(function (step) {
-              return '<li>' + esc(step) + '</li>';
-            }).join('') + '</ol>' +
-          '</div>' +
-
-          '<div class="info-box">' +
-            '<h4>Critical Watch-Outs</h4>' +
-            '<ul class="watchout-list">' + (d.watchouts || []).map(function (w) {
-              return '<li>' + esc(w) + '</li>';
-            }).join('') + '</ul>' +
-          '</div>' +
-        '</div>' +
-
-        '<div class="modal-grid">' +
-          '<div class="info-box">' +
-            '<h4>USD FX &amp; Daily Ground Cost</h4>' +
-            '<p><strong>' + esc(d.fx.label) + '</strong> (' + esc(d.fx.currency) + ' @ ' + esc(d.fx.rate) + ')</p>' +
-            '<p>Estimated daily budget (2 adults, hotel + dining + transit): <strong>' + esc(d.fx.dailyCost2Pax) + '</strong></p>' +
-          '</div>' +
-
-          '<div class="info-box">' +
-            '<h4>Visa &amp; Entry Rules (2 Adults)</h4>' +
-            '<div><span class="visa-pill">' + esc(d.visa.badge) + '</span></div>' +
-            '<p>' + esc(d.visa.details) + '</p>' +
-            (d.visa.watchouts ? '<small><strong>Watch:</strong> ' + esc(d.visa.watchouts) + '</small>' : '') +
-          '</div>' +
-        '</div>' +
-
-        '<div class="info-box">' +
-          '<h4>DC Routing &amp; Operating Days</h4>' +
-          '<p><strong>Primary Routing:</strong> ' + esc(d.routing.primary) + '</p>' +
-          '<small>' + esc(d.operatingDaysNote) + '</small>' +
-        '</div>' +
-
-        /* Section B: Saved Itinerary */
-        '<div id="modal-itinerary-section" class="modal-part-head modal-part-divider">' +
-          '<span class="modal-part-kicker">Section B</span>' +
-          '<h3>Saved Itinerary</h3>' +
-        '</div>' +
-
-        renderTripBlueprintPanel(d) +
-        (plannerJsonUrl ? '<div id="modal-itinerary-slot">' + itinerarySlotHtml + '</div>' : '') +
-
-        /* Seasonality Strip */
         '<div class="info-box">' +
           '<h4>May &ndash; December 2027 Seasonality (Click Any Month)</h4>' +
           '<div class="month-strip" id="modal-month-strip">' + monthStripHtml + '</div>' +
           '<p class="month-tip-readout" id="modal-month-readout"><strong>' + esc(defaultMonth) + ' (' + esc(monthStatusLabel(defaultMonthInfo.status)) + '):</strong> ' + esc(defaultMonthInfo.tip) + '</p>' +
         '</div>' +
 
-        /* Footer Utility Actions */
-        '<div class="action-links">' +
-          (plannerUrl ? '<a class="btn btn-primary btn-sm" href="' + esc(plannerUrl) + '">Explore Possible Options &amp; Photos &rarr;</a>' : '') +
-          (d.links && d.links.seatsAeroUrl ? '<a class="btn btn-emerald btn-sm" href="' + esc(d.links.seatsAeroUrl) + '" target="_blank" rel="noopener noreferrer">Seats.aero &nearr;</a>' : '') +
-          (d.links && d.links.googleFlights ? '<a class="btn btn-sm" href="' + esc(d.links.googleFlights) + '" target="_blank" rel="noopener noreferrer">Google Flights &nearr;</a>' : '') +
-          (d.links && d.links.awardSearch ? '<a class="btn btn-sm" href="' + esc(d.links.awardSearch) + '" target="_blank" rel="noopener noreferrer">Award Site &nearr;</a>' : '') +
-          (d.links && d.links.airlineDirect ? '<a class="btn btn-sm" href="' + esc(d.links.airlineDirect) + '" target="_blank" rel="noopener noreferrer">Airline Site &nearr;</a>' : '') +
-          '<button type="button" class="btn btn-ghost btn-sm" data-modal-compare="' + esc(d.id) + '">' + (isCompared ? 'Pinned in Compare' : '+ Compare') + '</button>' +
-          '<button type="button" class="btn btn-ghost btn-sm" data-modal-fav="' + esc(d.id) + '">' + (isFav ? '&#9733; Favorited' : '&#9734; Favorite') + '</button>' +
+        '<div class="modal-utility-footer">' +
+          '<div class="modal-utility-group">' +
+            '<button type="button" class="btn btn-ghost btn-sm" data-modal-compare="' + esc(d.id) + '">' + (isCompared ? 'Pinned in Compare' : '+ Compare') + '</button>' +
+            '<button type="button" class="btn btn-ghost btn-sm" data-modal-fav="' + esc(d.id) + '">' + (isFav ? '&#9733; Favorited' : '&#9734; Favorite') + '</button>' +
+          '</div>' +
           '<button type="button" class="btn btn-ghost btn-sm" data-copy-dest="' + esc(d.id) + '">Copy Link</button>' +
         '</div>' +
       '</div>'
@@ -1363,21 +1177,6 @@
           readout.innerHTML = '<strong>' + esc(btn.getAttribute('data-month-name')) + ' (' + esc(btn.getAttribute('data-month-status')) + '):</strong> ' + esc(btn.getAttribute('data-month-tip'));
         });
       }
-    }
-
-    if (plannerJsonUrl && !cachedPlanner) {
-      fetchPlannerData(destId).then(function (planner) {
-        if (state.openDetailId !== destId) return;
-        var slot = document.getElementById('modal-itinerary-slot');
-        if (!slot) return;
-        if (planner) {
-          slot.innerHTML = renderPlannerItineraryHtml(planner, plannerUrl);
-        } else {
-          slot.innerHTML = plannerUrl
-            ? '<div class="itinerary-cta-bar"><div class="itinerary-cta-copy"><strong>View full visual itinerary &amp; choices</strong><span>Open the dedicated options page for photos and day-by-day flow.</span></div><a class="btn btn-primary" href="' + esc(plannerUrl) + '">Customize &amp; See All Possible Options &rarr;</a></div>'
-            : '';
-        }
-      });
     }
   }
 
@@ -1439,7 +1238,7 @@
           '<div>#' + esc(d.rank) + ' ' + esc(d.name) + '</div>' +
           '<div class="dest-airports">' + esc((d.airports || []).join(' \u00b7 ')) + ' &middot; ' + esc(d.region) + '</div>' +
           '<div class="compare-col-actions">' +
-            '<button type="button" class="btn btn-ghost btn-sm" data-open-dest="' + esc(d.id) + '">Flights &amp; Itinerary</button>' +
+            '<button type="button" class="btn btn-ghost btn-sm" data-open-dest="' + esc(d.id) + '">Flights &amp; Summary</button>' +
             '<button type="button" class="btn btn-ghost btn-sm" data-remove-compare="' + esc(d.id) + '">Remove</button>' +
           '</div>' +
         '</th>'

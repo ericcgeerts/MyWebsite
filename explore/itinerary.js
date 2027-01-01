@@ -1,0 +1,434 @@
+(function () {
+  'use strict';
+
+  var STORAGE_THEME = 'travel-theme';
+
+  var ICON_SUN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>';
+  var ICON_MOON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>';
+  var ICON_CHEVRON = '<svg class="drawer-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>';
+
+  var DEST_CONFIG = {
+    japan: {
+      slug: 'japan',
+      label: 'Japan',
+      jsonUrl: 'explore/japan.json?v=5',
+      optionsUrl: 'japan.html',
+      travelId: 'japan'
+    },
+    hawaii: {
+      slug: 'hawaii',
+      label: 'Hawaii',
+      jsonUrl: 'explore/hawaii.json?v=4',
+      optionsUrl: 'hawaii.html',
+      travelId: 'hawaii'
+    },
+    korea: {
+      slug: 'korea',
+      label: 'South Korea',
+      jsonUrl: 'explore/korea.json?v=4',
+      optionsUrl: 'korea.html',
+      travelId: 'south-korea'
+    },
+    europe: {
+      slug: 'europe',
+      label: 'Europe',
+      jsonUrl: 'explore/europe.json?v=3',
+      optionsUrl: 'europe.html',
+      travelId: 'netherlands'
+    },
+    alaska: {
+      slug: 'alaska',
+      label: 'Alaska',
+      jsonUrl: 'explore/alaska.json?v=3',
+      optionsUrl: 'alaska.html',
+      travelId: 'alaska'
+    }
+  };
+
+  var ALIAS_MAP = {
+    'south-korea': 'korea',
+    netherlands: 'europe',
+    france: 'europe'
+  };
+
+  var cache = Object.create(null);
+  var activeSlug = 'japan';
+
+  function esc(str) {
+    return String(str == null ? '' : str)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  function resolveSlug(raw) {
+    var key = String(raw || '').trim().toLowerCase();
+    if (ALIAS_MAP[key]) key = ALIAS_MAP[key];
+    return DEST_CONFIG[key] ? key : 'japan';
+  }
+
+  /* ── Theme Toggle (Synced with travel-theme) ─────────────── */
+
+  function getActiveTheme() {
+    var t = document.documentElement.dataset.theme;
+    if (t === 'dark' || t === 'light') return t;
+    return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  }
+
+  function updateThemeButton() {
+    var btn = document.getElementById('theme-toggle');
+    if (!btn) return;
+    var current = getActiveTheme();
+    var next = current === 'dark' ? 'light' : 'dark';
+    btn.innerHTML = current === 'dark' ? ICON_SUN : ICON_MOON;
+    btn.setAttribute('aria-label', 'Switch to ' + next + ' theme');
+    btn.setAttribute('title', 'Switch to ' + next + ' theme');
+  }
+
+  function initThemeToggle() {
+    updateThemeButton();
+    var btn = document.getElementById('theme-toggle');
+    if (!btn) return;
+    btn.addEventListener('click', function () {
+      var next = getActiveTheme() === 'dark' ? 'light' : 'dark';
+      document.documentElement.dataset.theme = next;
+      try {
+        localStorage.setItem(STORAGE_THEME, next);
+      } catch (e) {}
+      updateThemeButton();
+    });
+  }
+
+  /* ── Formatting Helpers ──────────────────────────────────── */
+
+  function formatOverviewNote(note) {
+    var raw = String(note || '').trim();
+    if (!raw) return '';
+
+    /* Split cleanly on known labeled sections without altering the underlying text */
+    var splitPattern = /(?=\b(?:Rail Fix:|Honest Audited 2-Adult Budget|Budget(?:\s+Note)?:|Transit(?:\s+Note)?:|Logistics:))/g;
+    var parts = raw.split(splitPattern).map(function (s) { return s.trim(); }).filter(Boolean);
+    if (parts.length === 0) parts = [raw];
+
+    return parts.map(function (seg) {
+      var colonIdx = seg.indexOf(':');
+      if (colonIdx > 0 && colonIdx <= 48) {
+        var lead = seg.slice(0, colonIdx + 1);
+        var rest = seg.slice(colonIdx + 1);
+        return '<p class="overview-seg"><strong>' + esc(lead) + '</strong>' + esc(rest) + '</p>';
+      }
+      return '<p class="overview-seg">' + esc(seg) + '</p>';
+    }).join('');
+  }
+
+  function syncActiveTab(slug) {
+    var tabs = document.querySelectorAll('#itin-tabs .dest-tab');
+    for (var i = 0; i < tabs.length; i++) {
+      var isMatch = tabs[i].getAttribute('data-dest') === slug;
+      tabs[i].classList.toggle('is-active', isMatch);
+      if (isMatch) {
+        tabs[i].setAttribute('aria-current', 'page');
+      } else {
+        tabs[i].removeAttribute('aria-current');
+      }
+    }
+  }
+
+  /* ── Render Itinerary Page ───────────────────────────────── */
+
+  function renderItinerary(slug, data) {
+    var root = document.getElementById('itinerary-root');
+    if (!root) return;
+
+    var cfg = DEST_CONFIG[slug];
+    var flow = data.sampleFlow || {};
+    var isFinal = Boolean(flow.isFinalized);
+    var days = Array.isArray(flow.days) ? flow.days : [];
+    var locked = Array.isArray(data.lockedDecisions) ? data.lockedDecisions : [];
+    var foodHits = Array.isArray(data.foodHits) ? data.foodHits : [];
+    var traps = Array.isArray(data.trapsToSkip) ? data.trapsToSkip : [];
+    var heroPhoto = data.heroPhoto || {};
+
+    var destTitle = data.title || cfg.label;
+    var flightsUrl = 'travel.html?dest=' + encodeURIComponent(cfg.travelId);
+
+    document.title = destTitle + ' Itinerary · 2027 Travel Guide';
+
+    var footerMeta = document.getElementById('footer-meta');
+    if (footerMeta) {
+      footerMeta.textContent = destTitle + ' \u00b7 ' + (isFinal ? 'Finalized Custom Itinerary' : 'Draft Sample Itinerary') + ' \u00b7 ' + days.length + ' Days.';
+    }
+
+    var statusHtml = isFinal
+      ? '<span class="status-badge is-finalized">&check; Finalized Custom Itinerary</span>'
+      : '<span class="status-badge is-draft">Draft Sample Itinerary</span>';
+
+    /* 1. Compact Hero */
+    var heroHtml = (
+      '<section class="itin-hero" aria-labelledby="itin-title">' +
+        (heroPhoto.src
+          ? '<div class="itin-hero-media"><img src="' + esc(heroPhoto.src) + '" alt="' + esc(heroPhoto.alt || destTitle) + '" width="1600" height="900" fetchpriority="high"></div>'
+          : '') +
+        '<div class="itin-hero-scrim" aria-hidden="true"></div>' +
+        '<div class="itin-hero-inner">' +
+          '<div class="itin-hero-top">' +
+            statusHtml +
+            (data.eyebrow ? '<span class="itin-hero-eyebrow">' + esc(data.eyebrow) + '</span>' : '') +
+          '</div>' +
+          '<h1 class="itin-hero-title" id="itin-title">' + esc(destTitle) + ' Itinerary</h1>' +
+          '<div class="itin-hero-actions">' +
+            '<a class="btn btn-primary" href="' + esc(cfg.optionsUrl) + '">Explore Options &amp; Photos &rarr;</a>' +
+            '<a class="btn btn-hero-secondary" href="' + esc(flightsUrl) + '">Flights &amp; Points &rarr;</a>' +
+          '</div>' +
+        '</div>' +
+        (heroPhoto.credit ? '<div class="itin-hero-credit">Photo: ' + esc(heroPhoto.credit) + '</div>' : '') +
+      '</section>'
+    );
+
+    /* 2. Locked-In Choices (when present) */
+    var lockedHtml = '';
+    if (locked.length > 0) {
+      lockedHtml = (
+        '<section class="itin-section" aria-labelledby="locked-heading">' +
+          '<div class="itin-section-head">' +
+            '<div>' +
+              '<p class="itin-kicker">Confirmed Decisions</p>' +
+              '<h2 class="itin-section-title" id="locked-heading">Locked-In Choices</h2>' +
+            '</div>' +
+            '<span class="itin-meta-pill">' + locked.length + ' Locked</span>' +
+          '</div>' +
+          '<dl class="locked-grid">' +
+            locked.map(function (item) {
+              return (
+                '<div class="locked-item">' +
+                  '<dt>' + esc(item.label) + '</dt>' +
+                  '<dd>' + esc(item.value) + '</dd>' +
+                '</div>'
+              );
+            }).join('') +
+          '</dl>' +
+        '</section>'
+      );
+    }
+
+    /* 3. Overview & Realistic Budget */
+    var overviewHtml = '';
+    if (flow.title || flow.note) {
+      overviewHtml = (
+        '<section class="itin-section" aria-labelledby="overview-heading">' +
+          '<div class="itin-section-head">' +
+            '<div>' +
+              '<p class="itin-kicker">Route &amp; Budget Summary</p>' +
+              '<h2 class="itin-section-title" id="overview-heading">Overview &amp; Realistic Budget</h2>' +
+            '</div>' +
+          '</div>' +
+          '<div class="overview-card">' +
+            (flow.title ? '<h3 class="overview-title">' + esc(flow.title) + '</h3>' : '') +
+            (flow.note ? '<div class="overview-segments">' + formatOverviewNote(flow.note) + '</div>' : '') +
+          '</div>' +
+        '</section>'
+      );
+    }
+
+    /* 4. Day-by-Day Schedule */
+    var scheduleHtml = '';
+    if (days.length > 0) {
+      scheduleHtml = (
+        '<section class="itin-section' + (isFinal ? ' is-finalized-flow' : '') + '" aria-labelledby="schedule-heading">' +
+          '<div class="itin-section-head">' +
+            '<div>' +
+              '<p class="itin-kicker">Step by Step</p>' +
+              '<h2 class="itin-section-title" id="schedule-heading">Day-by-Day Schedule</h2>' +
+            '</div>' +
+            '<span class="itin-meta-pill">' + days.length + ' Days</span>' +
+          '</div>' +
+          '<ol class="day-list">' +
+            days.map(function (step) {
+              return (
+                '<li class="day-card">' +
+                  '<div class="day-card-head">' +
+                    '<span class="day-pill">' + esc(step.day) + '</span>' +
+                    '<h3 class="day-title">' + esc(step.title) + '</h3>' +
+                  '</div>' +
+                  '<p class="day-detail">' + esc(step.detail) + '</p>' +
+                '</li>'
+              );
+            }).join('') +
+          '</ol>' +
+        '</section>'
+      );
+    }
+
+    /* 5. Collapsed Drawers: Curated Food Hits & Traps to Skip */
+    var foodDrawerHtml = '';
+    if (foodHits.length > 0) {
+      foodDrawerHtml = (
+        '<details class="itin-drawer">' +
+          '<summary>' +
+            '<span class="drawer-summary-left">' +
+              '<span class="drawer-title">Curated Food Hits</span>' +
+              '<span class="drawer-count">' + foodHits.length + ' Picks</span>' +
+            '</span>' +
+            ICON_CHEVRON +
+          '</summary>' +
+          '<div class="drawer-body">' +
+            foodHits.map(function (f) {
+              return (
+                '<article class="drawer-card">' +
+                  '<h3 class="drawer-card-title">' + esc(f.dish) + '</h3>' +
+                  (f.where ? '<p class="drawer-card-meta">' + esc(f.where) + '</p>' : '') +
+                  (f.note ? '<p class="drawer-card-note">' + esc(f.note) + '</p>' : '') +
+                '</article>'
+              );
+            }).join('') +
+          '</div>' +
+        '</details>'
+      );
+    }
+
+    var trapsDrawerHtml = '';
+    if (traps.length > 0) {
+      trapsDrawerHtml = (
+        '<details class="itin-drawer">' +
+          '<summary>' +
+            '<span class="drawer-summary-left">' +
+              '<span class="drawer-title">Traps to Skip &amp; Smarter Swaps</span>' +
+              '<span class="drawer-count">' + traps.length + ' Watch-Outs</span>' +
+            '</span>' +
+            ICON_CHEVRON +
+          '</summary>' +
+          '<div class="drawer-body">' +
+            traps.map(function (t) {
+              return (
+                '<article class="drawer-card">' +
+                  '<h3 class="drawer-card-trap">Skip: ' + esc(t.trap) + '</h3>' +
+                  (t.swap ? '<p class="drawer-card-swap">Instead: ' + esc(t.swap) + '</p>' : '') +
+                  (t.why ? '<p class="drawer-card-note">' + esc(t.why) + '</p>' : '') +
+                '</article>'
+              );
+            }).join('') +
+          '</div>' +
+        '</details>'
+      );
+    }
+
+    var drawersHtml = (foodDrawerHtml || trapsDrawerHtml)
+      ? '<section class="drawers-stack" aria-label="Food hits and traps to skip">' + foodDrawerHtml + trapsDrawerHtml + '</section>'
+      : '';
+
+    root.innerHTML = (
+      heroHtml +
+      '<div class="itin-shell">' +
+        lockedHtml +
+        overviewHtml +
+        scheduleHtml +
+        drawersHtml +
+      '</div>'
+    );
+  }
+
+  function renderError(slug, err) {
+    var root = document.getElementById('itinerary-root');
+    if (!root) return;
+    var cfg = DEST_CONFIG[slug] || DEST_CONFIG.japan;
+    var msg = err && err.message ? err.message : 'Unable to fetch itinerary JSON.';
+    root.innerHTML = (
+      '<div class="itin-shell">' +
+        '<div class="itin-status-card">' +
+          '<h2>Could not load ' + esc(cfg.label) + ' itinerary</h2>' +
+          '<p>' + esc(msg) + '</p>' +
+          '<a class="btn btn-primary" href="travel.html">&larr; Back to Travel Guide</a>' +
+        '</div>' +
+      '</div>'
+    );
+  }
+
+  function loadDestination(slug, pushHistory) {
+    var resolved = resolveSlug(slug);
+    activeSlug = resolved;
+    syncActiveTab(resolved);
+
+    if (pushHistory && window.history && typeof window.history.pushState === 'function') {
+      try {
+        var nextUrl = 'itinerary.html?dest=' + encodeURIComponent(resolved);
+        window.history.pushState({ dest: resolved }, '', nextUrl);
+      } catch (e) {}
+    }
+
+    if (cache[resolved]) {
+      renderItinerary(resolved, cache[resolved]);
+      window.scrollTo({ top: 0, behavior: 'auto' });
+      return;
+    }
+
+    var cfg = DEST_CONFIG[resolved];
+    var root = document.getElementById('itinerary-root');
+    if (root) {
+      root.innerHTML = (
+        '<div class="itin-shell">' +
+          '<div class="itin-status-card">' +
+            '<h2>Loading ' + esc(cfg.label) + ' Itinerary&hellip;</h2>' +
+            '<p>Fetching locked-in choices, realistic budget notes, and day-by-day schedule.</p>' +
+          '</div>' +
+        '</div>'
+      );
+    }
+
+    fetch(cfg.jsonUrl)
+      .then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        cache[resolved] = data;
+        if (activeSlug !== resolved) return;
+        renderItinerary(resolved, data);
+        window.scrollTo({ top: 0, behavior: 'auto' });
+      })
+      .catch(function (err) {
+        if (activeSlug !== resolved) return;
+        renderError(resolved, err);
+      });
+  }
+
+  function initNavigation() {
+    var tabs = document.getElementById('itin-tabs');
+    if (tabs) {
+      tabs.addEventListener('click', function (e) {
+        var link = e.target.closest('a[data-dest]');
+        if (!link || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+        e.preventDefault();
+        var targetSlug = link.getAttribute('data-dest');
+        if (targetSlug === activeSlug) return;
+        loadDestination(targetSlug, true);
+      });
+    }
+
+    window.addEventListener('popstate', function () {
+      var params = new URLSearchParams(window.location.search);
+      loadDestination(params.get('dest') || 'japan', false);
+    });
+
+    var printBtn = document.getElementById('print-itin-btn');
+    if (printBtn) {
+      printBtn.addEventListener('click', function () {
+        window.print();
+      });
+    }
+  }
+
+  function bootstrap() {
+    initThemeToggle();
+    initNavigation();
+    var params = new URLSearchParams(window.location.search);
+    loadDestination(params.get('dest') || 'japan', false);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', bootstrap);
+  } else {
+    bootstrap();
+  }
+})();

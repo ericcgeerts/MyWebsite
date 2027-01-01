@@ -9,7 +9,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
   <title>2027 Travel Guide | Eric Connelly</title>
-  <meta name="description" content="Ultra-minimal 2027 travel hub from DC local airports (IAD/DCA/BWI) for 2 adults — 4 top finalists with live Flights &amp; Itinerary modals and 1-click access to visual options.">
+  <meta name="description" content="Minimalist 2027 travel hub from DC local airports (IAD/DCA/BWI) for 2 adults — Top 2 finalists (Japan &amp; Hawaii) with crisp flight summaries and 1-click access to full itineraries &amp; options.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500;1,6..72,600&display=swap" rel="stylesheet">
@@ -24,8 +24,8 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="travel/styles.css?v=8">
-  <script defer src="travel/app.js?v=12"></script>
+  <link rel="stylesheet" href="travel/styles.css?v=9">
+  <script defer src="travel/app.js?v=13"></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -39,8 +39,9 @@
       </div>
       <div class="topbar-right">
         <div class="view-tabs" role="tablist" aria-label="Destination scope">
-          <button type="button" role="tab" id="view-tab-top4" class="view-tab is-active" data-view-mode="top4" aria-selected="true">Top 4</button>
-          <button type="button" role="tab" id="view-tab-all" class="view-tab" data-view-mode="expanded" aria-selected="false">Expanded (All 9)</button>
+          <button type="button" role="tab" id="view-tab-top2" class="view-tab is-active" data-view-mode="top2" aria-selected="true">Top 2</button>
+          <button type="button" role="tab" id="view-tab-top4" class="view-tab" data-view-mode="top4" aria-selected="false">Top 4</button>
+          <button type="button" role="tab" id="view-tab-all" class="view-tab" data-view-mode="expanded" aria-selected="false">All 9</button>
         </div>
         <button type="button" id="theme-toggle" class="icon-btn" aria-label="Switch color theme" title="Toggle light / dark theme"></button>
       </div>
@@ -55,11 +56,11 @@
       <div class="hero-scrim" aria-hidden="true"></div>
       <div class="hero-inner">
         <h1 class="hero-title" id="hero-title">2027 Travel Guide</h1>
-        <p class="hero-subtitle" id="hero-subtitle">4 Finalists &middot; Click any tile for Flights &amp; Itinerary &middot; One more click for Options</p>
+        <p class="hero-subtitle" id="hero-subtitle">2 Top Finalists &middot; Click a tile for Flights &amp; Essentials &middot; Full Itinerary &amp; Options in 1 click</p>
         <div class="hero-stats" id="hero-stats">
           <div class="hero-stat">
-            <strong class="stat-val" id="hero-stat-count">4 Top Finalists</strong>
-            <span class="stat-label" id="hero-stat-label">Priority Shortlist</span>
+            <strong class="stat-val" id="hero-stat-count">2 Top Finalists</strong>
+            <span class="stat-label" id="hero-stat-label">Japan &amp; Hawaii</span>
           </div>
           <div class="hero-stat">
             <strong class="stat-val">IAD / DCA / BWI</strong>
@@ -155,11 +156,14 @@
           </div>
         </div>
 
-        <div id="dest-grid" class="dest-grid is-top4" aria-live="polite"></div>
+        <div id="dest-grid" class="dest-grid is-top2" aria-live="polite"></div>
 
         <div id="expand-banner" class="expand-banner">
-          <span>Showing your <strong>Top 4</strong> (Japan, Hawaii, South Korea, Netherlands &amp; Paris).</span>
-          <button type="button" id="expand-to-all-btn" class="btn btn-ghost btn-sm">Switch to Expanded View (All 9) &rarr;</button>
+          <span id="expand-banner-text">Showing your <strong>Top 2</strong> (Japan &amp; Hawaii).</span>
+          <div class="expand-banner-actions">
+            <button type="button" id="expand-to-top4-btn" class="btn btn-ghost btn-sm">Switch to Top 4 &rarr;</button>
+            <button type="button" id="expand-to-all-btn" class="btn btn-ghost btn-sm">View All 9 &rarr;</button>
+          </div>
         </div>
       </div>
     </section>
@@ -186,7 +190,7 @@
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <p id="footer-meta">2027 Travel Guide &middot; 4 Top Finalists (9 All) &middot; Live Seats.aero Pro verified Jan 1, 2027 &middot; IAD / DCA / BWI.</p>
+      <p id="footer-meta">2027 Travel Guide &middot; Top 2 Finalists (Japan &amp; Hawaii) &middot; Live Seats.aero Pro verified Jan 1, 2027 &middot; IAD / DCA / BWI.</p>
       <div class="footer-actions">
         <a href="/" class="btn btn-ghost btn-sm">&larr; ericconnelly.me</a>
         <button type="button" id="print-guide-btn" class="btn btn-ghost btn-sm">Print Guide</button>

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   2027 Travel Guide — v8 Ultra-Minimal 4-Tile Hub + Flights & Itinerary Modal
+   2027 Travel Guide — v9 Minimalist Top 2 Hub + De-Bloated Flights Modal
    Matches ericconnelly.me warm paper & charcoal dark editorial design DNA
    ========================================================================== */
 
@@ -1003,6 +1003,7 @@ code {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
+  .dest-grid.is-top2,
   .dest-grid.is-top4 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 28px;
@@ -1022,6 +1023,13 @@ code {
   gap: 8px 16px;
   font-size: 13.5px;
   color: var(--sub);
+}
+
+.expand-banner-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
 }
 
 .expand-banner strong {
@@ -1517,8 +1525,8 @@ code {
 
 .modal-sheet {
   position: relative;
-  width: min(100%, 980px);
-  max-height: min(92dvh, 960px);
+  width: min(100%, 860px);
+  max-height: min(92dvh, 940px);
   overflow-y: auto;
   background: var(--card);
   color: var(--ink);
@@ -1649,14 +1657,14 @@ code {
   background: var(--line);
 }
 
-/* Prominent Top Action Strip right below Modal Hero */
+/* Prominent Top Action Bar (Single Row, Zero Bottom Duplication) */
 .modal-action-strip {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 10px 14px;
-  padding: 13px clamp(18px, 3vw, 32px);
+  padding: 13px clamp(18px, 3vw, 28px);
   background: var(--band);
   border-bottom: 1px solid var(--line);
 }
@@ -1669,15 +1677,15 @@ code {
   gap: 8px;
 }
 
-.modal-options-cta {
-  box-shadow: 0 2px 8px color-mix(in srgb, var(--cobalt) 25%, transparent);
+.modal-itinerary-cta {
+  box-shadow: 0 2px 8px color-mix(in srgb, var(--cobalt) 24%, transparent);
 }
 
 .modal-body {
-  padding: clamp(20px, 3vw, 32px);
+  padding: clamp(18px, 2.8vw, 28px);
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 18px;
 }
 
 .modal-body > h2,
@@ -1689,58 +1697,124 @@ code {
   line-height: 1.18;
 }
 
-.modal-part-head {
+/* Block 2 — Best Flights & Points Summary Bar + Compact Live Cards */
+.flights-summary-bar {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 18px;
+  padding: 13px 16px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line);
+  background: var(--card);
+  font-variant-numeric: tabular-nums;
+}
+
+.flights-summary-col {
   display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 6px 12px;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
 }
 
-.modal-part-divider {
-  margin-top: 6px;
-  padding-top: 22px;
-  border-top: 1px solid var(--line-strong);
+.flights-summary-col + .flights-summary-col {
+  padding-left: 16px;
+  border-left: 1px solid var(--line);
 }
 
-.modal-part-kicker {
-  display: inline-flex;
-  align-items: center;
-  padding: 2px 8px;
-  border-radius: var(--radius-pill);
-  background: var(--cobalt-soft);
-  color: var(--cobalt);
+.flights-summary-kicker {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--faint);
+}
+
+.flights-summary-val {
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--ink);
+}
+
+/* Block 3 — Essential Practicals (Compact 3-Column Strip) */
+.practicals-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.practical-card {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 14px 16px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--line);
+  background: var(--bg);
+  min-width: 0;
+}
+
+.practical-kicker {
+  margin: 0;
   font-size: 10.5px;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+  color: var(--cobalt);
 }
 
-.modal-part-head h3 {
+.practical-main {
   margin: 0;
-  font-family: var(--serif);
-  font-size: clamp(1.35rem, 2.2vw, 1.65rem);
-  font-weight: 500;
-  line-height: 1.18;
-  letter-spacing: -0.015em;
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1.4;
   color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.practical-sub {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--sub);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 720px) {
+  .flights-summary-bar {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .flights-summary-col + .flights-summary-col {
+    padding-left: 0;
+    padding-top: 10px;
+    border-left: 0;
+    border-top: 1px solid var(--line);
+  }
+
+  .practicals-strip {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
 }
 
 /* Live Seats.aero Pro 2027 Verified Dates */
 .live-seats-panel {
-  padding: 18px 20px;
+  padding: 16px 18px;
   border-radius: var(--radius-md);
-  border: 1px solid color-mix(in srgb, var(--emerald) 38%, var(--line));
+  border: 1px solid color-mix(in srgb, var(--emerald) 34%, var(--line));
   border-left: 4px solid var(--emerald);
-  background: color-mix(in srgb, var(--emerald-soft) 62%, var(--bg));
+  background: color-mix(in srgb, var(--emerald-soft) 52%, var(--bg));
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 12px;
 }
 
 .live-seats-panel.is-check-direct {
-  border-color: color-mix(in srgb, var(--amber) 38%, var(--line));
+  border-color: color-mix(in srgb, var(--amber) 36%, var(--line));
   border-left-color: var(--amber);
-  background: color-mix(in srgb, var(--amber-soft) 55%, var(--bg));
+  background: color-mix(in srgb, var(--amber-soft) 48%, var(--bg));
 }
 
 .live-seats-header {
@@ -1748,7 +1822,7 @@ code {
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 8px 14px;
+  gap: 6px 14px;
 }
 
 .live-seats-title {
@@ -1756,7 +1830,7 @@ code {
   align-items: center;
   gap: 8px;
   margin: 0;
-  font-size: 12px;
+  font-size: 11.5px;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -1776,10 +1850,8 @@ code {
 
 .live-seats-callout {
   margin: 0;
-  font-family: var(--serif);
-  font-size: 1.16rem;
-  font-weight: 500;
-  line-height: 1.3;
+  font-size: 13.5px;
+  line-height: 1.48;
   color: var(--ink);
 }
 
@@ -1790,13 +1862,13 @@ code {
 }
 
 .live-trip-card {
-  padding: 14px 16px;
+  padding: 12px 14px;
   border-radius: var(--radius-sm);
   border: 1px solid var(--line);
   background: var(--card);
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
 }
 
 .live-trip-head {
@@ -1808,7 +1880,7 @@ code {
 }
 
 .live-trip-label {
-  font-size: 14px;
+  font-size: 13.5px;
   font-weight: 600;
   color: var(--ink);
 }
@@ -1819,20 +1891,20 @@ code {
   gap: 8px;
 }
 
-@media (min-width: 680px) {
+@media (min-width: 660px) {
   .live-trip-legs {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px;
+    gap: 10px;
   }
 }
 
 .live-leg {
-  padding: 9px 11px;
+  padding: 8px 10px;
   border-radius: 8px;
   background: var(--bg);
   border: 1px solid var(--line);
   font-size: 12.5px;
-  line-height: 1.48;
+  line-height: 1.44;
   color: var(--ink);
   font-variant-numeric: tabular-nums;
 }
@@ -1851,8 +1923,8 @@ code {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 8px 16px;
-  padding-top: 8px;
+  gap: 6px 16px;
+  padding-top: 7px;
   border-top: 1px dashed var(--line);
   font-size: 12.5px;
   color: var(--sub);
@@ -1866,378 +1938,16 @@ code {
 .live-trip-notes {
   margin: 0;
   font-size: 12.5px;
-  line-height: 1.48;
-  color: var(--sub);
-}
-
-/* 2027 Trip Blueprint Summary Panel */
-.blueprint-panel {
-  padding: 18px 20px;
-  border-radius: var(--radius-md);
-  border: 1px solid color-mix(in srgb, var(--cobalt) 30%, var(--line));
-  border-left: 4px solid var(--cobalt);
-  background: color-mix(in srgb, var(--cobalt-soft) 38%, var(--bg));
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.blueprint-header {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px 12px;
-}
-
-.blueprint-title {
-  margin: 0;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--cobalt);
-}
-
-.blueprint-kicker {
-  font-size: 11.5px;
-  font-weight: 500;
-  color: var(--sub);
-}
-
-.blueprint-list {
-  margin: 0;
-  padding: 0;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-sm);
-  background: var(--card);
-  overflow: hidden;
-}
-
-.blueprint-row {
-  display: grid;
-  grid-template-columns: 168px minmax(0, 1fr);
-  gap: 6px 16px;
-  align-items: baseline;
-  padding: 10px 14px;
-  border-bottom: 1px solid var(--line);
-}
-
-.blueprint-row:last-child {
-  border-bottom: 0;
-}
-
-.blueprint-label {
-  margin: 0;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--sub);
-}
-
-.blueprint-val {
-  margin: 0;
-  font-size: 13px;
-  line-height: 1.5;
-  color: var(--ink);
-  font-variant-numeric: tabular-nums;
-  overflow-wrap: anywhere;
-}
-
-/* Section B — Dynamic Saved Itinerary (Locked Decisions + Day-by-Day Flow) */
-.itinerary-loading {
-  padding: 18px 20px;
-  border: 1px dashed var(--line-strong);
-  border-radius: var(--radius-md);
-  background: var(--bg);
-  font-size: 13.5px;
-  color: var(--sub);
-  text-align: center;
-}
-
-.itinerary-panel {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-
-.locked-decisions-box {
-  padding: 16px 18px;
-  border-radius: var(--radius-md);
-  border: 1px solid color-mix(in srgb, var(--emerald) 34%, var(--line));
-  border-left: 4px solid var(--emerald);
-  background: color-mix(in srgb, var(--emerald-soft) 45%, var(--bg));
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.locked-decisions-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-}
-
-.locked-decisions-head h4 {
-  margin: 0;
-  font-size: 11.5px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--emerald);
-}
-
-.locked-decisions-grid {
-  margin: 0;
-  padding: 0;
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 8px;
-}
-
-@media (min-width: 680px) {
-  .locked-decisions-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 10px;
-  }
-}
-
-.locked-decision-item {
-  padding: 10px 12px;
-  border-radius: var(--radius-sm);
-  border: 1px solid var(--line);
-  background: var(--card);
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-}
-
-.locked-decision-item dt {
-  margin: 0;
-  font-size: 10.5px;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--faint);
-}
-
-.locked-decision-item dd {
-  margin: 0;
-  font-size: 13px;
   line-height: 1.45;
-  color: var(--ink);
-  font-variant-numeric: tabular-nums;
-}
-
-.itinerary-days-wrap {
-  padding: 18px 20px;
-  border-radius: var(--radius-md);
-  border: 1px solid var(--line);
-  background: var(--bg);
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-}
-
-.itinerary-panel.is-finalized .itinerary-days-wrap {
-  border-color: color-mix(in srgb, var(--emerald) 30%, var(--line));
-}
-
-.itinerary-head {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-.itinerary-head-top {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-}
-
-.itinerary-status-badge {
-  white-space: normal;
-}
-
-.itinerary-status-link {
-  text-decoration: none;
-}
-
-.itinerary-status-link:hover {
-  text-decoration: underline;
-}
-
-.itinerary-day-count {
-  font-size: 12px;
-  font-weight: 600;
-  color: var(--faint);
-  font-variant-numeric: tabular-nums;
-}
-
-.itinerary-title {
-  margin: 2px 0 0;
-  font-family: var(--serif);
-  font-size: 1.24rem;
-  font-weight: 500;
-  line-height: 1.22;
-  color: var(--ink);
-}
-
-.itinerary-note {
-  margin: 0;
-  font-size: 13px;
-  line-height: 1.52;
   color: var(--sub);
 }
 
-.itinerary-days {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.itinerary-day {
-  padding: 13px 15px;
-  border-radius: var(--radius-sm);
-  border: 1px solid var(--line);
-  background: var(--card);
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-.itinerary-day-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 6px 10px;
-}
-
-.itinerary-day-pill {
-  display: inline-flex;
-  align-items: center;
-  padding: 2px 8px;
-  border-radius: var(--radius-pill);
-  background: var(--cobalt-soft);
-  color: var(--cobalt);
-  font-family: var(--mono);
-  font-size: 11px;
-  font-weight: 700;
-  white-space: nowrap;
-  flex-shrink: 0;
-}
-
-.itinerary-panel.is-finalized .itinerary-day-pill {
-  background: var(--emerald-soft);
-  color: var(--emerald);
-}
-
-.itinerary-day-title {
-  margin: 0;
-  font-family: var(--serif);
-  font-size: 1.06rem;
-  font-weight: 500;
-  line-height: 1.25;
-  color: var(--ink);
-}
-
-.itinerary-day-detail {
-  margin: 0;
-  font-size: 13px;
-  line-height: 1.55;
-  color: var(--sub);
-}
-
-.itinerary-cta-bar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px 18px;
-  padding: 16px 18px;
-  border-radius: var(--radius-md);
-  border: 1px solid color-mix(in srgb, var(--cobalt) 32%, var(--line));
-  background: color-mix(in srgb, var(--cobalt-soft) 45%, var(--card));
-}
-
-.itinerary-cta-copy {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  min-width: 0;
-  flex: 1 1 240px;
-}
-
-.itinerary-cta-copy strong {
-  font-size: 14px;
-  font-weight: 600;
-  color: var(--ink);
-}
-
-.itinerary-cta-copy span {
-  font-size: 12.5px;
-  color: var(--sub);
-}
-
-@media (max-width: 620px) {
-  .blueprint-panel,
-  .itinerary-days-wrap,
-  .locked-decisions-box,
-  .itinerary-cta-bar {
-    padding: 14px;
-  }
-
-  .blueprint-row {
-    grid-template-columns: 1fr;
-    gap: 3px;
-    padding: 10px 12px;
-  }
-
-  .itinerary-cta-bar .btn {
-    width: 100%;
-    white-space: normal;
-    text-align: center;
-    padding-block: 10px;
-  }
-}
-
-/* Modal Section Grids & Info Boxes */
-.modal-section-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px 12px;
-  margin-bottom: 10px;
-}
-
-.modal-section-head h3 {
-  margin: 0;
-  font-family: var(--serif);
-  font-size: 1.2rem;
-  font-weight: 500;
-  color: var(--ink);
-}
-
-.modal-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
-  gap: 14px;
-}
-
+/* Modal Info Boxes, Watch-Outs & Seasonality */
 .info-box {
   display: flex;
   flex-direction: column;
   gap: 8px;
-  padding: 16px 18px;
+  padding: 15px 17px;
   border: 1px solid var(--line);
   border-radius: var(--radius-md);
   background: var(--bg);
@@ -2260,80 +1970,20 @@ code {
   color: var(--ink);
 }
 
-.info-box small {
-  font-size: 12.5px;
-  line-height: 1.45;
-  color: var(--sub);
-}
-
-.info-box-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 6px 10px;
-}
-
-.info-box-big {
-  font-family: var(--serif);
-  font-size: 1.45rem;
-  font-weight: 500;
-  line-height: 1.15;
-  color: var(--ink);
-  font-variant-numeric: tabular-nums;
-}
-
-.path-list {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  counter-reset: transfer-step;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.path-list li {
-  counter-increment: transfer-step;
-  position: relative;
-  padding-left: 30px;
-  font-size: 13.5px;
-  line-height: 1.55;
-  color: var(--ink);
-}
-
-.path-list li::before {
-  content: counter(transfer-step);
-  position: absolute;
-  left: 0;
-  top: 2px;
-  width: 21px;
-  height: 21px;
-  border-radius: 50%;
-  background: var(--cobalt-soft);
-  color: var(--cobalt);
-  font-size: 11px;
-  font-weight: 700;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font-variant-numeric: tabular-nums;
-}
-
 .watchout-list {
   margin: 0;
   padding: 0;
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 9px;
+  gap: 8px;
 }
 
 .watchout-list li {
   position: relative;
-  padding-left: 18px;
-  font-size: 13.5px;
-  line-height: 1.55;
+  padding-left: 16px;
+  font-size: 13px;
+  line-height: 1.5;
   color: var(--ink);
 }
 
@@ -2341,11 +1991,28 @@ code {
   content: "";
   position: absolute;
   left: 2px;
-  top: 8px;
+  top: 7px;
   width: 6px;
   height: 6px;
   border-radius: 2px;
   background: var(--crimson);
+}
+
+.modal-utility-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.modal-utility-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
 }
 
 .month-strip {
@@ -2765,7 +2432,7 @@ code {
     width: 100%;
   }
 
-  .modal-options-cta {
+  .modal-itinerary-cta {
     flex: 1 1 auto;
     white-space: normal;
     text-align: center;
