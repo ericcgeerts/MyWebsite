@@ -6,19 +6,20 @@
   var ICON_SUN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>';
   var ICON_MOON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>';
   var ICON_CHEVRON = '<svg class="drawer-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>';
+  var ICON_ZOOM = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>';
 
   var DEST_CONFIG = {
     japan: {
       slug: 'japan',
       label: 'Japan',
-      jsonUrl: 'explore/japan.json?v=6',
+      jsonUrl: 'explore/japan.json?v=7',
       optionsUrl: 'japan.html',
       travelId: 'japan'
     },
     hawaii: {
       slug: 'hawaii',
       label: 'Hawaii',
-      jsonUrl: 'explore/hawaii.json?v=5',
+      jsonUrl: 'explore/hawaii.json?v=6',
       optionsUrl: 'hawaii.html',
       travelId: 'hawaii'
     },
@@ -53,6 +54,7 @@
 
   var cache = Object.create(null);
   var activeSlug = 'japan';
+  var lightboxTrigger = null;
 
   function esc(str) {
     return String(str == null ? '' : str)
@@ -101,14 +103,78 @@
     });
   }
 
+  /* ── Lightbox Zoom Modal ─────────────────────────────────── */
+
+  function ensureLightbox() {
+    var existing = document.getElementById('itin-lightbox');
+    if (existing) return existing;
+
+    var el = document.createElement('div');
+    el.id = 'itin-lightbox';
+    el.className = 'itin-lightbox';
+    el.setAttribute('role', 'dialog');
+    el.setAttribute('aria-modal', 'true');
+    el.setAttribute('aria-labelledby', 'itin-lightbox-title');
+    el.hidden = true;
+    el.innerHTML = (
+      '<div class="itin-lightbox-dialog">' +
+        '<button type="button" class="itin-lightbox-close" aria-label="Close photo">&times;</button>' +
+        '<div class="itin-lightbox-media"><img id="itin-lightbox-img" src="" alt=""></div>' +
+        '<div class="itin-lightbox-caption">' +
+          '<h3 id="itin-lightbox-title" class="itin-lightbox-title"></h3>' +
+          '<span id="itin-lightbox-meta" class="itin-lightbox-meta"></span>' +
+        '</div>' +
+      '</div>'
+    );
+
+    el.addEventListener('click', function (e) {
+      if (e.target === el || e.target.closest('.itin-lightbox-close')) {
+        closeLightbox();
+      }
+    });
+
+    document.body.appendChild(el);
+    return el;
+  }
+
+  function openLightbox(src, alt, title, meta, triggerEl) {
+    var box = ensureLightbox();
+    var img = document.getElementById('itin-lightbox-img');
+    var titleEl = document.getElementById('itin-lightbox-title');
+    var metaEl = document.getElementById('itin-lightbox-meta');
+    if (img) {
+      img.src = src;
+      img.alt = alt || title || 'Day photo';
+    }
+    if (titleEl) titleEl.textContent = title || '';
+    if (metaEl) metaEl.textContent = meta || '';
+
+    lightboxTrigger = triggerEl || null;
+    box.hidden = false;
+    document.body.style.overflow = 'hidden';
+
+    var closeBtn = box.querySelector('.itin-lightbox-close');
+    if (closeBtn) closeBtn.focus();
+  }
+
+  function closeLightbox() {
+    var box = document.getElementById('itin-lightbox');
+    if (!box || box.hidden) return;
+    box.hidden = true;
+    document.body.style.overflow = '';
+    if (lightboxTrigger && typeof lightboxTrigger.focus === 'function') {
+      lightboxTrigger.focus();
+    }
+    lightboxTrigger = null;
+  }
+
   /* ── Formatting Helpers ──────────────────────────────────── */
 
   function formatOverviewNote(note) {
     var raw = String(note || '').trim();
     if (!raw) return '';
 
-    /* Split cleanly on known labeled sections without altering the underlying text */
-    var splitPattern = /(?=\b(?:Rail Fix:|Honest Audited 2-Adult Budget|Budget(?:\s+Note)?:|Transit(?:\s+Note)?:|Logistics:))/g;
+    var splitPattern = /(?=\b(?:Rail Fix:|Honest Audited 2-Adult Budget|Budget(?:\s+Note)?:|Transit(?:\s+Note)?:|Logistics:|Hotel Shortlist:|Essential Rules:|Public-Safe))/g;
     var parts = raw.split(splitPattern).map(function (s) { return s.trim(); }).filter(Boolean);
     if (parts.length === 0) parts = [raw];
 
@@ -121,6 +187,140 @@
       }
       return '<p class="overview-seg">' + esc(seg) + '</p>';
     }).join('');
+  }
+
+  function normalizeBulletLabel(rawLabel) {
+    var s = String(rawLabel || '').trim();
+    if (!s) return '';
+    if (/^sit-down\s+dinner/i.test(s) || /^early\s+dinner/i.test(s) || /^dinner/i.test(s)) return 'Dinner';
+    if (/^sit-down\s+lunch/i.test(s) || /^lunch/i.test(s)) return 'Lunch';
+    if (/^morning|^early\s+morning|^late\s+morning|^dawn/i.test(s)) return 'Morning';
+    if (/^afternoon|^early\s+afternoon|^late\s+afternoon|^midday/i.test(s)) return 'Afternoon';
+    if (/^evening|^sunset|^night|^after\s+dusk|^golden\s+hour|^optional\s+nightcap/i.test(s)) return 'Evening';
+    if (/^tip|^note|^logistics|^critical|^playbook/i.test(s)) return 'Tip';
+    return s.length <= 16 ? s : '';
+  }
+
+  function splitDetailToBullets(detail) {
+    var text = String(detail || '').trim();
+    if (!text) return [];
+
+    /* Protect common abbreviations from false sentence splits */
+    var safe = text
+      .replace(/\b(St|Dr|Mr|Mrs|Ms|vs|approx|incl|excl|min|hrs|hr|Univ)\./gi, '$1\u0000')
+      .replace(/\b([ap])\.m\./gi, '$1\u0000m\u0000')
+      .replace(/\be\.g\./gi, 'e\u0000g\u0000');
+
+    var sentences = safe
+      .split(/(?<=[.!?])\s+(?=[A-Z0-9"'\u02bb(])/)
+      .map(function (s) { return s.replace(/\u0000/g, '.').trim(); })
+      .filter(Boolean);
+
+    if (sentences.length <= 1) {
+      return [{ label: '', text: text }];
+    }
+
+    /* Group into 3-4 clean bullets when there are more than 4 sentences */
+    var grouped = [];
+    if (sentences.length <= 4) {
+      grouped = sentences;
+    } else {
+      var targetCount = 4;
+      var perGroup = Math.ceil(sentences.length / targetCount);
+      for (var i = 0; i < sentences.length; i += perGroup) {
+        grouped.push(sentences.slice(i, i + perGroup).join(' '));
+      }
+    }
+
+    return grouped.map(function (chunk) {
+      var m = chunk.match(/^([A-Za-z0-9\s/&'#-]{2,42}?)(?:\s*\([^)]{2,44}\))?:\s+([\s\S]+)$/);
+      if (m) {
+        var norm = normalizeBulletLabel(m[1]);
+        if (norm) {
+          return { label: norm, text: m[2].trim() };
+        }
+      }
+      return { label: '', text: chunk };
+    });
+  }
+
+  function renderBullets(step) {
+    var bullets = Array.isArray(step.bullets) && step.bullets.length > 0
+      ? step.bullets
+      : splitDetailToBullets(step.detail);
+
+    if (!bullets.length) return '';
+
+    return (
+      '<ul class="day-bullets">' +
+        bullets.map(function (b) {
+          var label = b && b.label ? String(b.label).trim() : '';
+          var body = b && b.text ? String(b.text).trim() : '';
+          if (!body) return '';
+          var isTip = /^(tip|note|logistics)$/i.test(label);
+          if (label) {
+            return (
+              '<li class="day-bullet' + (isTip ? ' is-tip' : '') + '">' +
+                '<span class="bullet-label">' + esc(label) + '</span>' +
+                '<span class="bullet-text">' + esc(body) + '</span>' +
+              '</li>'
+            );
+          }
+          return (
+            '<li class="day-bullet is-unlabeled">' +
+              '<span class="bullet-dot" aria-hidden="true"></span>' +
+              '<span class="bullet-text">' + esc(body) + '</span>' +
+            '</li>'
+          );
+        }).join('') +
+      '</ul>'
+    );
+  }
+
+  function renderDayCard(step) {
+    var hasPhoto = Boolean(step && step.photo);
+    var dayLabel = step.day || '';
+    var titleText = step.title || '';
+    var baseText = step.base || '';
+    var photoAlt = step.photoAlt || (titleText ? (dayLabel + ' — ' + titleText) : 'Itinerary day photo');
+    var captionMeta = baseText ? (dayLabel + ' \u00b7 ' + baseText) : dayLabel;
+
+    var photoHtml = '';
+    if (hasPhoto) {
+      photoHtml = (
+        '<div class="day-photo-wrap">' +
+          '<button type="button" class="day-photo-btn"' +
+            ' data-lightbox-src="' + esc(step.photo) + '"' +
+            ' data-lightbox-alt="' + esc(photoAlt) + '"' +
+            ' data-lightbox-title="' + esc(titleText) + '"' +
+            ' data-lightbox-meta="' + esc(captionMeta) + '"' +
+            ' aria-label="Zoom photo for ' + esc(dayLabel + ' ' + titleText) + '">' +
+            '<img src="' + esc(step.photo) + '" alt="' + esc(photoAlt) + '" width="600" height="400" loading="lazy">' +
+            '<span class="day-photo-scrim" aria-hidden="true"></span>' +
+            (baseText ? '<span class="day-base-pill">' + esc(baseText) + '</span>' : '') +
+            '<span class="day-photo-zoom" aria-hidden="true">' + ICON_ZOOM + '</span>' +
+          '</button>' +
+        '</div>'
+      );
+    }
+
+    var bodyHtml = (
+      '<div class="day-body">' +
+        '<div class="day-card-head">' +
+          '<span class="day-pill">' + esc(dayLabel) + '</span>' +
+          (!hasPhoto && baseText ? '<span class="day-base-inline">' + esc(baseText) + '</span>' : '') +
+          '<h3 class="day-title">' + esc(titleText) + '</h3>' +
+        '</div>' +
+        renderBullets(step) +
+      '</div>'
+    );
+
+    return (
+      '<li class="day-card' + (hasPhoto ? ' has-photo' : '') + '">' +
+        photoHtml +
+        bodyHtml +
+      '</li>'
+    );
   }
 
   function syncActiveTab(slug) {
@@ -146,6 +346,7 @@
     var flow = data.sampleFlow || {};
     var isFinal = Boolean(flow.isFinalized);
     var days = Array.isArray(flow.days) ? flow.days : [];
+    var summaryBullets = Array.isArray(flow.summaryBullets) ? flow.summaryBullets : [];
     var locked = Array.isArray(data.lockedDecisions) ? data.lockedDecisions : [];
     var foodHits = Array.isArray(data.foodHits) ? data.foodHits : [];
     var traps = Array.isArray(data.trapsToSkip) ? data.trapsToSkip : [];
@@ -154,7 +355,7 @@
     var destTitle = data.title || cfg.label;
     var flightsUrl = 'travel.html?dest=' + encodeURIComponent(cfg.travelId);
 
-    document.title = destTitle + ' Itinerary · 2027 Travel Guide';
+    document.title = destTitle + ' Itinerary \u00b7 2027 Travel Guide';
 
     var footerMeta = document.getElementById('footer-meta');
     if (footerMeta) {
@@ -216,9 +417,27 @@
       );
     }
 
-    /* 3. Overview & Realistic Budget */
+    /* 3. Overview & Realistic Budget (2x2 Grid when summaryBullets exist) */
+    var overviewBodyHtml = '';
+    if (summaryBullets.length > 0) {
+      overviewBodyHtml = (
+        '<dl class="overview-grid">' +
+          summaryBullets.map(function (item) {
+            return (
+              '<div class="overview-tile">' +
+                '<dt>' + esc(item.label) + '</dt>' +
+                '<dd>' + esc(item.text) + '</dd>' +
+              '</div>'
+            );
+          }).join('') +
+        '</dl>'
+      );
+    } else if (flow.note) {
+      overviewBodyHtml = '<div class="overview-segments">' + formatOverviewNote(flow.note) + '</div>';
+    }
+
     var overviewHtml = '';
-    if (flow.title || flow.note) {
+    if (flow.title || overviewBodyHtml) {
       overviewHtml = (
         '<section class="itin-section" aria-labelledby="overview-heading">' +
           '<div class="itin-section-head">' +
@@ -229,13 +448,13 @@
           '</div>' +
           '<div class="overview-card">' +
             (flow.title ? '<h3 class="overview-title">' + esc(flow.title) + '</h3>' : '') +
-            (flow.note ? '<div class="overview-segments">' + formatOverviewNote(flow.note) + '</div>' : '') +
+            overviewBodyHtml +
           '</div>' +
         '</section>'
       );
     }
 
-    /* 4. Day-by-Day Schedule */
+    /* 4. Visual Day-by-Day Schedule */
     var scheduleHtml = '';
     if (days.length > 0) {
       scheduleHtml = (
@@ -248,17 +467,7 @@
             '<span class="itin-meta-pill">' + days.length + ' Days</span>' +
           '</div>' +
           '<ol class="day-list">' +
-            days.map(function (step) {
-              return (
-                '<li class="day-card">' +
-                  '<div class="day-card-head">' +
-                    '<span class="day-pill">' + esc(step.day) + '</span>' +
-                    '<h3 class="day-title">' + esc(step.title) + '</h3>' +
-                  '</div>' +
-                  '<p class="day-detail">' + esc(step.detail) + '</p>' +
-                '</li>'
-              );
-            }).join('') +
+            days.map(renderDayCard).join('') +
           '</ol>' +
         '</section>'
       );
@@ -409,7 +618,29 @@
       });
     }
 
+    var root = document.getElementById('itinerary-root');
+    if (root) {
+      root.addEventListener('click', function (e) {
+        var btn = e.target.closest('[data-lightbox-src]');
+        if (!btn) return;
+        openLightbox(
+          btn.getAttribute('data-lightbox-src'),
+          btn.getAttribute('data-lightbox-alt'),
+          btn.getAttribute('data-lightbox-title'),
+          btn.getAttribute('data-lightbox-meta'),
+          btn
+        );
+      });
+    }
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        closeLightbox();
+      }
+    });
+
     window.addEventListener('popstate', function () {
+      closeLightbox();
       var params = new URLSearchParams(window.location.search);
       loadDestination(params.get('dest') || 'japan', false);
     });

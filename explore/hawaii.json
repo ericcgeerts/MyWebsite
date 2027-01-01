@@ -516,57 +516,317 @@
   "sampleFlow": {
     "isFinalized": true,
     "title": "Finalized 9-Day / 9-Night Date-Agnostic Hawaii Itinerary (Oʻahu 4n + Big Island 5n)",
-    "note": "100% Date-Agnostic (May 1–20, Oct 15–Nov 18, or Early–Mid Dec Whales — fly home by Dec 17!) · Zero-Backtrack Open-Jaw: 4n Oʻahu (The Surfjack $0 resort fee / Wayfinder / Laylow; car-free Days 1–2, rent ONLY Days 3–4 to save $480–$590!) → Cash Hop HNL→KOA ($140–$180 for 2, Carry-On Only!) → 4n Kona/Keauhou (Outrigger Kona or free-parking condo — unpack once!) → 1n Volcano Village Cabin (eliminates 5-hr RT midnight drive!) → Day 10 Hilo/Akaka/Saddle Rd straight to KOA evening red-eye! 100% Non-Swimmer & Ride-Along Friendly: Fair Wind II 50-ft Catamaran (Captain Cook), Stable Manta Boat w/ Ride-Along Observer Ticket (Night 1 Kona + dry-land Outrigger Kona & Mauna Kea Manta Point), Ko Olina & Kuilima Cove calm practice lagoons, plus Honolulu K-Beauty & J Salon Head Spa (Day 2)! Audited 2-Adult Ground Budget (incl. 18.712% Act 96 tax, 2027 $8/day car tax, nightly Dining Hall of Fame, tours & Head Spa/K-Beauty): ~$7,010 Boutique Condo Tier / ~$8,175–$8,475 Realistic All-In (+ 60k Finnair→AA or 82k KrisFlyer→UA + $22.40 RT!).",
+    "note": "100% Date-Agnostic (May 1–20, Oct 15–Nov 18, or Early–Mid Dec Whales — fly home by Dec 17!) · Zero-Backtrack Open-Jaw: 4n Oʻahu (car-free Days 1–2, rent ONLY Days 3–4!) → Cash Hop HNL→KOA (Carry-On Only!) → 4n Kona/Keauhou + 1n Volcano Village Cabin → Day 10 KOA red-eye home. 100% Non-Swimmer & Ride-Along Friendly: Fair Wind II 50-ft Catamaran, stable Manta boat w/ observer ticket, calm Ko Olina & Kuilima Cove lagoons, Toa Fire-Knife Luau & J Salon Head Spa. Audited 2-Adult Ground Budget: ~$7,010 Boutique Condo Tier / ~$8,175–$8,475 Realistic All-In (+ 60k Finnair→AA or 82k KrisFlyer→UA + $22.40 RT).",
+    "summaryBullets": [
+      {
+        "label": "Route",
+        "text": "100% date-agnostic 9-night open-jaw (May 1–20, Oct 15–Nov 18, or Dec 1–17 whales): 4n Oʻahu → cash hop HNL→KOA → 4n Kona/Keauhou → 1n Volcano Village Cabin → Day 10 Hilo/Akaka/Saddle Rd to KOA red-eye."
+      },
+      {
+        "label": "Hotels",
+        "text": "Oʻahu: The Surfjack ($0 resort fee!) / Wayfinder / Laylow · Kona: Outrigger Kona Resort & Spa (steps from Fair Wind II & Manta boats + dry-land viewing deck) or free-parking condo · Volcano: 1n Volcano Village cabin (kills 5-hr midnight drive)."
+      },
+      {
+        "label": "Budget",
+        "text": "Audited 2-adult ground (incl. 18.712% Act 96 tax, 2027 $8/day car tax, nightly Dining Hall of Fame, tours & Head Spa): ~$7,010 Boutique Condo Tier / ~$8,175–$8,475 Realistic All-In (+ 60k Finnair→AA or 82k KrisFlyer→UA + $22.40 RT)."
+      },
+      {
+        "label": "Logistics",
+        "text": "Non-swimmer & ride-along friendly (Fair Wind II 50-ft catamaran, stable Manta boat observer rail, calm Ko Olina & Kuilima lagoons). Stay car-free Oʻahu Days 1–2 (saves $480–$590) and fly Carry-On Only ($0 bag fees)."
+      }
+    ],
     "days": [
       {
         "day": "Day 1",
+        "base": "Oʻahu",
+        "photo": "explore/media/hawaii/oahu-waikiki.jpg",
+        "photoAlt": "Sunny Waikiki coastline and iconic Diamond Head crater under clear blue skies",
         "title": "Touchdown HNL · Car-Free Waikīkī Sunset, First Poke & Mud Hen Water",
-        "detail": "Deplane carry-on only and Uber (~$35) straight to The Surfjack ($0 resort fee!) or Wayfinder — skip the airport rental car! Unwind at sunset Waikīkī Beach, grab fresh ahi poke at Ono Seafood (or Foodland) + hot malasadas at Leonard's Bakery on Kapahulu, then Uber 10 min into foodie Kaimukī for Dining Hall of Fame Dinner #1 at Mud Hen Water (~$145 for 2; reserve 30d out!)."
+        "detail": "Deplane carry-on only, Uber to The Surfjack ($0 resort fee), catch Waikīkī sunset + Ono Seafood poke & Leonard's malasadas, then dine at Mud Hen Water in Kaimukī.",
+        "bullets": [
+          {
+            "label": "Arrival",
+            "text": "Deplane carry-on only ($0 bag fees) and Uber (~$35) straight to The Surfjack ($0 resort fee!) or Wayfinder — skip the airport rental car to save $480–$590 across Days 1–2."
+          },
+          {
+            "label": "Afternoon",
+            "text": "Unwind at sunset along Waikīkī Beach, grab fresh Hawaiian ahi poke at Ono Seafood (or Foodland) and hot custard malasadas at Leonard's Bakery on Kapahulu."
+          },
+          {
+            "label": "Dinner",
+            "text": "Uber 10 min into foodie Kaimukī for Dining Hall of Fame Dinner #1 at Mud Hen Water (~$145 for 2)."
+          },
+          {
+            "label": "Tip",
+            "text": "Reserve Mud Hen Water 30 days ahead — same price as Waikīkī tourist chains with 10× the local flavor."
+          }
+        ]
       },
       {
         "day": "Day 2",
-        "title": "Car-Free Royal Honolulu, Helena's & Honolulu K-Beauty / J Salon Head Spa!",
-        "detail": "Morning: Uber to ʻIolani Palace & Bishop Museum for real Hawaiian Kingdom history (skip PCC!). Lunch: Hit James Beard icon Helena's Hawaiian Food (CRITICAL: Tue–Fri only, closes 7:30 PM — swap to another Tue–Fri Oʻahu day if Day 2 is Sat–Mon!) for pipikaula short ribs & kalua pig (~$75). Afternoon K-Beauty & Wellness Crossover: Shop 24/7 Don Quijote Kaheka (#1 Oʻahu J-Beauty & viral K-Beauty megastore: COSRX, Anua, Medicube, Torriden, TIRTIR, Fino, Hada Labo) → NARA Hawaii (Ala Moana Center 3F) for OPATRA DOME PRO AI skin/scalp diagnostics → J Salon (Kakaʻako / Ward Village) for the $149 Signature Japanese Head Spa w/ live-tablet microscope scalp camera & halo waterfall (runner-up: Head Spa Tatsunosuke)! Dinner #2 & Drinks: Walk steps from J Salon to Merriman's Honolulu (~$190), followed by pre-booked craft cocktails at James Beard winner Bar Leather Apron!"
+        "base": "Oʻahu",
+        "photo": "explore/media/skincare/honolulu-spa.jpg",
+        "photoAlt": "Golden-hour Honolulu palm trees and coastal sanctuary framing Oʻahu's K-Beauty and head spa day",
+        "title": "Car-Free Royal Honolulu, Helena's & K-Beauty / J Salon Head Spa",
+        "detail": "Tour ʻIolani Palace & Bishop Museum, eat Helena's Hawaiian Food (Tue–Fri), shop Don Quijote Kaheka & NARA AI scan, unwind at J Salon $149 Head Spa, then Merriman's & Bar Leather Apron.",
+        "bullets": [
+          {
+            "label": "Morning",
+            "text": "Uber to ʻIolani Palace & Bishop Museum for real Hawaiian Kingdom history (crushes the alcohol-free Polynesian Cultural Center!)."
+          },
+          {
+            "label": "Lunch",
+            "text": "James Beard legend Helena's Hawaiian Food for pipikaula short ribs, kalua pig, lomi salmon & haupia (~$75 for 2)."
+          },
+          {
+            "label": "Afternoon",
+            "text": "Honolulu K-Beauty & Wellness loop: 24/7 Don Quijote Kaheka (COSRX, Anua, Medicube, Torriden, TIRTIR, Fino) → NARA Hawaii (Ala Moana 3F, OPATRA DOME PRO AI scan) → J Salon Kakaʻako ($149 Signature Japanese Head Spa w/ live microscope camera & waterfall halo; backup: Head Spa Tatsunosuke)."
+          },
+          {
+            "label": "Dinner",
+            "text": "Walk steps from J Salon to Merriman's Honolulu (~$190 for 2), followed by pre-booked craft cocktails at James Beard winner Bar Leather Apron."
+          },
+          {
+            "label": "Tip",
+            "text": "Helena's is open Tue–Fri ONLY (closes 7:30 PM) — swap it to another Tue–Fri Oʻahu day if Day 2 lands on Sat–Mon, and book J Salon 1–2 weeks out."
+          }
+        ]
       },
       {
         "day": "Day 3",
-        "title": "2-Day Oʻahu Car Pickup · Byodo-In, Kualoa UTV Raptors, Calm Lagoon & Fête",
-        "detail": "Pick up your 2-day Oʻahu car (Days 3–4 ONLY via Waikīkī neighborhood Avis/Hertz or Hui Car Share!) and cross the lush Pali Highway to serene cliffside Byodo-In Temple & Hoʻomaluhia Botanical Garden. Early Afternoon (100% Dry Thrill!): Drive your own off-road UTV through muddy Jurassic Park valleys on Kualoa Ranch's 2-Hr UTV Raptor Tour (~$435 for 2; wear dark clothes & sneakers!). Late Afternoon: Relax or gently practice floating/swimming together at Ko Olina's calm, rock-walled flat-water lagoons (zero surf!). Dinner #3: James Beard Chef Robynne Maii's electric Chinatown brasserie Fête (~$160 for 2; reserve 30d out!) + Waiola Shave Ice."
+        "base": "Oʻahu",
+        "photo": "explore/media/hawaii/kualoa-valley.jpg",
+        "photoAlt": "Sheer green Jurassic mountain peaks rising above Kualoa Ranch on Windward Oʻahu",
+        "title": "2-Day Car Pickup · Byodo-In, Kualoa UTV Raptors, Calm Lagoon & Fête",
+        "detail": "Pick up your 2-day Oʻahu car, visit Byodo-In Temple, drive Kualoa Ranch 2-Hr UTV Raptors (100% dry), float calmly at Ko Olina lagoons, and dine at Chinatown brasserie Fête.",
+        "bullets": [
+          {
+            "label": "Morning",
+            "text": "Pick up your 2-day Oʻahu car (Days 3–4 ONLY via Waikīkī Avis/Hertz or Hui Car Share) and cross lush Pali Highway to cliffside Byodo-In Temple & Hoʻomaluhia Botanical Garden."
+          },
+          {
+            "label": "Afternoon",
+            "text": "100% Dry Thrill: Drive your own off-road UTV through muddy Jurassic Park valleys on Kualoa Ranch's 2-Hr UTV Raptor Tour (~$435 for 2) — way better than the bus!"
+          },
+          {
+            "label": "Lagoon",
+            "text": "Unwind or gently practice floating/swimming together at Ko Olina's rock-walled flat-water lagoons (zero surf, stress-free calm water)."
+          },
+          {
+            "label": "Dinner",
+            "text": "James Beard Chef Robynne Maii's Chinatown brasserie Fête (~$160 for 2; reserve 30d out) + snow-fine Waiola Shave Ice."
+          },
+          {
+            "label": "Tip",
+            "text": "Wear dark clothes and closed-toe sneakers to Kualoa — red valley dust sticks to everything! Book UTVs 4–6 weeks ahead."
+          }
+        ]
       },
       {
         "day": "Day 4",
-        "title": "North Shore Garlic Shrimp, Kuilima Cove Practice Lagoon & Toa Fire-Knife Luau!",
-        "detail": "Cruise Oʻahu's legendary North Shore: watch surfers from dry sand at Pipeline/Sunset Beach, feast on punchy garlic butter shrimp at Big Wave Shrimp or Jenny's, and enjoy calm, clear waist-deep swimming practice together inside sheltered Kuilima Cove (Turtle Bay reef lagoon!). 3:30 PM–8:30 PM: Enter lush Waimea Valley botanical gardens (included in your ticket; mandatory life vests if wading Waimea Falls!) before settling in for Toa Luau (Evening Gold, ~$385–$420 for 2) — native-owned cultural storytelling, imu feast & blazing Samoan Fire-Knife finale! (Plan 1 designated driver for the ~1 hr return to Waikīkī, or swap to Chief's Luau + Waikīkī shuttle.)"
+        "base": "Oʻahu",
+        "photo": "explore/media/hawaii/fire-knife-luau.jpg",
+        "photoAlt": "Samoan fire-knife warrior spinning twin blazing knives at night during an island luau",
+        "title": "North Shore Garlic Shrimp, Kuilima Cove Lagoon & Toa Fire-Knife Luau",
+        "detail": "Watch Pipeline surfers from dry sand, eat North Shore garlic shrimp, practice calm swimming at Kuilima Cove, and finish at Waimea Valley & Toa Luau's blazing Samoan fire-knife finale.",
+        "bullets": [
+          {
+            "label": "Morning",
+            "text": "Cruise Oʻahu's North Shore, watch surfers from dry sand at Pipeline/Sunset Beach, and enjoy calm, clear waist-deep swimming practice inside sheltered Kuilima Cove (Turtle Bay reef lagoon)."
+          },
+          {
+            "label": "Lunch",
+            "text": "Feast on punchy garlic butter shrimp plates at Big Wave Shrimp or Jenny's Shrimp Truck."
+          },
+          {
+            "label": "Afternoon",
+            "text": "3:30 PM entry into lush Waimea Valley botanical gardens & waterfall (included in your Evening Gold ticket; mandatory life vests if wading Waimea Falls)."
+          },
+          {
+            "label": "Dinner",
+            "text": "Toa Luau Evening Gold (~$385–$420 for 2) — native-owned cultural storytelling, traditional imu feast & explosive Samoan Fire-Knife finale (skips fire-knife-free Old Lahaina!)."
+          },
+          {
+            "label": "Tip",
+            "text": "Plan 1 designated driver for the ~1 hr evening drive back to Waikīkī, or swap to Chief's Luau with its direct Waikīkī shuttle."
+          }
+        ]
       },
       {
         "day": "Day 5",
-        "title": "Hop HNL→KOA (Carry-On Only!), Da Poke Shack, Umekes & Night 1 Manta Ray Boat!",
-        "detail": "Return your 2-day Oʻahu car and take a quick 45-min cash hop HNL→KOA ($140–$180 for 2, carry-on only = $0 bag fees!). Pick up your 5-day Big Island car (Costco/Autoslash + CSP Primary CDW), grab fresh ahi bowls at Da Poke Shack before 1:30 PM sellout, and check into your 4-night Kona/Keauhou base (Outrigger Kona Resort & Spa or free-parking condo). Early Dinner #5: Lively seafood plates & poke nachos at Umekes Fish Market Bar & Grill (~$85). Night 1 Critical Booking (Non-Swimmer & Ride-Along Friendly!): Board a stable tour boat (Sea Paradise / Manta Ray Dives / Sunlight on Water — 1 snorkeler ~$160–$180 + 1 dry boat observer ~$80–$110) so the swimmer floats inches above 14-ft mantas while the observer watches the glowing lights & wings right from the boat rail! (Night 1 leaves Nights 6–8 as free weather backup!)"
+        "base": "Kona, Big Island",
+        "photo": "explore/media/hawaii/manta-rays.jpg",
+        "photoAlt": "Giant oceanic manta ray gliding gracefully underwater off the Kona Coast",
+        "title": "Hop HNL→KOA (Carry-On Only), Da Poke Shack, Umekes & Night 1 Manta Boat",
+        "detail": "45-min cash hop HNL→KOA carry-on only, grab Da Poke Shack before 1:30 PM sellout, dine at Umekes, and board a stable Kona Manta Ray night boat with snorkeler + dry ride-along observer tickets.",
+        "bullets": [
+          {
+            "label": "Morning",
+            "text": "Return your 2-day Oʻahu car and fly a 45-min cash hop HNL→KOA ($140–$180 for 2, carry-on only = $0 bag fees). Pick up your 5-day Big Island rental car (Costco/Autoslash + primary CDW)."
+          },
+          {
+            "label": "Lunch",
+            "text": "Hit legendary Da Poke Shack before its 1:30 PM sellout for fresh Hawaiian-style ahi bowls, then check into your 4-night Kona/Keauhou base (Outrigger Kona or free-parking condo)."
+          },
+          {
+            "label": "Dinner",
+            "text": "Early dinner at lively Umekes Fish Market Bar & Grill (~$85 for 2) for poke nachos and fresh island catch."
+          },
+          {
+            "label": "Evening",
+            "text": "Night 1 Manta Ray Tour on a stable tour boat (Sea Paradise / Manta Ray Dives / Sunlight on Water): 1 snorkeler (~$160–$180) floats above 14-ft wings while 1 dry boat observer (~$80–$110) watches right from the rail!"
+          },
+          {
+            "label": "Tip",
+            "text": "Booking Mantas on Night 1 leaves Nights 6–8 as free weather or sighting reschedule backups."
+          }
+        ]
       },
       {
         "day": "Day 6",
+        "base": "Kona, Big Island",
+        "photo": "explore/media/hawaii/hero.jpg",
+        "photoAlt": "Aerial view of emerald Hawaiian sea cliffs meeting crystal-clear turquoise reef water",
         "title": "Captain Cook on Fair Wind II Luxury Catamaran & Puʻuhonua o Hōnaunau",
-        "detail": "Morning (100% Non-Swimmer-Friendly Reef Upgrade!): Launch from Keauhou Bay aboard the 50-ft Fair Wind II luxury catamaran (~$400–$450 for 2) to Kealakekua Bay (Hawaii's #1 coral reef)! Enjoy a shaded cabin, restrooms, hot BBQ lunch & drinks, clear-water viewing deck, easy stairs, optical float boards & noodles (so non-swimmers relax or float effortlessly while swimmers jump off the high-dive platform & snorkel!). Afternoon (100% Dry): Explore sacred oceanfront Puʻuhonua o Hōnaunau National Historical Park & taste 100% Kona coffee at a hillside estate. Dinner #6: Macadamia-crusted fresh catch at Jackie Rey's Ohana Grill (~$155) + optional dry-land wild manta cocktails at Outrigger Kona's Rays on the Bay!"
+        "detail": "Sail Kealakekua Bay aboard the non-swimmer-friendly 50-ft Fair Wind II catamaran with BBQ lunch, visit sacred Puʻuhonua o Hōnaunau & a Kona coffee estate, and dine at Jackie Rey's.",
+        "bullets": [
+          {
+            "label": "Morning",
+            "text": "Non-Swimmer Reef Upgrade: Sail from Keauhou Bay on the 50-ft Fair Wind II luxury catamaran (~$400–$450 for 2) to Kealakekua Bay — shaded cabin, restrooms, clear-water viewing deck, ocean stairs, optical float boards & high-dive!"
+          },
+          {
+            "label": "Lunch",
+            "text": "Hot BBQ grill lunch and cold drinks served right aboard Fair Wind II over Hawaii's #1 coral reef."
+          },
+          {
+            "label": "Afternoon",
+            "text": "100% Dry Culture: Explore oceanfront Puʻuhonua o Hōnaunau National Historical Park (Place of Refuge) and taste 100% estate-grown Kona coffee up on the hillside."
+          },
+          {
+            "label": "Dinner",
+            "text": "Macadamia-crusted fresh catch at Jackie Rey's Ohana Grill (~$155 for 2), plus optional dry-land wild manta cocktails at Outrigger Kona's Rays on the Bay."
+          },
+          {
+            "label": "Tip",
+            "text": "Fair Wind II beats bumpy Zodiac rafts completely — non-swimmers stay dry on deck or float comfortably with noodles & view-boards while swimmers dive in."
+          }
+        ]
       },
       {
         "day": "Day 7",
-        "title": "Kohala Coast, Pololū Valley, Whales / Dry-Land Mantas & Merriman's Waimea!",
-        "detail": "Scenic North Kohala day: admire emerald cliff views from Pololū Valley Lookout (100% dry, right from the road!) and lounge on soft golden sand at Hapuna or Mauna Kea Beach — OR in Early–Mid December, hop a 2-hr Kona Humpback Whale Watching catamaran! Golden Hour: Sip sunset drinks at Mauna Kea Manta Point watching wild manta rays glide into the lit shore cove 100% dry on land! Dinner #7 (Hero Culinary Splurge!): Drive 20 min up to cool Waimea ranch country for Merriman's Waimea — the original 1988 birthplace of Hawaii Regional Cuisine (~$215 for 2; reserve 30–60d ahead!)."
+        "base": "Kona, Big Island",
+        "photo": "explore/media/hawaii/hawaii-whales.jpg",
+        "photoAlt": "Humpback whale breaching out of bright blue Hawaiian ocean water off the Kona Coast",
+        "title": "Kohala Coast, Pololū Valley, Whales / Dry-Land Mantas & Merriman's Waimea",
+        "detail": "Admire Pololū Valley Lookout & Hapuna Beach (or Dec humpback whale catamaran), watch dry-land wild mantas at Mauna Kea Manta Point, and splurge at Merriman's Waimea.",
+        "bullets": [
+          {
+            "label": "Morning",
+            "text": "Drive scenic North Kohala to Pololū Valley Lookout (100% dry emerald cliff panorama right from the road!) and lounge on golden sand at Hapuna or Mauna Kea Beach."
+          },
+          {
+            "label": "Afternoon",
+            "text": "In Early–Mid December, add a 2-hr Kona Humpback Whale Watching catamaran (~$85/pp) to watch 40-ton whales breach off sunny leeward Kona."
+          },
+          {
+            "label": "Sunset",
+            "text": "Sip golden-hour cocktails at Mauna Kea Manta Point watching wild manta rays glide into the illuminated shoreline cove 100% dry on land."
+          },
+          {
+            "label": "Dinner",
+            "text": "Hero Culinary Splurge: Drive 20 min up into cool Waimea ranch country for Merriman's Waimea — the original 1988 birthplace of Hawaii Regional Cuisine (~$215 for 2)."
+          },
+          {
+            "label": "Tip",
+            "text": "Reserve Merriman's Waimea 30–60 days ahead and pack a light sweater for cool upcountry evening air."
+          }
+        ]
       },
       {
         "day": "Day 8",
+        "base": "Kona, Big Island",
+        "photo": "explore/media/hawaii/hawaii-poke.jpg",
+        "photoAlt": "Fresh Hawaiian ahi tuna poke bowl served with avocado and limu seaweed",
         "title": "Relaxed Kona Coast, Foodland Poke & Built-In Weather Buffer Day",
-        "detail": "Zero alarm! Sleep in, browse Kona's local farmers market, grab unbeatable Foodland fresh ahi poke bowls for lunch, and soak up a chilled pool/beach-club afternoon — or use today as your built-in free weather reschedule slot if swells shifted your Manta Boat or Fair Wind II earlier. Dinner #8: Celebrate your final Kona sunset oceanfront at CanoeHouse (Mauna Lani splurge) or Beach Tree / Huggo's!"
+        "detail": "Sleep in with zero alarm, browse Kona's farmers market, eat unbeatable Foodland fresh ahi poke bowls, keep today open as a weather buffer, and celebrate your final Kona sunset oceanfront.",
+        "bullets": [
+          {
+            "label": "Morning",
+            "text": "Zero alarm! Sleep in, sip local Kona coffee, and browse Kona's outdoor farmers market for tropical fruit and macadamia nuts."
+          },
+          {
+            "label": "Lunch",
+            "text": "Grab unbeatable fresh-never-frozen Hawaiian-style ahi poke bowls from Foodland or Tamura's fish counter (~$15–$18/bowl)."
+          },
+          {
+            "label": "Afternoon",
+            "text": "Slow pool/beach-club afternoon — or use today as your built-in free weather reschedule slot if swells shifted your Manta Boat or Fair Wind II earlier."
+          },
+          {
+            "label": "Dinner",
+            "text": "Celebrate your final Kona sunset oceanfront at CanoeHouse (Mauna Lani splurge), Beach Tree, or Huggo's right over the waves."
+          }
+        ]
       },
       {
         "day": "Day 9",
-        "title": "Black Sand Sea Turtles, Reopened Kīlauea Volcano & 1n Volcano Village Cabin!",
-        "detail": "Check out of Kona and drive south to Punaluʻu Black Sand Beach to watch wild green sea turtles basking on jet-black sand (100% dry — stay ≥10 ft back!) + Punaluʻu Bake Shop sweetbread. Check into your cozy Volcano Village rainforest cabin (5 min from the park — kills the brutal 5-hr RT midnight drive!). Afternoon (100% Dry HVNP): Visit the newly rebuilt Kīlauea Visitor Center (reopened Dec 2026!), walk lit Nāhuku (Thurston) Lava Tube, explore Kīlauea Iki Crater & drive Chain of Craters Road. Dinner #9: Cozy fireside feast at Kīlauea Lodge or crater-view dining at The Rim (~$155). After Dusk: Watch Halemaʻumaʻu Crater glow under volcano stars at Uēkahuna Overlook, then sleep 5 minutes away!"
+        "base": "Volcano Village",
+        "photo": "explore/media/hawaii/big-island-volcano.jpg",
+        "photoAlt": "Glowing molten lava inside Kilauea's Halemaumau crater at night on the Big Island",
+        "title": "Black Sand Sea Turtles, Reopened Kīlauea Volcano & 1n Volcano Cabin",
+        "detail": "Watch green sea turtles at Punaluʻu Black Sand Beach, check into a Volcano Village cabin (5 min from HVNP), explore the Dec 2026 reopened Kīlauea Visitor Center & lava tube, and see dusk crater glow.",
+        "bullets": [
+          {
+            "label": "Morning",
+            "text": "Check out of Kona and drive south to Punaluʻu Black Sand Beach to watch wild green sea turtles basking on jet-black sand (100% dry — stay ≥10 ft back!) + Punaluʻu Bake Shop sweetbread."
+          },
+          {
+            "label": "Afternoon",
+            "text": "Check into your cozy Volcano Village rainforest cabin (5 min from the park), tour the newly rebuilt Kīlauea Visitor Center (reopened Dec 2026!), walk lit Nāhuku Lava Tube, Kīlauea Iki Crater & Chain of Craters Road."
+          },
+          {
+            "label": "Dinner",
+            "text": "Cozy fireside feast at Kīlauea Lodge or crater-view dining at The Rim (~$155 for 2)."
+          },
+          {
+            "label": "Evening",
+            "text": "Watch Halemaʻumaʻu Crater glow under volcano stars at Uēkahuna Overlook, then drive just 5 minutes back to your cabin — zero brutal 5-hr RT midnight drive to Kona!"
+          },
+          {
+            "label": "Tip",
+            "text": "Bring light rain layers and a jacket — Volcano Village sits at 4,000 ft elevation with cool evening mist."
+          }
+        ]
       },
       {
         "day": "Day 10",
-        "title": "Hilo Suisan Poke, 442-ft Akaka Falls, Saddle Road & Red-Eye Home (KOA→WAS)!",
-        "detail": "Morning Volcano coffee, then drive 45 min north into lush Hilo to hit legendary Suisan Fish Market before 1:30 PM sellout for one final fresh Hawaiian ahi poke bowl! Early Afternoon (100% Dry): Walk the easy paved rainforest loop past 442-ft Akaka Falls. Late Afternoon: Cruise smooth Saddle Road (~2 hrs across the island between 13,800-ft volcanic peaks — optional sunset pause at Mauna Kea VIS 9,200 ft if on a late red-eye!) straight back to KOA Airport (exact 5-day rental, $0 one-way drop fee!) for your overnight open-jaw red-eye home (arriving Day 11 morning!). Tip: If flying out of KOA before 3 PM, simply move Volcano Village to Night 8 and stay Night 9 near Kona."
+        "base": "Volcano → Fly Home",
+        "photo": "explore/media/hawaii/waimea-canyon.jpg",
+        "photoAlt": "Dramatic lush Hawaiian rainforest valley and cascading tropical waterfall",
+        "title": "Hilo Suisan Poke, 442-ft Akaka Falls, Saddle Road & Red-Eye Home",
+        "detail": "Drive 45 min to Hilo for Suisan Fish Market poke before 1:30 PM sellout, walk paved 442-ft Akaka Falls, cross smooth Saddle Road (optional Mauna Kea VIS sunset), and drop your car at KOA for the red-eye home.",
+        "bullets": [
+          {
+            "label": "Morning",
+            "text": "Sip rainforest coffee in Volcano Village, then drive 45 min north into lush Hilo town."
+          },
+          {
+            "label": "Lunch",
+            "text": "Hit legendary Suisan Fish Market before its 1:30 PM sellout for one final fresh Hawaiian ahi poke bowl right by the harbor."
+          },
+          {
+            "label": "Afternoon",
+            "text": "100% Dry Finale: Walk the easy paved rainforest loop past 442-ft Akaka Falls, then cruise smooth Saddle Road (~2 hrs between 13,800-ft volcanic peaks) straight back to KOA Airport."
+          },
+          {
+            "label": "Evening",
+            "text": "Optional sunset pause at Mauna Kea VIS (9,200 ft — 100% paved, no 4WD needed; pack warm layers) before returning your exact 5-day rental ($0 drop fee) for your overnight open-jaw red-eye home."
+          },
+          {
+            "label": "Tip",
+            "text": "Flying out of KOA before 3 PM? Simply shift Volcano Village to Night 8 and spend Night 9 back near Kona."
+          }
+        ]
       }
     ]
   },

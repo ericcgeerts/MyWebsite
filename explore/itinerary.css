@@ -43,7 +43,7 @@
   --radius-pill: 999px;
 
   /* Layout */
-  --shell-max: 900px;
+  --shell-max: 940px;
   --topbar-max: 1180px;
   --topbar-h: 56px;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
@@ -635,7 +635,41 @@ a:hover {
   font-weight: 600;
 }
 
-/* ── Day-by-Day Editorial Cards ───────────────────────────── */
+.overview-grid {
+  margin: 4px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.overview-tile {
+  padding: 13px 15px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--line);
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.overview-tile dt {
+  margin: 0;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cobalt);
+}
+
+.overview-tile dd {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--sub);
+}
+
+/* ── Day-by-Day Visual Editorial Cards ────────────────────── */
 
 .day-list {
   margin: 0;
@@ -643,25 +677,137 @@ a:hover {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 18px;
 }
 
 .day-card {
-  padding: clamp(18px, 2.6vw, 26px);
+  padding: clamp(18px, 2.4vw, 24px);
   border-radius: var(--radius-lg);
   border: 1px solid var(--line);
   background: var(--card);
   box-shadow: var(--shadow-card);
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 12px;
+}
+
+.day-card.has-photo {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 20px 24px;
+  align-items: start;
+}
+
+.day-photo-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--band);
+  border: 1px solid var(--line);
+}
+
+.day-photo-btn {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+  text-align: left;
+}
+
+.day-photo-btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.35s var(--ease);
+}
+
+.day-photo-btn:hover img,
+.day-photo-btn:focus-visible img {
+  transform: scale(1.035);
+}
+
+.day-photo-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(16, 15, 13, 0.04) 45%, rgba(16, 15, 13, 0.56) 100%);
+  pointer-events: none;
+}
+
+.day-base-pill {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  max-width: calc(100% - 20px);
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: rgba(18, 17, 15, 0.76);
+  border: 1px solid rgba(255, 253, 249, 0.22);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #FAF8F3;
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.day-photo-zoom {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 2;
+  width: 30px;
+  height: 30px;
+  border-radius: var(--radius-pill);
+  background: rgba(18, 17, 15, 0.62);
+  border: 1px solid rgba(255, 253, 249, 0.24);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  color: #FFFDF9;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.85;
+  transition: opacity 0.16s ease, background 0.16s ease;
+}
+
+.day-photo-btn:hover .day-photo-zoom,
+.day-photo-btn:focus-visible .day-photo-zoom {
+  opacity: 1;
+  background: rgba(18, 17, 15, 0.84);
+}
+
+.day-photo-zoom svg {
+  width: 14px;
+  height: 14px;
+}
+
+.day-body {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 }
 
 .day-card-head {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
-  gap: 8px 12px;
+  align-items: center;
+  gap: 7px 10px;
 }
 
 .day-pill {
@@ -684,20 +830,192 @@ a:hover {
   color: var(--emerald);
 }
 
+.day-base-inline {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 9px;
+  border-radius: var(--radius-pill);
+  background: var(--band);
+  border: 1px solid var(--line);
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--sub);
+}
+
 .day-title {
   margin: 0;
+  flex-basis: 100%;
   font-family: var(--serif);
-  font-size: clamp(1.16rem, 1.9vw, 1.38rem);
+  font-size: clamp(1.16rem, 1.85vw, 1.38rem);
   font-weight: 500;
   line-height: 1.24;
   letter-spacing: -0.01em;
   color: var(--ink);
 }
 
+.day-bullets {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.day-bullet {
+  display: grid;
+  grid-template-columns: 84px minmax(0, 1fr);
+  gap: 4px 12px;
+  align-items: baseline;
+  padding-top: 8px;
+  border-top: 1px solid color-mix(in srgb, var(--line) 72%, transparent);
+  font-size: 14px;
+  line-height: 1.56;
+  color: var(--sub);
+}
+
+.day-bullet:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.day-bullet.is-unlabeled {
+  grid-template-columns: 12px minmax(0, 1fr);
+  gap: 0 8px;
+}
+
+.bullet-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--cobalt);
+  align-self: center;
+  transform: translateY(-1px);
+}
+
+.is-finalized-flow .bullet-dot {
+  background: var(--emerald);
+}
+
+.bullet-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--faint);
+  white-space: nowrap;
+}
+
+.day-bullet.is-tip .bullet-label {
+  color: var(--amber);
+}
+
+.day-bullet.is-tip {
+  color: var(--ink);
+}
+
+.bullet-text {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
 .day-detail {
   margin: 0;
   font-size: 14.5px;
   line-height: 1.68;
+  color: var(--sub);
+}
+
+/* ── Lightbox Zoom Modal ──────────────────────────────────── */
+
+.itin-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(12, 11, 10, 0.86);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.itin-lightbox[hidden] {
+  display: none;
+}
+
+.itin-lightbox-dialog {
+  position: relative;
+  width: min(920px, 100%);
+  max-height: calc(100dvh - 40px);
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--card);
+  border: 1px solid var(--line-strong);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55);
+}
+
+.itin-lightbox-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 3;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(255, 253, 249, 0.28);
+  background: rgba(16, 15, 13, 0.74);
+  color: #FFFDF9;
+  font-size: 20px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s ease;
+}
+
+.itin-lightbox-close:hover {
+  background: rgba(16, 15, 13, 0.94);
+}
+
+.itin-lightbox-media {
+  width: 100%;
+  background: #100F0D;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.itin-lightbox-media img {
+  width: 100%;
+  max-height: min(72dvh, 620px);
+  object-fit: contain;
+}
+
+.itin-lightbox-caption {
+  padding: 14px 18px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 10px;
+  border-top: 1px solid var(--line);
+  background: var(--card);
+}
+
+.itin-lightbox-title {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.itin-lightbox-meta {
+  font-size: 12.5px;
   color: var(--sub);
 }
 
@@ -923,8 +1241,28 @@ a:hover {
   }
 
   .locked-grid,
+  .overview-grid,
   .drawer-body {
     grid-template-columns: 1fr;
+  }
+
+  .day-card.has-photo {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .day-bullet {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+
+  .day-bullet.is-unlabeled {
+    grid-template-columns: 10px minmax(0, 1fr);
+    gap: 0 8px;
+  }
+
+  .itin-lightbox {
+    padding: 12px;
   }
 
   .itin-hero-actions .btn {
@@ -971,8 +1309,15 @@ a:hover {
   .topbar,
   .itin-hero-actions,
   .itin-hero-credit,
-  .footer-actions {
+  .footer-actions,
+  .day-photo-zoom,
+  .itin-lightbox {
     display: none !important;
+  }
+
+  .day-card.has-photo {
+    grid-template-columns: 200px minmax(0, 1fr);
+    gap: 14px;
   }
 
   .itin-hero {
