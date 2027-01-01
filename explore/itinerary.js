@@ -11,14 +11,14 @@
     japan: {
       slug: 'japan',
       label: 'Japan',
-      jsonUrl: 'explore/japan.json?v=5',
+      jsonUrl: 'explore/japan.json?v=6',
       optionsUrl: 'japan.html',
       travelId: 'japan'
     },
     hawaii: {
       slug: 'hawaii',
       label: 'Hawaii',
-      jsonUrl: 'explore/hawaii.json?v=4',
+      jsonUrl: 'explore/hawaii.json?v=5',
       optionsUrl: 'hawaii.html',
       travelId: 'hawaii'
     },
@@ -181,6 +181,9 @@
           '<div class="itin-hero-actions">' +
             '<a class="btn btn-primary" href="' + esc(cfg.optionsUrl) + '">Explore Options &amp; Photos &rarr;</a>' +
             '<a class="btn btn-hero-secondary" href="' + esc(flightsUrl) + '">Flights &amp; Points &rarr;</a>' +
+            ((slug === 'japan' || slug === 'hawaii')
+              ? '<a class="btn btn-hero-secondary" href="skincare.html#' + esc(slug) + '">Skincare &amp; Head Spas &rarr;</a>'
+              : '') +
           '</div>' +
         '</div>' +
         (heroPhoto.credit ? '<div class="itin-hero-credit">Photo: ' + esc(heroPhoto.credit) + '</div>' : '') +

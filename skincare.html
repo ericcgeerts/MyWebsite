@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#FAF8F3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#131210" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+  <title>Skincare, K-Beauty &amp; Head Spas | Japan &amp; Hawaii Guide</title>
+  <meta name="description" content="Japan (Tokyo &amp; Osaka) and Hawaii (Oʻahu) visual guide to K-Beauty and J-Beauty megastores, English AI skin diagnosis, 16-season personal color analysis, and microscopic wet head spas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500;1,6..72,600&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('travel-theme');
+        var theme = (saved === 'light' || saved === 'dark')
+          ? saved
+          : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.dataset.theme = theme;
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="explore/skincare.css?v=1">
+  <script defer src="explore/skincare.js?v=1"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="topbar-back" href="travel.html">&larr; Travel Guide</a>
+      <nav class="dest-tabs" aria-label="Destination itineraries">
+        <a class="dest-tab" href="itinerary.html?dest=japan">Japan Itinerary</a>
+        <a class="dest-tab" href="itinerary.html?dest=hawaii">Hawaii Itinerary</a>
+      </nav>
+      <div class="topbar-actions">
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Switch color theme" title="Toggle light / dark theme"></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <img
+        class="hero-media"
+        src="explore/media/skincare/hero.jpg"
+        alt="Calm spa sanctuary with warm candles, botanical diffuser reeds, and plush white towel"
+        width="1200"
+        height="800"
+        fetchpriority="high"
+      >
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <span class="hero-eyebrow">2026&ndash;2027 Beauty &amp; Wellness Guide</span>
+        <h1 id="hero-title">Skincare, K-Beauty &amp; Head Spas</h1>
+        <p class="hero-sub">Japan (Tokyo &amp; Osaka) &amp; Hawaii (O&#x02BB;ahu) &mdash; Megastores, AI Skin Scans, 16-Season Color Analysis &amp; Microscopic Wet Head Spas</p>
+        <div class="hero-meta" aria-label="Guide highlights">
+          <span class="hero-chip"><strong>7</strong> Verified Spots</span>
+          <span class="hero-chip"><strong>5</strong> Video Previews</span>
+          <span class="hero-chip"><strong>$0&ndash;$179</strong> Typical Range</span>
+          <span class="hero-chip">Tap any card for prices &amp; booking tips</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="filter-bar" role="region" aria-label="Filter by destination">
+      <div class="filter-inner">
+        <div class="filter-tabs" role="tablist" aria-label="Destination filter">
+          <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="all">
+            All Spots <span class="tab-count">7</span>
+          </button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="japan">
+            Japan (Tokyo &amp; Osaka) <span class="tab-count">4</span>
+          </button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="hawaii">
+            Hawaii (O&#x02BB;ahu) <span class="tab-count">3</span>
+          </button>
+        </div>
+        <a class="filter-jump" href="#video-previews">Video Previews &darr;</a>
+      </div>
+    </div>
+
+    <div class="page-shell">
+      <div id="spots-root"></div>
+
+      <section id="video-previews" class="videos-section" aria-labelledby="videos-heading">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">See Inside Before You Book</span>
+            <h2 id="videos-heading">Watch Quick Video Previews</h2>
+          </div>
+          <p class="section-note">Verified YouTube walkthroughs &amp; Shorts &mdash; opens cleanly on YouTube.</p>
+        </div>
+        <div id="videos-grid" class="videos-grid"></div>
+      </section>
+    </div>
+
+    <noscript>
+      <div class="page-shell">
+        <div class="noscript-card">
+          <h2>JavaScript Required</h2>
+          <p>Enable JavaScript to browse the interactive Japan &amp; Hawaii skincare, K-beauty, and head spa cards.</p>
+        </div>
+      </div>
+    </noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>2026&ndash;2027 Skincare, K-Beauty &amp; Head Spa Guide &middot; Japan USD at &yen;162/$1 &middot; Hawaii spas +4.7% GET &amp; tip</p>
+      <div class="footer-actions">
+        <a href="travel.html" class="btn btn-ghost btn-sm">&larr; Travel Guide</a>
+        <a href="itinerary.html?dest=japan" class="btn btn-ghost btn-sm">Japan Itinerary</a>
+        <a href="itinerary.html?dest=hawaii" class="btn btn-ghost btn-sm">Hawaii Itinerary</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="spot-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-panel" tabindex="-1">
+      <button type="button" class="modal-close" data-modal-close aria-label="Close details">&times;</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+</body>
+</html>

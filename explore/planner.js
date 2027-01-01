@@ -277,6 +277,7 @@
     var links = d.links || {};
     var stats = safeArray(d.stats);
     var isFinalized = Boolean(d.sampleFlow && d.sampleFlow.isFinalized === true && safeArray(d.sampleFlow.days).length);
+    var slug = state.slug || (d && d.slug) || '';
 
     var actionsHtml = '<div class="hero-actions">';
     if (isFinalized) {
@@ -284,6 +285,9 @@
     }
     if (links.travelGuideDest) {
       actionsHtml += '<a class="hero-btn ' + (isFinalized ? 'hero-btn-glass' : 'hero-btn-primary') + '" href="' + esc(links.travelGuideDest) + '">Flight &amp; Points Playbook &rarr;</a>';
+    }
+    if (slug === 'japan' || slug === 'hawaii') {
+      actionsHtml += '<a class="hero-btn hero-btn-glass" href="skincare.html#' + esc(slug) + '">Skincare &amp; Head Spas &rarr;</a>';
     }
     if (links.googleFlights) {
       actionsHtml += '<a class="hero-btn hero-btn-glass" href="' + esc(links.googleFlights) + '" target="_blank" rel="noopener noreferrer">Check Google Flights &#8599;</a>';
