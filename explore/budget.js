@@ -5,7 +5,7 @@
 (function () {
   'use strict';
 
-  var STORAGE_KEY = 'budget-2027-state-v1';
+  var STORAGE_KEY = 'budget-2027-state-v2';
   var THEME_KEY = 'travel-theme';
 
   var SUN_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>';
@@ -114,9 +114,10 @@
     var lodging = tierData.lodgingBase;
     var food = tierData.food;
     var activities = tierData.activitiesBase;
+    var transit = tierData.transit;
     var addons = 0;
     var toggleSum = 0;
-    var activeToggleNotes = { lodging: [], food: [], activities: [], addons: [] };
+    var activeToggleNotes = { lodging: [], food: [], activities: [], transit: [], addons: [] };
 
     trip.toggles.forEach(function (t) {
       if (t.infoOnly) return;
@@ -131,6 +132,9 @@
         } else if (t.category === 'activities') {
           activities += t.amount;
           activeToggleNotes.activities.push(t.label + ' (+' + fmtUSD(t.amount) + ')');
+        } else if (t.category === 'transit') {
+          transit += t.amount;
+          activeToggleNotes.transit.push(t.label + ' (+' + fmtUSD(t.amount) + ')');
         } else {
           addons += t.amount;
           activeToggleNotes.addons.push(t.label + ' (' + fmtUSD(t.amount) + ')');
@@ -139,7 +143,6 @@
     });
 
     var flights = tierData.flights;
-    var transit = tierData.transit;
     var misc = tierData.misc;
     var flightsMisc = flights + misc;
     var total = lodging + food + activities + transit + flightsMisc + addons;
@@ -309,9 +312,12 @@
     var trip = DATA.trips[tripKey];
     var tierLabel = getTierLabel(state.tier);
     var legsHtml = trip.hotelQuotes.map(function (leg) {
+      var legHasActiveToggle = leg.options.some(function (o) {
+        return o.toggleId && Boolean(state.toggles[o.toggleId]);
+      });
       var optsHtml = leg.options.map(function (opt) {
         var isToggleActive = opt.toggleId && Boolean(state.toggles[opt.toggleId]);
-        var isTierActive = !opt.toggleId && opt.activeTiers.indexOf(state.tier) !== -1;
+        var isTierActive = !legHasActiveToggle && !opt.toggleId && opt.activeTiers.indexOf(state.tier) !== -1;
         var isActive = isToggleActive || isTierActive;
         var pillText = isToggleActive
           ? 'Active Upgrade'
@@ -372,6 +378,8 @@
       extraNote = '<div class="drawer-toggle-note"><strong>Active Dining Upgrades Included:</strong> ' + esc(calc.activeToggleNotes.food.join(' · ')) + '</div>';
     } else if (ledgerKey === 'activities' && calc.activeToggleNotes.activities.length > 0) {
       extraNote = '<div class="drawer-toggle-note"><strong>Active Activity Toggles Included:</strong> ' + esc(calc.activeToggleNotes.activities.join(' · ')) + '</div>';
+    } else if (ledgerKey === 'transit' && calc.activeToggleNotes.transit.length > 0) {
+      extraNote = '<div class="drawer-toggle-note"><strong>Active Transit Toggles Included:</strong> ' + esc(calc.activeToggleNotes.transit.join(' · ')) + '</div>';
     } else if (ledgerKey === 'misc' && calc.activeToggleNotes.addons.length > 0) {
       extraNote = '<div class="drawer-toggle-note"><strong>Active Shopping &amp; Beauty Toggles Included Above:</strong> ' + esc(calc.activeToggleNotes.addons.join(' · ')) + ' (Total Add-Ons: ' + fmtUSD(calc.addons) + ')</div>';
     }
@@ -734,7 +742,7 @@
 
   function boot() {
     initTheme();
-    fetch('explore/budget-data.json?v=2')
+    fetch('explore/budget-data.json?v=3')
       .then(function (res) {
         if (!res.ok) throw new Error('HTTP ' + res.status);
         return res.json();

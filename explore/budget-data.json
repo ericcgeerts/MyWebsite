@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "2027 Real Budget — Japan vs. Hawaii",
-    "subtitle": "Live-Verified May 2027 Hotels, Rental Cars, Taxes, Tips & Every Itemized Activity (2 Adults, USD)",
+    "subtitle": "Japan: Recommended + Luxury Blend · Hawaii: Realistic Target",
     "verifiedDate": "January 1, 2027",
     "fxRate": "162.5 JPY/USD",
     "travelers": 2,
@@ -16,7 +16,7 @@
         "id": "target",
         "label": "Realistic Target",
         "shortLabel": "Realistic Target",
-        "tagline": "Audited sweet spot — nightly sit-downs & top thrills"
+        "tagline": "Japan: Recommended + Luxury Blend · Hawaii: Realistic Target"
       },
       {
         "id": "splurge",
@@ -46,9 +46,9 @@
       "detail": "Every Hawaii sit-down dinner, bar, boat tour, UTV ride, and head spa adds 4.712% GET + 18%–20% gratuity (plus 4% surcharge at Merriman's). Japan has 0% tipping and tax-included menus."
     },
     {
-      "stat": "$1,151 vs. $663",
+      "stat": "$1,151 vs. $813",
       "title": "Rental Cars, $5.60/gal Gas & $8/day RMVST",
-      "detail": "Hawaii requires airport rental cars (35%–51% tax stack incl. 2027's $8/day RMVST), $5.45–$5.65/gal fuel across 500+ Big Island miles, and $30–$60/night parking — vs. $663 all-in rail/Suica in Japan."
+      "detail": "Hawaii requires airport rental cars (35%–51% tax stack incl. 2027's $8/day RMVST), $5.45–$5.65/gal fuel across 500+ Big Island miles, and $30–$60/night parking — vs. $813 all-in rail, Suica & $150 GO-app taxi cushion in Japan."
     },
     {
       "stat": "162.5 ¥/$",
@@ -86,7 +86,7 @@
           "food": 2057,
           "activitiesBase": 765,
           "misc": 284,
-          "lodgingSummary": "all day place / Shibuya Stream 4n ($960) · Suimeisou half-board + kashikiri ($338) · Cross Kyoto 2n ($500) · The Flag Osaka 3n ($410)",
+          "lodgingSummary": "all day place / Shibuya Stream 4n ($960) · Hakone Kowakien Ten-yu Balcony Onsen 1n ($675 w/ toggle) · Ace Hotel Kyoto 2n ($740 w/ toggle) · Hotel The Flag Osaka 3n ($410)",
           "foodNote": "10 curated sit-down dinners w/ 4 drinks/night, Osaka food tour, Omakase & A5 Kobe lunches"
         },
         "splurge": {
@@ -125,8 +125,8 @@
           "amount": 258,
           "amountLabel": "$258",
           "category": "addons",
-          "note": "16-season English duo session (¥22,000 − ¥1,000 duo discount × 2 = ¥42,000; $129/pp).",
-          "defaults": { "value": false, "target": false, "splurge": true }
+          "note": "16-season English duo session (¥22,000 − ¥1,000 duo discount × 2 = ¥42,000; $129/pp). Locked ON in Recommended + Luxury Blend.",
+          "defaults": { "value": false, "target": true, "splurge": true }
         },
         {
           "id": "jp-skincare",
@@ -161,8 +161,8 @@
           "amount": 337,
           "amountLabel": "+$337",
           "category": "lodging",
-          "note": "Upgrades Suimeisou half-board + kashikiri ($338) to Ten-yu private balcony natural onsen + dinner & bfast ($675).",
-          "defaults": { "value": false, "target": false, "splurge": true }
+          "note": "Luxury Upgrade #1 (locked ON): upgrades Suimeisou half-board + kashikiri ($338) to Ten-yu private balcony volcanic onsen + dinner & bfast ($675).",
+          "defaults": { "value": false, "target": true, "splurge": true }
         },
         {
           "id": "jp-ace-kyoto",
@@ -170,8 +170,17 @@
           "amount": 240,
           "amountLabel": "+$240",
           "category": "lodging",
-          "note": "Upgrades Cross Hotel Kyoto ($500/2n) to Kengo Kuma's Ace Hotel Kyoto ($740/2n).",
-          "defaults": { "value": false, "target": false, "splurge": true }
+          "note": "Luxury Upgrade #2 (locked ON): upgrades Cross Hotel Kyoto ($500/2n) to Kengo Kuma's Ace Hotel Kyoto ($740/2n).",
+          "defaults": { "value": false, "target": true, "splurge": true }
+        },
+        {
+          "id": "jp-taxi",
+          "label": "GO-App Taxi Cushion (Late Nights & Luggage)",
+          "amount": 150,
+          "amountLabel": "+$150",
+          "category": "transit",
+          "note": "Locked ON comfort cushion via GO taxi app for late dinners, post-DisneySea/USJ fatigue, rainy transfers & luggage hops ($663 rail + $150 = $813 transit).",
+          "defaults": { "value": false, "target": true, "splurge": true }
         }
       ],
       "hotelQuotes": [
@@ -323,7 +332,7 @@
           ]
         },
         "transit": {
-          "summary": "SmartEX Hikari + Nozomi ($309 RT — saves $306 vs. 7-Day JR Pass!)",
+          "summary": "SmartEX Hikari + Nozomi ($309 RT — saves $306 vs. 7-Day JR Pass) + $150 GO-app taxi cushion",
           "items": [
             {
               "name": "Shinkansen 1: Odawara → Kyoto (Hikari Reserved D&E)",
@@ -492,21 +501,21 @@
             },
             {
               "name": "Yamato Takkyubin Luggage Forwarding (Size 160 × 2)",
-              "unit": "¥3,160/bag × 2 (1 leg T1/T2; 2 legs T3)",
-              "cost": { "value": 39, "target": 39, "splurge": 78 },
-              "note": "Tokyo → Kyoto hands-free for Hakone; T3 adds 2nd leg Osaka → Final Tokyo."
+              "unit": "¥3,160/bag × 2 (1 leg T1; 2 legs T2/T3: Tokyo→Kyoto + Osaka→Tokyo)",
+              "cost": { "value": 39, "target": 78, "splurge": 78 },
+              "note": "Hands-free forwarding for Hakone (Tokyo → Kyoto) plus Osaka → Final Night Tokyo in Locked Blend & T3."
             },
             {
-              "name": "Ubigi Japan 10GB eSIMs (×2) + Lockers & Laundry",
-              "unit": "$16.50 × 2 + ¥4,400 lockers/laundry",
-              "cost": { "value": 60, "target": 60, "splurge": 60 },
-              "note": "30-day 5G eSIMs ($33) + station coin lockers & mid-trip hotel laundry ($27)."
+              "name": "Ubigi Japan 10GB eSIMs (×2)",
+              "unit": "$16.50 × 2 (30-day 5G data)",
+              "cost": { "value": 33, "target": 33, "splurge": 33 },
+              "note": "Instant QR 5G eSIMs for both travelers activated before landing."
             },
             {
-              "name": "Travel Insurance (2 Adults, 11 Days)",
-              "unit": "GeoBlue/IMG med-only vs. Faye comp",
-              "cost": { "value": 45, "target": 65, "splurge": 152 },
-              "note": "Medical-only ($45–$65) for T1/T2; comprehensive trip-cancel (Faye $152) in T3."
+              "name": "Travel Medical Insurance, Coin Lockers & Hotel Laundry",
+              "unit": "Med-only + lockers/laundry (Faye comp in T3)",
+              "cost": { "value": 72, "target": 53, "splurge": 179 },
+              "note": "Medical-only travel insurance + station coin lockers & mid-trip hotel laundry ($53 Locked Blend / $72 T1); comprehensive trip-cancel (Faye $152 + $27) in T3."
             },
             {
               "name": "Free AI Skin Scans (SK-II & SHISEIDO Ginza 1F/2F)",

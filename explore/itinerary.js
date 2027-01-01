@@ -13,7 +13,7 @@
     japan: {
       slug: 'japan',
       label: 'Japan',
-      jsonUrl: 'explore/japan.json?v=7',
+      jsonUrl: 'explore/japan.json?v=8',
       optionsUrl: 'japan.html',
       travelId: 'japan'
     },
