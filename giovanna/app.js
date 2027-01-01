@@ -1,11 +1,11 @@
 (function () {
   "use strict";
 
-  // Hook layer config: when an automated sync endpoint (e.g. Lambda Function URL
-  // or live S3 JSON) is added, set `apiUrl` here or via window.GIOVANNA_BUDGET_CONFIG.
+  // Hook layer config: live serverless snapshot endpoint (Lambda Function URL + DynamoDB),
+  // with static /giovanna/data.json fallback.
   var CONFIG = Object.assign(
     {
-      apiUrl: "",
+      apiUrl: "https://gcxevog2ahjgfpzbaguqrfcs3a0svoho.lambda-url.us-east-1.on.aws/",
       fallbackUrl: "/giovanna/data.json",
     },
     window.GIOVANNA_BUDGET_CONFIG || {}
@@ -243,6 +243,8 @@
       );
       html.push('<div class="activity-list">');
       txns.slice(0, 12).forEach(function (tx) {
+        var amt = Number(tx.amount) || 0;
+        var amtStr = amt < 0 ? "+" + fmtMoney(Math.abs(amt)) : fmtMoney(amt);
         html.push(
           '<div class="activity-row">' +
             '<div class="activity-main">' +
@@ -250,9 +252,10 @@
               '<div class="activity-meta">' +
                 escapeHtml(tx.category || "") +
                 (tx.date ? " &middot; " + escapeHtml(tx.date) : "") +
+                (tx.pending ? " &middot; Pending" : "") +
               "</div>" +
             "</div>" +
-            '<div class="activity-amount">' + fmtMoney(tx.amount) + "</div>" +
+            '<div class="activity-amount">' + amtStr + "</div>" +
           "</div>"
         );
       });

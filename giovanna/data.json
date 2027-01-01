@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "month": "2027-01",
   "monthLabel": "January 2027",
-  "updatedAt": "2027-01-01T13:59:00-05:00",
+  "updatedAt": "2027-01-01T14:06:00-05:00",
   "source": "Monarch Money",
   "currency": "USD",
   "groups": [
@@ -30,7 +30,7 @@
       "group": "personal",
       "variability": "flexible",
       "budget": 500.0,
-      "spent": 0.0,
+      "spent": 7.0,
       "note": "Clothes, skincare, coffee runs, personal shopping & solo treats"
     },
     {
@@ -104,5 +104,13 @@
       "note": "Birthdays & gifts ($50 each)"
     }
   ],
-  "recentTransactions": []
+  "recentTransactions": [
+    {
+      "date": "2027-01-01",
+      "merchant": "Dunkin'",
+      "category": "Giovanna Personal",
+      "amount": 7.0,
+      "pending": true
+    }
+  ]
 }

@@ -1,0 +1,316 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: Serverless webhook & snapshot API for the unlisted ericconnelly.me/giovanna monthly budget tracker
+
+Parameters:
+  AllowedOrigin:
+    Type: String
+    Default: https://ericconnelly.me
+    Description: Exact browser origin allowed by Lambda Function URL CORS.
+  TokenSalt:
+    Type: String
+    NoEcho: true
+    MinLength: 16
+    Description: "Random salt prepended as <TokenSalt>:<token> before SHA-256 hashing."
+  TokenHash:
+    Type: String
+    NoEcho: true
+    MinLength: 64
+    MaxLength: 64
+    AllowedPattern: "^[0-9a-f]{64}$"
+    ConstraintDescription: TokenHash must be a 64-character lowercase hexadecimal SHA-256 digest.
+    Description: "Lowercase hex SHA-256 digest of <TokenSalt>:<token>."
+  AllowedCategoryIds:
+    Type: String
+    Default: "263919440479507150,187284251341345186,187284251341345187,187284251341345192,187284251341345190,187284251341345196,187284251341345189,187284251341345171"
+    Description: Comma-separated Monarch category IDs permitted in the published payload (server-side privacy boundary).
+
+Resources:
+  BudgetTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      TableName: ericconnelly-giovanna-budget
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - AttributeName: pk
+          AttributeType: S
+      KeySchema:
+        - AttributeName: pk
+          KeyType: HASH
+      SSESpecification:
+        SSEEnabled: true
+
+  BudgetLogGroup:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: /aws/lambda/ericconnelly-giovanna-budget
+      RetentionInDays: 14
+
+  BudgetFunctionRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: lambda.amazonaws.com
+            Action: sts:AssumeRole
+      Policies:
+        - PolicyName: BudgetFunctionLeastPrivilege
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Sid: BudgetTableReadWrite
+                Effect: Allow
+                Action:
+                  - dynamodb:GetItem
+                  - dynamodb:PutItem
+                Resource: !GetAtt BudgetTable.Arn
+              - Sid: BudgetLogStreamWrite
+                Effect: Allow
+                Action:
+                  - logs:CreateLogStream
+                  - logs:PutLogEvents
+                Resource: !GetAtt BudgetLogGroup.Arn
+              - Sid: BudgetLogGroupCreate
+                Effect: Allow
+                Action:
+                  - logs:CreateLogGroup
+                Resource:
+                  - !GetAtt BudgetLogGroup.Arn
+                  - !Sub "arn:${AWS::Partition}:logs:${AWS::Region}:${AWS::AccountId}:log-group:/aws/lambda/ericconnelly-giovanna-budget"
+
+  BudgetFunction:
+    Type: AWS::Lambda::Function
+    DependsOn: BudgetLogGroup
+    Properties:
+      FunctionName: ericconnelly-giovanna-budget
+      Runtime: nodejs22.x
+      Handler: index.handler
+      Role: !GetAtt BudgetFunctionRole.Arn
+      MemorySize: 128
+      Timeout: 5
+      Environment:
+        Variables:
+          TABLE_NAME: !Ref BudgetTable
+          TOKEN_SALT: !Ref TokenSalt
+          TOKEN_HASH: !Ref TokenHash
+          ALLOWED_CATEGORY_IDS: !Ref AllowedCategoryIds
+      Code:
+        ZipFile: |
+          const crypto = require("crypto");
+          const { DynamoDBClient, GetItemCommand, PutItemCommand } = require("@aws-sdk/client-dynamodb");
+          const ddb = new DynamoDBClient({});
+          const CTRL_RE = /[\u0000-\u001F\u007F-\u009F]/g;
+          const MONTH_RE = /^\d{4}-(0[1-9]|1[0-2])$/;
+          const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
+          const GROUPS_ALLOWED = new Set(["personal", "shared", "funds"]);
+          const VAR_ALLOWED = new Set(["flexible", "fixed", "non_monthly"]);
+
+          const json = (statusCode, body) => ({
+            statusCode,
+            headers: {
+              "Content-Type": "application/json",
+              "Cache-Control": "no-store, max-age=0",
+              "X-Robots-Tag": "noindex, nofollow",
+            },
+            body: JSON.stringify(body),
+          });
+
+          const getHeader = (h, name) => {
+            if (!h || typeof h !== "object") return "";
+            const k = Object.keys(h).find((x) => x.toLowerCase() === name);
+            return k && typeof h[k] === "string" ? h[k] : "";
+          };
+
+          const cleanStr = (v, maxLen) => {
+            if (typeof v !== "string") return "";
+            return v.replace(CTRL_RE, "").trim().slice(0, maxLen);
+          };
+
+          const verifyToken = (token) => {
+            const salt = process.env.TOKEN_SALT || "";
+            const expHex = (process.env.TOKEN_HASH || "").toLowerCase();
+            if (!token || !salt || expHex.length !== 64) return false;
+            const a = Buffer.from(crypto.createHash("sha256").update(`${salt}:${token}`).digest("hex"), "utf8");
+            const b = Buffer.from(expHex, "utf8");
+            return a.length === b.length && crypto.timingSafeEqual(a, b);
+          };
+
+          const getAllowedIds = () =>
+            new Set(
+              (process.env.ALLOWED_CATEGORY_IDS || "")
+                .split(",")
+                .map((s) => s.trim())
+                .filter(Boolean)
+            );
+
+          const validatePayload = (p) => {
+            if (!p || typeof p !== "object" || Array.isArray(p)) return "Body must be a JSON object";
+            const month = cleanStr(p.month, 7);
+            if (!MONTH_RE.test(month)) return "Invalid month (expected YYYY-MM)";
+            const monthLabel = cleanStr(p.monthLabel, 40) || month;
+            const source = cleanStr(p.source, 40) || "Monarch Money";
+            const currency = cleanStr(p.currency, 8) || "USD";
+
+            if (!Array.isArray(p.groups) || p.groups.length < 1 || p.groups.length > 5) return "Invalid groups";
+            const groups = [];
+            for (const g of p.groups) {
+              if (!g || typeof g !== "object") return "Invalid group entry";
+              const id = cleanStr(g.id, 24);
+              const label = cleanStr(g.label, 40);
+              const subtitle = cleanStr(g.subtitle, 100);
+              if (!GROUPS_ALLOWED.has(id) || !label) return "Unsupported group id or label";
+              groups.push({ id, label, subtitle });
+            }
+
+            const allowedIds = getAllowedIds();
+            if (!Array.isArray(p.categories) || p.categories.length < 1 || p.categories.length > 20) {
+              return "Invalid categories";
+            }
+            const categories = [];
+            for (const c of p.categories) {
+              if (!c || typeof c !== "object") return "Invalid category entry";
+              const id = cleanStr(c.id, 40);
+              if (!id || (allowedIds.size > 0 && !allowedIds.has(id))) {
+                return `Category id not allowlisted: ${id}`;
+              }
+              const label = cleanStr(c.label, 60);
+              const monarchName = cleanStr(c.monarchName, 60) || label;
+              const group = cleanStr(c.group, 24);
+              const variability = cleanStr(c.variability, 20) || "flexible";
+              const budget = Number(c.budget);
+              const spent = Number(c.spent);
+              if (!label || !GROUPS_ALLOWED.has(group) || !VAR_ALLOWED.has(variability)) {
+                return `Invalid metadata for category ${id}`;
+              }
+              if (!Number.isFinite(budget) || budget < 0 || budget > 100000) return `Invalid budget for ${id}`;
+              if (!Number.isFinite(spent) || spent < -100000 || spent > 100000) return `Invalid spent for ${id}`;
+              categories.push({
+                id,
+                monarchName,
+                label,
+                group,
+                variability,
+                budget: Math.round(budget * 100) / 100,
+                spent: Math.round(spent * 100) / 100,
+                note: cleanStr(c.note, 160),
+              });
+            }
+
+            const recentTransactions = [];
+            if (Array.isArray(p.recentTransactions)) {
+              for (const tx of p.recentTransactions.slice(0, 15)) {
+                if (!tx || typeof tx !== "object") continue;
+                const merchant = cleanStr(tx.merchant, 60);
+                const category = cleanStr(tx.category, 60);
+                const date = cleanStr(tx.date, 10);
+                const amount = Number(tx.amount);
+                if (!merchant || !DATE_RE.test(date) || !Number.isFinite(amount)) continue;
+                recentTransactions.push({
+                  date,
+                  merchant,
+                  category,
+                  amount: Math.round(amount * 100) / 100,
+                  pending: Boolean(tx.pending),
+                });
+              }
+            }
+
+            return {
+              schemaVersion: 1,
+              month,
+              monthLabel,
+              updatedAt: new Date().toISOString(),
+              source,
+              currency,
+              groups,
+              categories,
+              recentTransactions,
+            };
+          };
+
+          exports.handler = async (event) => {
+            const TableName = process.env.TABLE_NAME;
+            const method = (event?.requestContext?.http?.method || event?.httpMethod || "").toUpperCase();
+            try {
+              if (method === "GET") {
+                const res = await ddb.send(new GetItemCommand({ TableName, Key: { pk: { S: "current" } }, ConsistentRead: true }));
+                const raw = res.Item?.payload?.S;
+                if (!raw) return json(404, { error: "No budget snapshot published yet" });
+                return json(200, JSON.parse(raw));
+              }
+              if (method === "PUT") {
+                if (!verifyToken(getHeader(event?.headers, "x-budget-hook-token"))) {
+                  return json(401, { error: "Unauthorized" });
+                }
+                if (typeof event?.body !== "string" || event.body.length > 32768) {
+                  return json(400, { error: "Invalid body" });
+                }
+                const buf = Buffer.from(event.body, event.isBase64Encoded ? "base64" : "utf8");
+                if (buf.length > 16384) return json(400, { error: "Payload too large" });
+                let parsed;
+                try { parsed = JSON.parse(buf.toString("utf8")); } catch { return json(400, { error: "Invalid JSON" }); }
+                const validated = validatePayload(parsed);
+                if (typeof validated === "string") return json(400, { error: validated });
+                await ddb.send(new PutItemCommand({
+                  TableName,
+                  Item: { pk: { S: "current" }, payload: { S: JSON.stringify(validated) } },
+                }));
+                return json(200, {
+                  ok: true,
+                  month: validated.month,
+                  updatedAt: validated.updatedAt,
+                  categoryCount: validated.categories.length,
+                  transactionCount: validated.recentTransactions.length,
+                });
+              }
+              return json(405, { error: "Method not allowed" });
+            } catch (err) {
+              console.error("budget hook error:", err);
+              return json(500, { error: "Internal server error" });
+            }
+          };
+
+  BudgetFunctionUrl:
+    Type: AWS::Lambda::Url
+    Properties:
+      TargetFunctionArn: !GetAtt BudgetFunction.Arn
+      AuthType: NONE
+      Cors:
+        AllowOrigins:
+          - !Ref AllowedOrigin
+        AllowMethods:
+          - GET
+          - PUT
+        AllowHeaders:
+          - content-type
+          - x-budget-hook-token
+        MaxAge: 86400
+
+  BudgetFunctionUrlInvokeUrlPermission:
+    Type: AWS::Lambda::Permission
+    Properties:
+      FunctionName: !Ref BudgetFunction
+      Action: lambda:InvokeFunctionUrl
+      Principal: "*"
+      FunctionUrlAuthType: NONE
+
+  BudgetFunctionUrlInvokePermission:
+    Type: AWS::Lambda::Permission
+    Properties:
+      FunctionName: !Ref BudgetFunction
+      Action: lambda:InvokeFunction
+      Principal: "*"
+      InvokedViaFunctionUrl: true
+
+Outputs:
+  BudgetHookApiUrl:
+    Description: HTTPS Lambda Function URL for the /giovanna budget snapshot hook API
+    Value: !GetAtt BudgetFunctionUrl.FunctionUrl
+  TableName:
+    Description: DynamoDB table storing the latest sanitized budget snapshot
+    Value: !Ref BudgetTable
+  FunctionName:
+    Description: Lambda function backing the /giovanna budget snapshot hook API
+    Value: !Ref BudgetFunction
