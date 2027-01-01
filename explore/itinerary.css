@@ -1887,3 +1887,970 @@ a:hover {
     box-shadow: none;
   }
 }
+
+/* ==========================================================================
+   JAPAN MAGAZINE EDITORIAL REDESIGN (itinerary.html?dest=japan)
+   Spacious magazine shell, Expanded City + Per-Day Map & 11-Day Photo Grid
+   ========================================================================== */
+
+:root {
+  --jp-shell-max: 1160px;
+  --cat-sight: #1D5482;
+  --cat-sight-soft: rgba(29, 84, 130, 0.12);
+  --cat-food: #B8532A;
+  --cat-food-soft: rgba(184, 83, 42, 0.12);
+  --cat-hotel: #1F6A52;
+  --cat-hotel-soft: rgba(31, 106, 82, 0.12);
+  --cat-shopping: #73468E;
+  --cat-shopping-soft: rgba(115, 70, 142, 0.12);
+  --cat-nightlife: #A63429;
+  --cat-nightlife-soft: rgba(166, 52, 41, 0.12);
+  --cat-transit: #5E5A52;
+  --cat-transit-soft: rgba(94, 90, 82, 0.12);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --cat-sight: #7FB3E6;
+    --cat-sight-soft: rgba(127, 179, 230, 0.16);
+    --cat-food: #EE9A74;
+    --cat-food-soft: rgba(238, 154, 116, 0.16);
+    --cat-hotel: #7CC5A8;
+    --cat-hotel-soft: rgba(124, 197, 168, 0.16);
+    --cat-shopping: #C79BE2;
+    --cat-shopping-soft: rgba(199, 155, 226, 0.16);
+    --cat-nightlife: #EB8B81;
+    --cat-nightlife-soft: rgba(235, 139, 129, 0.16);
+    --cat-transit: #B5AEA1;
+    --cat-transit-soft: rgba(181, 174, 161, 0.16);
+  }
+}
+
+:root[data-theme="dark"] {
+  --cat-sight: #7FB3E6;
+  --cat-sight-soft: rgba(127, 179, 230, 0.16);
+  --cat-food: #EE9A74;
+  --cat-food-soft: rgba(238, 154, 116, 0.16);
+  --cat-hotel: #7CC5A8;
+  --cat-hotel-soft: rgba(124, 197, 168, 0.16);
+  --cat-shopping: #C79BE2;
+  --cat-shopping-soft: rgba(199, 155, 226, 0.16);
+  --cat-nightlife: #EB8B81;
+  --cat-nightlife-soft: rgba(235, 139, 129, 0.16);
+  --cat-transit: #B5AEA1;
+  --cat-transit-soft: rgba(181, 174, 161, 0.16);
+}
+
+/* ── Clean Editorial Hero ─────────────────────────────────── */
+
+.jp-hero {
+  position: relative;
+  overflow: hidden;
+  min-height: clamp(290px, 38vh, 380px);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background: #14171A;
+  border-bottom: 1px solid var(--line);
+}
+
+.jp-hero-media {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.jp-hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 44%;
+}
+
+.jp-hero-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    radial-gradient(ellipse at 16% 84%, rgba(12, 11, 10, 0.60) 0%, transparent 64%),
+    linear-gradient(180deg, rgba(12, 11, 10, 0.22) 0%, rgba(12, 11, 10, 0.54) 50%, rgba(12, 11, 10, 0.90) 100%);
+  pointer-events: none;
+}
+
+.jp-hero-inner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: var(--jp-shell-max);
+  margin: 0 auto;
+  padding: clamp(36px, 5vw, 56px) 24px clamp(28px, 3.6vw, 40px);
+  color: #FAF8F3;
+}
+
+.jp-hero-kicker {
+  margin: 0 0 10px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: rgba(250, 248, 243, 0.80);
+}
+
+.jp-hero-title {
+  margin: 0 0 10px;
+  font-family: var(--serif);
+  font-size: clamp(2.15rem, 4.4vw, 3.4rem);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+  color: #FFFDF9;
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.34);
+}
+
+.jp-hero-subtitle {
+  margin: 0 0 20px;
+  max-width: 66ch;
+  font-size: clamp(14.5px, 1.5vw, 16.5px);
+  line-height: 1.52;
+  color: rgba(250, 248, 243, 0.88);
+}
+
+.jp-hero-pills {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.jp-hero-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 36px;
+  padding: 0 16px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(255, 253, 249, 0.32);
+  background: rgba(255, 253, 249, 0.13);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: #FFFDF9;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background 0.16s ease, border-color 0.16s ease, transform 0.15s var(--ease);
+}
+
+.jp-hero-pill:hover {
+  background: rgba(255, 253, 249, 0.24);
+  border-color: rgba(255, 253, 249, 0.56);
+  color: #FFFFFF;
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+/* ── Magazine Main Shell ──────────────────────────────────── */
+
+.jp-shell {
+  width: 100%;
+  max-width: var(--jp-shell-max);
+  margin: 0 auto;
+  padding: clamp(28px, 4vw, 48px) 24px clamp(56px, 7vw, 88px);
+  display: flex;
+  flex-direction: column;
+  gap: clamp(40px, 5.2vw, 64px);
+}
+
+.jp-section {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.jp-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 10px 18px;
+}
+
+.jp-section-kicker {
+  margin: 0 0 4px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.10em;
+  text-transform: uppercase;
+  color: var(--emerald);
+}
+
+.jp-section-title {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(1.55rem, 2.6vw, 2.05rem);
+  font-weight: 500;
+  line-height: 1.14;
+  letter-spacing: -0.018em;
+  color: var(--ink);
+}
+
+/* ── Expanded Interactive City + Per-Day Map ──────────────── */
+
+.jp-map-frame {
+  border-radius: 20px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.jp-map-controls {
+  padding: 16px 20px;
+  background: var(--card);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.jp-map-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.jp-map-row-label {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--faint);
+  min-width: 52px;
+  flex-shrink: 0;
+}
+
+.jp-pill-scroll {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.jp-scope-pill,
+.jp-day-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  padding: 4px 13px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 12.5px;
+  font-weight: 500;
+  line-height: 1.2;
+  white-space: nowrap;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.jp-scope-pill:hover,
+.jp-day-pill:hover {
+  background: var(--band);
+  border-color: var(--line-strong);
+}
+
+.jp-scope-pill.is-active {
+  background: var(--emerald);
+  border-color: var(--emerald);
+  color: var(--emerald-ink);
+  font-weight: 600;
+  box-shadow: 0 2px 6px rgba(16, 15, 13, 0.16);
+}
+
+.jp-day-pill {
+  min-height: 29px;
+  padding: 3px 11px;
+  font-size: 12px;
+  color: var(--sub);
+}
+
+.jp-day-pill.is-active {
+  background: var(--cobalt);
+  border-color: var(--cobalt);
+  color: var(--cobalt-ink);
+  font-weight: 600;
+  box-shadow: 0 2px 6px rgba(16, 15, 13, 0.16);
+}
+
+.jp-map-statusbar {
+  padding: 11px 20px;
+  background: var(--band);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+  min-height: 48px;
+}
+
+.jp-map-status-left {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  min-width: 0;
+}
+
+.jp-map-status-title {
+  margin: 0;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.jp-map-status-sub {
+  font-size: 12.5px;
+  color: var(--sub);
+}
+
+.jp-cat-filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.jp-cat-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 28px;
+  padding: 0 11px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--sub);
+  font-size: 11.5px;
+  font-weight: 600;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.jp-cat-chip:hover {
+  border-color: var(--line-strong);
+  color: var(--ink);
+}
+
+.jp-cat-chip.is-active {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--bg);
+}
+
+.jp-cat-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--chip-dot, var(--cobalt));
+  flex-shrink: 0;
+}
+
+.jp-map-canvas {
+  position: relative;
+  z-index: 1;
+  isolation: isolate;
+  width: 100%;
+  height: 540px;
+  background: var(--band);
+}
+
+.jp-map-canvas[hidden] {
+  display: none;
+}
+
+.jp-map-canvas .leaflet-control-zoom {
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+}
+
+.jp-map-canvas .leaflet-control-zoom a {
+  width: 34px;
+  height: 34px;
+  line-height: 34px;
+  background: var(--card);
+  color: var(--ink);
+  border-bottom-color: var(--line);
+}
+
+.jp-map-canvas .leaflet-control-zoom a:hover {
+  background: var(--band);
+}
+
+.jp-map-canvas .leaflet-control-attribution {
+  background: color-mix(in srgb, var(--card) 86%, transparent);
+  color: var(--sub);
+  font-size: 10.5px;
+  padding: 2px 7px;
+  border-top-left-radius: 6px;
+}
+
+/* City Anchor Markers (Overview Mode) */
+
+.jp-city-marker-wrap {
+  background: transparent;
+  border: 0;
+}
+
+.jp-city-anchor {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px 6px 8px;
+  border-radius: var(--radius-pill);
+  background: var(--card);
+  border: 2px solid var(--emerald);
+  color: var(--ink);
+  box-shadow: 0 4px 16px rgba(16, 15, 13, 0.28);
+  white-space: nowrap;
+  transform: translate(-50%, -50%);
+  transition: transform 0.18s var(--ease), background 0.16s ease, color 0.16s ease, box-shadow 0.18s ease;
+}
+
+.jp-city-anchor:hover {
+  background: var(--emerald);
+  color: var(--emerald-ink);
+  transform: translate(-50%, -54%) scale(1.05);
+  box-shadow: 0 8px 22px rgba(16, 15, 13, 0.38);
+}
+
+.jp-city-anchor-dot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: var(--radius-pill);
+  background: var(--emerald);
+  color: var(--emerald-ink);
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.jp-city-anchor:hover .jp-city-anchor-dot {
+  background: rgba(255, 255, 255, 0.24);
+  color: inherit;
+}
+
+.jp-city-anchor-name {
+  font-family: var(--sans);
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+/* Stop Pins (City Mode & Day Mode) */
+
+.jp-pin-wrap {
+  background: transparent;
+  border: 0;
+}
+
+.jp-cat-pin {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--pin-color, var(--cobalt));
+  border: 2.5px solid var(--card);
+  box-shadow: 0 2px 9px rgba(16, 15, 13, 0.36);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFDF9;
+  font-family: var(--mono);
+  font-size: 10px;
+  font-weight: 700;
+  transition: transform 0.16s var(--ease), box-shadow 0.16s ease;
+}
+
+.jp-num-pin {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--pin-color, var(--cobalt));
+  border: 2.5px solid var(--card);
+  box-shadow: 0 2px 10px rgba(16, 15, 13, 0.38);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFDF9;
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 700;
+  transition: transform 0.16s var(--ease), box-shadow 0.16s ease;
+}
+
+:root[data-theme="dark"] .jp-cat-pin,
+:root[data-theme="dark"] .jp-num-pin {
+  color: #131210;
+}
+
+.jp-pin-wrap:hover .jp-cat-pin,
+.jp-pin-wrap:hover .jp-num-pin {
+  transform: scale(1.2);
+  box-shadow: 0 4px 14px rgba(16, 15, 13, 0.48);
+}
+
+/* Magazine Map Popup */
+
+.jp-map-popup .leaflet-popup-content-wrapper {
+  background: var(--card);
+  color: var(--ink);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-md);
+  box-shadow: 0 14px 36px rgba(16, 15, 13, 0.30);
+  padding: 0;
+  overflow: hidden;
+}
+
+.jp-map-popup .leaflet-popup-content {
+  margin: 0;
+  width: 268px !important;
+  font-family: var(--sans);
+}
+
+.jp-map-popup .leaflet-popup-tip {
+  background: var(--card);
+  border: 1px solid var(--line-strong);
+}
+
+.jp-map-popup a.leaflet-popup-close-button {
+  top: 8px;
+  right: 8px;
+  width: 24px;
+  height: 24px;
+  line-height: 22px;
+  border-radius: 50%;
+  background: rgba(16, 15, 13, 0.68);
+  color: #FFFDF9;
+  font-size: 15px;
+  z-index: 5;
+}
+
+.jp-map-popup a.leaflet-popup-close-button:hover {
+  background: rgba(16, 15, 13, 0.92);
+  color: #FFFFFF;
+}
+
+.jp-pop-thumb {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--band);
+  overflow: hidden;
+}
+
+.jp-pop-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.jp-pop-day-badge {
+  position: absolute;
+  left: 9px;
+  bottom: 8px;
+  padding: 2px 9px;
+  border-radius: var(--radius-pill);
+  background: rgba(16, 15, 13, 0.78);
+  border: 1px solid rgba(255, 253, 249, 0.22);
+  color: #FAF8F3;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.jp-pop-body {
+  padding: 12px 14px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.jp-pop-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--sub);
+}
+
+.jp-pop-cat {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 1px 7px;
+  border-radius: var(--radius-pill);
+  background: var(--band);
+  color: var(--ink);
+  font-size: 10.5px;
+  font-weight: 700;
+}
+
+.jp-pop-title {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.08rem;
+  font-weight: 600;
+  line-height: 1.24;
+  color: var(--ink);
+}
+
+.jp-pop-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  margin-top: 2px;
+}
+
+.jp-map-canvas a.jp-pop-ext,
+.jp-pop-ext {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--cobalt);
+  text-decoration: none;
+}
+
+.jp-map-canvas a.jp-pop-ext:hover,
+.jp-pop-ext:hover {
+  text-decoration: underline;
+}
+
+.jp-pop-day-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 6px;
+  height: 32px;
+  padding: 0 12px;
+  border-radius: 8px;
+  background: var(--emerald);
+  color: var(--emerald-ink) !important;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none !important;
+  transition: opacity 0.15s ease;
+}
+
+.jp-pop-day-cta:hover {
+  opacity: 0.92;
+}
+
+/* ── Magazine 11-Day Editorial Card Grid ──────────────────── */
+
+.jp-grid-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+}
+
+.jp-grid-filter-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 33px;
+  padding: 0 14px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--sub);
+  font-size: 12.5px;
+  font-weight: 500;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.jp-grid-filter-btn:hover {
+  background: var(--band);
+  border-color: var(--line-strong);
+  color: var(--ink);
+}
+
+.jp-grid-filter-btn.is-active {
+  background: var(--emerald);
+  border-color: var(--emerald);
+  color: var(--emerald-ink);
+  font-weight: 600;
+}
+
+.jp-day-grid {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.jp-day-card-item {
+  display: flex;
+}
+
+.jp-day-card-item[hidden] {
+  display: none;
+}
+
+.jp-day-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  border-radius: 20px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.24s var(--ease), border-color 0.2s ease, box-shadow 0.24s var(--ease);
+}
+
+.jp-day-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--line-strong);
+  box-shadow: 0 6px 14px rgba(28, 27, 24, 0.08), 0 18px 40px rgba(28, 27, 24, 0.10);
+  text-decoration: none;
+}
+
+:root[data-theme="dark"] .jp-day-card:hover {
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.44), 0 20px 44px rgba(0, 0, 0, 0.34);
+}
+
+.jp-day-card-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--band);
+}
+
+.jp-day-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.5s var(--ease);
+}
+
+.jp-day-card:hover .jp-day-card-media img {
+  transform: scale(1.045);
+}
+
+.jp-day-card-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(14, 13, 11, 0.44) 0%, rgba(14, 13, 11, 0.04) 42%, rgba(14, 13, 11, 0.42) 100%);
+  pointer-events: none;
+}
+
+.jp-day-card-badges {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  right: 14px;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.jp-card-date-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  background: rgba(16, 15, 13, 0.78);
+  border: 1px solid rgba(255, 253, 249, 0.24);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #FAF8F3;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.jp-card-base-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 11px;
+  border-radius: var(--radius-pill);
+  background: rgba(31, 106, 82, 0.90);
+  border: 1px solid rgba(255, 253, 249, 0.24);
+  color: #FAF8F3;
+  font-size: 11.5px;
+  font-weight: 600;
+}
+
+.jp-day-card-body {
+  padding: 20px 22px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1 1 auto;
+}
+
+.jp-day-card-title {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(1.3rem, 2vw, 1.56rem);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+}
+
+.jp-day-card-tagline {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--sub);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.jp-day-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 2px;
+}
+
+.jp-stop-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 9px;
+  border-radius: var(--radius-pill);
+  background: var(--band);
+  border: 1px solid var(--line);
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--sub);
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.jp-day-card-footer {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid color-mix(in srgb, var(--line) 72%, transparent);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 12.5px;
+}
+
+.jp-day-card-count {
+  font-weight: 600;
+  color: var(--faint);
+}
+
+.jp-day-card-cta {
+  font-weight: 600;
+  color: var(--emerald);
+  transition: transform 0.16s var(--ease);
+}
+
+.jp-day-card:hover .jp-day-card-cta {
+  transform: translateX(3px);
+}
+
+/* ── Responsive Polish for Japan Magazine UI ──────────────── */
+
+@media (max-width: 820px) {
+  .jp-day-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .jp-map-controls {
+    padding: 14px 16px;
+  }
+
+  .jp-map-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .jp-pill-scroll {
+    width: 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 2px;
+    scrollbar-width: none;
+  }
+
+  .jp-pill-scroll::-webkit-scrollbar {
+    display: none;
+  }
+
+  .jp-map-statusbar {
+    padding: 10px 16px;
+  }
+}
+
+@media (max-width: 720px) {
+  .jp-hero-inner,
+  .jp-shell {
+    padding-inline: 16px;
+  }
+
+  .jp-map-canvas {
+    height: 380px;
+  }
+
+  .jp-day-card-body {
+    padding: 16px 18px 18px;
+  }
+}
+
+@media print {
+  .jp-map-controls,
+  .jp-map-statusbar,
+  .jp-map-canvas,
+  .jp-grid-filters,
+  .jp-hero-pills {
+    display: none !important;
+  }
+
+  .jp-day-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .jp-day-card {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    box-shadow: none;
+  }
+}

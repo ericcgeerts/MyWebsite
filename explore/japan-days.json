@@ -1,0 +1,2581 @@
+{
+  "slug": "japan",
+  "title": "Japan · May 20–30, 2027",
+  "subtitle": "10 Nights · Tokyo, Hakone, Kyoto & Osaka — Click any city on the map or jump straight into any dedicated day page.",
+  "heroPhoto": "explore/media/japan/hero.jpg",
+  "overview": {
+    "center": [
+      35.3,
+      137.5
+    ],
+    "zoom": 6,
+    "minZoom": 5,
+    "maxZoom": 16,
+    "bounds": [
+      [
+        34.35,
+        134.45
+      ],
+      [
+        35.95,
+        140.15
+      ]
+    ],
+    "clusters": [
+      {
+        "id": "tokyo",
+        "order": 1,
+        "name": "Tokyo",
+        "shortName": "Tokyo",
+        "pillLabel": "Tokyo (Days 1–3, 10–11)",
+        "lat": 35.6685,
+        "lng": 139.7265,
+        "zoom": 12,
+        "days": [
+          1,
+          2,
+          3,
+          10,
+          11
+        ],
+        "daysLabel": "Days 1–3, 10–11",
+        "nights": "3n + 1n",
+        "baseHotel": "all day place shibuya / Shibuya Stream Hotel",
+        "subtitle": "Shibuya, DisneySea, Grand Sumo Finals, teamLab, Nakano & Koenji",
+        "bounds": [
+          [
+            35.515,
+            139.625
+          ],
+          [
+            35.745,
+            139.915
+          ]
+        ]
+      },
+      {
+        "id": "hakone",
+        "order": 2,
+        "name": "Hakone",
+        "shortName": "Hakone",
+        "pillLabel": "Hakone (Days 4–5)",
+        "lat": 35.2365,
+        "lng": 139.0585,
+        "zoom": 12,
+        "days": [
+          4,
+          5
+        ],
+        "daysLabel": "Days 4–5",
+        "nights": "1n",
+        "baseHotel": "Hakone Kowakien Ten-yu (Private Balcony Onsen)",
+        "subtitle": "Private balcony volcanic onsen, Open-Air Museum, Owakudani & Lake Ashi",
+        "bounds": [
+          [
+            35.188,
+            138.975
+          ],
+          [
+            35.272,
+            139.175
+          ]
+        ]
+      },
+      {
+        "id": "kyoto",
+        "order": 3,
+        "name": "Kyoto & Nara",
+        "shortName": "Kyoto",
+        "pillLabel": "Kyoto & Nara (Days 5–7)",
+        "lat": 34.9965,
+        "lng": 135.7685,
+        "zoom": 13,
+        "days": [
+          5,
+          6,
+          7
+        ],
+        "daysLabel": "Days 5–7",
+        "nights": "2n",
+        "baseHotel": "Ace Hotel Kyoto (Karasuma-Oike)",
+        "subtitle": "Dawn shrines, May 25 Tenjin-san flea market, Nara deer & Uji Nintendo Museum",
+        "bounds": [
+          [
+            34.662,
+            135.655
+          ],
+          [
+            35.052,
+            135.872
+          ]
+        ]
+      },
+      {
+        "id": "osaka",
+        "order": 4,
+        "name": "Osaka & Kobe",
+        "shortName": "Osaka",
+        "pillLabel": "Osaka & Kobe (Days 7–10)",
+        "lat": 34.6725,
+        "lng": 135.4985,
+        "zoom": 13,
+        "days": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "daysLabel": "Days 7–10",
+        "nights": "3n",
+        "baseHotel": "Hotel The Flag Shinsaibashi",
+        "subtitle": "USJ Donkey Kong, Old Town food tour, Himeji Castle, A5 Kobe beef & Kizu Market",
+        "bounds": [
+          [
+            34.628,
+            134.665
+          ],
+          [
+            34.865,
+            135.545
+          ]
+        ]
+      }
+    ],
+    "polylines": [
+      {
+        "id": "tokyo-to-hakone",
+        "from": "tokyo",
+        "to": "hakone",
+        "mode": "romancecar",
+        "railLine": "Odakyu Romancecar",
+        "duration": "85m",
+        "label": "Odakyu Romancecar · 85m (Shinjuku → Hakone-Yumoto)",
+        "shortLabel": "Romancecar · 85m",
+        "day": 4,
+        "dashed": false,
+        "isReturn": false,
+        "curveFactor": 0.08,
+        "points": [
+          [
+            35.68944,
+            139.70056
+          ],
+          [
+            35.4658,
+            139.3622
+          ],
+          [
+            35.25639,
+            139.155
+          ],
+          [
+            35.23353,
+            139.10391
+          ]
+        ]
+      },
+      {
+        "id": "hakone-to-kyoto",
+        "from": "hakone",
+        "to": "kyoto",
+        "mode": "shinkansen",
+        "railLine": "JR Tokaido Shinkansen · Hikari 641",
+        "duration": "2h 02m",
+        "label": "Hikari 641 Shinkansen · 2h (Odawara → Kyoto · Seats D & E for Mt. Fuji)",
+        "shortLabel": "Hikari 641 · 2h",
+        "day": 5,
+        "dashed": false,
+        "isReturn": false,
+        "curveFactor": 0,
+        "points": [
+          [
+            35.23353,
+            139.10391
+          ],
+          [
+            35.25639,
+            139.155
+          ],
+          [
+            35.1038,
+            138.8595
+          ],
+          [
+            34.9717,
+            138.3891
+          ],
+          [
+            34.7038,
+            137.7347
+          ],
+          [
+            35.1709,
+            136.8815
+          ],
+          [
+            35.3142,
+            136.2896
+          ],
+          [
+            34.98556,
+            135.75861
+          ]
+        ]
+      },
+      {
+        "id": "kyoto-to-osaka",
+        "from": "kyoto",
+        "to": "osaka",
+        "mode": "rail",
+        "railLine": "JR Kyoto Line / Keihan (via Uji)",
+        "duration": "30m",
+        "label": "JR Special Rapid · 30m (Kyoto → Osaka, via Wed Uji Nintendo Museum)",
+        "shortLabel": "JR Rapid · 30m",
+        "day": 7,
+        "dashed": false,
+        "isReturn": false,
+        "curveFactor": 0,
+        "points": [
+          [
+            34.98556,
+            135.75861
+          ],
+          [
+            34.89278,
+            135.78417
+          ],
+          [
+            34.89319,
+            135.67456
+          ],
+          [
+            34.73348,
+            135.50011
+          ],
+          [
+            34.6725,
+            135.5
+          ]
+        ]
+      },
+      {
+        "id": "osaka-to-himeji-kobe",
+        "from": "osaka",
+        "to": "osaka",
+        "mode": "shinkansen-daytrip",
+        "railLine": "JR Sanyo Shinkansen",
+        "duration": "30m",
+        "label": "Sanyo Shinkansen Day Trip · 30m (Shin-Osaka ↔ Kobe ↔ Himeji Castle)",
+        "shortLabel": "Himeji & Kobe · 30m",
+        "day": 9,
+        "dashed": true,
+        "isDayTrip": true,
+        "isReturn": false,
+        "curveFactor": 0,
+        "points": [
+          [
+            34.73348,
+            135.50011
+          ],
+          [
+            34.70667,
+            135.19583
+          ],
+          [
+            34.83944,
+            134.69389
+          ]
+        ]
+      },
+      {
+        "id": "osaka-to-tokyo",
+        "from": "osaka",
+        "to": "tokyo",
+        "mode": "shinkansen",
+        "railLine": "JR Tokaido Shinkansen · Nozomi Hayatoku 21",
+        "duration": "2h 25m",
+        "label": "Nozomi Shinkansen · 2h25m (Shin-Osaka → Tokyo · Return for Final Night)",
+        "shortLabel": "Nozomi Return · 2h25m",
+        "day": 10,
+        "dashed": true,
+        "isReturn": true,
+        "curveFactor": 0.16,
+        "points": [
+          [
+            34.73348,
+            135.50011
+          ],
+          [
+            35.22,
+            136.68
+          ],
+          [
+            35.52,
+            137.75
+          ],
+          [
+            35.64,
+            138.82
+          ],
+          [
+            35.68083,
+            139.76694
+          ]
+        ]
+      }
+    ]
+  },
+  "cities": [
+    {
+      "id": "tokyo",
+      "order": 1,
+      "name": "Tokyo",
+      "shortName": "Tokyo",
+      "pillLabel": "Tokyo (Days 1–3, 10–11)",
+      "lat": 35.6685,
+      "lng": 139.7265,
+      "zoom": 12,
+      "days": [
+        1,
+        2,
+        3,
+        10,
+        11
+      ],
+      "daysLabel": "Days 1–3, 10–11",
+      "nights": "3n + 1n",
+      "baseHotel": "all day place shibuya / Shibuya Stream Hotel",
+      "subtitle": "Shibuya, DisneySea, Grand Sumo Finals, teamLab, Nakano & Koenji",
+      "bounds": [
+        [
+          35.515,
+          139.625
+        ],
+        [
+          35.745,
+          139.915
+        ]
+      ]
+    },
+    {
+      "id": "hakone",
+      "order": 2,
+      "name": "Hakone",
+      "shortName": "Hakone",
+      "pillLabel": "Hakone (Days 4–5)",
+      "lat": 35.2365,
+      "lng": 139.0585,
+      "zoom": 12,
+      "days": [
+        4,
+        5
+      ],
+      "daysLabel": "Days 4–5",
+      "nights": "1n",
+      "baseHotel": "Hakone Kowakien Ten-yu (Private Balcony Onsen)",
+      "subtitle": "Private balcony volcanic onsen, Open-Air Museum, Owakudani & Lake Ashi",
+      "bounds": [
+        [
+          35.188,
+          138.975
+        ],
+        [
+          35.272,
+          139.175
+        ]
+      ]
+    },
+    {
+      "id": "kyoto",
+      "order": 3,
+      "name": "Kyoto & Nara",
+      "shortName": "Kyoto",
+      "pillLabel": "Kyoto & Nara (Days 5–7)",
+      "lat": 34.9965,
+      "lng": 135.7685,
+      "zoom": 13,
+      "days": [
+        5,
+        6,
+        7
+      ],
+      "daysLabel": "Days 5–7",
+      "nights": "2n",
+      "baseHotel": "Ace Hotel Kyoto (Karasuma-Oike)",
+      "subtitle": "Dawn shrines, May 25 Tenjin-san flea market, Nara deer & Uji Nintendo Museum",
+      "bounds": [
+        [
+          34.662,
+          135.655
+        ],
+        [
+          35.052,
+          135.872
+        ]
+      ]
+    },
+    {
+      "id": "osaka",
+      "order": 4,
+      "name": "Osaka & Kobe",
+      "shortName": "Osaka",
+      "pillLabel": "Osaka & Kobe (Days 7–10)",
+      "lat": 34.6725,
+      "lng": 135.4985,
+      "zoom": 13,
+      "days": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "daysLabel": "Days 7–10",
+      "nights": "3n",
+      "baseHotel": "Hotel The Flag Shinsaibashi",
+      "subtitle": "USJ Donkey Kong, Old Town food tour, Himeji Castle, A5 Kobe beef & Kizu Market",
+      "bounds": [
+        [
+          34.628,
+          134.665
+        ],
+        [
+          34.865,
+          135.545
+        ]
+      ]
+    }
+  ],
+  "cityBounds": {
+    "overview": [
+      [
+        34.35,
+        134.45
+      ],
+      [
+        35.95,
+        140.15
+      ]
+    ],
+    "tokyo": [
+      [
+        35.515,
+        139.625
+      ],
+      [
+        35.745,
+        139.915
+      ]
+    ],
+    "hakone": [
+      [
+        35.188,
+        138.975
+      ],
+      [
+        35.272,
+        139.175
+      ]
+    ],
+    "kyoto": [
+      [
+        34.662,
+        135.655
+      ],
+      [
+        35.052,
+        135.872
+      ]
+    ],
+    "osaka": [
+      [
+        34.628,
+        134.665
+      ],
+      [
+        34.865,
+        135.545
+      ]
+    ]
+  },
+  "categories": {
+    "sight": {
+      "id": "sight",
+      "label": "Sights & Culture",
+      "shortLabel": "Sight",
+      "icon": "landmark",
+      "color": "#1D5482",
+      "light": {
+        "color": "#1D5482",
+        "ink": "#FFFFFF",
+        "soft": "rgba(29, 84, 130, 0.12)",
+        "border": "rgba(29, 84, 130, 0.30)"
+      },
+      "dark": {
+        "color": "#6EB0EC",
+        "ink": "#0E1620",
+        "soft": "rgba(110, 176, 236, 0.18)",
+        "border": "rgba(110, 176, 236, 0.38)"
+      },
+      "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 7h16M6 11h12M8 7v13M16 7v13M3 5c5 1.5 13 1.5 18 0\"/></svg>"
+    },
+    "food": {
+      "id": "food",
+      "label": "Food & Cafés",
+      "shortLabel": "Food",
+      "icon": "utensils",
+      "color": "#B8422C",
+      "light": {
+        "color": "#B8422C",
+        "ink": "#FFFFFF",
+        "soft": "rgba(184, 66, 44, 0.12)",
+        "border": "rgba(184, 66, 44, 0.30)"
+      },
+      "dark": {
+        "color": "#F08A75",
+        "ink": "#21100C",
+        "soft": "rgba(240, 138, 117, 0.18)",
+        "border": "rgba(240, 138, 117, 0.38)"
+      },
+      "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 11h16a8 8 0 0 1-16 0Z\"/><path d=\"M8 19h8M7 3l10 5M11 3l6 3\"/></svg>"
+    },
+    "hotel": {
+      "id": "hotel",
+      "label": "Hotels & Ryokan",
+      "shortLabel": "Hotel",
+      "icon": "bed",
+      "color": "#1F6A52",
+      "light": {
+        "color": "#1F6A52",
+        "ink": "#FFFFFF",
+        "soft": "rgba(31, 106, 82, 0.12)",
+        "border": "rgba(31, 106, 82, 0.30)"
+      },
+      "dark": {
+        "color": "#6AC8A4",
+        "ink": "#0C1B15",
+        "soft": "rgba(106, 200, 164, 0.18)",
+        "border": "rgba(106, 200, 164, 0.38)"
+      },
+      "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 7v11M21 18v-5a3 3 0 0 0-3-3H3M3 14h18\"/><circle cx=\"7.5\" cy=\"10.5\" r=\"1.5\"/></svg>"
+    },
+    "shopping": {
+      "id": "shopping",
+      "label": "Shopping & Craft",
+      "shortLabel": "Shopping",
+      "icon": "bag",
+      "color": "#A46110",
+      "light": {
+        "color": "#A46110",
+        "ink": "#FFFFFF",
+        "soft": "rgba(164, 97, 16, 0.12)",
+        "border": "rgba(164, 97, 16, 0.30)"
+      },
+      "dark": {
+        "color": "#EBB96B",
+        "ink": "#1F1406",
+        "soft": "rgba(235, 185, 107, 0.18)",
+        "border": "rgba(235, 185, 107, 0.38)"
+      },
+      "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 8h12l-1 12H7L6 8Z\"/><path d=\"M9 8V6a3 3 0 0 1 6 0v2\"/></svg>"
+    },
+    "nightlife": {
+      "id": "nightlife",
+      "label": "Bars & Nightlife",
+      "shortLabel": "Nightlife",
+      "icon": "glass",
+      "color": "#6B3FA0",
+      "light": {
+        "color": "#6B3FA0",
+        "ink": "#FFFFFF",
+        "soft": "rgba(107, 63, 160, 0.12)",
+        "border": "rgba(107, 63, 160, 0.30)"
+      },
+      "dark": {
+        "color": "#C19AF2",
+        "ink": "#190E26",
+        "soft": "rgba(193, 154, 242, 0.18)",
+        "border": "rgba(193, 154, 242, 0.38)"
+      },
+      "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 4h14l-7 8-7-8Z\"/><path d=\"M12 12v8M8 20h8\"/></svg>"
+    },
+    "transit": {
+      "id": "transit",
+      "label": "Rail & Transit",
+      "shortLabel": "Transit",
+      "icon": "train",
+      "color": "#4E5A68",
+      "light": {
+        "color": "#4E5A68",
+        "ink": "#FFFFFF",
+        "soft": "rgba(78, 90, 104, 0.12)",
+        "border": "rgba(78, 90, 104, 0.30)"
+      },
+      "dark": {
+        "color": "#A3B1C2",
+        "ink": "#11151A",
+        "soft": "rgba(163, 177, 194, 0.18)",
+        "border": "rgba(163, 177, 194, 0.38)"
+      },
+      "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"5\" y=\"3\" width=\"14\" height=\"14\" rx=\"3\"/><path d=\"M5 11h14M9 17l-2 4M15 17l2 4\"/><circle cx=\"9\" cy=\"14\" r=\"1\"/><circle cx=\"15\" cy=\"14\" r=\"1\"/></svg>"
+    }
+  },
+  "days": [
+    {
+      "day": 1,
+      "dayLabel": "Day 1",
+      "date": "Thu, May 20",
+      "cityId": "tokyo",
+      "base": "Tokyo · Shibuya",
+      "title": "Arrive Tokyo, Shibuya PARCO & Charcoal Yakitori",
+      "tagline": "Touch down in Tokyo, keep night one jetlag-smart around Shibuya's neon heart, browse Nintendo TOKYO at PARCO, and unwind over reserved charcoal-grilled skewers.",
+      "heroPhoto": "explore/media/japan-days/d1-shibuya-crossing.jpg",
+      "heroAlt": "Aerial twilight view of Tokyo's glowing Shibuya Scramble Crossing surrounded by giant neon billboards and evening crowds",
+      "stops": [
+        {
+          "id": "d1-s1",
+          "order": 1,
+          "time": "6:45 PM",
+          "category": "hotel",
+          "title": "Tokyo Arrival & Shibuya Hotel Check-In",
+          "neighborhood": "Shibuya",
+          "lat": 35.6615,
+          "lng": 139.7016,
+          "photo": "explore/media/japan-days/d1-shibuya-crossing.jpg",
+          "photoAlt": "Neon billboards and bustling pedestrian waves glowing across Shibuya Crossing at dusk",
+          "summary": "Clear immigration smoothly with your pre-saved Visit Japan Web QR codes and ride straight into Shibuya to drop bags at all day place shibuya or Shibuya Stream Hotel. Because afternoon flights land around 4:30–4:50 PM (putting you in Shibuya after May 20's 6:43 PM sunset), Shibuya Sky Sunset is safely scheduled for Day 10 so zero timed tickets ever go to waste.",
+          "bullets": [
+            "Activate your Ubigi eSIM and tap Apple Wallet Suica/ICOCA on Express Transit Mode right out of Haneda (HND) or Narita (NRT).",
+            "Drop luggage and freshen up in 15 minutes — everything tonight sits within a quick stroll or one metro stop.",
+            "Both all day place shibuya and Shibuya Stream sit steps from Shibuya Station without the noise of Kabukicho."
+          ],
+          "links": [
+            {
+              "label": "all day place shibuya",
+              "url": "https://www.uds-hotels.com/all-day-place/"
+            },
+            {
+              "label": "Shibuya Stream Hotel",
+              "url": "https://www.shibuyastream.jp/en/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=all+day+place+shibuya+Tokyo"
+            }
+          ]
+        },
+        {
+          "id": "d1-s2",
+          "order": 2,
+          "time": "7:15 PM",
+          "category": "shopping",
+          "title": "Shibuya PARCO 6F: Nintendo TOKYO & Pokémon Center",
+          "neighborhood": "Udagawacho · Shibuya",
+          "lat": 35.662,
+          "lng": 139.6987,
+          "photo": "explore/media/japan-days/d1-shibuya-parco.jpg",
+          "photoAlt": "Stylishly lit indoor neon corridor and dining lane inside Shibuya PARCO in Tokyo",
+          "summary": "Shake off flight stiffness inside Tokyo's sleekest pop-culture department store, just a 6-minute walk from your hotel. Head straight up to the 6th floor ('Cyberspace Shibuya') for Nintendo TOKYO, Pokémon Center Shibuya, Capcom Store, and JUMP SHOP before the 9:00 PM closing bell.",
+          "bullets": [
+            "Open until 9:00 PM — ideal low-effort first evening browse with zero pre-booking required.",
+            "Great preview of exclusive Nintendo and Pokémon gear before visiting the Nintendo Museum in Uji on Day 7.",
+            "Pop downstairs to B1 'Chaos Kitchen' if you want a peek at Shibuya's underground indie bar and dining arcade."
+          ],
+          "links": [
+            {
+              "label": "Shibuya PARCO Official",
+              "url": "https://shibuya.parco.jp/en/"
+            },
+            {
+              "label": "Nintendo TOKYO",
+              "url": "https://www.nintendo.com/jp/officialstore/index.html"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Shibuya+PARCO+Tokyo"
+            }
+          ]
+        },
+        {
+          "id": "d1-s3",
+          "order": 3,
+          "time": "8:00 PM",
+          "category": "food",
+          "title": "Charcoal Yakitori: Tori Yoshi Ebisu (or Toritake Shibuya)",
+          "neighborhood": "Ebisu / Shibuya",
+          "lat": 35.648,
+          "lng": 139.7082,
+          "photo": "explore/media/japan-days/d1-yakitori.jpg",
+          "photoAlt": "Glazed charcoal-grilled chicken and scallion yakitori skewers sizzling on a ceramic plate",
+          "summary": "Celebrate your first night in Japan over smoky binchotan charcoal-grilled chicken skewers and icy draft beer without hunting for a walk-in table while jetlagged. Lock an 8:00 PM reservation at Tabelog Hyakumeiten standby Tori Yoshi Ebisu (one Yamanote stop away), or stroll right into casual counter classic Toritake beside Shibuya Station.",
+          "bullets": [
+            "Reserve Tori Yoshi Ebisu ~30 days out so arrival-night dinner is guaranteed and stress-free.",
+            "Must-orders: negima (thigh and charred scallion), tsukune (glazed minced chicken skewer), and crisp tare-glazed wings.",
+            "If flight delays push arrival past 8:00 PM, Toritake Shibuya runs late and handles walk-ins effortlessly."
+          ],
+          "links": [
+            {
+              "label": "Reserve Tori Yoshi (TableCheck)",
+              "url": "https://www.tablecheck.com/en/shops/toriyoshi-ebisu/reserve"
+            },
+            {
+              "label": "Toritake Shibuya Official",
+              "url": "https://toritake.jp/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Tori+Yoshi+Ebisu+Tokyo"
+            }
+          ]
+        },
+        {
+          "id": "d1-s4",
+          "order": 4,
+          "time": "9:30 PM",
+          "category": "nightlife",
+          "title": "Shibuya Scramble Stroll & First Konbini Snack Run",
+          "neighborhood": "Shibuya",
+          "lat": 35.6595,
+          "lng": 139.7004,
+          "photo": "explore/media/japan/tokyo-alley.jpg",
+          "photoAlt": "Warm red-lantern Tokyo evening alley and cozy izakaya counter glowing at night",
+          "summary": "Take one electric lap across Shibuya Scramble Crossing under towering screens and wave hello to the Hachiko statue before ducking into your first 7-Eleven or FamilyMart. Grab egg-salad sandos, iced matcha lattes, and Pocari Sweat for tomorrow's early DisneySea departure, then call it a night.",
+          "bullets": [
+            "Respect Shibuya's enforced 6:00 PM–5:00 AM public street-drinking ban — enjoy convenience-store drinks back in your room.",
+            "Stock up on grab-and-go breakfast items tonight so you can walk out the door at 6:40 AM tomorrow.",
+            "Target lights-out by 10:30 PM so jetlag makes your 6:00 AM DisneySea wake-up feel natural."
+          ],
+          "links": [
+            {
+              "label": "Visit Japan Web",
+              "url": "https://vjw-lp.digital.go.jp/en/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Shibuya+Scramble+Crossing+Tokyo"
+            }
+          ]
+        }
+      ],
+      "tips": [
+        "Complete Visit Japan Web immigration and customs QR codes 48–72 hours before departure and save offline screenshots.",
+        "Load ¥5,000 onto each Apple Wallet Suica/ICOCA card before takeoff — zero physical ticket lines at the airport.",
+        "Shibuya Sky Sunset is intentionally moved to Day 10 (Sat, May 29) so international flight timing can never burn a non-refundable sunset slot."
+      ],
+      "flexNote": "If your flight lands later than 6:00 PM, skip PARCO 6F tonight (you'll have plenty of Shibuya time on Day 10), head straight to Toritake Shibuya for walk-in skewers, and get straight to sleep for DisneySea."
+    },
+    {
+      "day": 2,
+      "dayLabel": "Day 2",
+      "date": "Fri, May 21",
+      "cityId": "tokyo",
+      "base": "Tokyo · Maihama",
+      "title": "Tokyo DisneySea, Fantasy Springs & May Food & Wine",
+      "tagline": "Take the fast Shin-Kiba shortcut to the world's only Tokyo DisneySea, lock in Frozen Journey inside Fantasy Springs, graze the May Food & Wine Festival, and dine inside Magellan's.",
+      "heroPhoto": "explore/media/japan/disneysea.jpg",
+      "heroAlt": "Tokyo DisneySea Mediterranean Harbor and European fortress architecture framed beneath smoking Mount Prometheus volcano",
+      "stops": [
+        {
+          "id": "d2-s1",
+          "order": 1,
+          "time": "6:40 AM",
+          "category": "sight",
+          "title": "Shin-Kiba Shortcut & Fantasy Springs Frozen Journey DPA",
+          "neighborhood": "Maihama · Tokyo Bay",
+          "lat": 35.6295,
+          "lng": 139.882,
+          "photo": "explore/media/japan-days/d2-fantasy-springs.jpg",
+          "photoAlt": "Waterfalls cascading below Elsa's ice palace and Arendelle Castle in Fantasy Springs at Tokyo DisneySea",
+          "summary": "Leave Shibuya at 6:40 AM via the Saikyo/Rinkai Line to Shin-Kiba and transfer onto the JR Keiyo Line to Maihama (~45 minutes, beating the crowded 60-minute Tokyo Station transfer). Within 60 seconds of scanning through the turnstiles, open the Tokyo Disney Resort app to grab Disney Premier Access (DPA) #1 for Anna & Elsa's Frozen Journey (¥2,500/pp) while rope-dropping Journey to the Center of the Earth or Soaring.",
+          "bullets": [
+            "Skip $1,200–$2,000+ Vacation Packages — 1-Day Passports plus 3 stacked DPAs (~$208 for two) save over $1,000.",
+            "Buy Frozen Journey DPA immediately upon entry (Sep 2026 pricing is ¥2,500/pp; free 40th Anniversary Priority Pass ended Aug 2026).",
+            "Use the app to Mobile Order lunch inside 100% open-entry Fantasy Springs (Royal Banquet of Arendelle or Lookout Cookout) and stack DPAs for Rapunzel's Lantern Festival & Peter Pan's Never Land Adventure."
+          ],
+          "links": [
+            {
+              "label": "Tokyo DisneySea Official",
+              "url": "https://www.tokyodisneyresort.jp/en/tds/"
+            },
+            {
+              "label": "Fantasy Springs Guide",
+              "url": "https://www.tokyodisneyresort.jp/en/tds/area/fantasysprings/"
+            },
+            {
+              "label": "Disney Premier Access Info",
+              "url": "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/disneypremieraccess.html"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Fantasy+Springs+Tokyo+DisneySea"
+            }
+          ]
+        },
+        {
+          "id": "d2-s2",
+          "order": 2,
+          "time": "12:30 PM",
+          "category": "food",
+          "title": "Tokyo DisneySea May Food & Wine Festival",
+          "neighborhood": "American Waterfront · DisneySea",
+          "lat": 35.6248,
+          "lng": 139.8879,
+          "photo": "explore/media/japan-days/d2-disneysea-harbor-night.jpg",
+          "photoAlt": "Warm glowing waterfront promenade and illuminated European port buildings reflecting across Tokyo DisneySea's harbor",
+          "summary": "May is prime season for Tokyo DisneySea's spring Food & Wine Festival, turning American Waterfront and Mediterranean Harbor into an open-air tasting trail. Graze chef-crafted small plates, seasonal Japanese craft beers, and sparkling cocktails between headliner rides like Tower of Terror and Indiana Jones.",
+          "bullets": [
+            "Unlike Magic Kingdom, DisneySea serves craft beer, wine flights, and seasonal cocktails throughout the park.",
+            "Pick up flavored popcorn (curry, garlic shrimp, or black pepper) and gyoza buns from Mysterious Island between rides.",
+            "General re-entry through the Fantasy Springs gate opens after 11:00 AM so you can loop back effortlessly."
+          ],
+          "links": [
+            {
+              "label": "DisneySea Dining & Menus",
+              "url": "https://www.tokyodisneyresort.jp/en/tds/restaurant.html"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=American+Waterfront+Tokyo+DisneySea"
+            }
+          ]
+        },
+        {
+          "id": "d2-s3",
+          "order": 3,
+          "time": "5:00 PM",
+          "category": "food",
+          "title": "Magellan's Fortress Dining Room & Venetian Gondolas",
+          "neighborhood": "Mediterranean Harbor · DisneySea",
+          "lat": 35.6263,
+          "lng": 139.8868,
+          "photo": "explore/media/japan-days/d2-magellans-gondolas.jpg",
+          "photoAlt": "Classic Venetian gondolas moored along cobblestone canals and stone arches inside Tokyo DisneySea",
+          "summary": "Step beneath Fortress Explorations into Magellan's — an ornate Age-of-Exploration dining room built around a massive rotating armillary sphere — for a relaxed sit-down course dinner with wine pairings. Time your reservation for 5:00 PM (or 8:00 PM) so you never miss the evening harbor spectacle, and float down Palazzo Canals on the Venetian Gondolas right at dusk.",
+          "bullets": [
+            "Book Priority Seating exactly 1 month ahead at 10:00 AM JST (Apr 21, 2027) on the official Tokyo Disney Resort portal.",
+            "Lock 5:00 PM or 8:00 PM so dinner cleanly clears the 7:15–7:45 PM Believe! Sea of Dreams harbor show.",
+            "Equally romantic backup right on the water: canal-side pasta and wine at Ristorante di Canaletto."
+          ],
+          "links": [
+            {
+              "label": "Magellan's Official & Reservations",
+              "url": "https://www.tokyodisneyresort.jp/en/tds/restaurant/detail/402/"
+            },
+            {
+              "label": "Ristorante di Canaletto",
+              "url": "https://www.tokyodisneyresort.jp/en/tds/restaurant/detail/403/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Magellans+Tokyo+DisneySea"
+            }
+          ]
+        },
+        {
+          "id": "d2-s4",
+          "order": 4,
+          "time": "7:15 PM",
+          "category": "sight",
+          "title": "Believe! Sea of Dreams Nighttime Harbor Show",
+          "neighborhood": "Mediterranean Harbor · DisneySea",
+          "lat": 35.6267,
+          "lng": 139.8851,
+          "photo": "explore/media/japan/disneysea.jpg",
+          "photoAlt": "Mediterranean Harbor and Mount Prometheus volcano towering over the bay at Tokyo DisneySea",
+          "summary": "Cap your DisneySea marathon around Mediterranean Harbor as glowing barges, lasers, pyro, and full-building projection mapping light up Hotel MiraCosta and Mount Prometheus for Believe! Sea of Dreams. Afterward, squeeze in one final illuminated lap on Journey to the Center of the Earth before riding back to Shibuya.",
+          "bullets": [
+            "Grab a waterfront spot along Piazza Topolino or the Fortress Explorations terrace 30–40 minutes before showtime.",
+            "Check the Tokyo Disney Resort app for the exact May 21 showtime and optional DPA harbor viewing zone.",
+            "Return via JR Keiyo Line → Shin-Kiba → Rinkai/Saikyo Line straight back to Shibuya in ~45 minutes."
+          ],
+          "links": [
+            {
+              "label": "Believe! Sea of Dreams",
+              "url": "https://www.tokyodisneyresort.jp/en/tds/show/detail/967/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Mediterranean+Harbor+Tokyo+DisneySea"
+            }
+          ]
+        }
+      ],
+      "tips": [
+        "Buy 1-Day Passports 2 months ahead (mid-March 2027, 14:00 JST) using a 3D-Secure Visa/Mastercard on the official Tokyo Disney Resort site or Klook.",
+        "Pack a portable phone power bank — DPA bookings, Mobile Order, and wait-time checks run on the app all day.",
+        "Pre-link your credit card inside the Tokyo Disney Resort app the night before so your 60-second Frozen Journey DPA checkout flies."
+      ],
+      "flexNote": "If Magellan's sells out at the 10:00 AM JST drop, grab Ristorante di Canaletto or check same-day 9:00 AM JST cancellations in the app — or feast on Food & Wine booths + Teddy Roosevelt Lounge cocktails aboard the S.S. Columbia."
+    },
+    {
+      "day": 3,
+      "dayLabel": "Day 3",
+      "date": "Sat, May 22",
+      "cityId": "tokyo",
+      "base": "Tokyo · East-Central → Shinjuku",
+      "title": "teamLab Borderless, Grand Sumo Finals, Tokyo Dome & Late-Night Wagyu",
+      "tagline": "A zero-backtracking East-Central Saturday: digital art at Azabudai Hills, our #1 locked Grand Sumo Day 14 Championship Finals, an optional 6-minute Tokyo Dome pop-in (or Night-Lit Senso-ji), and 9:30 PM A5 Wagyu.",
+      "heroPhoto": "explore/media/japan-days/d3-grand-sumo.jpg",
+      "heroAlt": "Two top-division Grand Sumo wrestlers clashing intensely inside the clay dohyo ring during a Tokyo tournament",
+      "stops": [
+        {
+          "id": "d3-s1",
+          "order": 1,
+          "time": "9:00 AM",
+          "category": "sight",
+          "title": "teamLab Borderless at Azabudai Hills & Tokyo Tower Views",
+          "neighborhood": "Azabudai · Minato",
+          "lat": 35.6606,
+          "lng": 139.7405,
+          "photo": "explore/media/japan-days/d3-azabudai-hills.jpg",
+          "photoAlt": "Sweeping greenery-draped modern timber and glass architecture of Azabudai Hills rising under a crisp Tokyo sky",
+          "summary": "Claim the calm 9:00 AM opening slot at teamLab Borderless inside sleek Azabudai Hills — a shoes-on, map-free digital art labyrinth where glowing waterfalls, floating lanterns, and crystal universes spill seamlessly between rooms. Step back outside afterward for dramatic close-up views of crimson Tokyo Tower right next door.",
+          "bullets": [
+            "Book the 9:00 AM slot ~2 months out (~$49 for two) for near-empty first-entry photo rooms.",
+            "Unlike teamLab Planets, Borderless is 100% shoes-on — wear pants or shorts for the mirrored infinity floors.",
+            "Solo color analysis (Day 10) and Yamato suitcase drop (Sun 8 AM) are cleanly off today's clock so morning flows unhurried."
+          ],
+          "links": [
+            {
+              "label": "teamLab Borderless Tickets",
+              "url": "https://www.teamlab.art/e/tokyo/"
+            },
+            {
+              "label": "Azabudai Hills Official",
+              "url": "https://www.azabudai-hills.com/en/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=teamLab+Borderless+Azabudai+Hills+Tokyo"
+            }
+          ]
+        },
+        {
+          "id": "d3-s2",
+          "order": 2,
+          "time": "11:30 AM",
+          "category": "food",
+          "title": "East-Central Lunch: Artisan Onigiri, Iruca Ramen or Saturday Omakase",
+          "neighborhood": "Roppongi / Ginza",
+          "lat": 35.6644,
+          "lng": 139.7311,
+          "photo": "explore/media/japan-days/d3-edomae-sushi.jpg",
+          "photoAlt": "Glistening uni sea urchin, ikura salmon roe, and seasonal Edomae nigiri sushi plated up close",
+          "summary": "Pick your midday craving right along the East-Central route to Ryogoku: warm, hand-formed hero onigiri at Tarō Tokyo Onigiri (steps from teamLab) or Onigiri Konga; Michelin-recognized porcini-truffle shoyu ramen at Iruca Tokyo (10-minute walk); OR a Saturday Ginza/Nihonbashi Edomae sushi omakase lunch at Manten Sushi or Sushi Ginza Onodera Tourumon.",
+          "bullets": [
+            "Saturday Omakase tip: Sushi Tokyo Ten's budget lunch is weekdays-only — use Manten Sushi or Ginza Onodera Tourumon on Saturday.",
+            "Iruca Tokyo (Roppongi) opens at 11:00 AM and serves one of Tokyo's most acclaimed double-broth ramen bowls.",
+            "Finish lunch by 1:30 PM so you arrive at Ryogoku Kokugikan relaxed before the top-division ring ceremony."
+          ],
+          "links": [
+            {
+              "label": "Manten Sushi Official",
+              "url": "https://www.mantensushi.com/"
+            },
+            {
+              "label": "Iruca Tokyo (Michelin Guide)",
+              "url": "https://guide.michelin.com/us/en/tokyo-region/tokyo/restaurant/iruca-tokyo-1197074"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Iruca+Tokyo+Roppongi"
+            }
+          ]
+        },
+        {
+          "id": "d3-s3",
+          "order": 3,
+          "time": "2:15 PM",
+          "category": "sight",
+          "title": "#1 Locked: Grand Sumo Natsu Basho Day 14 Finals",
+          "neighborhood": "Ryogoku · Sumida",
+          "lat": 35.6969,
+          "lng": 139.7933,
+          "photo": "explore/media/japan-days/d3-grand-sumo.jpg",
+          "photoAlt": "Two Grand Sumo wrestlers grappling furiously inside the clay dohyo ring in front of a packed Tokyo crowd",
+          "summary": "Today's undisputed centerpiece: Day 14 Championship Finals of Tokyo's May Grand Sumo Tournament (Natsu Basho) inside historic Ryogoku Kokugikan! Arrive by 2:15 PM to watch Juryo bouts, the ceremonial Makuuchi dohyo-iri ring entries in silk aprons, and thunderous top-division title deciders while sipping cold draft beer and eating basement chanko-nabe stew.",
+          "bullets": [
+            "CRITICAL DROP DATE: Official JSA general tickets drop Sat, Apr 10, 2027 @ 10:00 AM JST (= Fri, Apr 9 @ 9:00 PM EDT) on sumo.pia.jp/en — sells out in under 5 minutes!",
+            "Pre-register early with buysumotickets.com as backup insurance for Arena Chair A–D seats (~$117 official drop for two).",
+            "SOUVENIR STEAL: Grab the $3 official hand-calligraphed May 2027 Banzuke ranking sheet right inside the arena concourse for wall art."
+          ],
+          "links": [
+            {
+              "label": "Official Sumo Tickets (Pia)",
+              "url": "https://sumo.pia.jp/en/"
+            },
+            {
+              "label": "BuySumoTickets Backup",
+              "url": "https://www.buysumotickets.com/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Ryogoku+Kokugikan+Tokyo"
+            }
+          ]
+        },
+        {
+          "id": "d3-s4",
+          "order": 4,
+          "time": "6:15 PM",
+          "category": "sight",
+          "title": "Optional 6-Min Tokyo Dome Pop-In (Giants vs. Swallows) OR Night-Lit Senso-ji",
+          "neighborhood": "Bunkyo / Asakusa",
+          "lat": 35.7056,
+          "lng": 139.7519,
+          "photo": "explore/media/japan-days/d3-tokyo-dome.jpg",
+          "photoAlt": "Glass and curved roof facade of Tokyo Dome stadium standing under a bright Tokyo sky",
+          "summary": "Play the 6:00–9:00 PM window completely by ear! Option A: Ride the JR Chuo-Sobu Line 6 minutes (3 direct stops!) from Ryogoku to rain-proof Tokyo Dome for Yomiuri Giants vs. Yakult Swallows — drop in for 2–3 electric innings of brass bands, beer-keg backpack vendors, and the left-field Swallows umbrella dance, grab a jersey, and leave early whenever you like. Option B: Skip baseball entirely and stroll glowing, crowd-free Night-Lit Senso-ji Temple (10 minutes from Ryogoku, free) plus retro Hoppy Street drinks.",
+          "bullets": [
+            "Live 2027 NPB schedule check: Meiji Jingu has zero home games May 21–23 because the Swallows are visiting Tokyo Dome!",
+            "Giants English tickets (~$70 for two) open mid-to-late April on e-tix.jp/ticket_giants/en/ — zero obligation to stay all 9 innings.",
+            "If you pick Option B, Senso-ji's five-story pagoda and Kaminarimon lantern glow vividly until 11:00 PM with almost zero crowds."
+          ],
+          "links": [
+            {
+              "label": "Giants Official English Tickets",
+              "url": "https://www.e-tix.jp/ticket_giants/en/"
+            },
+            {
+              "label": "Senso-ji Temple Official",
+              "url": "https://www.senso-ji.jp/english/"
+            },
+            {
+              "label": "Google Maps (Tokyo Dome)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Tokyo+Dome+Bunkyo"
+            }
+          ]
+        },
+        {
+          "id": "d3-s5",
+          "order": 5,
+          "time": "9:30 PM",
+          "category": "food",
+          "title": "Yakiniku Ushigoro (Shinjuku-Sanchome A5 Wagyu)",
+          "neighborhood": "Shinjuku-Sanchome",
+          "lat": 35.6914,
+          "lng": 139.7052,
+          "photo": "explore/media/japan-days/d3-yakiniku-wagyu.jpg",
+          "photoAlt": "Marbled Japanese wagyu beef slices searing over glowing charcoal on a tabletop yakiniku mesh grill",
+          "summary": "Settle into sleek, late-opening Yakiniku Ushigoro in Shinjuku-Sanchome (open until 11:30 PM!) for melt-in-your-mouth Japanese A5 black wagyu grilled tableside by expert staff. Booking 9:30 PM eliminates any post-Sumo or post-ballgame dinner scramble and lands you right in the heart of Shinjuku's best late-night neighborhood.",
+          "bullets": [
+            "Reserve 30–45 days out via Ushigoro's official portal for the Shinjuku-Sanchome branch.",
+            "Order the signature 'Kiwami' thick-cut tongue, sukiyaki-style sirloin dipped in rich egg yolk, and seared wagyu yukhoe.",
+            "Clean, upscale Shinjuku-Sanchome atmosphere — refined dining with zero Kabukicho tout hassle."
+          ],
+          "links": [
+            {
+              "label": "Yakiniku Ushigoro Official",
+              "url": "https://ushigoro.com/en/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Yakiniku+Ushigoro+Shinjuku+Sanchome"
+            }
+          ]
+        },
+        {
+          "id": "d3-s6",
+          "order": 6,
+          "time": "11:15 PM",
+          "category": "nightlife",
+          "title": "Shinjuku Golden Gai, 4 AM Batting Cages or Bar Benfiddich",
+          "neighborhood": "Shinjuku",
+          "lat": 35.6941,
+          "lng": 139.7047,
+          "photo": "explore/media/japan-days/d3-shinjuku-golden-gai.jpg",
+          "photoAlt": "Narrow lantern-lit alleyway of tiny glowing wooden bars in Shinjuku Golden Gai at night",
+          "summary": "If you still have energy after wagyu, take your pick of three iconic late-night Tokyo vibes within a 10-minute walk: swing at neon-lit pitches inside Shinjuku Batting Center (open until 4:00 AM, ¥400/game), bar-hop six-seat wooden alleys in Golden Gai (try Open Book for lemon sours or Albatross G), or experience farm-to-glass botanical alchemy at Asia's #9 Bar Benfiddich.",
+          "bullets": [
+            "Set a calendar alarm for Apr 20, 2027 if targeting Bar Benfiddich's TableCheck drop — seats vanish fast!",
+            "Carry ¥10,000–¥15,000 in cash for Golden Gai seating charges (¥500–¥1,000) and batting-cage token machines.",
+            "Quick 10-minute metro or ~$15 GO-app taxi takes you straight back to your Shibuya hotel."
+          ],
+          "links": [
+            {
+              "label": "Bar Benfiddich (TableCheck)",
+              "url": "https://www.tablecheck.com/en/bar-benfiddich/reserve/message"
+            },
+            {
+              "label": "Google Maps (Golden Gai)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Shinjuku+Golden+Gai+Tokyo"
+            },
+            {
+              "label": "Google Maps (Shinjuku Batting Center)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Shinjuku+Batting+Center+Tokyo"
+            }
+          ]
+        }
+      ],
+      "tips": [
+        "Sumo Day 14 tickets drop Fri, Apr 9, 2027 @ 9:00 PM EDT (Sat Apr 10 10:00 AM JST) — have sumo.pia.jp/en open 10 minutes early AND keep buysumotickets.com as backup.",
+        "Pick up physical Pia sumo tickets at any Japanese 7-Eleven on Day 1 or Day 2 using your reservation code.",
+        "Pack your main suitcases before bed tonight (leaving a light 2-day overnight backpack out) for tomorrow's 8:00 AM Yamato suitcase drop!"
+      ],
+      "flexNote": "If legs feel tired after Grand Sumo at 6:00 PM, skip both Tokyo Dome and Senso-ji, grab an early coffee or cocktail in Shinjuku-Sanchome, and slide straight into 9:30 PM Yakiniku Ushigoro."
+    },
+    {
+      "day": 4,
+      "dayLabel": "Day 4",
+      "date": "Sun, May 23",
+      "cityId": "hakone",
+      "base": "Hakone · Gora & Kowakidani",
+      "title": "Yamato Luggage Drop, Odakyu Romancecar & Ten-yu Private Balcony Onsen",
+      "tagline": "Send big bags straight to Kyoto at 8:00 AM, glide into the volcanic mountains aboard the Odakyu Romancecar, beat the Sunday lunch rush at Tamura Ginkatsu-tei, and check in sharp at 3:00 PM for unlimited private balcony hot-spring soaking.",
+      "heroPhoto": "explore/media/japan/hakone-ryokan.jpg",
+      "heroAlt": "Steaming natural stone open-air rotenburo hot spring bath framed by greenery and bamboo privacy at a luxury Hakone ryokan",
+      "stops": [
+        {
+          "id": "d4-s1",
+          "order": 1,
+          "time": "8:00 AM",
+          "category": "transit",
+          "title": "8 AM Yamato Drop, Bakery Sawamura & Odakyu Romancecar",
+          "neighborhood": "Shibuya → Shinjuku → Hakone-Yumoto",
+          "lat": 35.6896,
+          "lng": 139.6996,
+          "photo": "explore/media/japan-days/d4-odakyu-romancecar.jpg",
+          "photoAlt": "Crimson Odakyu 70000 series GSE Romancecar express train with panoramic observation windows",
+          "summary": "Drop your large suitcases at your Shibuya hotel desk at 8:00 AM via Yamato Takkyubin (~$19.50/bag) so they arrive at Ace Hotel Kyoto tomorrow while you travel Hakone completely luggage-free with light overnight packs. Swing by Bakery Sawamura inside Shinjuku's NEWoMan for warm croissants and coffee, then board the sleek Odakyu Romancecar (~85 minutes) into Hakone-Yumoto.",
+          "bullets": [
+            "Activate the 2-Day Hakone Freepass + e-Romancecar ticket (~$101 for two) — covers mountain trains, cable cars, ropeway, Lake Ashi ships, and buses.",
+            "Book e-Romancecar panoramic front observation seats exactly 1 month ahead at 10:00 AM JST (Apr 23, 2027).",
+            "From Hakone-Yumoto, climb the scenic switchback Hakone Tozan Railway up into Gora."
+          ],
+          "links": [
+            {
+              "label": "Hakone Freepass (Hakone Navi)",
+              "url": "https://www.hakonenavi.jp/international/en/"
+            },
+            {
+              "label": "Odakyu e-Romancecar Booking",
+              "url": "https://www.web-odakyu.com/e-romancecar/"
+            },
+            {
+              "label": "Yamato Hands-Free Travel",
+              "url": "https://www.global-yamato.com/en/hands-free-travel/"
+            },
+            {
+              "label": "Google Maps (Shinjuku Odakyu)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Odakyu+Shinjuku+Station+Tokyo"
+            }
+          ]
+        },
+        {
+          "id": "d4-s2",
+          "order": 2,
+          "time": "11:15 AM",
+          "category": "food",
+          "title": "Flipped Sunday Lunch First: Tamura Ginkatsu-tei (Tofu Katsu-ni)",
+          "neighborhood": "Gora · Hakone",
+          "lat": 35.2504,
+          "lng": 139.0468,
+          "photo": "explore/media/japan-days/d4-katsu-lunch.jpg",
+          "photoAlt": "Crispy breaded cutlet simmered with fluffy egg and savory dashi broth in a Japanese bowl",
+          "summary": "Flip the usual tourist order by hitting Hakone's legendary Tamura Ginkatsu-tei right at its 11:15 AM opening — dodging the brutal 60-minute Sunday midday line! Their signature dish stuffs Gora's famous local silken tofu with seasoned ground pork, fries it crisp, and simmers it bubbling in a hot clay pot with sweet-savory dashi and soft egg.",
+          "bullets": [
+            "Lock a TableCheck FastPass in advance or queue by 11:00 AM for the very first seating.",
+            "Steps from Gora Station — super easy transit hop before heading down one stop to the Open-Air Museum.",
+            "Rich, comforting mountain soul food that pairs cleanly with a cold local Hakone craft beer."
+          ],
+          "links": [
+            {
+              "label": "Tamura Ginkatsu-tei Official",
+              "url": "https://ginkatsutei.jp/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Tamura+Ginkatsu-tei+Gora+Hakone"
+            }
+          ]
+        },
+        {
+          "id": "d4-s3",
+          "order": 3,
+          "time": "12:45 PM",
+          "category": "sight",
+          "title": "Hakone Open-Air Museum & Picasso Pavilion",
+          "neighborhood": "Ninotaira · Hakone",
+          "lat": 35.2446,
+          "lng": 139.0513,
+          "photo": "explore/media/japan-days/d4-hakone-open-air.jpg",
+          "photoAlt": "Monumental geometric red-timber sculpture pavilion set in the green mountain valley of Hakone Open-Air Museum",
+          "summary": "Wander 17 lush mountain acres dotted with 120+ monumental outdoor sculptures by Henry Moore, Niki de Saint Phalle, and Gabriel Loire's soaring stained-glass Symphonic Sculpture tower. Step inside the tranquil Picasso Pavilion housing over 300 ceramics, paintings, and sketches, and dip your feet in the museum's free natural hot-spring foot bath.",
+          "bullets": [
+            "Located at Chokoku-no-Mori Station — just 5 minutes from Hakone Kowakien Ten-yu for effortless 3:00 PM check-in.",
+            "Climb the spiral staircase inside the stained-glass tower for 360-degree views of Hakone's forested caldera.",
+            "Show your Hakone Freepass at the ticket window for an instant admission discount."
+          ],
+          "links": [
+            {
+              "label": "Hakone Open-Air Museum Official",
+              "url": "https://www.hakone-oam.or.jp/en/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Hakone+Open-Air+Museum"
+            }
+          ]
+        },
+        {
+          "id": "d4-s4",
+          "order": 4,
+          "time": "3:00 PM",
+          "category": "hotel",
+          "title": "Check-In: Hakone Kowakien Ten-yu Private Balcony Onsen",
+          "neighborhood": "Kowakidani · Hakone",
+          "lat": 35.2414,
+          "lng": 139.0457,
+          "photo": "explore/media/japan/hakone-ryokan.jpg",
+          "photoAlt": "Steaming natural open-air volcanic onsen bath overlooking lush mountain trees at a Hakone ryokan",
+          "summary": "Check in right at 3:00 PM to your mid-trip luxury sanctuary — the ultimate antidote to 25,000-step Tokyo days. Every guest room at Hakone Kowakien Ten-yu features a private open-air ceramic balcony tub fed by real volcanic natural onsen water overlooking the misty valley, meaning unlimited private couple soaking with zero public-bath stress and 100% tattoo freedom.",
+          "bullets": [
+            "Slip straight into your provided cotton yukata robes and enjoy a late-afternoon soak while mountain clouds drift past.",
+            "Zero 3:00 PM private-bath slot race and zero 45-minute timers — your balcony bath runs hot all night and at sunrise.",
+            "Also includes Ten-yu's dramatic hilltop 'Ukigumo' infinity public onsen (for non-tattooed guests) and serene wooded gardens."
+          ],
+          "links": [
+            {
+              "label": "Hakone Kowakien Ten-yu Official",
+              "url": "https://www.ten-yu.com/en/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Hakone+Kowakien+Ten-yu"
+            }
+          ]
+        },
+        {
+          "id": "d4-s5",
+          "order": 5,
+          "time": "6:30 PM",
+          "category": "food",
+          "title": "Multi-Course Seasonal Kaiseki Dinner & Midnight Balcony Soak",
+          "neighborhood": "Kowakidani · Hakone",
+          "lat": 35.2419,
+          "lng": 139.0462,
+          "photo": "explore/media/japan-days/d4-kaiseki-dinner.jpg",
+          "photoAlt": "Delicate seasonal Japanese kaiseki appetizer courses arranged on crimson lacquerware with chopsticks",
+          "summary": "Dine in your cotton yukata on an unhurried multi-course Japanese kaiseki feast — sashimi from nearby Sagami Bay, seasonal spring bamboo shoots, braised mountain vegetables, and seared Kanagawa beef — all included in your half-board ryokan stay. Finish the night stargazing from your steaming balcony bath with cold sake or green tea.",
+          "bullets": [
+            "CRITICAL BOOKING RULE: Explicitly lock Ten-yu's multi-course kaiseki dinner plan (NOT the buffet plan!) 4–6 months ahead.",
+            "Save the Hakone Ropeway, Owakudani volcano, and Lake Ashi cruise cleanly for tomorrow morning's crisp 8:15 AM loop.",
+            "Set a 6:30 AM wake-up tomorrow for a misty sunrise balcony soak before ryokan breakfast."
+          ],
+          "links": [
+            {
+              "label": "Ten-yu Dining & Kaiseki Plans",
+              "url": "https://www.ten-yu.com/en/dining/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Hakone+Kowakien+Ten-yu"
+            }
+          ]
+        }
+      ],
+      "tips": [
+        "Hand your Shibuya hotel desk the Yamato Takkyubin form at 8:00 AM sharp (pre-write Ace Hotel Kyoto's address & check-in date Mon May 24) so suitcases arrive reliably next day.",
+        "Double-check your Ten-yu confirmation email specifies the multi-course kaiseki plan rather than the buffet dining room.",
+        "Pack swimwear? Not needed — Japanese volcanic onsen baths (even private balcony tubs) are enjoyed au naturel after rinsing at the adjacent shower."
+      ],
+      "flexNote": "If Sunday rain rolls across the mountains, linger longer inside the covered Picasso Pavilion and check into Ten-yu right at 3:00 PM — soaking in steaming volcanic water beneath a covered balcony eaves during mountain rain is pure magic."
+    },
+    {
+      "day": 5,
+      "dayLabel": "Day 5",
+      "date": "Mon, May 24",
+      "cityId": "kyoto",
+      "base": "Hakone → Kyoto",
+      "title": "Hakone Loop, Hikari 641 to Ace Kyoto, Sanjusangendo & Gion",
+      "tagline": "Soar over steaming Owakudani and cruise Lake Ashi past Hakone's lakeside torii, ride SmartEX Hikari 641 past Mt. Fuji straight to Ace Hotel Kyoto, marvel at 1,001 golden statues, and stroll dusk Gion into classic Kyoto obanzai.",
+      "heroPhoto": "explore/media/japan-days/d5-lake-ashi-torii.jpg",
+      "heroAlt": "Panoramic view across caldera-blue Lake Ashi in Hakone with Motohakone pier, vermilion torii gate, and lush emerald mountain slopes",
+      "stops": [
+        {
+          "id": "d5-s1",
+          "order": 1,
+          "time": "8:15 AM",
+          "category": "sight",
+          "title": "Hakone Ropeway & Volcanic Owakudani Valley",
+          "neighborhood": "Sounzan → Owakudani · Hakone",
+          "lat": 35.244,
+          "lng": 139.0205,
+          "photo": "explore/media/japan-days/d5-owakudani-ropeway.jpg",
+          "photoAlt": "Hakone Ropeway gondola gliding high above steaming sulfur vents in volcanic Owakudani Valley with Mount Fuji on the horizon",
+          "summary": "After a sunrise balcony soak and ryokan breakfast, skip Hakone Carry Service (whose 1:30 PM drop-off clashes with your noon train) and wear your light overnight packs straight onto the 8:15 AM loop via a 5-minute taxi to Sounzan. Glide in a glass gondola directly over billowing volcanic sulfur vents at Owakudani, where clear May mornings reveal snow-capped Mount Fuji towering dead ahead.",
+          "bullets": [
+            "Fully covered by your 2-Day Hakone Freepass — zero extra ticket lines at Sounzan or Owakudani.",
+            "Grab a bag of Owakudani's famous kuro-tamago (eggs boiled black in natural sulfur springs — legend says each adds 7 years to your life).",
+            "Starting at 8:15 AM beats the tour buses arriving from Tokyo around 10:30 AM."
+          ],
+          "links": [
+            {
+              "label": "Hakone Ropeway Live Status",
+              "url": "https://www.hakoneropeway.co.jp/foreign/en/"
+            },
+            {
+              "label": "Google Maps (Owakudani)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Owakudani+Hakone"
+            }
+          ]
+        },
+        {
+          "id": "d5-s2",
+          "order": 2,
+          "time": "9:45 AM",
+          "category": "sight",
+          "title": "Lake Ashi Cruise & Hakone Shrine Red Peace Torii",
+          "neighborhood": "Togendai → Motohakone · Hakone",
+          "lat": 35.2049,
+          "lng": 139.0254,
+          "photo": "explore/media/japan-days/d5-lake-ashi-torii.jpg",
+          "photoAlt": "Lake Ashi shimmering in Hakone with Hakone Shrine's vermilion torii gate rising beside forested mountain slopes",
+          "summary": "Descend the ropeway to Togendai Port and board the ornate Hakone Sightseeing Cruise across caldera-blue Lake Ashi toward Motohakone. Stand on the upper deck as the ship glides right past Hakone Shrine's iconic vermilion Peace Torii standing in the water against cedar-covered hills.",
+          "bullets": [
+            "Covered by your Hakone Freepass — upgrade to the quiet front 'First Class' deck for ~¥600 if you want uncrowded Mt. Fuji framing.",
+            "From Motohakone Pier, catch the direct Hakone Tozan Bus (~45–50 minutes) straight down to Odawara Station for your Shinkansen.",
+            "Leave Motohakone by 10:45 AM so you reach Odawara with 25–30 relaxed minutes for bento shopping."
+          ],
+          "links": [
+            {
+              "label": "Hakone Sightseeing Cruise",
+              "url": "https://www.hakonenavi.jp/international/en/transportation/hakone-kankosen"
+            },
+            {
+              "label": "Google Maps (Hakone Shrine Torii)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Hakone+Shrine+Torii+of+Peace"
+            }
+          ]
+        },
+        {
+          "id": "d5-s3",
+          "order": 3,
+          "time": "12:07 PM",
+          "category": "transit",
+          "title": "SmartEX Hikari 641 Shinkansen (Odawara → Kyoto, Seats D & E)",
+          "neighborhood": "Odawara → Kyoto",
+          "lat": 35.2562,
+          "lng": 139.1556,
+          "photo": "explore/media/japan-days/d5-shinkansen-fuji.jpg",
+          "photoAlt": "Sleek white and blue Tokaido Shinkansen bullet train racing past snow-capped Mount Fuji under a clear blue sky",
+          "summary": "Grab fresh Ekiben lunch bentos and green tea inside Odawara Station, then board the 12:07 PM regular SmartEX Hikari 641 bullet train direct to Kyoto (~2 hours at 177 mph). Sit on the right-hand side (Seats D & E) as Mount Fuji glides past your window ~20 minutes after departure!",
+          "bullets": [
+            "CRITICAL RAIL FIX: Nozomi trains do NOT stop at Odawara, and Hayatoku 21 discounts are Nozomi-only — book regular SmartEX Hikari 641 (¥12,100/pp)!",
+            "Pairing regular Hikari 641 + Day 10 Hayatoku 21 Nozomi totals $309 RT for two — saving $306 vs. the 7-Day JR Pass.",
+            "Link your SmartEX QR reservation directly to your Apple Wallet Suica card so you tap straight through the Shinkansen gates."
+          ],
+          "links": [
+            {
+              "label": "SmartEX Official Shinkansen",
+              "url": "https://smart-ex.jp/en/index.php"
+            },
+            {
+              "label": "Google Maps (Odawara Station)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Odawara+Station+Shinkansen"
+            }
+          ]
+        },
+        {
+          "id": "d5-s4",
+          "order": 4,
+          "time": "2:45 PM",
+          "category": "hotel",
+          "title": "Check-In: Ace Hotel Kyoto (Kengo Kuma Shinpuhkan)",
+          "neighborhood": "Karasuma-Oike · Central Kyoto",
+          "lat": 35.0088,
+          "lng": 135.7596,
+          "photo": "explore/media/japan-days/d5-ace-hotel-kyoto.jpg",
+          "photoAlt": "Kengo Kuma's warm red-brick and interlocking cedar timber entrance canopy at Ace Hotel Kyoto",
+          "summary": "Hop 3 subway stops north from Kyoto Station straight into Kengo Kuma's celebrated Shinpuhkan complex — home to Ace Hotel Kyoto (Luxury Upgrade #2), where historic 1926 red brick meets warm Japanese cedar lattices, vinyl turntables in every room, and a leafy inner courtyard. Your Yamato-forwarded big suitcases from Tokyo are already waiting for you at reception!",
+          "bullets": [
+            "Direct underground exit from Karasuma-Oike Station (Exit South) keeps transfers effortless even if it drizzles.",
+            "Grab a quick afternoon pour-over at Stumptown Coffee in the lobby before heading out to Sanjusangendo.",
+            "Unbeatable walkable base: 7 minutes to 1947 Inoda Coffee Honten, 8 minutes to Unsodo woodblock prints, and 10 minutes to Kuoe Kyoto watches."
+          ],
+          "links": [
+            {
+              "label": "Ace Hotel Kyoto Official",
+              "url": "https://acehotel.com/kyoto/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Ace+Hotel+Kyoto"
+            }
+          ]
+        },
+        {
+          "id": "d5-s5",
+          "order": 5,
+          "time": "4:00 PM",
+          "category": "sight",
+          "title": "Sanjusangendo Hall (1,001 Golden Kannon Statues)",
+          "neighborhood": "Higashiyama · Kyoto",
+          "lat": 34.9879,
+          "lng": 135.7717,
+          "photo": "explore/media/japan-days/d5-sanjusangendo.jpg",
+          "photoAlt": "Sweeping 120-meter dark timber facade and tiled roofline of historic Sanjusangendo Hall in Kyoto",
+          "summary": "Step barefoot inside Japan's longest wooden structure (120 meters!) for one of Kyoto's most jaw-dropping sights: 1,001 life-sized gold-leafed statues of Kannon arranged in ten silent, glowing tiers around a central seated deity. Visiting at 4:00 PM handles afternoon crowds effortlessly while leaving Kiyomizu-dera completely empty for Wednesday's 6:30 AM dawn walk.",
+          "bullets": [
+            "Last entry is 4:30 PM (5:00 PM close) — arriving around 3:45–4:00 PM gives you serene late-afternoon quiet.",
+            "Photography is respectfully prohibited inside the main hall, keeping the hall hushed and mesmerizing.",
+            "Optional Mon May 24 cultural jackpot: the 188th Kamogawa Odori spring geiko/maiko dance + tea ceremony (4:10 PM, $49/pp, drops Mar 1) runs nearby!"
+          ],
+          "links": [
+            {
+              "label": "Sanjusangendo Official",
+              "url": "https://www.sanjusangendo.jp/en/"
+            },
+            {
+              "label": "Optional: Kamogawa Odori",
+              "url": "https://en.kamogawa-odori.com/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Sanjusangendo+Temple+Kyoto"
+            }
+          ]
+        },
+        {
+          "id": "d5-s6",
+          "order": 6,
+          "time": "6:15 PM",
+          "category": "food",
+          "title": "Dusk Gion Shirakawa, Oryori Menami & Kamogawa Noryo-yuka",
+          "neighborhood": "Gion & Kiyamachi · Kyoto",
+          "lat": 35.0079,
+          "lng": 135.7712,
+          "photo": "explore/media/japan-days/d5-gion-kamogawa.jpg",
+          "photoAlt": "Warmly illuminated wooden Kamogawa Noryo-yuka riverside dining decks glowing above locals seated along the Kamo River in Kyoto at night",
+          "summary": "Walk north through willow-draped, lantern-lit Gion Shirakawa at twilight and cross the Kamo River into Sanjo-Kiyamachi for dinner at Oryori Menami — a beloved 1939 Kyoto institution serving seasonal home-style obanzai small plates and chilled sake. Or splurge on a May-exclusive Kamogawa Noryo-yuka dinner perched on wooden stilt decks right over the river, followed by sunset drinks on the stone riverbank.",
+          "bullets": [
+            "May is the opening month of Kyoto's famous Kamogawa Noryo-yuka stilt decks (May–Sep) — reserve riverfront seats 30+ days out!",
+            "Oryori Menami sits right along Kiyamachi Canal (open Mondays; reserve via hotel concierge or Tabelog).",
+            "Cap the evening sitting shoulder-to-shoulder with Kyoto locals along the Kamogawa steps listening to the river rush by."
+          ],
+          "links": [
+            {
+              "label": "Kamogawa Noryo-yuka Official",
+              "url": "https://kyoto-yuka.com/"
+            },
+            {
+              "label": "Google Maps (Oryori Menami)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Oryori+Menami+Kyoto"
+            },
+            {
+              "label": "Google Maps (Gion Shirakawa)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Gion+Shirakawa+Kyoto"
+            }
+          ]
+        }
+      ],
+      "tips": [
+        "Check the Hakone Ropeway live website at 7:30 AM — if high winds ever pause the ropeway, a quick 15-minute taxi or bus takes you straight to Togendai for the Lake Ashi cruise.",
+        "Book SmartEX Hikari 641 (12:07 PM Odawara → Kyoto, Seats D & E) 1 month out on smart-ex.jp.",
+        "Set a 5:30 AM alarm tonight so you claim Fushimi Inari's vermilion torii tunnels at 6:00 AM tomorrow before the May 25 Tenjin-san 1,000-stall flea market!"
+      ],
+      "flexNote": "If you snag tickets to the optional 4:10 PM Kamogawa Odori geiko/maiko spring dance on Mon May 24, head straight to Pontocho Kaburenjo instead of Sanjusangendo, then stroll straight onto the Kamogawa riverside decks afterward."
+    },
+    {
+      "day": 6,
+      "dayLabel": "Day 6",
+      "date": "Tue, May 25",
+      "cityId": "kyoto",
+      "base": "Kyoto · Karasuma-Oike",
+      "title": "Dawn Torii Gates, 1,000-Stall Flea Market, Nara Deer & Kyoto Wagyu",
+      "tagline": "Beat the crowds at Fushimi Inari at sunrise, hit Kyoto's once-a-month Tenjin-san antique flea market on the exact 25th, spend an unhurried afternoon with Nara's bowing deer and Giant Buddha, and toast Kyoto with Tuesday-open Wagyu and craft cocktails.",
+      "heroPhoto": "explore/media/japan/kyoto-fushimi.jpg",
+      "heroAlt": "Empty vermilion torii gate tunnel with a hanging iron lantern winding up Fushimi Inari Taisha in Kyoto at dawn",
+      "stops": [
+        {
+          "id": "d6-s1",
+          "order": 1,
+          "time": "6:00 AM",
+          "category": "sight",
+          "title": "Fushimi Inari Taisha at Dawn",
+          "neighborhood": "Fushimi, South Kyoto",
+          "lat": 34.9671,
+          "lng": 135.7727,
+          "photo": "explore/media/japan/kyoto-fushimi.jpg",
+          "photoAlt": "Empty vermilion torii gate tunnel with a hanging iron lantern winding up Fushimi Inari Taisha at dawn",
+          "summary": "Hop the 5-minute JR Nara Line south from Kyoto Station before tour buses wake up and claim Japan's most famous shrine in birdsong silence. Hike through thousands of bright vermilion torii gates up to the Yotsutsuji panoramic ridge, then loop back down by 7:30 AM before crowds pack the stairs.",
+          "bullets": [
+            "Open 24/7 and completely free — arriving at 6:00 AM delivers completely empty photo corridors.",
+            "Turn around at the Yotsutsuji lookout (about 35 minutes up) for sweeping views over southern Kyoto without burning your legs for Nara.",
+            "Skip Fushimi Sake Village right after — its main food stalls close on Tuesdays, freeing you up for today's once-a-month market jackpot!"
+          ],
+          "links": [
+            {
+              "label": "Official Site",
+              "url": "https://inari.jp/en/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Fushimi+Inari+Taisha+Kyoto"
+            }
+          ]
+        },
+        {
+          "id": "d6-s2",
+          "order": 2,
+          "time": "8:00 AM",
+          "category": "shopping",
+          "title": "Kitano Tenmangu Tenjin-san 1,000-Stall Flea Market",
+          "neighborhood": "Kamigyo, Northwest Kyoto",
+          "lat": 35.0312,
+          "lng": 135.7351,
+          "photo": "explore/media/shopping/tenjinsan.jpg",
+          "photoAlt": "Open-air antique and vintage textile stalls lining the shrine grounds at Kyoto's Tenjin-san flea market",
+          "summary": "May 25 lands squarely on Kyoto's legendary once-a-month Tenjin-san market — over 1,000 open-air stalls sprawling beneath cedar trees around Kitano Tenmangu Shrine. Browse vintage silk kimonos, hand-thrown ceramics, brushed hanging scrolls, retro toys, and sizzling market snacks.",
+          "bullets": [
+            "Take a quick ~$15 GO-app taxi straight from Fushimi Inari so you arrive at peak morning treasure-hunting hours (8:00–11:00 AM).",
+            "Bring ¥10,000–¥15,000 in cash — almost every antique dealer and street-food stall is cash-only.",
+            "Friendly polite bargaining works well on vintage silk haori jackets, stoneware tea bowls, and woodblock prints."
+          ],
+          "links": [
+            {
+              "label": "Official Shrine Site",
+              "url": "https://kitanotenmangu.or.jp/en/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Kitano+Tenmangu+Shrine+Kyoto"
+            },
+            {
+              "label": "Kyoto Travel Guide",
+              "url": "https://kyoto.travel/en/"
+            }
+          ]
+        },
+        {
+          "id": "d6-s3",
+          "order": 3,
+          "time": "12:15 PM",
+          "category": "sight",
+          "title": "Nara Park Bowing Deer & Kasuga Taisha Lantern Forest",
+          "neighborhood": "Nara Park",
+          "lat": 34.6851,
+          "lng": 135.843,
+          "photo": "explore/media/japan-days/d6-nara-deer.jpg",
+          "photoAlt": "Sika deer standing among moss-covered stone lanterns and cedar trees along the forest path in Nara Park",
+          "summary": "Ride the Kintetsu Limited Express 35 minutes south into Japan's first permanent capital, where over 1,000 sacred wild sika deer roam freely across lush lawns. Pick up a ¥200 bundle of rice crackers (shika senbei) to watch them bow politely, then wander up the moss-carpeted cedar avenue of Kasuga Taisha lined with thousands of stone and bronze lanterns.",
+          "bullets": [
+            "Kintetsu Nara Station drops you 10 minutes closer to the deer and temples than JR Nara Station.",
+            "Show open empty palms once your crackers are gone so curious deer know the snack bar is closed.",
+            "Kasuga Taisha's ancient primeval forest path feels cool, shady, and serene even on warm May afternoons."
+          ],
+          "links": [
+            {
+              "label": "Kasuga Taisha Official",
+              "url": "https://www.kasugataisha.or.jp/en/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Nara+Park+Japan"
+            },
+            {
+              "label": "Visit Nara Official",
+              "url": "https://www.visitnara.jp/"
+            }
+          ]
+        },
+        {
+          "id": "d6-s4",
+          "order": 4,
+          "time": "2:15 PM",
+          "category": "sight",
+          "title": "Todai-ji Giant Bronze Buddha & Nakatanidou Warm Mochi",
+          "neighborhood": "Todai-ji / Higashimuki, Nara",
+          "lat": 34.689,
+          "lng": 135.8398,
+          "photo": "explore/media/japan-days/d6-todaiji-buddha.jpg",
+          "photoAlt": "Colossal 50-foot bronze Great Buddha seated inside the soaring timber pillars of Todai-ji Temple in Nara",
+          "summary": "Step beneath towering wooden beams into Todai-ji's Daibutsuden — one of the largest wooden buildings on Earth — to stand in awe before a 50-foot-tall 8th-century bronze Buddha. On your walk back toward Kintetsu Nara Station, stop at Nakatanidou to watch rapid-fire mochi pounding and grab warm, chewy mugwort rice cakes stuffed with sweet red bean paste.",
+          "bullets": [
+            "Todai-ji closes at 5:30 PM in May — hitting it in the early afternoon guarantees unhurried entry with zero rush.",
+            "Look for the famous wooden pillar with a nostril-sized cutout at the back of the hall (crawling through is said to bring enlightenment).",
+            "Nakatanidou's yomogi mochi costs about ¥200 each and tastes best eaten warm on the spot (cash preferred)."
+          ],
+          "links": [
+            {
+              "label": "Todai-ji Official",
+              "url": "https://www.todaiji.or.jp/en/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Todai-ji+Temple+Nara"
+            },
+            {
+              "label": "Nakatanidou Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Nakatanidou+Nara"
+            }
+          ]
+        },
+        {
+          "id": "d6-s5",
+          "order": 5,
+          "time": "7:00 PM",
+          "category": "food",
+          "title": "Hafuu Honten — Kyoto Wagyu Katsu Sando Dinner",
+          "neighborhood": "Imperial Palace South, Nakagyo",
+          "lat": 35.0124,
+          "lng": 135.7641,
+          "photo": "explore/media/japan-days/d6-wagyu-katsu.jpg",
+          "photoAlt": "Crispy golden breaded medium-rare Japanese beef cutlet served with rich demi-glace sauce and shredded cabbage",
+          "summary": "Celebrate your final night in Kyoto at beloved neighborhood steakhouse Hafuu Honten, verified open Tuesdays (unlike many closed Kyoto dining spots). Settle into its cozy timber-and-brick dining room for melt-in-your-mouth Wagyu beef cutlets, seared tenderloin steaks, and its cult-favorite thick-cut Wagyu Katsu Sandwich.",
+          "bullets": [
+            "Order the signature Wagyu Katsu Sando alongside a medium-rare fillet steak set to share the best of both worlds.",
+            "Just a 10-minute walk or 4-minute taxi north from Ace Hotel Kyoto — zero late-night transit hassle.",
+            "Reserve 30 days in advance (closed Wednesdays, verified OPEN Tuesdays!)."
+          ],
+          "links": [
+            {
+              "label": "Official Site",
+              "url": "http://hafuu.com/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Hafuu+Honten+Kyoto"
+            },
+            {
+              "label": "TableCheck Kyoto Dining",
+              "url": "https://www.tablecheck.com/en/japan/kyoto"
+            }
+          ]
+        },
+        {
+          "id": "d6-s6",
+          "order": 6,
+          "time": "9:00 PM",
+          "category": "nightlife",
+          "title": "Craft Nightcaps at Bee's Knees or Bar Rocking Chair",
+          "neighborhood": "Kiyamachi / Nakagyo, Kyoto",
+          "lat": 35.008,
+          "lng": 135.7706,
+          "photo": "explore/media/japan-days/d6-kyoto-cocktail.jpg",
+          "photoAlt": "Amber bottles of rare Japanese whisky glowing softly on a warm wooden bar counter",
+          "summary": "Cap your Kyoto stay at one of the city's world-renowned cocktail dens — both verified open on Tuesday nights. Choose Asia's 50 Best speakeasy Bee's Knees behind a bright yellow 'Book Store' door on Kiyamachi for playful matcha-and-yuzu riffs, or unwind beside a crackling hearth at classic timber-framed Bar Rocking Chair.",
+          "bullets": [
+            "Both Bee's Knees and Bar Rocking Chair are verified OPEN Tuesdays (skipping Tuesday-closed L'Escamoteur).",
+            "Bee's Knees does walk-ins — arriving right around 8:45–9:15 PM beats the late-night line.",
+            "Ask for seasonal Kyoto craft gin (Ki No Bi) or a hand-carved ice Japanese whisky Old Fashioned."
+          ],
+          "links": [
+            {
+              "label": "Bee's Knees Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Bees+Knees+Kyoto"
+            },
+            {
+              "label": "Bar Rocking Chair Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Bar+Rocking+Chair+Kyoto"
+            },
+            {
+              "label": "Asia's 50 Best Bars",
+              "url": "https://www.theworlds50best.com/bars/asia/"
+            }
+          ]
+        }
+      ],
+      "tips": [
+        "Tuesday Kyoto trap avoided: Nintendo Museum, Fushimi Sake Village food stalls, and L'Escamoteur are all closed Tuesdays — every stop today is verified open!",
+        "Use a ~$15 GO-app taxi from Fushimi Inari directly to Kitano Tenmangu to save 35 minutes of bus transfers and hit Tenjin-san fresh at 8:00 AM.",
+        "Pack a foldable tote bag in your daypack for flea-market kimono and ceramic finds before hopping the train to Nara (coin lockers at Kyoto Station hold your market haul while you visit deer!)."
+      ],
+      "flexNote": "If you want to squeeze in Kyoto's May-only daytime Kamogawa riverside wooden deck lunch ($19–$49/pp), slot it cleanly on Day 5 lunch or Day 7 lunch if skipping Uji."
+    },
+    {
+      "day": 7,
+      "dayLabel": "Day 7",
+      "date": "Wed, May 26",
+      "cityId": "kyoto",
+      "base": "Kyoto → Osaka · Shinsaibashi",
+      "title": "Empty Kiyomizu-dera, Nintendo Museum Uji & Old Town Osaka Night Crawl",
+      "tagline": "Walk Kyoto's hillside temple and merchant lanes in golden morning quiet, explore the viral Nintendo Museum in Uji (open Wednesdays!), check into Osaka's Shinsaibashi hub for vintage shopping and Sakai chef knives, then dive into Shinsekai and Tenma on a guided local food tour.",
+      "heroPhoto": "explore/media/japan-days/d7-kiyomizu-sunrise.jpg",
+      "heroAlt": "Iconic wooden stage of Kiyomizu-dera Temple perched above lush hillside trees overlooking the city of Kyoto",
+      "stops": [
+        {
+          "id": "d7-s1",
+          "order": 1,
+          "time": "6:30 AM",
+          "category": "sight",
+          "title": "Empty Kiyomizu-dera Temple & Sannenzaka Wooden Lanes",
+          "neighborhood": "Higashiyama, East Kyoto",
+          "lat": 34.9949,
+          "lng": 135.785,
+          "photo": "explore/media/japan-days/d7-kiyomizu-sunrise.jpg",
+          "photoAlt": "Iconic wooden balcony of Kiyomizu-dera perched on massive timber stilts above Kyoto's eastern hillside",
+          "summary": "Claim Kyoto's most photographed hillside sanctuary right as its gates open at 6:00 AM. Stand on the famous cantilevered wooden deck built without a single nail, drink from Otowa Waterfall's three sacred streams, and stroll downhill through hushed, shuttered Sannenzaka and Ninenzaka stone alleys with Yasaka Pagoda rising ahead.",
+          "bullets": [
+            "By 9:30 AM these steep lanes turn shoulder-to-shoulder — walking them at 6:30–7:45 AM feels like a private film set.",
+            "Admission to Kiyomizu-dera is ¥500 (bring small cash or coins).",
+            "Take a 10-minute taxi up the hill from Ace Hotel Kyoto so you walk effortlessly downhill afterward."
+          ],
+          "links": [
+            {
+              "label": "Official Site",
+              "url": "https://www.kiyomizudera.or.jp/en/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Kiyomizu-dera+Kyoto"
+            }
+          ]
+        },
+        {
+          "id": "d7-s2",
+          "order": 2,
+          "time": "8:00 AM",
+          "category": "food",
+          "title": "Inoda Coffee Honten (1947 Classic Coffeehouse Breakfast)",
+          "neighborhood": "Sakaimachi / Nakagyo, Kyoto",
+          "lat": 35.0074,
+          "lng": 135.7628,
+          "photo": "explore/media/japan-days/d7-inoda-coffee.jpg",
+          "photoAlt": "Porcelain Inoda Coffee cup bearing the classic green Kyoto crest beside a red-kettle creamer",
+          "summary": "Recharge at Kyoto's most beloved traditional coffeehouse (kissaten), pouring dark-roast Arabian Pearl blends since 1947 just a 7-minute walk from Ace Hotel Kyoto. Sit overlooking its tranquil garden terrace with crisp white tablecloths, fluffy scrambled eggs, warm buttered croissants, and crisp ham on the iconic Kyoto Breakfast set.",
+          "bullets": [
+            "Opens at 7:00 AM daily — ideal right after Kiyomizu-dera before checking out of Ace Hotel Kyoto.",
+            "Inoda's house coffee famously arrives pre-dressed with milk and sugar unless you ask for black — try it their classic way at least once!",
+            "Grab your bags from Ace Hotel right after breakfast and hop the quick JR Nara Line or Kintetsu Line south to Uji."
+          ],
+          "links": [
+            {
+              "label": "Official Site",
+              "url": "https://www.inoda-coffee.co.jp/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Inoda+Coffee+Honten+Kyoto"
+            }
+          ]
+        },
+        {
+          "id": "d7-s3",
+          "order": 3,
+          "time": "10:00 AM",
+          "category": "sight",
+          "title": "Nintendo Museum (Uji — Open Wednesdays!)",
+          "neighborhood": "Ogura, Uji (South of Kyoto)",
+          "lat": 34.892,
+          "lng": 135.7858,
+          "photo": "explore/media/japan-days/d7-nintendo-museum.jpg",
+          "photoAlt": "Modern architectural entrance and crisp dark signage of the Nintendo Museum in Uji, Kyoto under a bright blue sky",
+          "summary": "Step inside Nintendo's converted 1969 playing-card factory in Uji — closed every Tuesday, making Wednesday May 26 your prime window! Walk through two floors displaying every single Nintendo console, prototype, and toy since 1889, team up on giant two-player NES, SNES, and N64 controllers, and browse the exclusive museum gift shop for giant controller pillows.",
+          "bullets": [
+            "LOTTERY ALERT: Enter the FREE ticket lottery Feb 1–28, 2027 (both travelers apply separately!) strictly for Wed, May 26 at 10:00 AM ($41 for two).",
+            "Bring physical passports — ID verification is strictly enforced at the security gate, and luggage lockers sit right outside.",
+            "Afterward, transfer straight south to Osaka (~55 minutes via Kintetsu/Keihan or JR) and check in to Hotel The Flag Shinsaibashi."
+          ],
+          "links": [
+            {
+              "label": "Official Museum Site",
+              "url": "https://museum.nintendo.com/en/index.html"
+            },
+            {
+              "label": "Ticket Lottery Portal",
+              "url": "https://museum-tickets.nintendo.com/en/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Nintendo+Museum+Uji+Kyoto"
+            }
+          ]
+        },
+        {
+          "id": "d7-s4",
+          "order": 4,
+          "time": "2:00 PM",
+          "category": "hotel",
+          "title": "Hotel The Flag Shinsaibashi, Amerikamura & Horie Vintage",
+          "neighborhood": "Shinsaibashi / Amerikamura, Osaka",
+          "lat": 34.6742,
+          "lng": 135.5021,
+          "photo": "explore/media/japan-days/d7-amerikamura-osaka.jpg",
+          "photoAlt": "Lively pedestrian crosswalk and indie boutiques in Osaka's youth fashion and vintage hub of Amerikamura",
+          "summary": "Check into polished, whisper-quiet Hotel The Flag Shinsaibashi (your 3-night Osaka home base), then wander five minutes west into Amerikamura and tree-lined Minamihorie/Kitahorie. Hunt for curated Japanese streetwear, vintage jackets at Pigsty and Kinji, or artisan coffee shops — or swap in war-survived wooden indie alleys in Nakazakicho.",
+          "bullets": [
+            "Hotel The Flag sits tucked off the busy arcade yet steps from Shinsaibashi shopping, Amerikamura, and Bar Nayuta.",
+            "Orange Street in Minamihorie packs independent Japanese home-goods, eyewear, and fashion boutiques with relaxed afternoon energy.",
+            "Optional beauty stop nearby: @cosme OSAKA at LUCUA 1100 (3F) near Umeda if you choose the Nakazakicho route."
+          ],
+          "links": [
+            {
+              "label": "Hotel The Flag Official",
+              "url": "https://www.hoteltheflag.jp/en/"
+            },
+            {
+              "label": "Google Maps (Amerikamura)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Amerikamura+Osaka"
+            },
+            {
+              "label": "Hotel Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Hotel+The+Flag+Shinsaibashi+Osaka"
+            }
+          ]
+        },
+        {
+          "id": "d7-s5",
+          "order": 5,
+          "time": "4:15 PM",
+          "category": "shopping",
+          "title": "Tower Knives Osaka (Sakai Hand-Forged Chef Blades)",
+          "neighborhood": "Shinsekai, Osaka",
+          "lat": 34.652,
+          "lng": 135.5063,
+          "photo": "explore/media/shopping/chef-knife.jpg",
+          "photoAlt": "Hand-forged Japanese carbon steel chef knife resting cleanly on a wooden cutting board",
+          "summary": "Sitting right beside Shinsekai's retro Tsutenkaku Tower, English-friendly Tower Knives Osaka lets you test-slice real vegetables with hand-forged blades from nearby Sakai (Japan's 600-year swordsmithing capital). Pick up a lifetime 150mm petty knife or 210mm gyuto and have your name hand-chiseled onto the steel in minutes.",
+          "bullets": [
+            "Staff explain carbon vs. stainless steel care in plain English with zero sales pressure — bring your passport for tax-free savings.",
+            "CRITICAL PACKING RULE: Any chef knife MUST travel inside your checked suitcase (never carry-on!) and stay sealed/unopened for the Nov 2026 airport tax-free kiosk.",
+            "Timed right at 4:15 PM so you step straight outside into Shinsekai for your 6:00 PM night food tour!"
+          ],
+          "links": [
+            {
+              "label": "Official Site",
+              "url": "https://www.towerknives.com/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Tower+Knives+Osaka+Shinsekai"
+            }
+          ]
+        },
+        {
+          "id": "d7-s6",
+          "order": 6,
+          "time": "6:00 PM",
+          "category": "nightlife",
+          "title": "Guided Old Town Osaka Food Tour & Asia's 50 Best Bar Nayuta",
+          "neighborhood": "Shinsekai / Tenma / Shinsaibashi",
+          "lat": 34.6525,
+          "lng": 135.5063,
+          "photo": "explore/media/japan-days/d7-shinsekai-izakaya.jpg",
+          "photoAlt": "Electric neon signs, glowing lanterns, and Tsutenkaku Tower towering over Osaka's retro Shinsekai night street",
+          "summary": "Dive straight into Osaka's gritty, joyful local food soul with a bilingual evening food-and-izakaya crawl through neon Shinsekai and bustling Tenma. Feast on golden crispy kushikatsu (deep-fried skewers — strictly no double-dipping in the communal sauce!), tender beef-tendon doteyaki, and icy draft beers at shoulder-to-shoulder standing bars, then finish with bespoke no-menu cocktails at Asia's 50 Best Bar Nayuta five minutes from your hotel.",
+          "bullets": [
+            "Book MagicalTrip or Pinpoint Traveler (~$185 total for two, all food & drinks included!) in March 2027 to lock a small-group evening slot.",
+            "Skip tourist-trap Kuromon Market skewers and let your local guide unlock tiny counter-only alleys you would never find alone.",
+            "Bar Nayuta sits on the 5th floor of an unmarked Amerikamura building (5 min walk from Hotel The Flag) — tell the bartender your favorite flavors and let them work magic!"
+          ],
+          "links": [
+            {
+              "label": "MagicalTrip Osaka Tour",
+              "url": "https://www.magical-trip.com/product/48c5360a-724a-40e0-b243-4960d43b060d"
+            },
+            {
+              "label": "Shinsekai Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Shinsekai+Osaka"
+            },
+            {
+              "label": "Bar Nayuta Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Bar+Nayuta+Osaka"
+            }
+          ]
+        }
+      ],
+      "tips": [
+        "Bonus Wed May 26 lottery: Suntory Yamazaki Whisky Distillery sits right on your Kyoto-to-Osaka train line — check its lottery right on March 1, 2027 if you want to pair a rare tasting!",
+        "Nintendo Museum enforces strict entry windows and passport ID checks — arrive at Ogura Station 15 minutes early.",
+        "Book tomorrow's USJ wake-up gear tonight (power bank, rain poncho, USJ app loaded with QR tickets and Express Pass 7)."
+      ],
+      "flexNote": "If the Nintendo Museum lottery doesn't hit, spend a relaxed Uji morning walking UNESCO Byodoin Phoenix Hall and sipping ceremonial matcha along the Uji River before heading to Osaka."
+    },
+    {
+      "day": 8,
+      "dayLabel": "Day 8",
+      "date": "Thu, May 27",
+      "cityId": "osaka",
+      "base": "Osaka · Shinsaibashi",
+      "title": "Universal Studios Japan Marathon & FastPass Okonomiyaki",
+      "tagline": "Take full advantage of a low-crowd May Thursday at USJ — conquering Donkey Kong Country, Super Nintendo World, The Wizarding World of Harry Potter, and The Flying Dinosaur — then skip 90-minute dinner queues with FastPass Osaka okonomiyaki and sizzling takoyaki.",
+      "heroPhoto": "explore/media/japan/usj-osaka.jpg",
+      "heroAlt": "Super Nintendo World at Universal Studios Japan glowing vividly under a pink twilight sky",
+      "stops": [
+        {
+          "id": "d8-s1",
+          "order": 1,
+          "time": "6:45 AM",
+          "category": "sight",
+          "title": "Super Nintendo World & Donkey Kong Country (Early Rope-Drop)",
+          "neighborhood": "Universal City, Osaka Bay",
+          "lat": 34.6654,
+          "lng": 135.4323,
+          "photo": "explore/media/japan/usj-osaka.jpg",
+          "photoAlt": "Vibrant glowing Super Nintendo World castle and Mushroom Kingdom architecture at Universal Studios Japan",
+          "summary": "Thursday brings the lightest weekday crowds and lowest Express Pass pricing of the week. Ride the JR Yumesaki Line 15 minutes to Universal City and reach the turnstiles by 6:45 AM for USJ's famous unannounced early gate open — walking straight into Super Nintendo World and Donkey Kong Country for Mine Cart Madness before standby waits balloon.",
+          "bullets": [
+            "Pair your 1-Day Studio Pass with Express Pass 7 (including Donkey Kong) set for an EVENING Super Nintendo World timed return so you experience the land in both bright daylight and neon dusk!",
+            "Grab a morning QR return time immediately for Kinopio's Cafe (Toad-themed sit-down lunch) and cool off with a DK Crush Sundae in a souvenir barrel mug.",
+            "PRO WARNING: NEVER use Single Rider on Donkey Kong or Mario Kart — 2-seater vehicles make Single Rider slower than normal standby!"
+          ],
+          "links": [
+            {
+              "label": "USJ Official English",
+              "url": "https://www.usj.co.jp/web/en/us"
+            },
+            {
+              "label": "Book Studio + EP7 (Klook)",
+              "url": "https://www.klook.com/en-US/activity/46604-universal-studios-japan-e-ticket-osaka-qr-code-direct-entry/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Universal+Studios+Japan+Osaka"
+            }
+          ]
+        },
+        {
+          "id": "d8-s2",
+          "order": 2,
+          "time": "11:30 AM",
+          "category": "sight",
+          "title": "The Wizarding World of Harry Potter (Hogsmeade & Hogwarts)",
+          "neighborhood": "Universal City, Osaka",
+          "lat": 34.6673,
+          "lng": 135.4328,
+          "photo": "explore/media/japan-days/d8-usj-harry-potter.jpg",
+          "photoAlt": "Snow-capped Hogwarts Castle towering above the reflective Black Lake at Universal Studios Japan",
+          "summary": "Pass through the towering stone archway into snow-dusted Hogsmeade Village — kept firmly on this itinerary because USJ's Black Lake reflection of Hogwarts Castle is the most photogenic version on Earth. Walk the candlelit castle corridors onto Harry Potter and the Forbidden Journey, then grab a frosty frozen Butterbeer beside the lake.",
+          "bullets": [
+            "Grab a spot on the Three Broomsticks back outdoor patio for an unobstructed view of Hogwarts mirrored in the water.",
+            "Flight of the Hippogriff and Olivanders wand show move quickly in the early afternoon while crowds cluster at Mario.",
+            "Return briefly after dusk if energy permits — Hogsmeade's warm lantern windows and castle night projections are magical."
+          ],
+          "links": [
+            {
+              "label": "Wizarding World USJ",
+              "url": "https://www.usj.co.jp/web/en/us/areas/the-wizarding-world-of-harry-potter"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Wizarding+World+of+Harry+Potter+USJ"
+            }
+          ]
+        },
+        {
+          "id": "d8-s3",
+          "order": 3,
+          "time": "2:00 PM",
+          "category": "sight",
+          "title": "The Flying Dinosaur & Universal Cool Japan 2027",
+          "neighborhood": "Jurassic Park / Hollywood Zone, USJ",
+          "lat": 34.6645,
+          "lng": 135.4307,
+          "photo": "explore/media/japan-days/d8-usj-flying-dinosaur.jpg",
+          "photoAlt": "Soaring green steel track of The Flying Dinosaur flying coaster sweeping overhead at Universal Studios Japan",
+          "summary": "Strap in face-down on The Flying Dinosaur — one of the world's longest, most intense flying roller coasters, swooping 360-degree pretzel loops right over Jurassic Park's lagoon. Round out the afternoon with Japan-exclusive anime/gaming attractions at Universal Cool Japan 2027 and Hollywood Dream – The Ride before your twilight Express return to Super Nintendo World.",
+          "bullets": [
+            "Unlike Donkey Kong, Single Rider on The Flying Dinosaur flies — cutting 70-minute afternoon queues down to 15–20 minutes!",
+            "Free mandatory coin-free lockers sit right inside the Flying Dinosaur boarding area for phones, keys, and glasses.",
+            "Use your Power-Up Bands (¥4,900/pp) back in Super Nintendo World at dusk to punch glowing question blocks and unlock Bowser Jr.'s Shadow Showdown."
+          ],
+          "links": [
+            {
+              "label": "USJ Attractions Guide",
+              "url": "https://www.usj.co.jp/web/en/us/attractions"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=The+Flying+Dinosaur+Universal+Studios+Japan"
+            }
+          ]
+        },
+        {
+          "id": "d8-s4",
+          "order": 4,
+          "time": "7:30 PM",
+          "category": "food",
+          "title": "Ajinoya Honten (FastPass Okonomiyaki) & Hozenji Yokocho",
+          "neighborhood": "Namba, Osaka",
+          "lat": 34.6673,
+          "lng": 135.5015,
+          "photo": "explore/media/japan-days/d8-okonomiyaki.jpg",
+          "photoAlt": "Sizzling Osaka-style okonomiyaki savory cabbage pancake glazed with sweet dark sauce, mayo ribbons, and green seaweed on a hot iron griddle",
+          "summary": "After 25,000 theme-park steps, never stand 90 minutes in a tourist line at Mizuno. Splash water on the moss-covered Fudo Myoo statue in atmospheric Hozenji Yokocho alley, then walk straight into Tabelog 4.0+ icon Ajinoya Honten using a ¥660 TableCheck FastPass for ultra-fluffy griddled cabbage pancakes (okonomiyaki) and sizzling yakisoba cooked right on your table's hot iron plate.",
+          "bullets": [
+            "Lock a ¥660 TableCheck FastPass for Ajinoya Honten (~30 days out) — or drop into Fukutaro Namba Takashimaya for near-zero wait!",
+            "Order the signature Ajinoya Mix Okonomiyaki (pork, shrimp, squid, octopus) plus a side of negiyaki (crispy green-onion pancake).",
+            "Pair with ice-cold draft beer or lemon chuhai to revive tired theme-park feet."
+          ],
+          "links": [
+            {
+              "label": "Ajinoya Official",
+              "url": "https://ajinoya-okonomiyaki.com/"
+            },
+            {
+              "label": "TableCheck FastPass",
+              "url": "https://www.tablecheck.com/en/japan/osaka"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Ajinoya+Honten+Namba+Osaka"
+            }
+          ]
+        },
+        {
+          "id": "d8-s5",
+          "order": 5,
+          "time": "9:00 PM",
+          "category": "food",
+          "title": "Takoyaki Doraku Wanaka & Dotonbori Neon Canal Walk",
+          "neighborhood": "Namba / Dotonbori, Osaka",
+          "lat": 34.6652,
+          "lng": 135.503,
+          "photo": "explore/media/japan-days/d8-takoyaki-dotonbori.jpg",
+          "photoAlt": "Warm orange paper lanterns glowing above a bustling Osaka street-food takoyaki stall at night",
+          "summary": "Finish your Osaka comfort-food victory lap at local institution Wanaka Sennichimae for crisp-shelled, molten-centered octopus fritters (takoyaki) topped with dancing bonito flakes. Stroll past the glowing Glico Running Man sign along Dotonbori Canal back to Hotel The Flag to pack your big suitcases for tomorrow morning's luggage transfer.",
+          "bullets": [
+            "Order Wanaka's 'Oiri' 4-flavor tasting box (classic sauce, spicy-sweet soy, salt, and seasonal topping) so you try every style.",
+            "Careful on the first bite — fresh takoyaki centers stay molten hot for a full minute!",
+            "NIGHT-8 PREP: Pack your large suitcases tonight so you drop them at the Hotel The Flag front desk tomorrow morning via Yamato Leg #2!"
+          ],
+          "links": [
+            {
+              "label": "Wanaka Official",
+              "url": "http://takoyaki-wanaka.com/"
+            },
+            {
+              "label": "Google Maps (Wanaka)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Takoyaki+Doraku+Wanaka+Sennichimae+Osaka"
+            },
+            {
+              "label": "Dotonbori Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Dotonbori+Glico+Sign+Osaka"
+            }
+          ]
+        }
+      ],
+      "tips": [
+        "Lock your USJ Studio Pass + Donkey Kong Express Pass 7 in mid-to-late March 2027 (approx. 2 months out) on Klook or the official USJ English store.",
+        "Pack a portable battery charger — using the USJ app for QR cafe returns, wait times, and Power-Up Band mini-games drains phones quickly.",
+        "Pack large suitcases before bed tonight (keeping only a small 2-day overnight bag) so tomorrow's Fri AM Yamato Leg #2 Osaka→Tokyo drop takes 2 minutes!"
+      ],
+      "flexNote": "If you finish USJ rides early around 5:30 PM, relax back at Hotel The Flag for a quick shower before strolling out for 7:30 PM Ajinoya FastPass dinner."
+    },
+    {
+      "day": 9,
+      "dayLabel": "Day 9",
+      "date": "Fri, May 28",
+      "cityId": "osaka",
+      "base": "Osaka · Shinsaibashi (Himeji & Kobe Day Trip)",
+      "title": "1609 Himeji Castle, A5 Kobe Beef Lunch, Herb Gardens & Couples' Wet Head Spa",
+      "tagline": "Ship big suitcases ahead to Tokyo before an 8:00 AM start, tour Japan's gleaming original wooden castle in Himeji, splurge on a half-price lunch of certified A5 Kobe beef at an intimate 15-seat counter, glide up Kobe's waterfall ropeway, and melt into a 90-minute couples' wet head spa before gold-medal duck ramen.",
+      "heroPhoto": "explore/media/japan/himeji-castle.jpg",
+      "heroAlt": "Gleaming white multi-tiered 1609 Himeji Castle rising above lush green spring trees under a crisp blue sky",
+      "stops": [
+        {
+          "id": "d9-s1",
+          "order": 1,
+          "time": "8:00 AM",
+          "category": "sight",
+          "title": "Yamato Leg #2 Drop → Original 1609 Himeji Castle & Koko-en Garden",
+          "neighborhood": "Himeji (30-Min Shinkansen West)",
+          "lat": 34.8394,
+          "lng": 134.6939,
+          "photo": "explore/media/japan/himeji-castle.jpg",
+          "photoAlt": "White Heron Castle of Himeji shining bright above manicured spring foliage",
+          "summary": "Drop your big suitcases at Hotel The Flag's desk (Yamato Leg #2 delivers them to your Tokyo hotel by tomorrow so Day 10 is 100% luggage-free!), then wake sharp at 8:00 AM to ride the 30-minute bullet train to Himeji. Climb all six original 1609 timber stories of Japan's greatest surviving feudal castle and stroll the adjacent nine-garden Koko-en koi ponds.",
+          "bullets": [
+            "The 8:00 AM wake-up is the exact key to touring Himeji unhurried AND making Kobe's 1:00 PM lunch cutoff!",
+            "Grab the ¥2,600/pp Himeji Castle + Koko-en Garden combo ticket right at the gate (approx. $32 for two).",
+            "Wear comfortable slip-on shoes and clean socks — shoes come off inside the castle's polished original wooden staircases."
+          ],
+          "links": [
+            {
+              "label": "Himeji Castle Official",
+              "url": "https://www.city.himeji.lg.jp/castle/index.html"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Himeji+Castle+Japan"
+            },
+            {
+              "label": "SmartEX Shinkansen",
+              "url": "https://smart-ex.jp/en/index.php"
+            }
+          ]
+        },
+        {
+          "id": "d9-s2",
+          "order": 2,
+          "time": "1:00 PM",
+          "category": "food",
+          "title": "Kobe Beef Steak Ishida — Certified A5 Teppanyaki Lunch",
+          "neighborhood": "Sannomiya / Kitanozaka, Kobe",
+          "lat": 34.6948,
+          "lng": 135.192,
+          "photo": "explore/media/japan-days/d9-kobe-beef.jpg",
+          "photoAlt": "Intricately snowflake-marbled certified A5 Kobe beef sirloin and tenderloin cuts resting on a wooden presentation board",
+          "summary": "Hop 15 minutes east on the Shinkansen to Shin-Kobe for the trip's smartest culinary arbitrage: identical certified A5 Kobe beef costs 40–50% less at lunch than at dinner! Skip assembly-line tourist steakhouses and pull up stools at Kobe Beef Steak Ishida (a prized 15-seat Tabelog Hyakumeiten counter — or Wakkoqu backup), where your chef sears snowy-marbled sirloin and tenderloin with crispy garlic chips inches away.",
+          "bullets": [
+            "Reserve 30–45 days out via TableCheck or the official portal (~$166 total for two at lunch vs. $300+ at dinner!).",
+            "Split one sirloin set (richer buttery marbling) and one tenderloin/filet set (ultra-tender) so both of you taste both cuts!",
+            "Watch for the official bronze Kobe Beef chrysanthemum statue and cattle ID certificate verifying authentic Hyogo Tajima-gyu."
+          ],
+          "links": [
+            {
+              "label": "Kobe Ishida Official",
+              "url": "https://www.kobe-ishidaya.com/en/"
+            },
+            {
+              "label": "TableCheck Kobe Dining",
+              "url": "https://www.tablecheck.com/en/japan/hyogo"
+            },
+            {
+              "label": "Wakkoqu Backup",
+              "url": "https://www.wakkoqu.com/english/"
+            }
+          ]
+        },
+        {
+          "id": "d9-s3",
+          "order": 3,
+          "time": "2:45 PM",
+          "category": "sight",
+          "title": "Kobe Nunobiki Waterfall Ropeway & Mountaintop Herb Gardens",
+          "neighborhood": "Shin-Kobe Hillside",
+          "lat": 34.7121,
+          "lng": 135.1928,
+          "photo": "explore/media/japan-days/d9-nunobiki-ropeway.jpg",
+          "photoAlt": "Sunlit hillside pergola, fragrant blooms, and lush green mountain canopy at Kobe Nunobiki Herb Gardens",
+          "summary": "Right beside Shin-Kobe Station, glide silently up a glass-walled gondola over the cascading Nunobiki Waterfall into Japan's largest hillside herb gardens. Walk downhill through 12 fragrant themed terraces, May roses, a glass conservatory, and panoramic hammocks gazing out over Kobe Harbor and Osaka Bay.",
+          "bullets": [
+            "May is peak rose and spring herb bloom season — the entire hillside smells incredible after a heavy steak lunch.",
+            "Stop at The Veranda cafe mid-mountain for herbal iced tea or a glass of chilled sparkling wine overlooking the harbor.",
+            "Take the ropeway straight back down to Shin-Kobe Station (~30 min express back into central Osaka)."
+          ],
+          "links": [
+            {
+              "label": "Official Herb Gardens",
+              "url": "https://www.kobe-nunobiki-herb-gardens.com/en/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Kobe+Nunobiki+Herb+Gardens"
+            }
+          ]
+        },
+        {
+          "id": "d9-s4",
+          "order": 4,
+          "time": "4:45 PM",
+          "category": "sight",
+          "title": "Couples' 90-Minute Japanese Wet Head Spa Together",
+          "neighborhood": "Shinsaibashi / Umeda, Osaka",
+          "lat": 34.6749,
+          "lng": 135.4998,
+          "photo": "explore/media/skincare/head-spa.jpg",
+          "photoAlt": "Soothing hands-on Japanese spa treatment performed over warm soft neutral linen towels",
+          "summary": "Trade castle-climbing fatigue for pure bliss with a side-by-side 90-minute Japanese wet head spa ($219 total for two). Starting with a microscopic scalp analysis, therapists melt away tension using warm waterfall mist, carbonated detox cleansers, botanical steam, and slow rhythmic scalp, neck, and shoulder massage — finishing with a silky blowout.",
+          "bullets": [
+            "Top verified English-friendly picks: HEAD CONCIERGE (4.8–5.0★ Shinsaibashi/Umeda), Head Spa Kuu (Osaka), or Rabbicour (if shifting to Tokyo Day 10).",
+            "Book 2–4 weeks ahead requesting side-by-side or couples' slots for Fri afternoon around 4:45 PM.",
+            "One of the highest-rated 'everyday Japan' luxury splurges for couples in their 20s!"
+          ],
+          "links": [
+            {
+              "label": "HEAD CONCIERGE Official",
+              "url": "https://headconcierge.jp/en/"
+            },
+            {
+              "label": "Rabbicour Official",
+              "url": "https://rabbicour.com/"
+            },
+            {
+              "label": "Google Maps (Shinsaibashi)",
+              "url": "https://www.google.com/maps/search/?api=1&query=HEAD+CONCIERGE+Shinsaibashi+Osaka"
+            }
+          ]
+        },
+        {
+          "id": "d9-s5",
+          "order": 5,
+          "time": "6:30 PM",
+          "category": "food",
+          "title": "Moeyo Mensuke Gold-Medal Duck Ramen & Ura-Namba Night",
+          "neighborhood": "Fukushima → Ura-Namba, Osaka",
+          "lat": 34.6967,
+          "lng": 135.4876,
+          "photo": "explore/media/japan-days/d9-duck-ramen.jpg",
+          "photoAlt": "Steaming bowl of clear amber Japanese soy-broth ramen topped with rosy sliced meat, bamboo shoots, scallions, and narutomaki",
+          "summary": "Arrive by 6:30 PM sharp at Osaka's #1-ranked ramen counter, Moeyo Mensuke in Fukushima, well before its famous broth sells out around 8:15 PM. Order the signature 'Kishu Kamo Soba' (silky soy broth infused with roasted Kishu duck and rosy seared duck breast) or 'Golden Shellfish Ramen', then wander lively Ura-Namba back-alley izakayas or grab oversized nigiri at Harukoma Sushi for your Osaka send-off.",
+          "bullets": [
+            "Audit timing fix: Hitting Moeyo Mensuke at 6:30 PM avoids both its 8:15 PM sellout AND removes Endo Sushi's 2:00 PM afternoon close trap!",
+            "Buy your meal ticket from the entry vending machine (bring ¥1,000–¥2,000 cash per person).",
+            "Still hungry after ramen? Hop to Ura-Namba's lantern-lit alleys for cold highballs, grilled yakitori, or Harukoma's famous thick-cut sushi."
+          ],
+          "links": [
+            {
+              "label": "Moeyo Mensuke Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Moeyo+Mensuke+Fukushima+Osaka"
+            },
+            {
+              "label": "Ura-Namba Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Ura+Namba+Osaka"
+            },
+            {
+              "label": "Harukoma Sushi Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Harukoma+Sushi+Tenjinbashi+Osaka"
+            }
+          ]
+        }
+      ],
+      "tips": [
+        "CRITICAL MORNING STEP: Drop big suitcases at Hotel The Flag front desk BEFORE leaving for Himeji (Yamato Leg #2, ~$19.50/bag) so tomorrow's Tokyo bullet train and Nakano/Koenji shopping are 100% hands-free!",
+        "Book Kobe Beef Steak Ishida (30–45 days out) and your couples' wet head spa (2–4 weeks out) together on your April 2027 reservation day.",
+        "Do not sleep in past 8:00 AM today — Himeji takes ~2.5 hours and Kobe lunch counters stop seating around 2:00 PM."
+      ],
+      "flexNote": "Want extra unhurried time wandering Kobe's Kitano hilltop or waterfront? Shift the couples' wet head spa to Tokyo (Rabbicour Ginza / HEAD CONCIERGE Shibuya) on Day 10 afternoon."
+    },
+    {
+      "day": 10,
+      "dayLabel": "Day 10",
+      "date": "Sat, May 29",
+      "cityId": "tokyo",
+      "base": "Osaka → Final Night Tokyo · Shibuya",
+      "title": "Kizu Morning Market, Nakano & Koenji, Shibuya Sky Sunset & Shrine Festival",
+      "tagline": "Feast on overflowing morning seafood bowls at Osaka's Last-Saturday wholesale market, ride the hands-free Nozomi back to Tokyo for West-Tokyo treasure hunting and solo color analysis, catch golden-hour sunset atop Shibuya Sky, and celebrate your final night at Shinjuku's glowing Hanazono Shrine Reitaisai festival.",
+      "heroPhoto": "explore/media/japan-days/d10-shibuya-sky-sunset.jpg",
+      "heroAlt": "Golden sunset rays breaking through clouds over Tokyo's vast urban horizon viewed from Shibuya Sky",
+      "stops": [
+        {
+          "id": "d10-s1",
+          "order": 1,
+          "time": "8:00 AM",
+          "category": "food",
+          "title": "Kizu Last-Saturday Wholesale Market & Hands-Free Nozomi to Tokyo",
+          "neighborhood": "Naniwa, Osaka → Shin-Osaka",
+          "lat": 34.6556,
+          "lng": 135.4979,
+          "photo": "explore/media/japan-days/d10-kizu-kaisendon.jpg",
+          "photoAlt": "Overflowing Japanese kaisendon bowl piled with glistening fresh sashimi slices, ruby salmon roe, shiso leaf, and minced fatty tuna",
+          "summary": "Saturday, May 29 hits Kizu Wholesale Market's monthly Last-Saturday Morning Fair (Asaichi) — just a 10-minute walk from Namba! Eat overflowing bowls of glistening sashimi and salmon roe (kaisendon) shoulder-to-shoulder with Osaka chefs at Kizu Uoichi Shokudo or Maruyoshi Sushi with zero tourist markup, then board your hands-free SmartEX Hayatoku 21 Nozomi bullet train back to Tokyo (2h 25m).",
+          "bullets": [
+            "Reserve LEFT-side Seats D & E on your Shin-Osaka→Tokyo Nozomi for Mt. Fuji views (your big suitcases are already waiting at your Shibuya hotel!).",
+            "Bring cash for Kizu Market seafood bowls, fresh strawberries, and auction-hall tastings.",
+            "Booking SmartEX Hayatoku 21 (~21+ days ahead) locks discounted Nozomi fares (~$160 for two)."
+          ],
+          "links": [
+            {
+              "label": "Kizu Market Official",
+              "url": "https://kizu-ichiba.com/"
+            },
+            {
+              "label": "SmartEX Nozomi Booking",
+              "url": "https://smart-ex.jp/en/index.php"
+            },
+            {
+              "label": "Google Maps (Kizu)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Osaka+Kizu+Wholesale+Market"
+            }
+          ]
+        },
+        {
+          "id": "d10-s2",
+          "order": 2,
+          "time": "1:30 PM",
+          "category": "shopping",
+          "title": "Nakano Broadway Collector Hunt (+ Partner's Solo R Dresser Split)",
+          "neighborhood": "Nakano / Shinjuku, West Tokyo",
+          "lat": 35.7092,
+          "lng": 139.6656,
+          "photo": "explore/media/shopping/nakano-broadway.jpg",
+          "photoAlt": "Neon-lit multi-story collector arcade and retro shops inside Tokyo's Nakano Broadway",
+          "summary": "Run the cleanest 90-minute West-Tokyo power split: dive into Nakano Broadway's legendary four-story collector labyrinth — home to world-famous Japanese watch dealers Jackroad & Kame-Kichi (3F), Mandarake's boxed retro Nintendo/Game Boy vaults, and original vintage B2 movie posters — while your partner enjoys a solo 16-season personal color analysis at English-friendly R Dresser ($135, 1 person).",
+          "bullets": [
+            "Nakano Broadway beats Akihabara's inflated tourist prices on both pre-owned Grand Seiko/JDM watches and boxed retro gaming!",
+            "Book solo R Dresser 3–6+ weeks ahead for Saturday early afternoon so you regroup seamlessly 1 Chuo Line stop west in Koenji.",
+            "Bring your physical passport — tax-free savings apply immediately on watch and collector buys over ¥5,500 (keep watches unworn/sealed for tomorrow's airport kiosk!)."
+          ],
+          "links": [
+            {
+              "label": "Nakano Broadway Site",
+              "url": "https://nakano-broadway.com/"
+            },
+            {
+              "label": "R Dresser Color Analysis",
+              "url": "https://www.r-dresser.jp/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Nakano+Broadway+Tokyo"
+            }
+          ]
+        },
+        {
+          "id": "d10-s3",
+          "order": 3,
+          "time": "3:00 PM",
+          "category": "shopping",
+          "title": "Koenji Vintage Thrifting & 4:30 PM Mawashizushi Katsu Sushi",
+          "neighborhood": "Koenji → Shibuya, Tokyo",
+          "lat": 35.704,
+          "lng": 139.6497,
+          "photo": "explore/media/japan-days/d10-koenji-vintage.jpg",
+          "photoAlt": "Eclectic vintage antique shopfront overflowing with curios and retro treasures along a sunlit Koenji street in Tokyo",
+          "summary": "Regroup one stop west in Tokyo's indie vintage capital, Koenji, where covered Pal Arcade and Look Street pack dozens of curated thrift boutiques (Safari, Pigsty, Tanpopo House) with far friendlier prices than Shimokitazawa. Head back to Shibuya to drop bags at your hotel, then slide into off-peak 4:30 PM Hokkaido-grade conveyor sushi at Mawashizushi Katsu (3 minutes from your hotel) for a quick pre-sunset snack.",
+          "bullets": [
+            "Most Koenji thrift shops open around noon and peak in energy between 2:00 and 6:00 PM.",
+            "Mawashizushi Katsu in Seibu Shibuya gets massive dinner lines — hitting it off-peak at 4:30 PM lets you snack on fatty tuna and seared salmon with almost zero wait!",
+            "Drop your shopping hauls cleanly in your Shibuya hotel room before walking across to Shibuya Sky."
+          ],
+          "links": [
+            {
+              "label": "Koenji Pal Arcade Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Koenji+Pal+Shopping+Street+Tokyo"
+            },
+            {
+              "label": "Mawashizushi Katsu Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Mawashizushi+Katsu+Seibu+Shibuya"
+            }
+          ]
+        },
+        {
+          "id": "d10-s4",
+          "order": 4,
+          "time": "6:00 PM",
+          "category": "sight",
+          "title": "Shibuya Sky 229m Open-Air Sunset",
+          "neighborhood": "Shibuya Scramble Square",
+          "lat": 35.6584,
+          "lng": 139.7022,
+          "photo": "explore/media/japan-days/d10-shibuya-sky-sunset.jpg",
+          "photoAlt": "Warm amber sunset lighting up Tokyo's endless skyline viewed from the open-air Shibuya Sky rooftop deck",
+          "summary": "Safely relocated from Arrival Day so zero flights could ever risk your timed ticket, step onto Tokyo's #1 open-air rooftop deck 229 meters above Shibuya Scramble Crossing right before May 29's ~6:50 PM sunset. Watch golden light fade into neon electric twilight across Mt. Fuji, Tokyo Tower, and Shibuya's glowing canyons below.",
+          "bullets": [
+            "HARD CALENDAR ALARM: Book the 6:00 PM sunset slot on Fri, May 14, 2027 @ 11:00 AM EDT (= May 15, 12:00 AM JST) on webket.jp ($42 for two)!",
+            "Loose hats, bags, and scarves go into free ¥100-return lockers before stepping onto the windy rooftop deck (phones with pockets/straps welcome).",
+            "Stay 15 minutes past sunset to see the city flip from peach twilight to full cyberpunk neon."
+          ],
+          "links": [
+            {
+              "label": "Shibuya Sky Official",
+              "url": "https://www.shibuya-scramble-square.com/sky/"
+            },
+            {
+              "label": "Official Ticket Portal",
+              "url": "https://www.webket.jp/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Shibuya+Sky+Tokyo"
+            }
+          ]
+        },
+        {
+          "id": "d10-s5",
+          "order": 5,
+          "time": "7:45 PM",
+          "category": "food",
+          "title": "Kaikaya by the Sea — Farewell Tokyo Seafood Feast",
+          "neighborhood": "Maruyamacho, Shibuya",
+          "lat": 35.6579,
+          "lng": 139.6943,
+          "photo": "explore/media/japan-days/d10-seafood-feast.jpg",
+          "photoAlt": "Artisanal Japanese sashimi platter with labeled seasonal fish cuts served on a wooden tray in Shibuya",
+          "summary": "Skip overhyped 2-hour chain queues and celebrate your final Tokyo night at joyful, surf-styled seafood tavern Kaikaya by the Sea, tucked in Shibuya's quiet Maruyamacho enclave. Feast on glistening market sashimi platters, charcoal-grilled tuna spareribs, creamy seafood gratin, and crisp sake poured by one of Tokyo's warmest hospitality teams.",
+          "bullets": [
+            "Reserve 30 days in advance via their English reservation portal — seats fill fast on Saturday nights!",
+            "Do not miss the legendary Maguro (Tuna) Sparerib and Chef's Seasonal Sashimi Platter.",
+            "Just an 8-minute walk from Shibuya Sky so your evening flows effortlessly."
+          ],
+          "links": [
+            {
+              "label": "Official Site & Reservations",
+              "url": "https://kaikaya.com/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Kaikaya+by+the+Sea+Shibuya+Tokyo"
+            }
+          ]
+        },
+        {
+          "id": "d10-s6",
+          "order": 6,
+          "time": "9:30 PM",
+          "category": "nightlife",
+          "title": "Hanazono Shrine Reitaisai Night Festival, The SG Club & 24-Hr DonKi",
+          "neighborhood": "Shinjuku → Shibuya",
+          "lat": 35.6935,
+          "lng": 139.7052,
+          "photo": "explore/media/japan-days/d10-hanazono-festival.jpg",
+          "photoAlt": "Rows of glowing white and red paper festival lanterns illuminating crowds in yukata at Shinjuku's Hanazono Shrine at night",
+          "summary": "Walk straight into an authentic, completely FREE Tokyo shrine festival! Saturday May 29 lights up Shinjuku's Hanazono Shrine for its annual Reitaisai celebration — hundreds of glowing lanterns, taiko drums, and sizzling street-food stalls (yatai). Cap the night back in Shibuya with inventive cocktails at Asia's 50 Best icon The SG Club (or tiny Nonbei Yokocho alleys) plus a midnight 24-hour MEGA Don Quijote snack and souvenir sweep!",
+          "bullets": [
+            "Bring small cash (¥3,000–¥5,000) for Hanazono Shrine's grilled squid, yakisoba, and candied strawberry festival stalls.",
+            "The SG Club's ground-floor 'Guzzle' bar welcomes casual walk-ins, while basement 'Sip' serves sleek speakeasy classics.",
+            "FINAL-NIGHT TAX-FREE RULE: Keep all tax-free watches, skincare, denim, and DonKi snacks UNOPENED and UNWORN for tomorrow's Haneda pre-check-in kiosk!"
+          ],
+          "links": [
+            {
+              "label": "Hanazono Shrine Site",
+              "url": "http://hanazono-jinja.or.jp/"
+            },
+            {
+              "label": "The SG Club Official",
+              "url": "https://sg-management.jp/en/"
+            },
+            {
+              "label": "Google Maps (Hanazono)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Hanazono+Shrine+Shinjuku+Tokyo"
+            }
+          ]
+        }
+      ],
+      "tips": [
+        "Zero luggage stress today: thanks to Friday morning's Yamato Leg #2 transfer, you ride the Nozomi and shop Nakano/Koenji completely hands-free!",
+        "Set a hard calendar alarm for Fri, May 14, 2027 @ 11:00 AM EDT to grab the 6:00 PM Shibuya Sky sunset slot the minute tickets release on webket.jp.",
+        "Do a final luggage weight check after your late-night MEGA Don Quijote sweep so tomorrow morning stays calm and unhurried."
+      ],
+      "flexNote": "If rain clouds obscure the Shibuya Sky sunset forecast, swap to indoor Mori Art Museum / Tokyo City View (Roppongi) or linger longer in Koenji's covered shopping arcades."
+    },
+    {
+      "day": 11,
+      "dayLabel": "Day 11",
+      "date": "Sun, May 30",
+      "cityId": "tokyo",
+      "base": "Tokyo · Shibuya → Haneda Airport (HND)",
+      "title": "Zero-Stress Final Tokyo Morning, Tax-Free Kiosk & Edo Koji Send-Off",
+      "tagline": "Wake up right in Tokyo with zero bullet-train anxiety — enjoy 1940s hand-drip coffee or Tokyo Station's famous 7:30 AM dipping noodles, glide 25 minutes into Haneda Terminal 3 with a full 3-hour tax-free buffer, and fly home in time for a FREE Memorial Day recovery Monday!",
+      "heroPhoto": "explore/media/japan-days/d11-haneda-edo-koji.jpg",
+      "heroAlt": "Traditional timber Edo-period street facades and glowing lanterns lining Haneda Airport Terminal 3's Edo Koji hall",
+      "stops": [
+        {
+          "id": "d11-s1",
+          "order": 1,
+          "time": "7:30 AM",
+          "category": "food",
+          "title": "Chatei Hatou (1940s Coffeehouse) OR 7:30 AM Rokurinsha Tsukemen",
+          "neighborhood": "Shibuya or Tokyo Station Ramen Street",
+          "lat": 35.6615,
+          "lng": 139.7061,
+          "photo": "explore/media/japan-days/d11-tokyo-station-ramen.jpg",
+          "photoAlt": "Thick glossy Rokurinsha dipping noodles and seasoned soft-boiled egg served at Tokyo Station Ramen Street",
+          "summary": "Savor your final morning without rushing a single train connection. Choose tranquil 1940s coffeehouse Chatei Hatou (just a 7-minute walk from your Shibuya hotel for charcoal-roasted pour-over coffee and fluffy chiffon cake) OR hop to Tokyo Station Ramen Street right at 7:30 AM for Rokurinsha's legendary Morning Tsukemen (thick chewy noodles dipped into rich fish-and-pork broth).",
+          "bullets": [
+            "Audit timing fix: Rokurinsha opens at 7:30 AM sharp for a lighter 'Asa-Tsuke' morning broth with minimal line (replacing 10:30 AM-opening stops!).",
+            "If staying near Shibuya until checkout, Chatei Hatou's quiet antique-porcelain counter is the most peaceful send-off in Tokyo.",
+            "Pick up any last chilled convenience-store egg salad sandos or melonpan before heading to the airport train."
+          ],
+          "links": [
+            {
+              "label": "Rokurinsha Official",
+              "url": "https://www.rokurinsha.com/"
+            },
+            {
+              "label": "Chatei Hatou Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Chatei+Hatou+Shibuya+Tokyo"
+            },
+            {
+              "label": "Rokurinsha Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Rokurinsha+Tokyo+Station+Ramen+Street"
+            }
+          ]
+        },
+        {
+          "id": "d11-s2",
+          "order": 2,
+          "time": "10:00 AM",
+          "category": "transit",
+          "title": "25-Minute Ride to Haneda Airport Terminal 3",
+          "neighborhood": "Shinagawa / Hamamatsucho → Haneda",
+          "lat": 35.5446,
+          "lng": 139.7671,
+          "photo": "explore/media/japan-days/d11-haneda-airport.jpg",
+          "photoAlt": "Elevated Tokyo Monorail track curving smoothly into the gleaming glass exterior of Haneda International Terminal 3",
+          "summary": "Waking up in Tokyo makes departure morning effortless: ride the Yamanote Line to Shinagawa for the fast Keikyu Airport Express (13 minutes) or transfer at Hamamatsucho onto the scenic bayfront Tokyo Monorail right into Haneda Terminal 3. Keep your digital Suica/ICOCA active in Apple Wallet for seamless tap-out gates.",
+          "bullets": [
+            "Total door-to-terminal time from Shibuya is roughly 35–45 minutes (or ~35 minutes via flat-rate GO taxi if carrying heavy shopping bags!).",
+            "Flying out of Narita (NRT) instead? Catch the direct Narita Express (N'EX) straight from Shibuya Station (~75 minutes, reserved seats).",
+            "Target arriving at the terminal a full 3 hours before international boarding."
+          ],
+          "links": [
+            {
+              "label": "Haneda Terminal 3 Access",
+              "url": "https://tokyo-haneda.com/en/access/train/index.html"
+            },
+            {
+              "label": "Google Maps (Haneda T3)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Haneda+Airport+Terminal+3"
+            },
+            {
+              "label": "Visit Japan Web",
+              "url": "https://vjw.digital.go.jp/"
+            }
+          ]
+        },
+        {
+          "id": "d11-s3",
+          "order": 3,
+          "time": "11:00 AM",
+          "category": "transit",
+          "title": "Nov 2026 Airport Tax-Free Refund Kiosk & Bag Check",
+          "neighborhood": "Haneda Terminal 3 Departures Hall",
+          "lat": 35.5448,
+          "lng": 139.7675,
+          "photo": "explore/media/japan-days/d11-tokyo-station.jpg",
+          "photoAlt": "Iconic red-brick Marunouchi facade of Tokyo Station standing crisp against modern Tokyo skyscrapers",
+          "summary": "Japan's November 2026 tax-free overhaul shifts consumption-tax refunds from the store register to airport customs verification. Budget an extra 45–60 minutes inside Terminal 3 to scan your physical passports at the tax-free kiosks BEFORE dropping checked luggage so your ~7.5%–9.09% refund posts cleanly back to your card.",
+          "bullets": [
+            "CRITICAL SEQUENCE: Complete your tax-free passport kiosk scan BEFORE checking bags — customs may visually verify high-value items like watches, knives, or unopened skincare.",
+            "Double-check that your Sakai chef knife and any liquids over 100ml are safely packed inside checked luggage before walking to the airline drop counter.",
+            "Remember your $800/person ($1,600 combined couple) US Customs duty-free exemption when declaring brings-home goods at Canadian US Preclearance."
+          ],
+          "links": [
+            {
+              "label": "Haneda Tax-Free Info",
+              "url": "https://tokyo-haneda.com/en/service/facilities/tax_free.html"
+            },
+            {
+              "label": "Visit Japan Web Portal",
+              "url": "https://vjw.digital.go.jp/"
+            },
+            {
+              "label": "Japan Tax-Free Rules",
+              "url": "https://www.mlit.go.jp/kankocho/tax-free/en/"
+            }
+          ]
+        },
+        {
+          "id": "d11-s4",
+          "order": 4,
+          "time": "12:15 PM",
+          "category": "food",
+          "title": "Edo Koji Farewell Lunch & Airside Duty-Free Whisky Sweep",
+          "neighborhood": "Haneda Terminal 3 (4F Edo Koji & Airside)",
+          "lat": 35.545,
+          "lng": 139.768,
+          "photo": "explore/media/japan-days/d11-haneda-edo-koji.jpg",
+          "photoAlt": "Warm lantern-lit Edo-style wooden storefronts and dining stalls inside Haneda Terminal 3 Edo Koji",
+          "summary": "Before security, ride the escalator up to 4F Edo Koji — a charming lantern-lit recreation of old Edo-period streets — for one last sit-down bowl of hand-pulled Tsurutontan Udon or counter sushi at Ariso Sushi. Clear security, grab airside duty-free Tokyo Banana, Royce Nama Chocolate, and airport-exclusive Nikka Gold & Gold samurai-helmet whisky, and board your afternoon flight landing back in DC Sunday afternoon!",
+          "bullets": [
+            "Leave room in your carry-on for airside Royce Nama Chocolate (ask for the ¥100 ice pack!) and duty-free Japanese whisky.",
+            "Air Canada flights via Toronto/Montreal clear US Customs & Immigration in Canada so you land in DC as a quick domestic arrival.",
+            "Best of all: Monday, May 31 is Memorial Day — a built-in FREE jetlag recovery day before returning to work Tuesday having spent only 7 PTO days!"
+          ],
+          "links": [
+            {
+              "label": "Edo Koji Dining Directory",
+              "url": "https://tokyo-haneda.com/en/shop_and_dine/index.html"
+            },
+            {
+              "label": "Haneda Duty-Free Reserve",
+              "url": "https://duty-free-japan.jp/haneda/en/"
+            },
+            {
+              "label": "Google Maps (Edo Koji)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Edo+Koji+Haneda+Airport+Terminal+3"
+            }
+          ]
+        }
+      ],
+      "tips": [
+        "Arrive at Haneda Terminal 3 a full 3 hours before takeoff to smoothly clear the Nov 2026 pre-check-in tax-free refund kiosk.",
+        "Spend down remaining physical yen coins at airport vending machines, konbini snacks, or Edo Koji cafes (keep your Apple Wallet Suica balance for a future return!).",
+        "Enjoy Monday, May 31 (Memorial Day) at home with zero alarms — your built-in jetlag recovery day!"
+      ],
+      "flexNote": "If you land an afternoon flight after 4:00 PM, you have plenty of morning cushion to stroll quiet Meiji Shrine or grab last-minute gifts at Shibuya Loft before heading to Haneda."
+    }
+  ]
+}

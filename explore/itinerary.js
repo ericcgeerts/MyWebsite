@@ -3,6 +3,75 @@
 
   var STORAGE_THEME = 'travel-theme';
   var ROUTE_MAPS_URL = 'explore/route-maps.json?v=2';
+  var JAPAN_DAYS_URL = 'explore/japan-days.json?v=1';
+
+  var JP_ESRI_TILES = {
+    lightBase: 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}',
+    lightRef: 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}',
+    darkBase: 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}',
+    darkRef: 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}',
+    maxZoom: 16,
+    attribution: 'Tiles &copy; <a href="https://www.esri.com/">Esri</a> &mdash; Esri, HERE, Garmin, &copy; OpenStreetMap contributors'
+  };
+
+  var JP_DEFAULT_CATEGORIES = {
+    sight: { label: 'Sight', light: '#1D5482', dark: '#7FB3E6' },
+    food: { label: 'Food', light: '#B8532A', dark: '#EE9A74' },
+    hotel: { label: 'Hotel', light: '#1F6A52', dark: '#7CC5A8' },
+    shopping: { label: 'Shopping', light: '#73468E', dark: '#C79BE2' },
+    nightlife: { label: 'Nightlife', light: '#A63429', dark: '#EB8B81' },
+    transit: { label: 'Transit', light: '#5E5A52', dark: '#B5AEA1' }
+  };
+
+  var JP_DEFAULT_CITIES = [
+    {
+      id: 'tokyo',
+      name: 'Tokyo',
+      pillLabel: 'Tokyo (Days 1–3, 10–11)',
+      filterLabel: 'Tokyo',
+      days: [1, 2, 3, 10, 11],
+      lat: 35.6619,
+      lng: 139.702,
+      zoom: 12
+    },
+    {
+      id: 'hakone',
+      name: 'Hakone',
+      pillLabel: 'Hakone (Days 4–5)',
+      filterLabel: 'Hakone',
+      days: [4, 5],
+      lat: 35.2323,
+      lng: 139.1069,
+      zoom: 12
+    },
+    {
+      id: 'kyoto',
+      name: 'Kyoto & Nara',
+      pillLabel: 'Kyoto & Nara (Days 5–7)',
+      filterLabel: 'Kyoto',
+      days: [5, 6, 7],
+      lat: 35.0037,
+      lng: 135.7681,
+      zoom: 12
+    },
+    {
+      id: 'osaka',
+      name: 'Osaka & Kobe',
+      pillLabel: 'Osaka & Kobe (Days 7–10)',
+      filterLabel: 'Osaka',
+      days: [7, 8, 9, 10],
+      lat: 34.6713,
+      lng: 135.5015,
+      zoom: 12
+    }
+  ];
+
+  var JP_OVERVIEW_LEGS = [
+    { from: 'tokyo', to: 'hakone', label: 'Odakyu Romancecar · 85 min', isReturn: false },
+    { from: 'hakone', to: 'kyoto', label: 'Hikari Shinkansen from Odawara · 2h', isReturn: false },
+    { from: 'kyoto', to: 'osaka', label: 'JR Special Rapid · 30 min', isReturn: false },
+    { from: 'osaka', to: 'tokyo', label: 'Nozomi Shinkansen Return · 2h 30m', isReturn: true }
+  ];
 
   var ICON_SUN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>';
   var ICON_MOON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>';
@@ -54,6 +123,7 @@
   };
 
   var cache = Object.create(null);
+  var japanDaysCache = null;
   var routeMapsCache = null;
   var routeMapsPromise = null;
   var activeSlug = 'japan';
@@ -1052,6 +1122,805 @@
     );
   }
 
+  /* ==========================================================================
+     JAPAN MAGAZINE EXPERIENCE (itinerary.html?dest=japan)
+     Clean Editorial Hero + Expanded Interactive City/Per-Day Map + 11-Day Grid
+     ========================================================================== */
+
+  function jpSafeUrl(url) {
+    var raw = String(url || '').trim();
+    return /^https?:\/\//i.test(raw) ? raw : '';
+  }
+
+  function jpResolvePhotoSrc(rawPhoto, fallback) {
+    if (!rawPhoto) return fallback || '';
+    if (typeof rawPhoto === 'string') return rawPhoto;
+    if (typeof rawPhoto === 'object' && rawPhoto.src) return rawPhoto.src;
+    return fallback || '';
+  }
+
+  function jpCategoryMeta(catKey, dataCategories) {
+    var key = String(catKey || 'sight').trim().toLowerCase();
+    var def = JP_DEFAULT_CATEGORIES[key] || JP_DEFAULT_CATEGORIES.sight;
+    var custom = dataCategories && dataCategories[key] ? dataCategories[key] : null;
+    var theme = getActiveTheme();
+    var lightColor = (custom && (custom.color || custom.light || custom.lightColor)) || def.light;
+    var darkColor = (custom && (custom.darkColor || custom.dark || custom.color)) || def.dark;
+    return {
+      key: JP_DEFAULT_CATEGORIES[key] ? key : 'sight',
+      label: (custom && custom.label) || def.label,
+      color: theme === 'dark' ? darkColor : lightColor
+    };
+  }
+
+  function jpGeoCityForLatLng(lat, lng) {
+    if (typeof lat !== 'number' || typeof lng !== 'number' || !isFinite(lat) || !isFinite(lng)) {
+      return '';
+    }
+    if (lng >= 139.35) return 'tokyo';
+    if (lng >= 138.8 && lng < 139.35 && lat >= 35.05 && lat <= 35.45) return 'hakone';
+    if (lng >= 135.65 && lng <= 136.05 && lat >= 34.55 && lat <= 35.25) return 'kyoto';
+    if (lng >= 134.45 && lng < 135.65 && lat >= 34.45 && lat <= 35.05) return 'osaka';
+    return '';
+  }
+
+  function jpNormalizeCities(data) {
+    var rawCities = Array.isArray(data.cities)
+      ? data.cities
+      : (data.overview && Array.isArray(data.overview.cities)
+          ? data.overview.cities
+          : (data.overview && Array.isArray(data.overview.clusters) ? data.overview.clusters : []));
+    var byId = Object.create(null);
+    rawCities.forEach(function (c) {
+      if (c && c.id) byId[String(c.id).toLowerCase()] = c;
+    });
+    var boundsMap = (data.cityBounds && typeof data.cityBounds === 'object') ? data.cityBounds : {};
+
+    return JP_DEFAULT_CITIES.map(function (def) {
+      var src = byId[def.id] || {};
+      var center = Array.isArray(src.center) && src.center.length >= 2 ? src.center : null;
+      var lat = typeof src.lat === 'number' ? src.lat : (center ? center[0] : def.lat);
+      var lng = typeof src.lng === 'number' ? src.lng : (center ? center[1] : def.lng);
+      var days = Array.isArray(src.days) && src.days.length ? src.days.map(Number) : def.days;
+      var bounds = src.bounds || boundsMap[def.id] || null;
+      return {
+        id: def.id,
+        name: src.name || def.name,
+        pillLabel: def.pillLabel,
+        filterLabel: def.filterLabel,
+        subtitle: src.subtitle || '',
+        days: days,
+        lat: lat,
+        lng: lng,
+        zoom: typeof src.zoom === 'number' ? src.zoom : def.zoom,
+        bounds: bounds
+      };
+    });
+  }
+
+  function jpCollectAllStops(data) {
+    var days = Array.isArray(data.days) ? data.days : [];
+    var all = [];
+    days.forEach(function (dayObj) {
+      var stops = Array.isArray(dayObj.stops) ? dayObj.stops : [];
+      stops.forEach(function (stop, idx) {
+        if (!stop) return;
+        var hasCoords = typeof stop.lat === 'number' && typeof stop.lng === 'number' && isFinite(stop.lat) && isFinite(stop.lng);
+        var resolvedCity = stop.cityId
+          ? String(stop.cityId).toLowerCase()
+          : (hasCoords ? jpGeoCityForLatLng(stop.lat, stop.lng) : '') || String(dayObj.cityId || '').toLowerCase();
+        all.push({
+          stop: stop,
+          dayObj: dayObj,
+          dayNum: Number(dayObj.day),
+          order: stop.order || (idx + 1),
+          cityId: resolvedCity,
+          hasCoords: hasCoords
+        });
+      });
+    });
+    return all;
+  }
+
+  function jpExtractStopLinks(stop) {
+    var links = Array.isArray(stop.links) ? stop.links : [];
+    var official = null;
+    var maps = null;
+
+    links.forEach(function (lnk) {
+      if (!lnk || !lnk.url) return;
+      var href = jpSafeUrl(lnk.url);
+      if (!href) return;
+      var label = String(lnk.label || '').trim();
+      var isMap = /google\.\w+\/maps|maps\.app\.goo\.gl/i.test(href) || /google\s*maps/i.test(label);
+      if (isMap) {
+        if (!maps) maps = { label: label || 'Google Maps', url: href };
+      } else {
+        if (!official) official = { label: label || 'Official Website', url: href };
+      }
+    });
+
+    if (!maps && typeof stop.lat === 'number' && typeof stop.lng === 'number') {
+      maps = { label: 'Google Maps', url: googleMapsUrl(stop.lat, stop.lng) };
+    }
+
+    return { official: official, maps: maps };
+  }
+
+  function jpBuildStopPopupHtml(entry, categories) {
+    var stop = entry.stop;
+    var dayObj = entry.dayObj;
+    var catMeta = jpCategoryMeta(stop.category, categories);
+    var linkPair = jpExtractStopLinks(stop);
+    var photoSrc = jpResolvePhotoSrc(stop.photo, jpResolvePhotoSrc(dayObj.heroPhoto, ''));
+    var dayBadge = (dayObj.dayLabel || ('Day ' + entry.dayNum)) + (dayObj.date ? ' \u00b7 ' + dayObj.date : '');
+    var dayHref = 'day.html?dest=japan&day=' + encodeURIComponent(String(entry.dayNum)) + (stop.id ? '#stop-' + encodeURIComponent(stop.id) : '');
+
+    var thumbHtml = photoSrc
+      ? (
+        '<div class="jp-pop-thumb">' +
+          '<img src="' + esc(photoSrc) + '" alt="' + esc(stop.photoAlt || stop.title) + '" loading="lazy">' +
+          '<span class="jp-pop-day-badge">' + esc(dayBadge) + '</span>' +
+        '</div>'
+      )
+      : '';
+
+    var metaText = [stop.time, stop.neighborhood].filter(Boolean).join(' \u00b7 ');
+    var linksHtml = (
+      '<div class="jp-pop-links">' +
+        (linkPair.official
+          ? '<a class="jp-pop-ext" href="' + esc(linkPair.official.url) + '" target="_blank" rel="noopener noreferrer">' + esc(linkPair.official.label) + ' &nearr;</a>'
+          : '') +
+        (linkPair.maps
+          ? '<a class="jp-pop-ext" href="' + esc(linkPair.maps.url) + '" target="_blank" rel="noopener noreferrer">Google Maps &nearr;</a>'
+          : '') +
+      '</div>'
+    );
+
+    return (
+      '<div class="jp-pop-card">' +
+        thumbHtml +
+        '<div class="jp-pop-body">' +
+          '<div class="jp-pop-meta">' +
+            '<span class="jp-pop-cat"><span class="jp-cat-dot" style="--chip-dot:' + esc(catMeta.color) + '"></span>' + esc(catMeta.label) + '</span>' +
+            (!photoSrc ? '<span>' + esc(dayBadge) + '</span>' : '') +
+            (metaText ? '<span>' + esc(metaText) + '</span>' : '') +
+          '</div>' +
+          '<h4 class="jp-pop-title">' + esc(stop.title) + '</h4>' +
+          linksHtml +
+          '<a class="jp-pop-day-cta" href="' + esc(dayHref) + '">Open Day ' + esc(entry.dayNum) + ' Page &rarr;</a>' +
+        '</div>' +
+      '</div>'
+    );
+  }
+
+  function initJapanExplorerMap(data, cities, allStops) {
+    destroyRouteMap();
+
+    var mapEl = document.getElementById('jp-explorer-map');
+    var controlsEl = document.getElementById('jp-map-controls');
+    var statusEl = document.getElementById('jp-map-statusbar');
+    var fallbackEl = document.getElementById('jp-map-fallback');
+    if (!mapEl) return;
+
+    if (!window.L || typeof window.L.map !== 'function') {
+      mapEl.hidden = true;
+      if (controlsEl) controlsEl.hidden = true;
+      if (statusEl) statusEl.hidden = true;
+      if (fallbackEl) fallbackEl.hidden = false;
+      return;
+    }
+
+    var L = window.L;
+    var days = Array.isArray(data.days) ? data.days : [];
+    var categories = data.categories || {};
+    var currentTheme = getActiveTheme();
+    var prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    var cityById = Object.create(null);
+    cities.forEach(function (c) { cityById[c.id] = c; });
+
+    var dayByNum = Object.create(null);
+    days.forEach(function (d) { dayByNum[Number(d.day)] = d; });
+
+    var stopsByCity = Object.create(null);
+    cities.forEach(function (c) { stopsByCity[c.id] = []; });
+    allStops.forEach(function (entry) {
+      if (!entry.hasCoords) return;
+      if (stopsByCity[entry.cityId]) {
+        stopsByCity[entry.cityId].push(entry);
+      }
+    });
+
+    var overviewCenter = (data.overview && Array.isArray(data.overview.center)) ? data.overview.center : [35.25, 137.45];
+    var overviewZoom = (data.overview && typeof data.overview.zoom === 'number') ? data.overview.zoom : 6;
+    var overviewBounds = (data.cityBounds && data.cityBounds.overview) || null;
+
+    var map = L.map(mapEl, {
+      center: overviewCenter,
+      zoom: overviewZoom,
+      maxZoom: JP_ESRI_TILES.maxZoom,
+      scrollWheelZoom: false,
+      zoomControl: true
+    });
+
+    var baseLayer = L.tileLayer(
+      currentTheme === 'dark' ? JP_ESRI_TILES.darkBase : JP_ESRI_TILES.lightBase,
+      { maxZoom: JP_ESRI_TILES.maxZoom, attribution: JP_ESRI_TILES.attribution, zIndex: 1 }
+    ).addTo(map);
+
+    var refLayer = L.tileLayer(
+      currentTheme === 'dark' ? JP_ESRI_TILES.darkRef : JP_ESRI_TILES.lightRef,
+      { maxZoom: JP_ESRI_TILES.maxZoom, attribution: '', zIndex: 2 }
+    ).addTo(map);
+
+    var activeLayerGroup = L.layerGroup().addTo(map);
+
+    /* View state: mode = 'overview' | 'city' | 'day' */
+    var viewState = {
+      mode: 'overview',
+      cityId: null,
+      dayNum: null,
+      catFilter: 'all'
+    };
+
+    function syncFilterPills() {
+      if (!controlsEl) return;
+      var scopeBtns = controlsEl.querySelectorAll('[data-map-scope]');
+      for (var i = 0; i < scopeBtns.length; i++) {
+        var val = scopeBtns[i].getAttribute('data-map-scope');
+        var active = (viewState.mode === 'overview' && val === 'overview') ||
+          (viewState.mode === 'city' && val === viewState.cityId);
+        scopeBtns[i].classList.toggle('is-active', active);
+        scopeBtns[i].setAttribute('aria-pressed', active ? 'true' : 'false');
+      }
+
+      var dayBtns = controlsEl.querySelectorAll('[data-map-day]');
+      for (var j = 0; j < dayBtns.length; j++) {
+        var dVal = parseInt(dayBtns[j].getAttribute('data-map-day'), 10);
+        var dActive = viewState.mode === 'day' && dVal === viewState.dayNum;
+        dayBtns[j].classList.toggle('is-active', dActive);
+        dayBtns[j].setAttribute('aria-pressed', dActive ? 'true' : 'false');
+      }
+    }
+
+    function renderStatusBar(contextInfo) {
+      if (!statusEl) return;
+
+      if (viewState.mode === 'overview') {
+        statusEl.innerHTML = (
+          '<div class="jp-map-status-left">' +
+            '<p class="jp-map-status-title">All Japan Route Overview</p>' +
+            '<span class="jp-map-status-sub">Tokyo &rarr; Hakone &rarr; Kyoto &amp; Nara &rarr; Osaka &amp; Kobe &rarr; Tokyo &middot; Click any city marker to zoom into all planned stops</span>' +
+          '</div>'
+        );
+        return;
+      }
+
+      if (viewState.mode === 'city') {
+        var city = cityById[viewState.cityId];
+        var cityStops = stopsByCity[viewState.cityId] || [];
+        var counts = Object.create(null);
+        cityStops.forEach(function (entry) {
+          var key = jpCategoryMeta(entry.stop.category, categories).key;
+          counts[key] = (counts[key] || 0) + 1;
+        });
+
+        var catOrder = ['sight', 'food', 'hotel', 'shopping', 'nightlife', 'transit'];
+        var catChips = (
+          '<button type="button" class="jp-cat-chip' + (viewState.catFilter === 'all' ? ' is-active' : '') + '" data-map-cat="all">All (' + cityStops.length + ')</button>' +
+          catOrder.filter(function (k) { return counts[k] > 0; }).map(function (k) {
+            var meta = jpCategoryMeta(k, categories);
+            return (
+              '<button type="button" class="jp-cat-chip' + (viewState.catFilter === k ? ' is-active' : '') + '" data-map-cat="' + esc(k) + '">' +
+                '<span class="jp-cat-dot" style="--chip-dot:' + esc(meta.color) + '"></span>' +
+                '<span>' + esc(meta.label) + ' (' + counts[k] + ')</span>' +
+              '</button>'
+            );
+          }).join('')
+        );
+
+        statusEl.innerHTML = (
+          '<div class="jp-map-status-left">' +
+            '<p class="jp-map-status-title">' + esc(city ? city.name : '') + ' &middot; ' + cityStops.length + ' Planned Stops</p>' +
+            '<div class="jp-cat-filter-row" role="toolbar" aria-label="Filter city pins by category">' + catChips + '</div>' +
+          '</div>' +
+          '<button type="button" class="btn btn-sm" data-map-scope="overview">&larr; All Japan</button>'
+        );
+        return;
+      }
+
+      if (viewState.mode === 'day') {
+        var dObj = dayByNum[viewState.dayNum];
+        var stopCount = contextInfo && typeof contextInfo.count === 'number' ? contextInfo.count : 0;
+        var label = dObj
+          ? ((dObj.dayLabel || ('Day ' + viewState.dayNum)) + (dObj.date ? ' \u00b7 ' + dObj.date : '') + ' \u2014 ' + (dObj.title || ''))
+          : ('Day ' + viewState.dayNum);
+        statusEl.innerHTML = (
+          '<div class="jp-map-status-left">' +
+            '<p class="jp-map-status-title">' + esc(label) + '</p>' +
+            '<span class="jp-map-status-sub">' + stopCount + (stopCount === 1 ? ' stop mapped' : ' numbered stops mapped') + '</span>' +
+          '</div>' +
+          '<a class="btn btn-primary btn-sm" href="day.html?dest=japan&amp;day=' + encodeURIComponent(String(viewState.dayNum)) + '">Open Full Day ' + esc(viewState.dayNum) + ' Page &rarr;</a>'
+        );
+      }
+    }
+
+    function fitMapBounds(bounds, maxZoom, animate) {
+      if (!bounds || !bounds.isValid()) return;
+      map.fitBounds(bounds, {
+        padding: [48, 48],
+        maxZoom: maxZoom,
+        animate: animate && !prefersReducedMotion
+      });
+    }
+
+    function renderOverviewMode(animate) {
+      activeLayerGroup.clearLayers();
+      var isDark = getActiveTheme() === 'dark';
+      var linePrimary = isDark ? '#7CC5A8' : '#1F6A52';
+      var lineReturn = isDark ? '#9E978B' : '#5E5A52';
+
+      JP_OVERVIEW_LEGS.forEach(function (leg) {
+        var fromC = cityById[leg.from];
+        var toC = cityById[leg.to];
+        if (!fromC || !toC) return;
+        var pts = buildArcPoints([fromC.lat, fromC.lng], [toC.lat, toC.lng], leg.isReturn ? 0.19 : 0.06);
+        var line = L.polyline(pts, {
+          color: leg.isReturn ? lineReturn : linePrimary,
+          weight: leg.isReturn ? 2.6 : 3.4,
+          opacity: leg.isReturn ? 0.78 : 0.9,
+          dashArray: leg.isReturn ? '7 7' : null
+        }).addTo(activeLayerGroup);
+
+        if (leg.label) {
+          line.bindTooltip(esc(leg.label), {
+            sticky: true,
+            direction: 'top',
+            offset: [0, -6],
+            className: 'route-map-tooltip',
+            opacity: 0.96
+          });
+        }
+      });
+
+      var anchorPts = [];
+      cities.forEach(function (city) {
+        var count = (stopsByCity[city.id] || []).length;
+        anchorPts.push([city.lat, city.lng]);
+
+        var icon = L.divIcon({
+          className: 'jp-city-marker-wrap',
+          html: (
+            '<div class="jp-city-anchor">' +
+              '<span class="jp-city-anchor-dot">' + esc(count) + '</span>' +
+              '<span class="jp-city-anchor-name">' + esc(city.name) + '</span>' +
+            '</div>'
+          ),
+          iconSize: [0, 0],
+          iconAnchor: [0, 0]
+        });
+
+        var marker = L.marker([city.lat, city.lng], {
+          icon: icon,
+          zIndexOffset: 300,
+          title: 'Zoom into ' + city.name + ' (' + count + ' planned stops)'
+        }).addTo(activeLayerGroup);
+
+        marker.on('click', function () {
+          setMapView('city', city.id, null, 'all', true);
+        });
+      });
+
+      if (overviewBounds && Array.isArray(overviewBounds) && overviewBounds.length === 2) {
+        fitMapBounds(L.latLngBounds(overviewBounds), 8, animate);
+      } else if (anchorPts.length) {
+        fitMapBounds(L.latLngBounds(anchorPts), 8, animate);
+      }
+      renderStatusBar();
+    }
+
+    function renderCityMode(cityId, catFilter, animate) {
+      activeLayerGroup.clearLayers();
+      var city = cityById[cityId];
+      var cityStops = stopsByCity[cityId] || [];
+      var filtered = catFilter === 'all'
+        ? cityStops
+        : cityStops.filter(function (entry) {
+            return jpCategoryMeta(entry.stop.category, categories).key === catFilter;
+          });
+
+      var latLngs = [];
+      filtered.forEach(function (entry, idx) {
+        var catMeta = jpCategoryMeta(entry.stop.category, categories);
+        latLngs.push([entry.stop.lat, entry.stop.lng]);
+
+        var icon = L.divIcon({
+          className: 'jp-pin-wrap',
+          html: '<div class="jp-cat-pin" style="--pin-color:' + esc(catMeta.color) + '">D' + esc(entry.dayNum) + '</div>',
+          iconSize: [24, 24],
+          iconAnchor: [12, 12],
+          popupAnchor: [0, -14]
+        });
+
+        var marker = L.marker([entry.stop.lat, entry.stop.lng], {
+          icon: icon,
+          zIndexOffset: 200 + idx,
+          title: 'Day ' + entry.dayNum + ' · ' + entry.stop.title
+        }).addTo(activeLayerGroup);
+
+        marker.bindPopup(jpBuildStopPopupHtml(entry, categories), {
+          className: 'jp-map-popup',
+          maxWidth: 276,
+          minWidth: 248
+        });
+      });
+
+      if (latLngs.length === 1) {
+        map.setView(latLngs[0], 14, { animate: animate && !prefersReducedMotion });
+      } else if (latLngs.length > 1) {
+        fitMapBounds(L.latLngBounds(latLngs), 14, animate);
+      } else if (city && city.bounds && Array.isArray(city.bounds)) {
+        fitMapBounds(L.latLngBounds(city.bounds), 13, animate);
+      } else if (city) {
+        map.setView([city.lat, city.lng], city.zoom || 12, { animate: animate && !prefersReducedMotion });
+      }
+
+      renderStatusBar();
+    }
+
+    function renderDayMode(dayNum, animate) {
+      activeLayerGroup.clearLayers();
+      var dayStops = allStops.filter(function (entry) {
+        return entry.dayNum === Number(dayNum) && entry.hasCoords;
+      });
+
+      var isDark = getActiveTheme() === 'dark';
+      var latLngs = dayStops.map(function (e) { return [e.stop.lat, e.stop.lng]; });
+
+      if (latLngs.length > 1) {
+        L.polyline(latLngs, {
+          color: isDark ? '#7FB3E6' : '#1D5482',
+          weight: 3.2,
+          opacity: isDark ? 0.92 : 0.86,
+          dashArray: '7 7'
+        }).addTo(activeLayerGroup);
+      }
+
+      dayStops.forEach(function (entry, idx) {
+        var catMeta = jpCategoryMeta(entry.stop.category, categories);
+        var orderNum = entry.order || (idx + 1);
+        var icon = L.divIcon({
+          className: 'jp-pin-wrap',
+          html: '<div class="jp-num-pin" style="--pin-color:' + esc(catMeta.color) + '">' + esc(orderNum) + '</div>',
+          iconSize: [30, 30],
+          iconAnchor: [15, 15],
+          popupAnchor: [0, -17]
+        });
+
+        var marker = L.marker([entry.stop.lat, entry.stop.lng], {
+          icon: icon,
+          zIndexOffset: 240 + idx,
+          title: orderNum + '. ' + entry.stop.title
+        }).addTo(activeLayerGroup);
+
+        marker.bindPopup(jpBuildStopPopupHtml(entry, categories), {
+          className: 'jp-map-popup',
+          maxWidth: 276,
+          minWidth: 248
+        });
+      });
+
+      if (latLngs.length === 1) {
+        map.setView(latLngs[0], 14, { animate: animate && !prefersReducedMotion });
+      } else if (latLngs.length > 1) {
+        fitMapBounds(L.latLngBounds(latLngs), 15, animate);
+      }
+
+      renderStatusBar({ count: dayStops.length });
+    }
+
+    function setMapView(mode, cityId, dayNum, catFilter, animate) {
+      viewState.mode = mode;
+      viewState.cityId = cityId || null;
+      viewState.dayNum = dayNum ? Number(dayNum) : null;
+      viewState.catFilter = catFilter || 'all';
+      syncFilterPills();
+
+      if (mode === 'overview') {
+        renderOverviewMode(animate);
+      } else if (mode === 'city') {
+        renderCityMode(viewState.cityId, viewState.catFilter, animate);
+      } else if (mode === 'day') {
+        renderDayMode(viewState.dayNum, animate);
+      }
+    }
+
+    if (controlsEl) {
+      controlsEl.addEventListener('click', function (e) {
+        var scopeBtn = e.target.closest('[data-map-scope]');
+        if (scopeBtn) {
+          var scope = scopeBtn.getAttribute('data-map-scope');
+          if (scope === 'overview') {
+            setMapView('overview', null, null, 'all', true);
+          } else {
+            setMapView('city', scope, null, 'all', true);
+          }
+          return;
+        }
+
+        var dayBtn = e.target.closest('[data-map-day]');
+        if (dayBtn) {
+          var dNum = parseInt(dayBtn.getAttribute('data-map-day'), 10);
+          setMapView('day', null, dNum, 'all', true);
+        }
+      });
+    }
+
+    if (statusEl) {
+      statusEl.addEventListener('click', function (e) {
+        var resetBtn = e.target.closest('[data-map-scope="overview"]');
+        if (resetBtn) {
+          setMapView('overview', null, null, 'all', true);
+          return;
+        }
+        var catBtn = e.target.closest('[data-map-cat]');
+        if (catBtn && viewState.mode === 'city') {
+          var nextCat = catBtn.getAttribute('data-map-cat');
+          setMapView('city', viewState.cityId, null, nextCat, false);
+        }
+      });
+    }
+
+    function applyMapTheme() {
+      var nextTheme = getActiveTheme();
+      if (nextTheme === currentTheme) return;
+      currentTheme = nextTheme;
+      baseLayer.setUrl(currentTheme === 'dark' ? JP_ESRI_TILES.darkBase : JP_ESRI_TILES.lightBase);
+      refLayer.setUrl(currentTheme === 'dark' ? JP_ESRI_TILES.darkRef : JP_ESRI_TILES.lightRef);
+      setMapView(viewState.mode, viewState.cityId, viewState.dayNum, viewState.catFilter, false);
+    }
+
+    var observer = null;
+    if (typeof window.MutationObserver === 'function') {
+      observer = new MutationObserver(applyMapTheme);
+      observer.observe(document.documentElement, {
+        attributes: true,
+        attributeFilter: ['data-theme']
+      });
+    }
+
+    var mediaQuery = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+    var mediaListener = function () { applyMapTheme(); };
+    if (mediaQuery) {
+      if (typeof mediaQuery.addEventListener === 'function') {
+        mediaQuery.addEventListener('change', mediaListener);
+      } else if (typeof mediaQuery.addListener === 'function') {
+        mediaQuery.addListener(mediaListener);
+      }
+    }
+
+    /* Initial overview render */
+    setMapView('overview', null, null, 'all', false);
+
+    window.requestAnimationFrame(function () {
+      if (activeMapState && activeMapState.map === map) {
+        map.invalidateSize(false);
+      }
+    });
+
+    activeMapState = {
+      map: map,
+      observer: observer,
+      mediaQuery: mediaQuery,
+      mediaListener: mediaListener
+    };
+  }
+
+  function renderJapanMagazine(data) {
+    var root = document.getElementById('itinerary-root');
+    if (!root) return;
+
+    destroyRouteMap();
+
+    var days = Array.isArray(data.days) ? data.days : [];
+    var cities = jpNormalizeCities(data);
+    var allStops = jpCollectAllStops(data);
+
+    var heroSrc = jpResolvePhotoSrc(data.heroPhoto, 'explore/media/japan/hero.jpg');
+    var heroAlt = data.heroAlt || (data.heroPhoto && data.heroPhoto.alt) || 'Japan May 2027 visual itinerary';
+    var heroTitle = data.title || 'Japan \u00b7 May 20\u201330, 2027';
+    if (!/2027/.test(heroTitle)) {
+      heroTitle = heroTitle + ' \u00b7 May 20\u201330, 2027';
+    }
+    var heroSubtitle = data.subtitle || 'Tokyo, Hakone, Kyoto & Nara, and Osaka & Kobe — 11 visual days with interactive maps and verified links.';
+
+    document.title = 'Japan Itinerary · May 20–30, 2027 | Travel Guide';
+
+    var footerMeta = document.getElementById('footer-meta');
+    if (footerMeta) {
+      footerMeta.textContent = 'Japan \u00b7 May 20\u201330, 2027 \u00b7 ' + days.length + ' Curated Days \u00b7 ' + allStops.length + ' Mapped Stops';
+    }
+
+    /* 1. Clean Editorial Hero (NO Overview strip, NO Budget box, NO Locked-In Choices!) */
+    var heroHtml = (
+      '<section class="jp-hero" aria-labelledby="jp-hero-title">' +
+        (heroSrc ? '<div class="jp-hero-media"><img src="' + esc(heroSrc) + '" alt="' + esc(heroAlt) + '" width="1600" height="900" fetchpriority="high"></div>' : '') +
+        '<div class="jp-hero-scrim" aria-hidden="true"></div>' +
+        '<div class="jp-hero-inner">' +
+          '<p class="jp-hero-kicker">11 Days &middot; Tokyo &rarr; Hakone &rarr; Kyoto &rarr; Osaka &rarr; Tokyo</p>' +
+          '<h1 class="jp-hero-title" id="jp-hero-title">' + esc(heroTitle) + '</h1>' +
+          '<p class="jp-hero-subtitle">' + esc(heroSubtitle) + '</p>' +
+          '<div class="jp-hero-pills">' +
+            '<a class="jp-hero-pill" href="shopping.html">Shopping Guide &rarr;</a>' +
+            '<a class="jp-hero-pill" href="budget.html">2027 Budget &rarr;</a>' +
+            '<a class="jp-hero-pill" href="skincare.html#japan">Skincare &rarr;</a>' +
+          '</div>' +
+        '</div>' +
+      '</section>'
+    );
+
+    /* 2. Expanded Interactive City + Per-Day Map */
+    var scopePillsHtml = (
+      '<button type="button" class="jp-scope-pill is-active" data-map-scope="overview" aria-pressed="true">All Japan (Overview)</button>' +
+      cities.map(function (c) {
+        return '<button type="button" class="jp-scope-pill" data-map-scope="' + esc(c.id) + '" aria-pressed="false">' + esc(c.pillLabel) + '</button>';
+      }).join('')
+    );
+
+    var dayPillsHtml = days.map(function (d) {
+      var n = Number(d.day);
+      return '<button type="button" class="jp-day-pill" data-map-day="' + n + '" aria-pressed="false">' + esc(d.dayLabel || ('Day ' + n)) + '</button>';
+    }).join('');
+
+    var mapFallbackHtml = days.map(function (d) {
+      return (
+        '<li class="route-fallback-item">' +
+          '<p class="route-fallback-name">' + esc((d.dayLabel || ('Day ' + d.day)) + ' \u00b7 ' + (d.title || '')) + '</p>' +
+          '<a class="rmp-gmaps" href="day.html?dest=japan&amp;day=' + encodeURIComponent(String(d.day)) + '">Open Full Day Page &rarr;</a>' +
+        '</li>'
+      );
+    }).join('');
+
+    var mapSectionHtml = (
+      '<section class="jp-section" id="jp-map-section" aria-labelledby="jp-map-heading">' +
+        '<div class="jp-section-head">' +
+          '<div>' +
+            '<p class="jp-section-kicker">Interactive Explorer</p>' +
+            '<h2 class="jp-section-title" id="jp-map-heading">City &amp; Day-by-Day Route Map</h2>' +
+          '</div>' +
+          '<span class="itin-meta-pill">' + allStops.length + ' Mapped Stops &middot; 4 Regions</span>' +
+        '</div>' +
+        '<div class="jp-map-frame">' +
+          '<div class="jp-map-controls" id="jp-map-controls">' +
+            '<div class="jp-map-row" role="toolbar" aria-label="Filter map by region">' +
+              '<span class="jp-map-row-label">Region</span>' +
+              '<div class="jp-pill-scroll">' + scopePillsHtml + '</div>' +
+            '</div>' +
+            '<div class="jp-map-row" role="toolbar" aria-label="Filter map by day">' +
+              '<span class="jp-map-row-label">By Day</span>' +
+              '<div class="jp-pill-scroll">' + dayPillsHtml + '</div>' +
+            '</div>' +
+          '</div>' +
+          '<div class="jp-map-statusbar" id="jp-map-statusbar"></div>' +
+          '<div id="jp-explorer-map" class="jp-map-canvas" role="region" aria-label="Interactive Japan city and per-day map"></div>' +
+          '<div id="jp-map-fallback" class="route-map-fallback" hidden style="padding:18px 20px;">' +
+            '<p class="route-fallback-note">Interactive map tiles could not load. Open any day below:</p>' +
+            '<ol class="route-fallback-list">' + mapFallbackHtml + '</ol>' +
+          '</div>' +
+        '</div>' +
+      '</section>'
+    );
+
+    /* 3. Gorgeous Magazine 11-Day Card Grid */
+    var cityDaysLookup = Object.create(null);
+    cities.forEach(function (c) {
+      cityDaysLookup[c.id] = c.days || [];
+    });
+
+    var gridFiltersHtml = (
+      '<button type="button" class="jp-grid-filter-btn is-active" data-grid-city="all" aria-pressed="true">All ' + days.length + ' Days</button>' +
+      cities.map(function (c) {
+        return '<button type="button" class="jp-grid-filter-btn" data-grid-city="' + esc(c.id) + '" aria-pressed="false">' + esc(c.filterLabel) + '</button>';
+      }).join('')
+    );
+
+    var dayCardsHtml = days.map(function (d) {
+      var n = Number(d.day);
+      var cardPhoto = jpResolvePhotoSrc(d.heroPhoto, heroSrc);
+      var cardAlt = d.heroAlt || d.title || ('Day ' + n);
+      var stops = Array.isArray(d.stops) ? d.stops : [];
+      var previewTags = stops.slice(0, 4).map(function (s) {
+        return '<span class="jp-stop-tag">' + esc(s.title) + '</span>';
+      }).join('');
+
+      var matchedCities = cities
+        .filter(function (c) {
+          return c.days.indexOf(n) !== -1 || String(d.cityId || '').toLowerCase() === c.id;
+        })
+        .map(function (c) { return c.id; });
+
+      var dayDateLabel = [d.dayLabel || ('Day ' + n), d.date].filter(Boolean).join(' \u00b7 ');
+
+      return (
+        '<li class="jp-day-card-item" data-card-cities="' + esc(matchedCities.join(',')) + '">' +
+          '<a class="jp-day-card" href="day.html?dest=japan&amp;day=' + encodeURIComponent(String(n)) + '">' +
+            '<div class="jp-day-card-media">' +
+              (cardPhoto ? '<img src="' + esc(cardPhoto) + '" alt="' + esc(cardAlt) + '" width="800" height="500" loading="lazy">' : '') +
+              '<span class="jp-day-card-scrim" aria-hidden="true"></span>' +
+              '<div class="jp-day-card-badges">' +
+                '<span class="jp-card-date-pill">' + esc(dayDateLabel) + '</span>' +
+                (d.base ? '<span class="jp-card-base-pill">' + esc(d.base) + '</span>' : '') +
+              '</div>' +
+            '</div>' +
+            '<div class="jp-day-card-body">' +
+              '<h3 class="jp-day-card-title">' + esc(d.title) + '</h3>' +
+              (d.tagline ? '<p class="jp-day-card-tagline">' + esc(d.tagline) + '</p>' : '') +
+              (previewTags ? '<div class="jp-day-card-tags">' + previewTags + '</div>' : '') +
+              '<div class="jp-day-card-footer">' +
+                '<span class="jp-day-card-count">' + stops.length + (stops.length === 1 ? ' curated stop' : ' curated stops') + '</span>' +
+                '<span class="jp-day-card-cta">Open Day ' + esc(n) + ' &rarr;</span>' +
+              '</div>' +
+            '</div>' +
+          '</a>' +
+        '</li>'
+      );
+    }).join('');
+
+    var gridSectionHtml = (
+      '<section class="jp-section" id="jp-days-section" aria-labelledby="jp-days-heading">' +
+        '<div class="jp-section-head">' +
+          '<div>' +
+            '<p class="jp-section-kicker">Day by Day</p>' +
+            '<h2 class="jp-section-title" id="jp-days-heading">Every Day, Its Own Editorial Guide</h2>' +
+          '</div>' +
+          '<div class="jp-grid-filters" id="jp-grid-filters" role="toolbar" aria-label="Filter days by city">' +
+            gridFiltersHtml +
+          '</div>' +
+        '</div>' +
+        '<ol class="jp-day-grid" id="jp-day-grid">' +
+          dayCardsHtml +
+        '</ol>' +
+      '</section>'
+    );
+
+    root.innerHTML = (
+      heroHtml +
+      '<div class="jp-shell">' +
+        mapSectionHtml +
+        gridSectionHtml +
+      '</div>'
+    );
+
+    /* Bind grid city filter pills */
+    var gridFiltersEl = document.getElementById('jp-grid-filters');
+    var dayGridEl = document.getElementById('jp-day-grid');
+    if (gridFiltersEl && dayGridEl) {
+      gridFiltersEl.addEventListener('click', function (e) {
+        var btn = e.target.closest('[data-grid-city]');
+        if (!btn) return;
+        var targetCity = btn.getAttribute('data-grid-city');
+        var allBtns = gridFiltersEl.querySelectorAll('[data-grid-city]');
+        for (var i = 0; i < allBtns.length; i++) {
+          var isAct = allBtns[i] === btn;
+          allBtns[i].classList.toggle('is-active', isAct);
+          allBtns[i].setAttribute('aria-pressed', isAct ? 'true' : 'false');
+        }
+        var items = dayGridEl.querySelectorAll('.jp-day-card-item');
+        for (var j = 0; j < items.length; j++) {
+          if (targetCity === 'all') {
+            items[j].hidden = false;
+          } else {
+            var list = String(items[j].getAttribute('data-card-cities') || '').split(',');
+            items[j].hidden = list.indexOf(targetCity) === -1;
+          }
+        }
+      });
+    }
+
+    initJapanExplorerMap(data, cities, allStops);
+  }
+
   function loadDestination(slug, pushHistory) {
     var resolved = resolveSlug(slug);
     activeSlug = resolved;
@@ -1062,6 +1931,45 @@
         var nextUrl = 'itinerary.html?dest=' + encodeURIComponent(resolved);
         window.history.pushState({ dest: resolved }, '', nextUrl);
       } catch (e) {}
+    }
+
+    /* Dedicated Magazine Experience for Japan (fetches explore/japan-days.json?v=1) */
+    if (resolved === 'japan') {
+      if (japanDaysCache) {
+        renderJapanMagazine(japanDaysCache);
+        window.scrollTo({ top: 0, behavior: 'auto' });
+        return;
+      }
+
+      var jpRoot = document.getElementById('itinerary-root');
+      if (jpRoot) {
+        destroyRouteMap();
+        jpRoot.innerHTML = (
+          '<div class="itin-shell">' +
+            '<div class="itin-status-card">' +
+              '<h2>Loading Japan Visual Guide&hellip;</h2>' +
+              '<p>Preparing the interactive city &amp; per-day route map and all 11 editorial day guides.</p>' +
+            '</div>' +
+          '</div>'
+        );
+      }
+
+      fetch(JAPAN_DAYS_URL)
+        .then(function (res) {
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          return res.json();
+        })
+        .then(function (json) {
+          japanDaysCache = json;
+          if (activeSlug !== 'japan') return;
+          renderJapanMagazine(json);
+          window.scrollTo({ top: 0, behavior: 'auto' });
+        })
+        .catch(function (err) {
+          if (activeSlug !== 'japan') return;
+          renderError('japan', err);
+        });
+      return;
     }
 
     if (cache[resolved]) {
