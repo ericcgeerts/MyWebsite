@@ -271,7 +271,7 @@
       }
 
       var strategy = params.get('strategy');
-      var validStrategies = ['all', 'live-dates', 'points-win', 'business-steal', 'aeroplan-15', 'cash-flip', 'favorites'];
+      var validStrategies = ['all', 'priority', 'live-dates', 'points-win', 'business-steal', 'aeroplan-15', 'cash-flip', 'favorites'];
       if (strategy && validStrategies.indexOf(strategy) !== -1) {
         state.filters.strategy = strategy;
         syncPillGroup('#strategy-pills', 'data-strategy', strategy);
@@ -547,11 +547,11 @@
     }
     if (elUpdated && meta.updated) elUpdated.textContent = meta.updated;
     if (elCount) elCount.textContent = String(totalDests);
-    if (elKicker) elKicker.textContent = totalDests + ' Live-Verified Destinations';
+    if (elKicker) elKicker.textContent = totalDests + ' Finalist Destinations';
     if (elAllBtn) elAllBtn.textContent = 'All ' + totalDests;
     if (elCalCount) elCalCount.textContent = totalDests + ' \u00d7 8 Matrix';
     if (elFooter && meta.routingRule) {
-      elFooter.textContent = (meta.title || '2027 Travel Guide') + ' \u00b7 ' + totalDests + ' Destinations \u00b7 Updated ' + (meta.updated || '2026-12-31') + ' \u00b7 ' + meta.routingRule + '.';
+      elFooter.textContent = (meta.title || '2027 Travel Guide') + ' \u00b7 ' + totalDests + ' Finalists \u00b7 Updated ' + (meta.updated || '2027-01-01') + ' \u00b7 ' + meta.routingRule + '.';
     }
   }
 
@@ -576,7 +576,7 @@
       }
 
       return (
-        '<article class="spotlight-card" data-category="' + esc(play.category) + '" role="button" tabindex="0" data-open-dest="' + esc(play.id) + '" aria-label="Open playbook for ' + esc(play.title) + '">' +
+        '<article class="spotlight-card' + (play.isPriority ? ' is-priority' : '') + '" data-category="' + esc(play.category) + '" role="button" tabindex="0" data-open-dest="' + esc(play.id) + '" aria-label="Open playbook for ' + esc(play.title) + '">' +
           '<div class="spotlight-top">' +
             '<span class="spotlight-cat">' + esc(play.categoryLabel) + '</span>' +
             '<span class="spotlight-cpp">' + esc(play.cpp) + '</span>' +
@@ -632,6 +632,8 @@
     var list = state.data.destinations.filter(function (d) {
       if (f.strategy === 'favorites') {
         if (!isDestinationFavorite(d.id)) return false;
+      } else if (f.strategy === 'priority') {
+        if (!d.isPriority) return false;
       } else if (f.strategy === 'live-dates') {
         if (!d.liveSeats || !d.liveSeats.hasLiveDates) return false;
       } else if (f.strategy !== 'all') {
@@ -650,6 +652,7 @@
           d.name,
           d.country,
           d.region,
+          d.priorityBadge,
           (d.airports || []).join(' '),
           d.verdictLabel,
           d.verdictSummary,
@@ -708,14 +711,13 @@
     var cppVal = Number(opt.cpp) ? (Number(opt.cpp).toFixed(2) + '\u00a2/pt') : '';
 
     return (
-      '<article class="dest-card" data-dest-id="' + esc(d.id) + '" data-open-dest="' + esc(d.id) + '" tabindex="0" aria-label="Open playbook for ' + esc(d.name) + '">' +
+      '<article class="dest-card' + (d.isPriority ? ' is-priority' : '') + '" data-dest-id="' + esc(d.id) + '" data-open-dest="' + esc(d.id) + '" tabindex="0" aria-label="Open playbook for ' + esc(d.name) + '">' +
         '<div class="dest-photo-wrap">' +
           '<img class="dest-photo is-loading" loading="lazy" decoding="async" width="1200" height="800" src="' + esc(d.photo.src) + '" data-fallback="' + esc(d.photo.fallbackUrl || '') + '" alt="' + esc(d.photo.alt) + '">' +
           '<div class="photo-overlay-top">' +
             '<span class="badge ' + vBadgeCls + '">' + esc(d.verdictLabel) + '</span>' +
             '<div class="photo-overlay-right">' +
               '<span class="badge ' + fBadgeCls + '" title="' + esc(d.fx.label) + '">' + esc(fxShort) + '</span>' +
-              (isFav ? '<span class="badge-fav-indicator" title="Favorite destination" aria-label="Favorite">&#9733;</span>' : '') +
             '</div>' +
           '</div>' +
         '</div>' +
@@ -724,8 +726,12 @@
           '<div class="dest-header">' +
             '<div class="dest-title-row">' +
               '<h3 class="dest-title"><span class="dest-rank">#' + esc(d.rank) + '</span>' + esc(d.name) + '</h3>' +
+              (isFav ? '<span class="dest-fav-star" title="Favorite destination" aria-label="Favorite">&#9733;</span>' : '') +
             '</div>' +
-            '<div class="dest-airports">' + esc((d.airports || []).join(' \u00b7 ')) + '</div>' +
+            '<div class="dest-meta-row">' +
+              '<div class="dest-airports">' + esc((d.airports || []).join(' \u00b7 ')) + '</div>' +
+              (d.priorityBadge ? '<span class="priority-pill">' + esc(d.priorityBadge) + '</span>' : '') +
+            '</div>' +
           '</div>' +
 
           '<div class="dest-live-line' + (hasLive ? ' has-live' : '') + '" title="' + esc(liveCallout) + '">' +
@@ -769,6 +775,7 @@
 
     if (countEl) {
       var parts = ['Showing ' + filtered.length + ' of ' + total + ' destinations'];
+      if (state.filters.strategy === 'priority') parts.push('Top 4 Priority finalists');
       if (state.filters.strategy === 'live-dates') parts.push('Seats.aero Pro live dates');
       if (state.filters.month !== 'all') parts.push('Good/Peak in ' + state.filters.month);
       countEl.textContent = parts.join(' \u00b7 ');
@@ -986,6 +993,40 @@
     );
   }
 
+  function renderTripBlueprintPanel(dest) {
+    var bp = dest.tripBlueprint;
+    if (!bp) return '';
+
+    var rows = [
+      { label: 'Ideal Length', value: bp.idealLength },
+      { label: 'Best Window', value: bp.bestWindow },
+      { label: 'Route Plan', value: bp.routePlan },
+      { label: 'Ground Budget (2 Pax)', value: bp.groundBudget2Pax },
+      { label: 'Key Deadlines', value: bp.keyDeadlines }
+    ].filter(function (r) { return Boolean(r.value); });
+
+    if (rows.length === 0) return '';
+
+    var rowsHtml = rows.map(function (r) {
+      return (
+        '<div class="blueprint-row">' +
+          '<dt class="blueprint-label">' + esc(r.label) + '</dt>' +
+          '<dd class="blueprint-val">' + esc(r.value) + '</dd>' +
+        '</div>'
+      );
+    }).join('');
+
+    return (
+      '<section class="blueprint-panel" aria-label="2027 Trip Blueprint">' +
+        '<div class="blueprint-header">' +
+          '<h3 class="blueprint-title">2027 Trip Blueprint</h3>' +
+          (dest.priorityBadge ? '<span class="priority-pill">' + esc(dest.priorityBadge) + '</span>' : '<span class="blueprint-kicker">Executive Briefing</span>') +
+        '</div>' +
+        '<dl class="blueprint-list">' + rowsHtml + '</dl>' +
+      '</section>'
+    );
+  }
+
   function renderDetailModal(destId) {
     var d = state.destMap[destId];
     var sheet = document.getElementById('detail-modal-sheet');
@@ -1070,6 +1111,7 @@
 
       '<div class="modal-body">' +
         renderLiveSeatsPanel(d) +
+        renderTripBlueprintPanel(d) +
 
         '<div class="info-box">' +
           '<h4>2027 Pure-Points Verdict &amp; Optimal Timing</h4>' +
@@ -2309,7 +2351,7 @@
       openDrawerForHash(window.location.hash, false);
     });
 
-    fetch('travel/data.json?v=5')
+    fetch('travel/data.json?v=6')
       .then(function (res) {
         if (!res.ok) throw new Error('HTTP ' + res.status);
         return res.json();

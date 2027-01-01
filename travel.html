@@ -9,7 +9,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
   <title>2027 Optimal Points &amp; Airfare Guide | Eric Connelly</title>
-  <meta name="description" content="17 live-verified 2027 travel destinations from DC local airports (IAD/DCA/BWI) for 2 adults — live Seats.aero Pro award dates, pure-points math at 0% transfer bonuses, raw cash baselines, USD FX power, and visa rules.">
+  <meta name="description" content="9 finalist 2027 travel destinations from DC local airports (IAD/DCA/BWI) for 2 adults — Big 4 Priority playbooks, Wave 3 live Seats.aero Pro award dates, pure-points math at 0% transfer bonuses, raw cash baselines, USD FX power, and visa rules.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500;1,6..72,600&display=swap" rel="stylesheet">
@@ -24,8 +24,8 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="travel/styles.css?v=4">
-  <script defer src="travel/app.js?v=6"></script>
+  <link rel="stylesheet" href="travel/styles.css?v=5">
+  <script defer src="travel/app.js?v=7"></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -57,19 +57,19 @@
       <div class="hero-inner">
         <p class="hero-eyebrow" id="hero-eyebrow">IAD &middot; DCA &middot; BWI &middot; May &ndash; December 2027 &middot; 2 Adults</p>
         <h1 class="hero-title" id="hero-title">2027 Optimal Points &amp; Airfare Guide</h1>
-        <p class="hero-subtitle" id="hero-subtitle">17 Live-Verified Destinations &middot; Seats.aero Pro Dates &middot; 0% Transfer Bonuses &middot; IAD / DCA / BWI</p>
+        <p class="hero-subtitle" id="hero-subtitle">9 Finalists &middot; Big 4 Priority Playbooks &middot; Wave 3 Seats.aero Pro Live Dates &middot; Zero Fluff</p>
         <div class="hero-stats" id="hero-stats">
           <div class="hero-stat">
-            <strong class="stat-val" id="hero-stat-count">17</strong>
-            <span class="stat-label">Live-Verified Destinations</span>
+            <strong class="stat-val" id="hero-stat-count">9</strong>
+            <span class="stat-label">Finalist Destinations</span>
           </div>
           <div class="hero-stat">
             <strong class="stat-val">Seats.aero Pro</strong>
-            <span class="stat-label">Live Dates &middot; <span id="hero-stat-updated">2026-12-31</span></span>
+            <span class="stat-label">Wave 3 Live Dates &middot; <span id="hero-stat-updated">2027-01-01</span></span>
           </div>
           <div class="hero-stat">
             <strong class="stat-val">IAD / DCA / BWI</strong>
-            <span class="stat-label">2 Adults &middot; May&ndash;Dec 2027</span>
+            <span class="stat-label">2 Adults &middot; 0% Bonus</span>
           </div>
         </div>
       </div>
@@ -94,14 +94,14 @@
       </div>
     </section>
 
-    <!-- Section 2: 17 Destinations Explorer -->
+    <!-- Section 2: 9 Finalist Destinations Explorer -->
     <section id="explorer" class="section section-band">
       <div class="container">
         <div class="section-head">
           <div>
-            <p class="section-kicker" id="explorer-kicker">17 Live-Verified Destinations</p>
+            <p class="section-kicker" id="explorer-kicker">9 Finalist Destinations</p>
             <h2 class="section-title">All Destinations</h2>
-            <p class="section-desc">Scan live 2-adult cash baselines versus pure-points sweet spots, then click any card to expand live Seats.aero Pro dates, transfer steps, seasonality, and entry rules.</p>
+            <p class="section-desc">Scan live 2-adult cash baselines versus pure-points sweet spots, then click any card to expand live Seats.aero Pro dates, 2027 trip blueprints, transfer steps, seasonality, and entry rules.</p>
           </div>
         </div>
 
@@ -112,7 +112,7 @@
                 <circle cx="11" cy="11" r="8"></circle>
                 <path d="m21 21-4.3-4.3"></path>
               </svg>
-              <input id="search-input" type="search" placeholder="Search city, airport (HND, BRU, MAD), or program..." aria-label="Search destinations">
+              <input id="search-input" type="search" placeholder="Search city, airport (HND, HNL, ICN, ANC, AMS, CDG, FCO...), or program..." aria-label="Search destinations">
               <button type="button" id="search-clear" class="search-clear" aria-label="Clear search" hidden>&times;</button>
             </div>
 
@@ -136,7 +136,8 @@
 
           <div class="controls-row controls-row-pills">
             <div id="strategy-pills" class="pill-group" role="group" aria-label="Filter by strategy">
-              <button type="button" id="strategy-all-btn" class="pill is-active" data-strategy="all" aria-pressed="true">All 17</button>
+              <button type="button" id="strategy-all-btn" class="pill is-active" data-strategy="all" aria-pressed="true">All 9</button>
+              <button type="button" class="pill pill-priority" data-strategy="priority" aria-pressed="false">Top 4 Priority</button>
               <button type="button" class="pill" data-strategy="live-dates" aria-pressed="false">Live Dates</button>
               <button type="button" class="pill" data-strategy="points-win" aria-pressed="false">Points Wins</button>
               <button type="button" class="pill" data-strategy="business-steal" aria-pressed="false">Business Steals</button>
@@ -173,6 +174,25 @@
       </div>
     </section>
 
+    <!-- Independent Solo Rio de Janeiro Guide Tile -->
+    <section id="solo-rio" class="section solo-strip" aria-label="Separate Solo Rio de Janeiro Guide">
+      <div class="container">
+        <div class="solo-strip-card">
+          <div class="solo-strip-media">
+            <img src="rio/rio.jpg" alt="Panoramic view of Rio de Janeiro coastline and Sugarloaf Mountain" width="160" height="106" loading="lazy" decoding="async">
+          </div>
+          <div class="solo-strip-copy">
+            <p class="solo-strip-kicker">Separate Solo Guide &middot; 1 Adult &middot; Economy</p>
+            <h2 class="solo-strip-title">Rio de Janeiro (GIG) &mdash; 2027 Month-by-Month Family Visit</h2>
+            <p class="solo-strip-desc">Live Jan&ndash;Dec 2027 cash ($684&ndash;$700 Sep&ndash;Nov &amp; Mar&ndash;Apr) vs. peak points spikes (Carnival, FIFA Women&rsquo;s World Cup Jun 24&ndash;Jul 25, Thanksgiving).</p>
+          </div>
+          <div class="solo-strip-action">
+            <a href="rio.html" class="btn btn-primary solo-strip-cta">Open Rio Month-by-Month Guide &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Section 3: Minimalist Collapsible Planning Toolkit -->
     <section id="toolkit" class="section">
       <div class="container">
@@ -193,22 +213,22 @@
                 <span class="tool-drawer-sub">Chase UR, Amex MR &amp; Cap1 ratios, 2026&ndash;2027 devaluations, pro loopholes, bonus status &amp; search stack</span>
               </div>
               <div class="tool-drawer-meta">
-                <span class="badge badge-points" id="badge-intel-count">13 Partners &middot; 0% Bonuses</span>
+                <span class="badge badge-points" id="badge-intel-count">11 Partners &middot; 0% Bonuses</span>
                 <span class="tool-drawer-chevron" aria-hidden="true"></span>
               </div>
             </summary>
             <div class="tool-drawer-body" id="tools">
               <div class="intel-tabs" role="tablist" aria-label="2027 intelligence sections">
-                <button type="button" role="tab" class="is-active" id="tab-truth" data-intel-tab="truth" aria-selected="true" aria-controls="panel-truth">Transfer Partners (13)</button>
-                <button type="button" role="tab" id="tab-devals" data-intel-tab="devals" aria-selected="false" aria-controls="panel-devals">Devaluations (8)</button>
+                <button type="button" role="tab" class="is-active" id="tab-truth" data-intel-tab="truth" aria-selected="true" aria-controls="panel-truth">Transfer Partners (11)</button>
+                <button type="button" role="tab" id="tab-devals" data-intel-tab="devals" aria-selected="false" aria-controls="panel-devals">Devaluations (7)</button>
                 <button type="button" role="tab" id="tab-hacks" data-intel-tab="hacks" aria-selected="false" aria-controls="panel-hacks">Pro Hacks (6)</button>
                 <button type="button" role="tab" id="tab-bonuses" data-intel-tab="bonuses" aria-selected="false" aria-controls="panel-bonuses">Bonus Status (4)</button>
-                <button type="button" role="tab" id="tab-tools" data-intel-tab="tools" aria-selected="false" aria-controls="panel-tools">Search Stack (11)</button>
+                <button type="button" role="tab" id="tab-tools" data-intel-tab="tools" aria-selected="false" aria-controls="panel-tools">Search Stack (8)</button>
               </div>
 
               <div id="panel-truth" class="intel-panel" role="tabpanel" aria-labelledby="tab-truth">
                 <div class="truth-callout">
-                  <strong>Dec 31, 2026 Baseline:</strong> 0 live public bank transfer bonuses entering Jan 1, 2027 &middot; Chase UR added <strong>Cathay Pacific (1:1)</strong> &amp; <strong>Qantas (1:1)</strong> &middot; Amex cut Cathay to <strong>5:4</strong> &amp; dropped Etihad &middot; Chase Aeroplan +10% bonus sunset Dec 31, 2026.
+                  <strong>Jan 1, 2027 Baseline:</strong> 0 live public bank transfer bonuses entering 2027 &middot; Chase UR added <strong>Cathay Pacific (1:1)</strong> &amp; <strong>Qantas (1:1)</strong> &middot; Amex cut Cathay to <strong>5:4</strong> &amp; dropped Etihad &middot; Chase Aeroplan +10% bonus sunset Dec 31, 2026.
                 </div>
                 <div id="transfer-truth-wrap" class="transfer-table-wrap"></div>
               </div>
@@ -341,7 +361,7 @@
                 <span class="tool-drawer-sub">Tap any cell for month-by-month weather &amp; pricing notes, click a destination to open its playbook, or click a month to filter</span>
               </div>
               <div class="tool-drawer-meta">
-                <span class="badge badge-fx-neutral" id="badge-calendar-count">17 &times; 8 Matrix</span>
+                <span class="badge badge-fx-neutral" id="badge-calendar-count">9 &times; 8 Matrix</span>
                 <span class="tool-drawer-chevron" aria-hidden="true"></span>
               </div>
             </summary>
@@ -365,7 +385,7 @@
                 <span class="tool-drawer-sub">Turn one DC ticket into 2 countries &mdash; free cash stopovers, +5k Aeroplan awards, and free/subsidized hub hotels</span>
               </div>
               <div class="tool-drawer-meta">
-                <span class="badge badge-cash" id="badge-stopover-count">8 Verified Hacks</span>
+                <span class="badge badge-cash" id="badge-stopover-count">6 Verified Hacks</span>
                 <span class="tool-drawer-chevron" aria-hidden="true"></span>
               </div>
             </summary>
@@ -390,7 +410,7 @@
                 <span class="tool-drawer-sub">Account setups, live booking priorities, pre-trip permits &amp; private browser-saved trip notes</span>
               </div>
               <div class="tool-drawer-meta">
-                <span class="badge badge-fx-neutral" id="badge-checklist-count">0 / 9 Done</span>
+                <span class="badge badge-fx-neutral" id="badge-checklist-count">0 / 8 Done</span>
                 <span class="tool-drawer-chevron" aria-hidden="true"></span>
               </div>
             </summary>
@@ -405,7 +425,7 @@
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <p id="footer-meta">2027 Optimal Points &amp; Airfare Guide &middot; 17 Live-Verified Destinations &middot; Seats.aero Pro verified Dec 31, 2026 &middot; IAD / DCA / BWI.</p>
+      <p id="footer-meta">2027 Optimal Points &amp; Airfare Guide &middot; 9 Finalist Destinations &middot; Wave 3 Seats.aero Pro verified Jan 1, 2027 &middot; IAD / DCA / BWI.</p>
       <div class="footer-actions">
         <a href="/" class="btn btn-ghost btn-sm">&larr; ericconnelly.me</a>
         <button type="button" id="print-guide-btn" class="btn btn-ghost btn-sm">Print Guide</button>
