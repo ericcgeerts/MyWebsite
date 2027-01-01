@@ -112,29 +112,29 @@
         },
         {
           "id": "jp-headspa",
-          "label": "Rabbicour / Kuu Head Spa ×2",
+          "label": "Couples' Wet Head Spa ×2 (Rabbicour / HEAD CONCIERGE)",
           "amount": 219,
           "amountLabel": "$219",
           "category": "addons",
-          "note": "2× Rabbicour Ginza 90m Premium wet head spa w/ toshin-yoku (¥17,800/pp = ¥35,600; alt Osaka Kuu $249–$305).",
+          "note": "2× well-reviewed 90m wet head spas together — Rabbicour Ginza (4.6★, private rooms + warm toshin-yoku waterfall, ¥17,800/pp = ¥35,600) or HEAD CONCIERGE Shibuya/Ginza/Osaka (4.8–5.0★, deep-sleep pressure-point relief, ¥17,000/pp; alt Osaka Head Spa Kuu 4.8–5.0★, $249–$305).",
           "defaults": { "value": true, "target": true, "splurge": true }
         },
         {
           "id": "jp-color",
-          "label": "R Dresser Duo Color Analysis",
-          "amount": 258,
-          "amountLabel": "$258",
+          "label": "R Dresser Solo Color Analysis (1 Person)",
+          "amount": 135,
+          "amountLabel": "$135",
           "category": "addons",
-          "note": "16-season English duo session (¥22,000 − ¥1,000 duo discount × 2 = ¥42,000; $129/pp). Locked ON in Recommended + Luxury Blend.",
+          "note": "16-season English solo session for 1 person (¥22,000 = $135; saves $123 vs. duo!). Locked ON in Recommended + Luxury Blend while the other enjoys iconic Tokyo nearby.",
           "defaults": { "value": false, "target": true, "splurge": true }
         },
         {
           "id": "jp-skincare",
-          "label": "@cosme / Shin-Okubo Skincare Haul",
+          "label": "@cosme / Shin-Okubo Skincare Haul (Partner)",
           "amount": 230,
           "amountLabel": "$230 net",
           "category": "addons",
-          "note": "$250 gross J-Beauty & K-Beauty haul minus ~$20 net airport tax-free refund (40%–60% under US retail).",
+          "note": "$250 gross J-Beauty & K-Beauty haul minus ~$20 net Nov 2026 airport tax-free refund (40%–60% under US retail).",
           "defaults": { "value": true, "target": true, "splurge": true }
         },
         {
