@@ -55,6 +55,7 @@
   var state = {
     data: null,
     destMap: Object.create(null),
+    viewMode: 'top4',
     filters: {
       search: '',
       strategy: 'all',
@@ -240,6 +241,126 @@
     }
   }
 
+  function getScopeDestinations() {
+    var all = (state.data && state.data.destinations) || [];
+    if (state.viewMode === 'top4') {
+      return all.filter(function (d) { return Boolean(d.isPriority); });
+    }
+    return all;
+  }
+
+  function getScopePlays() {
+    var all = (state.data && state.data.topPlays) || [];
+    if (state.viewMode === 'top4') {
+      return all.filter(function (p) { return Boolean(p.isPriority); });
+    }
+    return all;
+  }
+
+  function syncViewChrome() {
+    var isTop4 = state.viewMode === 'top4';
+    var allDests = (state.data && state.data.destinations) || [];
+    var scopeDests = getScopeDestinations();
+    var allPlays = (state.data && state.data.topPlays) || [];
+
+    var tabTop4 = document.getElementById('view-tab-top4');
+    var tabAll = document.getElementById('view-tab-all');
+    if (tabTop4) {
+      tabTop4.classList.toggle('is-active', isTop4);
+      tabTop4.setAttribute('aria-selected', String(isTop4));
+    }
+    if (tabAll) {
+      tabAll.classList.toggle('is-active', !isTop4);
+      tabAll.setAttribute('aria-selected', String(!isTop4));
+    }
+
+    var elCount = document.getElementById('hero-stat-count');
+    var elCountLabel = document.getElementById('hero-stat-label');
+    if (elCount) elCount.textContent = String(scopeDests.length);
+    if (elCountLabel) elCountLabel.textContent = isTop4 ? 'Top 4 Finalists' : ('All ' + allDests.length + ' Finalists');
+
+    var elSpotTitle = document.getElementById('spotlight-title');
+    if (elSpotTitle) {
+      elSpotTitle.textContent = isTop4
+        ? 'Top 4 Priority Plays'
+        : (allPlays.length + ' Highest-Value 2027 Plays');
+    }
+
+    var elKicker = document.getElementById('explorer-kicker');
+    var elExpTitle = document.getElementById('explorer-title');
+    var elAllBtn = document.getElementById('strategy-all-btn');
+    var elPriorityBtn = document.getElementById('strategy-priority-btn');
+    var elExpandBanner = document.getElementById('expand-banner');
+    var elCalCount = document.getElementById('badge-calendar-count');
+
+    if (elKicker) {
+      elKicker.textContent = isTop4
+        ? 'Top 4 Priority Finalists'
+        : (allDests.length + ' Finalist Destinations');
+    }
+    if (elExpTitle) {
+      elExpTitle.textContent = isTop4 ? 'Top 4 Destinations' : 'All Destinations';
+    }
+    if (elAllBtn) {
+      elAllBtn.textContent = 'All ' + scopeDests.length;
+    }
+    if (elPriorityBtn) {
+      elPriorityBtn.hidden = isTop4;
+    }
+    if (elExpandBanner) {
+      elExpandBanner.hidden = !isTop4;
+    }
+    if (elCalCount) {
+      elCalCount.textContent = scopeDests.length + ' \u00d7 8 Matrix';
+    }
+  }
+
+  function setViewMode(mode) {
+    var nextMode = mode === 'expanded' ? 'expanded' : 'top4';
+    if (nextMode === state.viewMode) return;
+    state.viewMode = nextMode;
+
+    if (nextMode === 'top4' && state.filters.strategy === 'priority') {
+      state.filters.strategy = 'all';
+      syncPillGroup('#strategy-pills', 'data-strategy', 'all');
+    }
+
+    populateRegions();
+    syncViewChrome();
+    syncUrlState();
+    renderSpotlight();
+    renderExplorer();
+    renderHeatmap();
+  }
+
+  function initViewSwitcher() {
+    var tabList = document.querySelector('.view-tabs');
+    if (tabList) {
+      tabList.addEventListener('click', function (e) {
+        var btn = e.target.closest('[data-view-mode]');
+        if (!btn) return;
+        setViewMode(btn.getAttribute('data-view-mode'));
+      });
+      tabList.addEventListener('keydown', function (e) {
+        if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+        var tabs = tabList.querySelectorAll('[data-view-mode]');
+        if (tabs.length < 2) return;
+        e.preventDefault();
+        var nextMode = state.viewMode === 'top4' ? 'expanded' : 'top4';
+        setViewMode(nextMode);
+        var targetBtn = tabList.querySelector('[data-view-mode="' + nextMode + '"]');
+        if (targetBtn) targetBtn.focus();
+      });
+    }
+
+    var expandBtn = document.getElementById('expand-to-all-btn');
+    if (expandBtn) {
+      expandBtn.addEventListener('click', function () {
+        setViewMode('expanded');
+      });
+    }
+  }
+
   /* ── URL State Sync ──────────────────────────────────────── */
 
   function syncUrlState() {
@@ -247,6 +368,7 @@
     try {
       var params = new URLSearchParams();
       var f = state.filters;
+      if (state.viewMode === 'expanded') params.set('view', 'expanded');
       if (f.cabin && f.cabin !== 'economy') params.set('cabin', f.cabin);
       if (f.strategy && f.strategy !== 'all') params.set('strategy', f.strategy);
       if (f.region && f.region !== 'all') params.set('region', f.region);
@@ -264,6 +386,10 @@
   function hydrateStateFromUrl() {
     try {
       var params = new URLSearchParams(window.location.search);
+      var view = params.get('view');
+      state.viewMode = view === 'expanded' ? 'expanded' : 'top4';
+      populateRegions();
+
       var cabin = params.get('cabin');
       if (cabin === 'economy' || cabin === 'business') {
         state.filters.cabin = cabin;
@@ -273,8 +399,12 @@
       var strategy = params.get('strategy');
       var validStrategies = ['all', 'priority', 'live-dates', 'points-win', 'business-steal', 'aeroplan-15', 'cash-flip', 'favorites'];
       if (strategy && validStrategies.indexOf(strategy) !== -1) {
-        state.filters.strategy = strategy;
-        syncPillGroup('#strategy-pills', 'data-strategy', strategy);
+        if (state.viewMode === 'top4' && strategy === 'priority') {
+          state.filters.strategy = 'all';
+        } else {
+          state.filters.strategy = strategy;
+        }
+        syncPillGroup('#strategy-pills', 'data-strategy', state.filters.strategy);
       }
 
       var region = params.get('region');
@@ -530,11 +660,7 @@
     var elEyebrow = document.getElementById('hero-eyebrow');
     var elCredit = document.getElementById('hero-credit');
     var elUpdated = document.getElementById('hero-stat-updated');
-    var elCount = document.getElementById('hero-stat-count');
-    var elKicker = document.getElementById('explorer-kicker');
-    var elAllBtn = document.getElementById('strategy-all-btn');
     var elFooter = document.getElementById('footer-meta');
-    var elCalCount = document.getElementById('badge-calendar-count');
 
     if (elTitle && meta.title) elTitle.textContent = meta.title;
     if (elSub && meta.subtitle) elSub.textContent = meta.subtitle;
@@ -546,10 +672,7 @@
       elCredit.href = meta.heroPhoto.creditUrl || 'https://unsplash.com/license';
     }
     if (elUpdated && meta.updated) elUpdated.textContent = meta.updated;
-    if (elCount) elCount.textContent = String(totalDests);
-    if (elKicker) elKicker.textContent = totalDests + ' Finalist Destinations';
-    if (elAllBtn) elAllBtn.textContent = 'All ' + totalDests;
-    if (elCalCount) elCalCount.textContent = totalDests + ' \u00d7 8 Matrix';
+    syncViewChrome();
     if (elFooter && meta.routingRule) {
       elFooter.textContent = (meta.title || '2027 Travel Guide') + ' \u00b7 ' + totalDests + ' Finalists \u00b7 Updated ' + (meta.updated || '2027-01-01') + ' \u00b7 ' + meta.routingRule + '.';
     }
@@ -558,7 +681,9 @@
   function renderSpotlight() {
     var grid = document.getElementById('spotlight-grid');
     if (!grid || !state.data) return;
-    var plays = state.data.topPlays || [];
+    var isTop4 = state.viewMode === 'top4';
+    var plays = getScopePlays();
+    grid.classList.toggle('is-top4', isTop4);
 
     grid.innerHTML = plays.map(function (play) {
       var secIds = Array.isArray(play.secondaryIds) ? play.secondaryIds : [];
@@ -603,15 +728,19 @@
     if (!select || !state.data) return;
     var seen = Object.create(null);
     var regions = [];
-    state.data.destinations.forEach(function (d) {
+    getScopeDestinations().forEach(function (d) {
       if (d.region && !seen[d.region]) {
         seen[d.region] = true;
         regions.push(d.region);
       }
     });
+    if (state.filters.region !== 'all' && !seen[state.filters.region]) {
+      state.filters.region = 'all';
+    }
     select.innerHTML = '<option value="all">All Regions</option>' + regions.map(function (r) {
       return '<option value="' + esc(r) + '">' + esc(r) + '</option>';
     }).join('');
+    select.value = state.filters.region;
   }
 
   function hasActiveFilters() {
@@ -629,7 +758,7 @@
     var f = state.filters;
     var q = f.search.trim().toLowerCase();
 
-    var list = state.data.destinations.filter(function (d) {
+    var list = getScopeDestinations().filter(function (d) {
       if (f.strategy === 'favorites') {
         if (!isDestinationFavorite(d.id)) return false;
       } else if (f.strategy === 'priority') {
@@ -770,12 +899,18 @@
     var resetBtn = document.getElementById('reset-filters-btn');
     if (!grid || !state.data) return;
 
+    var isTop4 = state.viewMode === 'top4';
+    grid.classList.toggle('is-top4', isTop4);
+
     var filtered = getFilteredDestinations();
-    var total = state.data.destinations.length;
+    var total = getScopeDestinations().length;
 
     if (countEl) {
-      var parts = ['Showing ' + filtered.length + ' of ' + total + ' destinations'];
-      if (state.filters.strategy === 'priority') parts.push('Top 4 Priority finalists');
+      var baseLabel = isTop4
+        ? ('Showing ' + filtered.length + ' of ' + total + ' top finalists')
+        : ('Showing ' + filtered.length + ' of ' + total + ' destinations');
+      var parts = [baseLabel];
+      if (!isTop4 && state.filters.strategy === 'priority') parts.push('Top 4 Priority finalists');
       if (state.filters.strategy === 'live-dates') parts.push('Seats.aero Pro live dates');
       if (state.filters.month !== 'all') parts.push('Good/Peak in ' + state.filters.month);
       countEl.textContent = parts.join(' \u00b7 ');
@@ -785,16 +920,26 @@
     }
 
     if (filtered.length === 0) {
+      var expandAction = isTop4
+        ? ' <button type="button" class="btn btn-sm" id="empty-expand-btn">Switch to Expanded (All ' + state.data.destinations.length + ')</button>'
+        : '';
       grid.innerHTML = (
         '<div class="empty-state">' +
           '<h3>No destinations match these filters</h3>' +
-          '<p>Try clearing your search query or switching strategy and month filters.</p>' +
+          '<p>' + (isTop4 ? 'Try clearing filters or switching to Expanded View to search all ' + state.data.destinations.length + ' finalists.' : 'Try clearing your search query or switching strategy and month filters.') + '</p>' +
           '<button type="button" class="btn btn-primary btn-sm" id="empty-reset-btn">Reset All Filters</button>' +
+          expandAction +
         '</div>'
       );
       var emptyBtn = document.getElementById('empty-reset-btn');
       if (emptyBtn) {
         emptyBtn.addEventListener('click', resetFilters);
+      }
+      var emptyExpandBtn = document.getElementById('empty-expand-btn');
+      if (emptyExpandBtn) {
+        emptyExpandBtn.addEventListener('click', function () {
+          setViewMode('expanded');
+        });
       }
       return;
     }
@@ -2021,6 +2166,7 @@
     var wrap = document.getElementById('heatmap-wrap');
     if (!wrap || !state.data) return;
 
+    var scopeDests = getScopeDestinations();
     var monthHeaders = MONTHS.map(function (m) {
       return (
         '<th>' +
@@ -2029,7 +2175,7 @@
       );
     }).join('');
 
-    var rows = state.data.destinations.map(function (d) {
+    var rows = scopeDests.map(function (d) {
       var cells = MONTHS.map(function (m) {
         var info = (d.months && d.months[m]) || { status: 'caution', tip: '' };
         var cls = monthStatusClass(info.status, 'hm');
@@ -2090,8 +2236,11 @@
       }
     }
 
-    if (!state.heatmapSelection.destId && state.data.destinations.length > 0) {
-      var firstDest = state.data.destinations[0];
+    var hasSelInScope = scopeDests.some(function (d) {
+      return d.id === state.heatmapSelection.destId;
+    });
+    if ((!state.heatmapSelection.destId || !hasSelInScope) && scopeDests.length > 0) {
+      var firstDest = scopeDests[0];
       var peakM = MONTHS.find(function (m) {
         return firstDest.months && firstDest.months[m] && firstDest.months[m].status === 'peak-value';
       }) || 'May';
@@ -2338,6 +2487,7 @@
 
   function bootstrap() {
     initThemeToggle();
+    initViewSwitcher();
     initScrollSpy();
     initEvaluatorControls();
     initExplorerControls();
@@ -2364,10 +2514,8 @@
         });
 
         loadFavorites();
-        renderHero();
-        populateRegions();
-
         var initialDestId = hydrateStateFromUrl();
+        renderHero();
 
         if (data.evaluatorPresets && data.evaluatorPresets.length > 0) {
           applyEvaluatorPreset(data.evaluatorPresets[0].id);

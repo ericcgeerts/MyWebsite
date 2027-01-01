@@ -24,8 +24,8 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="travel/styles.css?v=5">
-  <script defer src="travel/app.js?v=7"></script>
+  <link rel="stylesheet" href="travel/styles.css?v=6">
+  <script defer src="travel/app.js?v=8"></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -37,11 +37,17 @@
         <span class="brand-sep" aria-hidden="true">/</span>
         <span class="brand-title">2027 Travel Guide</span>
       </div>
-      <nav class="topbar-nav" aria-label="Guide sections">
-        <a href="#spotlight">Top Deals</a>
-        <a href="#explorer">Destinations</a>
-        <a href="#toolkit">Toolkit</a>
-      </nav>
+      <div class="topbar-bar">
+        <div class="view-tabs" role="tablist" aria-label="Destination scope">
+          <button type="button" role="tab" id="view-tab-top4" class="view-tab is-active" data-view-mode="top4" aria-selected="true">Top 4</button>
+          <button type="button" role="tab" id="view-tab-all" class="view-tab" data-view-mode="expanded" aria-selected="false">Expanded (All 9)</button>
+        </div>
+        <nav class="topbar-nav" aria-label="Guide sections">
+          <a href="#spotlight">Top Deals</a>
+          <a href="#explorer">Destinations</a>
+          <a href="#toolkit">Toolkit</a>
+        </nav>
+      </div>
       <div class="topbar-actions">
         <button type="button" id="theme-toggle" class="icon-btn" aria-label="Switch color theme" title="Toggle light / dark theme"></button>
       </div>
@@ -60,8 +66,8 @@
         <p class="hero-subtitle" id="hero-subtitle">9 Finalists &middot; Big 4 Priority Playbooks &middot; Wave 3 Seats.aero Pro Live Dates &middot; Zero Fluff</p>
         <div class="hero-stats" id="hero-stats">
           <div class="hero-stat">
-            <strong class="stat-val" id="hero-stat-count">9</strong>
-            <span class="stat-label">Finalist Destinations</span>
+            <strong class="stat-val" id="hero-stat-count">4</strong>
+            <span class="stat-label" id="hero-stat-label">Top 4 Finalists</span>
           </div>
           <div class="hero-stat">
             <strong class="stat-val">Seats.aero Pro</strong>
@@ -86,11 +92,11 @@
         <div class="section-head">
           <div>
             <p class="section-kicker">Top Deal Breakdowns</p>
-            <h2 class="section-title">6 Highest-Value 2027 Plays</h2>
+            <h2 class="section-title" id="spotlight-title">Top 4 Priority Plays</h2>
             <p class="section-desc">Live-verified Seats.aero Pro award dates priced strictly at 0% transfer bonuses. Click any breakdown to open the full destination playbook.</p>
           </div>
         </div>
-        <div id="spotlight-grid" class="spotlight-grid" aria-live="polite"></div>
+        <div id="spotlight-grid" class="spotlight-grid is-top4" aria-live="polite"></div>
       </div>
     </section>
 
@@ -99,8 +105,8 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <p class="section-kicker" id="explorer-kicker">9 Finalist Destinations</p>
-            <h2 class="section-title">All Destinations</h2>
+            <p class="section-kicker" id="explorer-kicker">Top 4 Priority Finalists</p>
+            <h2 class="section-title" id="explorer-title">Top 4 Destinations</h2>
             <p class="section-desc">Scan live 2-adult cash baselines versus pure-points sweet spots, then click any card to expand live Seats.aero Pro dates, 2027 trip blueprints, transfer steps, seasonality, and entry rules.</p>
           </div>
         </div>
@@ -136,8 +142,8 @@
 
           <div class="controls-row controls-row-pills">
             <div id="strategy-pills" class="pill-group" role="group" aria-label="Filter by strategy">
-              <button type="button" id="strategy-all-btn" class="pill is-active" data-strategy="all" aria-pressed="true">All 9</button>
-              <button type="button" class="pill pill-priority" data-strategy="priority" aria-pressed="false">Top 4 Priority</button>
+              <button type="button" id="strategy-all-btn" class="pill is-active" data-strategy="all" aria-pressed="true">All 4</button>
+              <button type="button" id="strategy-priority-btn" class="pill pill-priority" data-strategy="priority" aria-pressed="false" hidden>Top 4 Priority</button>
               <button type="button" class="pill" data-strategy="live-dates" aria-pressed="false">Live Dates</button>
               <button type="button" class="pill" data-strategy="points-win" aria-pressed="false">Points Wins</button>
               <button type="button" class="pill" data-strategy="business-steal" aria-pressed="false">Business Steals</button>
@@ -170,7 +176,12 @@
           </div>
         </div>
 
-        <div id="dest-grid" class="dest-grid" aria-live="polite"></div>
+        <div id="dest-grid" class="dest-grid is-top4" aria-live="polite"></div>
+
+        <div id="expand-banner" class="expand-banner">
+          <span>Showing your <strong>Top 4</strong> (Japan, Hawaii, South Korea, Alaska).</span>
+          <button type="button" id="expand-to-all-btn" class="btn btn-ghost btn-sm">Switch to Expanded View (All 9) &rarr;</button>
+        </div>
       </div>
     </section>
 
@@ -361,7 +372,7 @@
                 <span class="tool-drawer-sub">Tap any cell for month-by-month weather &amp; pricing notes, click a destination to open its playbook, or click a month to filter</span>
               </div>
               <div class="tool-drawer-meta">
-                <span class="badge badge-fx-neutral" id="badge-calendar-count">9 &times; 8 Matrix</span>
+                <span class="badge badge-fx-neutral" id="badge-calendar-count">4 &times; 8 Matrix</span>
                 <span class="tool-drawer-chevron" aria-hidden="true"></span>
               </div>
             </summary>
