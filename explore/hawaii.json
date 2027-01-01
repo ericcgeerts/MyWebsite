@@ -1,7 +1,7 @@
 {
   "slug": "hawaii",
   "title": "Hawaii",
-  "eyebrow": "2027 Visual Trip Planner · 9 All-Out Crazy Days · 2 Islands",
+  "eyebrow": "2027 Visual Trip Planner · 9 All-Out Days · Flexible 2027 Window · 2 Islands",
   "subtitle": "Blazing Samoan fire-knife luaus, glowing Kīlauea lava craters, midnight manta ray barrel-rolls, emerald Jurassic cliffs, and world-class ahi poke — packed into 9 unforgettable domestic days with zero passports or visas.",
   "heroPhoto": {
     "src": "explore/media/hawaii/hero.jpg",
@@ -11,7 +11,7 @@
   "stats": [
     {
       "value": "9 All-Out Days",
-      "label": "2-Island Open-Jaw · Max Contrast, Zero Backtrack"
+      "label": "Flexible 2027 Window · 2 Islands · Open-Jaw (Zero Backtrack)"
     },
     {
       "value": "Fire-Knife Luau",
@@ -589,8 +589,8 @@
     }
   ],
   "sampleFlow": {
-    "title": "9 All-Out Crazy Days: Oʻahu (4d) + Big Island (5d) Open-Jaw",
-    "note": "Preview of our #1 high-contrast 9-day flow (swap Days 5–9 seamlessly to Kauaʻi for Nā Pali Cliffs + Waimea Canyon, or Maui for Haleakalā + Whales!). Carry-on only = $0 bag fees; Oʻahu rental car only on Days 3–4 saves $250+ in Waikīkī parking.",
+    "title": "9 All-Out Days (Flexible 2027 Window): Oʻahu (4d) + Big Island (5d) Open-Jaw",
+    "note": "Preview of our #1 high-contrast 9-day, 2-island open-jaw flow for any 2027 window (May, Oct–Nov, or Early–Mid Dec) — swap Days 5–9 seamlessly to Kauaʻi for Nā Pali Cliffs + Waimea Canyon, or Maui for Haleakalā + Whales! Carry-on only = $0 bag fees; Oʻahu rental car only on Days 3–4 saves $250+ in Waikīkī parking.",
     "days": [
       {
         "day": "Day 1",
