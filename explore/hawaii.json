@@ -1,408 +1,289 @@
 {
   "slug": "hawaii",
   "title": "Hawaii",
-  "eyebrow": "2027 Visual Trip Planner · 9 All-Out Days · Flexible 2027 Window · 2 Islands",
-  "subtitle": "Blazing Samoan fire-knife luaus, glowing Kīlauea lava craters, midnight manta ray barrel-rolls, emerald Jurassic cliffs, and world-class ahi poke — packed into 9 unforgettable domestic days with zero passports or visas.",
+  "eyebrow": "2027 Visual Planner · 9 All-Out Days · Flexible 2027 Window · 2 Islands",
+  "subtitle": "Fire-knife luaus, glowing lava craters, night manta rays, emerald cliffs, and fresh ahi poke — 9 domestic days with zero passports.",
   "heroPhoto": {
     "src": "explore/media/hawaii/hero.jpg",
-    "alt": "Aerial view of towering emerald Hawaiian coastal cliffs meeting crystal turquoise Pacific reef water",
+    "alt": "Aerial view of emerald Hawaiian sea cliffs meeting turquoise reef water",
     "credit": "Unsplash · Hawaii Coastal Aerial"
   },
   "stats": [
     {
       "value": "9 All-Out Days",
-      "label": "Flexible 2027 Window · 2 Islands · Open-Jaw (Zero Backtrack)"
+      "label": "2 Islands · Open-Jaw · Flexible 2027"
     },
     {
       "value": "Fire-Knife Luau",
-      "label": "Authentic Siva Afi Shows (Skip Non-Fire Traps)"
+      "label": "Real Samoan Siva Afi Shows"
     },
     {
       "value": "100% Domestic",
-      "label": "Zero Visas · Zero Customs · US Cell & Insurance"
+      "label": "No Visas · US Cell & Insurance"
     },
     {
       "value": "60k–82k pts RT",
-      "label": "2 Adults DC↔HI · Carry-On Only Saves $240"
+      "label": "2 Adults DC↔HI · Carry-On Only"
     }
   ],
   "callout": {
-    "badge": "Critical Fire-Knife Luau Catch & 2027 Park Upgrade",
-    "title": "Warning: Old Lahaina Luau Has NO Fire-Knife Dancing!",
-    "body": "If a fiery Lilo & Stitch-style Polynesian dinner show is non-negotiable, do NOT blindly book Maui's famous Old Lahaina Luau — it sticks strictly to traditional Hawaiian hula with zero Samoan fire-knife dancing. Likewise, Oʻahu's Polynesian Cultural Center is an alcohol-free, full-day theme park. Instead, pick one of the top-rated authentic fire-knife luaus in Decision 03 below (Toa Luau, Chief's Luau, Experience Nutridge on Oʻahu, or the neighbor-island fire-knife picks). Bonus 2027 win: Hawaiʻi Volcanoes National Park's rebuilt Kīlauea Visitor Center and new 5,000-sq-ft Hālau Lehuaʻula cultural pavilion reopened in December 2026 — zero construction!"
+    "badge": "Fire-Knife Catch",
+    "title": "Old Lahaina Luau Has NO Fire-Knife!",
+    "body": "Maui's Old Lahaina sticks strictly to traditional hula with zero fire-knife dancing. For blazing Samoan fire-knife, pick Toa Luau or Chief's Luau below!"
   },
   "questions": [
     {
       "id": "H1",
-      "kicker": "Decision 01 · The 2-Island Pairing",
-      "title": "Which 2-Island Pairing Excites You Most for 9 All-Out Days?",
-      "subtitle": "Golden rule of 9 days in Hawaii: cap at 2 islands (never 3+) — every inter-island hop eats half a day in checkout, rental cars, and TSA. Each island looks and feels like a different planet, so start with the contrast that excites you most.",
+      "kicker": "Decision 01 · Best 2-Island Combo",
+      "title": "Oʻahu + Big Island vs. Oʻahu + Kauaʻi",
+      "subtitle": "Most first-timers pair Oʻahu with either Big Island or Kauaʻi. Prefer Maui's beaches or Road to Hāna? Drop a quick note below.",
       "multiSelect": false,
       "options": [
         {
           "id": "oahu-big-island",
-          "badge": "#1 Contrast & Adrenaline",
-          "title": "Oʻahu (4d) + Big Island (5d)",
-          "tagline": "City-meets-paradise energy, royal history, and Hawaii's best poke & fire-knife luaus on Oʻahu — contrasted with alien black lava fields, glowing Kīlauea crater, and midnight manta rays on the Big Island.",
+          "badge": "Volcano & Wildlife",
+          "title": "Oʻahu + Big Island",
+          "tagline": "City food & fire-knife luau + active volcano & giant manta rays.",
           "photo": "explore/media/hawaii/big-island-volcano.jpg",
-          "photoAlt": "Glowing molten lava lake inside Kilauea crater at night in Hawaii Volcanoes National Park",
+          "photoAlt": "Glowing molten lava inside Kilauea crater at night on the Big Island",
           "highlights": [
-            "Zero overlap in scenery: Oʻahu feels dynamic, historic, and food-obsessed; the Big Island feels raw, massive, and otherworldly with volcanic craters and rainforested cliffs.",
-            "Unlocks Hawaii's #1 bucket-list wildlife encounter: floating face-down in Kona at night while 12-foot manta rays barrel-roll inches beneath you.",
-            "Freshly reopened Dec 2026 Kīlauea Visitor Center + brand-new 5,000-sq-ft Hālau Lehuaʻula pavilion at Hawaiʻi Volcanoes NP.",
-            "Works in EVERY season — sunny leeward Kona stays dry and swimmable even during late-fall or December trade winds."
+            "Active Kīlauea crater + black sand beaches",
+            "Night snorkel inches from giant Manta Rays",
+            "Best coral reef (Captain Cook) + zero crowds"
           ],
-          "watchout": "The Big Island is larger than all other Hawaiian islands combined — split stays (e.g., 3 nights Kona + 2 nights Volcano/Hilo) and expect fewer classic wide white-sand beaches than Maui or Oʻahu.",
-          "costNote": "Oʻahu needs a rental car for just 1–2 excursion days (saving $250+ in Waikīkī parking); full-stay rental required on Big Island."
+          "watchout": "Bigger island = more driving; fewer classic resort beaches.",
+          "costNote": "Oʻahu car 2 days; Big Island full rental."
         },
         {
           "id": "oahu-kauai",
-          "badge": "Culture + Jurassic Cliffs",
-          "title": "Oʻahu (4d) + Kauaʻi (5d)",
-          "tagline": "Vibrant Honolulu dining, fire-knife shows, and Waikīkī sunset energy paired with Kauaʻi's misty, emerald 'Garden Isle' — razor-sharp 3,000-ft Nā Pali sea cliffs, Waimea Canyon, and sleepy small-town romance.",
+          "badge": "Jurassic Cliffs & Lush",
+          "title": "Oʻahu + Kauaʻi",
+          "tagline": "City food & fire-knife luau + dramatic emerald cliffs & waterfalls.",
           "photo": "explore/media/hawaii/kauai-napali.jpg",
-          "photoAlt": "Dramatic razor-ridged emerald cliffs of the Na Pali Coast plunging into turquoise Pacific waves on Kauai",
+          "photoAlt": "Razor-ridged emerald cliffs of Kauai's Na Pali Coast above turquoise waves",
           "highlights": [
-            "Unmatched visual drama: Kauaʻi looks straight out of Jurassic Park, with jagged fluted emerald cliffs plunging directly into turquoise surf along the Nā Pali Coast.",
-            "Contrasts Oʻahu's lively food scene and nightlife with Kauaʻi's quiet, lush, unhurried pace (no building taller than a coconut tree).",
-            "Epic land & sea adventures: Waimea Canyon ('Grand Canyon of the Pacific'), Kalalau Trail to 300-ft Hanakāpīʻai Falls, and Nā Pali sea caves.",
-            "Boutique condos in Poʻipū and Kapaʻa typically run $100–$150/nt cheaper than comparable Maui beachfront resorts."
+            "Iconic Nā Pali Coast boat & helicopter views",
+            "Waimea Canyon + lush jungle trails",
+            "Smaller, greener, slower tropical paradise"
           ],
-          "watchout": "Best in May or Oct–early Nov! Winter swells (late Nov–Dec) routinely cancel Nā Pali boat tours and close North Shore beaches, and most Kauaʻi kitchens close by 8–9 PM.",
-          "costNote": "If hiking Kalalau Trail, Hāʻena State Park entry/shuttle passes on gohaena.com sell out in minutes exactly 30 days ahead at midnight HST."
-        },
-        {
-          "id": "oahu-maui",
-          "badge": "Whales + Classic Beaches",
-          "title": "Oʻahu (4d) + Maui (5d)",
-          "tagline": "Oʻahu's cultural pulse and local food crawls paired with Maui's polished golden beaches, lush waterfall curves on the Road to Hāna, 10,000-ft Haleakalā sunsets, and winter humpback whales.",
-          "photo": "explore/media/hawaii/maui-hana.jpg",
-          "photoAlt": "Golden sunset above a sea of clouds at the 10,000-foot summit of Haleakala on Maui",
-          "highlights": [
-            "Maui's shallow ʻAuʻau Channel is the undisputed humpback whale-watching capital of Hawaii in December.",
-            "Haleakalā Summit Sunset + Milky Way stargazing rises above a literal sea of clouds — with ZERO 60-day sunrise reservation lottery.",
-            "West Maui (Kaʻanapali, Napili, Kapalua) is 100% open and actively welcomes respectful visitors alongside Upcountry cowboy towns like Makawao.",
-            "Road to Hāna delivers bamboo forests, roadside waterfalls, and Waiʻānapanapa's jet-black volcanic sand beach."
-          ],
-          "watchout": "Maui carries the steepest hotel rates and resort fees in Hawaii, Road to Hāna is an exhausting 600-curve day, and Molokini Crater snorkel boats are notoriously overcrowded.",
-          "costNote": "Adds roughly $500–$800 total in lodging vs. Kauaʻi or Big Island unless booking resort-fee-free Kihei or West Maui condos."
-        },
-        {
-          "id": "kauai-big-island",
-          "badge": "Pure Wild Nature",
-          "title": "Skip Oʻahu: Kauaʻi (4–5d) + Big Island (4–5d)",
-          "tagline": "Zero high-rises, zero Honolulu freeway traffic — 100% raw nature pairing Kauaʻi's emerald Jurassic cliffs and waterfalls with the Big Island's glowing volcano craters, coral reefs, and night manta rays.",
-          "photo": "explore/media/hawaii/waimea-canyon.jpg",
-          "photoAlt": "Rust-red and emerald-green canyon walls with a cascading waterfall in Waimea Canyon, Kauai",
-          "highlights": [
-            "Pure geological shock: pairs Hawaii's oldest, most sculpted rainforest island (Kauaʻi) with its youngest, still-erupting volcanic island (Big Island).",
-            "Total escape from urban crowds, city noise, and Waikīkī commercial energy — pure ocean, canyons, lava fields, and starry skies.",
-            "Still delivers an authentic fire-knife luau (Smith Family / Luau Kalamaku on Kauaʻi or Voyagers / Island Breeze on Big Island).",
-            "Ideal if you actively dislike big cities on vacation and love scenic backroad road-trips every single day."
-          ],
-          "watchout": "You give up Oʻahu's #1 food scene, ʻIolani Palace, Bishop Museum, Kualoa Ranch, and top-ranked Oʻahu fire-knife shows — and driving two huge islands in 9 days is high-mileage.",
-          "costNote": "Requires full-stay rental cars on BOTH islands plus 1-stop East Coast flights (only HNL has the Saturday IAD nonstop)."
+          "watchout": "More rain; winter surf closes north-shore boat caves.",
+          "costNote": "Book Hāʻena park pass 30 days ahead."
         }
       ]
     },
     {
       "id": "H2",
-      "kicker": "Decision 02 · City Energy, Food & Royal History",
-      "title": "How Much Do City Energy, Elite Food & Hawaiian Royal History Matter?",
-      "subtitle": "Oʻahu is the only Hawaiian island with a real metropolis, royal kingdom palaces, and a world-class neighborhood food scene — deciding 'Oʻahu in or out' immediately sharpens the whole trip.",
+      "kicker": "Decision 02 · Fire-Knife Dinner Show",
+      "title": "Toa Luau vs. Chief's Luau",
+      "subtitle": "Both deliver blazing Samoan fire-knife finales — choose intimate waterfall valley authenticity vs. Oʻahu's biggest high-energy party show.",
       "multiSelect": false,
       "options": [
         {
-          "id": "anchor-oahu",
-          "badge": "Best First-Timer Base",
-          "title": "Anchor 4 Days on Oʻahu (Culture + Food + Luau Capital)",
-          "tagline": "Blend Waikīkī golden-hour energy with America's only royal palace, deep Polynesian history, Jurassic Valley UTVs, Hawaii's best local poke crawl, and the state's #1 fire-knife luaus.",
-          "photo": "explore/media/hawaii/iolani-palace.jpg",
-          "photoAlt": "Historic Iolani Palace framed by tall palm trees in golden sunlight in Honolulu",
+          "id": "toa-luau",
+          "badge": "Authentic + Waterfall",
+          "title": "Toa Luau (Waimea Valley)",
+          "tagline": "Native-owned cultural dinner in a lush valley + Samoan fire-knife finale.",
+          "photo": "explore/media/hawaii/fire-knife-luau.jpg",
+          "photoAlt": "Samoan fire-knife warrior spinning twin blazing knives at night",
           "highlights": [
-            "Real Hawaiian Kingdom history: tour ʻIolani Palace (throne room & 1893 overthrow) and Bishop Museum's soaring Hawaiian Hall.",
-            "Undisputed #1 food island: Kapahulu/Kalihi poke counters (Ono Seafood, Tamura's), Leonard's molten malasadas, Helena's Hawaiian Food, and North Shore garlic shrimp.",
-            "Home to Kualoa Ranch UTV Raptor off-roading, turquoise Kailua Beach, and Hawaii's highest-rated Samoan fire-knife luaus (Toa, Chief's, Nutridge).",
-            "Walkable Waikīkī nights with live sunset hula at Halekulani's House Without a Key — and you only need a rental car for 1–2 excursion days."
+            "Includes Waimea botanical gardens & waterfall swim",
+            "Smaller, intimate crowd — zero tourist-factory vibe",
+            "Explosive Samoan fire-knife & Polynesian dance"
           ],
-          "watchout": "Honolulu has genuine urban traffic, high-rise beachfront density in Waikīkī, and busy surf towns — stay in Waikīkī for convenience, but eat 10 minutes outside it.",
-          "costNote": "Saves $250+ by skipping a car on Days 1–2 (Uber/walk Waikīkī), and unlocks Saturday IAD↔HNL nonstop flights."
+          "watchout": "North Shore (~1 hr from Waikīkī); sells out weeks ahead.",
+          "costNote": "~$145–$220/pp; includes Waimea Falls park entry."
         },
         {
-          "id": "skip-oahu",
-          "badge": "Zero City Traffic",
-          "title": "Skip Oʻahu Entirely (2 Quiet Neighbor Islands Only)",
-          "tagline": "Bypass Honolulu high-rises and freeway congestion altogether — fly straight to two slower, nature-first neighbor islands where beaches, canyons, and volcanoes take center stage.",
-          "photo": "explore/media/hawaii/hero.jpg",
-          "photoAlt": "Wild emerald Hawaiian sea cliffs meeting crystal turquoise reef water far from city high-rises",
+          "id": "chiefs-luau",
+          "badge": "#1 Big Show Energy",
+          "title": "Chief's Luau (Ko Olina)",
+          "tagline": "Biggest, loudest Lilo & Stitch-style fire-knife & Polynesian show on Oʻahu.",
+          "photo": "explore/media/hawaii/fire-knife-show.jpg",
+          "photoAlt": "Polynesian fire dancer spinning flames on stage during an island luau",
           "highlights": [
-            "Slower, quieter island rhythm from Day 1 — wake up to birdsong, ocean surf, and dark starry skies instead of city streets.",
-            "Lets you combine two iconic wild islands in 9 days (Kauaʻi + Big Island, Maui + Kauaʻi, or Maui + Big Island).",
-            "Zero temptation to spend days stuck in Honolulu commuter traffic or crowded Waikīkī commercial blocks.",
-            "Every single day is outdoors: beaches, waterfalls, coral reef snorkeling, scenic coastal drives, and small-town fish markets."
+            "Hosted by World Fire-Knife Champion Chief Sielu",
+            "High-energy comedy, drums & massive fire finale",
+            "Easy Waikīkī shuttle option available"
           ],
-          "watchout": "You trade away Hawaii's deepest royal history museums, late-night dining variety, and Oʻahu's flagship fire-knife shows — plus neighbor-island towns shut down early (8–9 PM) and require driving daily.",
-          "costNote": "Full-stay rental cars needed on both islands (~$550–$800 total), plus 1-stop connections from DC airports."
+          "watchout": "Big theater-style crowd (less intimate than Toa).",
+          "costNote": "~$140–$235/pp; optional Waikīkī shuttle ~$32/pp."
         }
       ]
     },
     {
       "id": "H3",
-      "kicker": "Decision 03 · Fire-Knife & Polynesian Dinner Show",
-      "title": "Fire-Knife & Polynesian Dinner Show (Lilo & Stitch Vibes!)",
-      "subtitle": "Important catch before booking: Maui's famous Old Lahaina Luau sticks strictly to traditional Hawaiian hula with ZERO Samoan fire-knife dancing, and Oʻahu's Polynesian Cultural Center is an alcohol-free full-day theme park. Every option below features REAL blazing fire-knife (siva afi)!",
+      "kicker": "Decision 03 · Best Time to Go",
+      "title": "May or Oct–Nov vs. Early–Mid December",
+      "subtitle": "Warm year-round — choose glassy calm seas and lowest rates vs. winter humpback whale season.",
       "multiSelect": false,
       "options": [
         {
-          "id": "toa-luau",
-          "badge": "Waterfall + Fire-Knife",
-          "title": "Toa Luau (Oʻahu — Waimea Valley)",
-          "tagline": "Native Hawaiian family-owned luau inside lush Waimea Valley — includes full daytime botanical gardens, a swimmable waterfall, hands-on island crafts, and a roaring Samoan fire-knife finale.",
-          "photo": "explore/media/hawaii/kualoa-valley.jpg",
-          "photoAlt": "Lush emerald green Hawaiian valley mountains and turquoise North Shore coastline on Oahu",
+          "id": "calm-shoulder",
+          "badge": "Calm Seas & Value",
+          "title": "May or Oct–Nov",
+          "tagline": "Warm, dry, lowest hotel prices, and glassy Nā Pali sea caves.",
+          "photo": "explore/media/hawaii/waimea-canyon.jpg",
+          "photoAlt": "Rust-red and green canyon walls with a waterfall in Waimea Canyon, Kauai",
           "highlights": [
-            "Ticket includes FULL daytime admission ($25 value) to Waimea Valley Botanical Gardens + swimming right underneath Waimea Falls.",
-            "Family-owned and genuinely intimate — hands-on coconut husking, lei making, and kava demos before dinner.",
-            "Builds from heartfelt traditional Hawaiian hula into a roaring Samoan fire-knife finale under the valley canopy.",
-            "Pairs effortlessly with a North Shore garlic shrimp & beach day (Shark's Cove or Pipeline)."
+            "Best snorkeling & boat-tour conditions",
+            "20–35% cheaper lodging than summer/holidays",
+            "Zero whales (migrated north)"
           ],
-          "watchout": "Located ~1 hour from Waikīkī on the North Shore — plan it on one of your 1–2 Oʻahu rental-car days (don't try catching a late-night Uber back).",
-          "costNote": "~$145–$220/adult by seating tier (includes Waimea Valley park & waterfall entry; full bar available, unlike dry PCC)."
+          "watchout": "Skip Thanksgiving week if choosing November.",
+          "costNote": "Saves $800–$1,500+ vs. December holidays."
         },
         {
-          "id": "chiefs-luau",
-          "badge": "#1 High-Energy Fire-Knife",
-          "title": "Chief's Luau (Oʻahu — Kapolei / Ko Olina)",
-          "tagline": "Hosted by World Fire Knife Champion Chief Sielu — Hawaii's loudest, funniest, highest-octane Lilo & Stitch Polynesian party show with synchronized flaming knives spinning inches from the crowd.",
-          "photo": "explore/media/hawaii/fire-knife-luau.jpg",
-          "photoAlt": "Samoan fire-knife warrior performing with two blazing flaming knives against the night sky",
+          "id": "early-mid-dec",
+          "badge": "Humpback Whales!",
+          "title": "Early–Mid December",
+          "tagline": "Escape winter for breaching Humpback Whales before holiday prices explode.",
+          "photo": "explore/media/hawaii/hawaii-whales.jpg",
+          "photoAlt": "Humpback whale breaching out of bright blue Hawaiian ocean water",
           "highlights": [
-            "Led by an actual World Fire Knife Dance Champion — multiple synchronized fire-knife dancers spin blazing blades inches from the crowd.",
-            "Unmatched crowd energy, sharp Polynesian humor, thunderous Tahitian drumming, and full-throttle production.",
-            "Easy round-trip shuttle add-on straight from Waikīkī hotels so both adults can enjoy mai tais carefree.",
-            "Consistently #1 rated on Oʻahu for travelers specifically chasing maximum jaw-dropping fire-knife action."
+            "Whale season kicks off — daily sightings",
+            "Sunny escape from DC winter",
+            "Best paired with Big Island (dry Kona coast)"
           ],
-          "watchout": "Larger venue (~300+ guests) at Wet'n'Wild's garden amphitheater — choose VIP/Royal seating for front-row fire heat and shorter buffet lines (far livelier and alcohol-friendly vs. dry PCC).",
-          "costNote": "~$140–$235/adult depending on seating tier; optional Waikīkī round-trip shuttle ~$32/pp."
-        },
-        {
-          "id": "experience-nutridge",
-          "badge": "Intimate ~50 Guests + Fire",
-          "title": "Experience Nutridge (Oʻahu — Mt. Tantalus)",
-          "tagline": "Capped at ~50 guests on a private mountaintop estate overlooking Diamond Head and Honolulu at sunset — warm family-reunion hospitality ending in an up-close fire-knife finale.",
-          "photo": "explore/media/hawaii/oahu-waikiki.jpg",
-          "photoAlt": "Panoramic view over Diamond Head, Waikiki Beach, and Honolulu from the emerald ridges above",
-          "highlights": [
-            "Ultra-intimate cap (~50 people total) — zero cattle-call buffet lines, every seat feels front-row.",
-            "Sweeping sunset views down over Diamond Head, Waikīkī, and Pearl Harbor from historic Puʻu ʻUalakaʻa.",
-            "Hands-on Hawaiian storytelling, ukulele/games, standout homestyle local food, AND an up-close fire-knife finale.",
-            "Includes convenient Waikīkī shuttle pickup just 15–20 minutes up the scenic mountain road."
-          ],
-          "watchout": "Sells out fast because of the tiny 50-guest cap, and leans warm/personal rather than giant Vegas-scale stage pyrotechnics.",
-          "costNote": "~$200–$240/adult all-inclusive (shuttle, dinner, drinks, and intimate fire-knife show)."
-        },
-        {
-          "id": "neighbor-fire-luau",
-          "badge": "Kauaʻi · Maui · Big Island",
-          "title": "Neighbor-Island Fire-Knife Pick",
-          "tagline": "Skipping an Oʻahu luau? Lock in the top verified Samoan fire-knife dinner shows on Kauaʻi, Maui, or the Big Island — while avoiding the Old Lahaina no-fire trap.",
-          "photo": "explore/media/hawaii/fire-knife-show.jpg",
-          "photoAlt": "Polynesian fire dancer spinning bright flames in the dark during a traditional island luau",
-          "highlights": [
-            "Kauaʻi: Smith Family Garden Luau (multi-gen botanical garden + underground imu + fire finale) or Luau Kalamaku (theatrical voyaging + dramatic fire-knife).",
-            "Maui: Feast at Mokapu (Andaz Wailea luxury plated dinner + fire-knife) or Myths of Maui (oceanfront Kaʻanapali classic with fire-knife).",
-            "Big Island: Island Breeze Luau (King Kamehameha's historic Kona bayfront + canoe arrival + fire-knife) or Voyagers of the Pacific (high-energy oceanfront fire show).",
-            "Frees up Oʻahu nights for local poke/food crawls and free sunset live hula at Halekulani."
-          ],
-          "watchout": "Do NOT confuse these with Maui's Old Lahaina Luau (pure Hawaiian hula only — ZERO fire-knife!) or Oʻahu's dry, full-day Polynesian Cultural Center.",
-          "costNote": "~$160–$295/adult depending on island (Feast at Mokapu is the luxury splurge; Smith Family & Voyagers are strong mid-range)."
+          "watchout": "Must leave before Dec 18; rougher Kauaʻi winter surf.",
+          "costNote": "Fly home by Dec 17 before rates double."
         }
       ]
     },
     {
       "id": "H4",
-      "kicker": "Decision 04 · 2027 Travel Window",
-      "title": "Calm Seas & Best Value (May / Oct) vs. Humpback Whales (Early–Mid Dec)",
-      "subtitle": "Hawaii is warm year-round, but ocean swell, sea-cave access, prices, and wildlife flip completely between spring/fall shoulder season and December.",
-      "multiSelect": false,
-      "options": [
-        {
-          "id": "calm-shoulder",
-          "badge": "Glassy Seas + Best Value",
-          "title": "Calm Seas & Best Value (May 1–20 or Oct 15–Nov 18)",
-          "tagline": "Glass-calm turquoise bays, Kauaʻi's Nā Pali sea caves wide open, 25–35% lower condo & car rates, and sunny trade-wind skies — trading away winter humpback whales.",
-          "photo": "explore/media/hawaii/kauai-napali.jpg",
-          "photoAlt": "Calm turquoise ocean water beneath sunny emerald cliffs along the Na Pali Coast",
-          "highlights": [
-            "May 1–20 brings the glassiest North Shore ocean of the year — prime Nā Pali Zodiac sea caves & Kauaʻi Tunnels reef snorkeling.",
-            "Oct 15–Nov 18 delivers the warmest ocean water (79–81°F), lowest hotel/condo rates of 2027, and live Saturday nonstop IAD→HNL seats.",
-            "Dry, predictable trade-wind sunshine across all four islands with zero summer family-crowd surge.",
-            "Best match for Oʻahu + Kauaʻi OR Oʻahu + Big Island (every ocean excursion runs smoothly)."
-          ],
-          "watchout": "Zero humpback whales in May or October (only rare early stragglers by mid-November). Strictly avoid Thanksgiving week (Nov 25, 2027).",
-          "costNote": "Saves $800–$1,500+ total on condos, rental cars, and flights compared to late-December holiday pricing."
-        },
-        {
-          "id": "early-mid-dec",
-          "badge": "Humpback Whale Kickoff",
-          "title": "Humpback Whale Season (Dec 1–17, Pre-Holiday)",
-          "tagline": "Watch 40-ton humpback whales breach off Maui and the Big Island and see monster 25-ft winter surf roll onto Oʻahu's North Shore — sneaking in right before Christmas prices explode.",
-          "photo": "explore/media/hawaii/hawaii-whales.jpg",
-          "photoAlt": "Massive humpback whale breaching out of bright blue Hawaiian ocean water",
-          "highlights": [
-            "Humpback whales return to Hawaii's warm channels in early–mid December, with thrilling breaches surging across Maui's ʻAuʻau Channel & Kona.",
-            "Leeward resort coasts (Waikīkī, Kona, Kihei/Wailea, Poʻipū) remain warm and sunny even during passing winter trade showers.",
-            "Watch jaw-dropping 20–30 ft winter surf competitions roaring on Oʻahu's North Shore (Waimea Bay / Pipeline) safely from the sand.",
-            "Returning home by Dec 17 cleanly dodges the brutal Dec 18–Jan 2 Christmas hotel and flight rate explosion."
-          ],
-          "watchout": "Rough winter north swells regularly cancel Kauaʻi Nā Pali boat tours and close North Shore swimming — pair Maui or Big Island instead of betting on Kauaʻi water.",
-          "costNote": "Shoulder-plus pricing Dec 1–17; fly home before Dec 18 when nightly rates and airfare double."
-        }
-      ]
-    },
-    {
-      "id": "H5",
-      "kicker": "Decision 05 · Water, Air & Trail Adventure Comfort",
-      "title": "Water, Air & Trail Adventure Comfort — Pick Your Must-Do Thrills!",
-      "subtitle": "Everyone has a different thrill and motion-sickness comfort zone — star every activity that genuinely excites you (and skip anything that sounds stressful), and your picks will immediately lock in the right islands and tour types.",
+      "kicker": "Decision 04 · Pick Your Must-Do Thrills",
+      "title": "Tap Every Experience That Excites You",
+      "subtitle": "Star your favorites — your picks immediately lock in the right islands and tours.",
       "multiSelect": true,
       "options": [
         {
           "id": "manta-snorkel",
           "badge": "Big Island · #1 Thrill",
-          "title": "Manta Ray Night Snorkel (Open Ocean · 6-Person Canoe)",
-          "tagline": "Paddle out in a silent 6-person outrigger canoe after dark, float face-down holding a glowing light board in open ocean, and watch 12-ft manta rays barrel-roll inches beneath your chest.",
+          "title": "Manta Ray Night Snorkel",
+          "tagline": "Float after dark as 12-ft manta rays glide inches below you.",
           "photo": "explore/media/hawaii/manta-rays.jpg",
-          "photoAlt": "Giant oceanic manta ray gliding gracefully underwater surrounded by tropical fish",
+          "photoAlt": "Giant oceanic manta ray gliding gracefully underwater with reef fish",
           "highlights": [
-            "Undisputed #1 'coolest thing we did in Hawaii' — gentle plankton-feeding giants glide peacefully inches below your mask.",
-            "Zero scuba or deep diving required: you stay buoyant on the surface holding an illuminated float board in wetsuits/noodles.",
-            "Anelakai Adventures uses a silent 6-person outrigger canoe (no diesel fumes); Manta Ray Advocates offers shore entry for zero seasickness.",
-            "Runs year-round off Kona with ~85–90%+ nightly sighting rates."
+            "Silent 6-person outrigger canoe (no diesel fumes)",
+            "Stay buoyant holding a glowing light board",
+            "~90% nightly sighting rate off Kona"
           ],
-          "watchout": "Big Island only — you are floating in dark open ocean at night! Book on Night 1 or 2 of Kona so you have a backup night if swell forces a reschedule.",
-          "costNote": "~$140–$175/person direct with top small-group Kona operators."
+          "watchout": "Big Island only; dark open ocean — book Night 1 for backup.",
+          "costNote": "~$140–$175/pp with Anelakai or Manta Advocates."
         },
         {
-          "id": "napali-raft-heli",
-          "badge": "Kauaʻi · High Adrenaline",
-          "title": "Kauaʻi Nā Pali Zodiac Raft or Doors-Off Helicopter",
-          "tagline": "Bounce over open Pacific swell into emerald sea caves on a fast Zodiac raft, OR strap into a doors-off helicopter soaring right past 3,000-ft cliffs and interior Jurassic waterfalls.",
+          "id": "napali-boat-heli",
+          "badge": "Kauaʻi · Bucket List",
+          "title": "Nā Pali Coast Boat / Heli",
+          "tagline": "See roadless 3,000-ft emerald sea cliffs by Zodiac raft or helicopter.",
           "photo": "explore/media/hawaii/kauai-napali.jpg",
-          "photoAlt": "Aerial perspective of the dramatic emerald cliffs and secret beaches of Kauai's Na Pali Coast",
+          "photoAlt": "Aerial view of Kauai's towering emerald Na Pali Coast cliffs",
           "highlights": [
-            "Zodiac raft (May–Oct): thrilling, wet, bumpy ride that ducks straight inside sea caves, spots spinner dolphins, and snorkels untouched reefs.",
-            "Doors-off helicopter (year-round!): heart-pounding open-air aerial sweep over hidden Jurassic Park Manawaiopuna Falls + Nā Pali ridges.",
-            "Zero roads reach the Nā Pali Coast — air or water is the ONLY way to see its full 3,000-ft scale.",
-            "Prone to motion sickness? Swap the bouncy raft for a larger, smoother twin-hull catamaran or a morning helicopter."
+            "Zodiac rafts duck right into sea caves",
+            "Doors-off helicopters soar past Jurassic waterfalls",
+            "Zero roads reach this dramatic coastline"
           ],
-          "watchout": "Kauaʻi only. Zodiac rafts are bumpy (skip if bad back or severe seasickness), and winter swells cancel rafts; morning departures have clearest skies.",
-          "costNote": "~$200–$240/pp for Zodiac raft or catamaran; ~$340–$420/pp for a 60-min doors-off helicopter."
+          "watchout": "Kauaʻi only; winter swells cancel rafts (fly heli instead).",
+          "costNote": "~$200–$240/pp boat; ~$340–$420/pp helicopter."
         },
         {
           "id": "kualoa-utv",
           "badge": "Oʻahu · Dusty Fun",
-          "title": "Kualoa Ranch 2-Hr UTV Raptor Off-Road Drive",
-          "tagline": "Take the wheel of your own rugged UTV Raptor and splash through muddy creeks and dusty mountain trails deep inside Kaʻaʻawa ('Jurassic Park') Valley beneath sheer 1,000-ft green cliffs.",
+          "title": "Kualoa Ranch UTV Raptor",
+          "tagline": "Drive your own UTV through Jurassic Park valley beneath sheer cliffs.",
           "photo": "explore/media/hawaii/kualoa-valley.jpg",
           "photoAlt": "Sheer green Jurassic mountain peaks rising above Kualoa coastline on Oahu",
           "highlights": [
-            "You drive your own off-road UTV in a guided caravan (switch drivers halfway!) — overwhelmingly beats sitting passively on the vintage bus tour.",
-            "Stops at iconic Jurassic Park, Kong, and Jumanji filming locations framed by 360-degree emerald Koʻolau cliffs.",
-            "Just 45 minutes from Waikīkī on Windward Oʻahu — pairs easily with Hoʻomaluhia Botanical Garden and Byodo-In Temple.",
-            "Pure land-based thrill with zero ocean swell, heights, or swimming required."
+            "You drive — way better than the bus",
+            "Muddy creeks & iconic movie filming spots",
+            "Zero boats, heights, or swimming required"
           ],
-          "watchout": "Oʻahu only. You WILL get coated in red Hawaiian dust/mud — wear dark clothes, closed-toe shoes, and sunglasses. Book 4–6 weeks ahead.",
-          "costNote": "~$145–$160/person for the 2-hour UTV Raptor tour (driver's license required)."
+          "watchout": "Oʻahu only; expect red dust — wear dark clothes & sneakers.",
+          "costNote": "~$145–$160/pp for 2-hr UTV drive."
         },
         {
-          "id": "captain-cook-snorkel",
-          "badge": "Big Island · #1 Coral Reef",
-          "title": "Captain Cook Reef Snorkel (Calm Crystal Bay)",
-          "tagline": "Float effortlessly in a calm, wind-protected marine sanctuary bursting with neon tropical fish, vibrant living coral gardens, and frequent resident spinner dolphins.",
-          "photo": "explore/media/hawaii/hero.jpg",
-          "photoAlt": "Crystal clear turquoise Hawaiian reef water along dramatic emerald coastal cliffs",
+          "id": "kilauea-volcano",
+          "badge": "Big Island · 2027 Reopened",
+          "title": "Kīlauea Volcano at Dusk",
+          "tagline": "Hike a hardened lava crater, lava tubes, and glowing summit vents.",
+          "photo": "explore/media/hawaii/big-island-volcano.jpg",
+          "photoAlt": "Glowing red volcanic crater under dark skies in Hawaii Volcanoes National Park",
           "highlights": [
-            "Widely ranked Hawaii's #1 snorkeling reef — far healthier living coral and clearer water than overcrowded Molokini or Hanauma Bay.",
-            "Protected Kealakekua Bay stays noticeably calmer than open-ocean reefs, making it welcoming even for casual snorkelers.",
-            "Small morning boat tours from Kona/Keauhou arrive before afternoon trade winds ruffle the water.",
-            "Elite $0 shore-entry alternative nearby: Two Step (Hōnaunau Bay) right next to Puʻuhonua o Hōnaunau."
+            "Rebuilt Kīlauea Visitor Center reopened Dec 2026",
+            "Walk across Kīlauea Iki lava lake floor",
+            "Watch Halemaʻumaʻu crater glow after sunset"
           ],
-          "watchout": "Big Island only. Don't attempt the brutal, unshaded 3.8-mile cliff hike down in midday heat unless you're an avid hiker — take a small morning boat!",
-          "costNote": "~$130–$165/pp for small-group morning boat snorkel (or $0 at nearby Two Step)."
+          "watchout": "Big Island only; bring light rain layers for cool volcano air.",
+          "costNote": "$30/car 7-day National Park pass."
         },
         {
-          "id": "haleakala-sunset",
-          "badge": "Maui · Drive-Up Magic",
-          "title": "Haleakalā Sunset + Milky Way Stargazing (10,000 ft)",
-          "tagline": "Drive straight up to a 10,023-foot volcanic summit in daylight, hike Martian red cinder cones, watch sunset burn above the cloud deck, and stay for mind-blowing Milky Way stars.",
+          "id": "iolani-poke-crawl",
+          "badge": "Oʻahu · Culture & Food",
+          "title": "ʻIolani Palace & Poke Crawl",
+          "tagline": "America's only royal palace paired with Hawaii's best fresh ahi poke.",
+          "photo": "explore/media/hawaii/iolani-palace.jpg",
+          "photoAlt": "Historic Iolani Palace framed by palm trees in downtown Honolulu",
+          "highlights": [
+            "Real Hawaiian Kingdom history & throne room",
+            "Fresh-never-frozen ahi poke at neighborhood fish counters",
+            "Sunset mai tais & live Waikīkī hula"
+          ],
+          "watchout": "Oʻahu only; top poke counters sell out by 1:30 PM.",
+          "costNote": "~$60/pp museums; $14–$20 local poke bowls."
+        },
+        {
+          "id": "haleakala-scenic-coast",
+          "badge": "Maui / Scenic Drives",
+          "title": "Haleakalā / Scenic Coastline",
+          "tagline": "Sunset above the clouds at 10,000 ft or emerald coastal overlooks.",
           "photo": "explore/media/hawaii/maui-hana.jpg",
-          "photoAlt": "Glowing orange sunset over the clouds at Haleakala summit on Maui",
+          "photoAlt": "Golden sunset above a sea of clouds at Haleakala summit on Maui",
           "highlights": [
-            "Zero 60-day Recreation.gov reservation lottery and zero 2:30 AM wake-up call — sunset requires NO permit (unlike sunrise!).",
-            "Arrive around 2:30 PM to hike 2 miles down Sliding Sands Trail through alien red volcanic cinder cones.",
-            "Stay 90 minutes post-sunset as the 10,000-ft summit turns into one of Earth's clearest dark-sky observatories.",
-            "All-land spectacle with zero boats, helicopters, or swimming required."
+            "No 60-day sunrise permit needed for sunset",
+            "Milky Way stargazing above the cloud deck",
+            "Easy scenic drives & mellow beach days"
           ],
-          "watchout": "Maui only. Temperatures plunge into the 30s–40s°F with sharp summit wind — pack puffer jackets, long pants, and beanies!",
-          "costNote": "$30 National Park vehicle pass (valid 3 days; free with America the Beautiful pass)."
-        },
-        {
-          "id": "mellow-catamaran-walks",
-          "badge": "Chill · Zero Adrenaline",
-          "title": "Mellow Sunset Catamaran & Easy Coastal Walks",
-          "tagline": "Prefer smooth sailing over bumpy rafts and dark night swims? Sip a sunset mai tai on a stable catamaran, stroll lush botanical valleys, swim calm sandy beaches, and chase local poke spots.",
-          "photo": "explore/media/hawaii/hawaii-poke.jpg",
-          "photoAlt": "Fresh Hawaiian ahi tuna poke bowl with avocado, seaweed, and dipping sauce on warm wood",
-          "highlights": [
-            "Smooth Waikīkī, Kona, or Maui sunset sails deliver dramatic coastal views and marine life without getting soaked or bounced around.",
-            "Easy, high-reward scenic walks: Waimea Falls paved garden trail, Hoʻomaluhia Botanical Garden, Waimea Canyon lookouts, and Volcanoes NP rim trails.",
-            "Leaves wide-open afternoons for turquoise sandy beaches (Kailua, Hapuna, Napili, Poʻipū) and daily shave ice & poke counters.",
-            "Zero 5:00 AM alarms, bumpy zodiacs, or high-stress adventure gear required."
-          ],
-          "watchout": "Even on a mellow itinerary, pre-book your Fire-Knife Luau and popular park permits (Diamond Head / Pearl Harbor / Hāʻena) weeks ahead.",
-          "costNote": "Lowest activity spend (~$75–$115/pp for sunset sails; most beaches, lookouts, and garden walks are $0–$25)."
+          "watchout": "Maui summit drops to 30s–40s°F — pack warm jackets!",
+          "costNote": "$30/car National Park pass (valid 3 days)."
         }
       ]
     },
     {
-      "id": "H6",
-      "kicker": "Decision 06 · Lodging & Splurge Style",
-      "title": "Lodging & Splurge Style (Beating Hawaii's 18.712% Tax + Resort Fees)",
-      "subtitle": "Every Hawaii hotel bill gets slammed with 18.712% lodging tax PLUS $55–$65/nt resort fees and $50+/nt parking — choosing how you sleep sets both your daily comfort and how much cash goes to epic tours.",
+      "id": "H5",
+      "kicker": "Decision 05 · Where to Sleep",
+      "title": "Boutique Condo vs. Oceanfront Resort Splurge",
+      "subtitle": "Hawaii adds 18.712% tax plus $55–$65/nt resort fees and $50+/nt parking — choose where your budget goes.",
       "multiSelect": false,
       "options": [
         {
           "id": "condos-adventure-splurges",
-          "badge": "Saves $200+/nt",
-          "title": "Boutique Condos/Airbnbs + 3–4 Adventure Splurges",
-          "tagline": "Stay in crisp, resort-fee-free boutique condos with full kitchens and free parking — putting $1,500+ in saved hotel fees straight toward VIP fire-knife seats, manta rays, UTVs, and Nā Pali rafts/helis.",
-          "photo": "explore/media/hawaii/big-island-volcano.jpg",
-          "photoAlt": "Dramatic glowing volcano crater under dark night skies in Hawaii",
+          "badge": "Best Value",
+          "title": "Boutique Condo + Big Adventures",
+          "tagline": "Save $200+/nt on resort fees & parking; spend on unforgettable tours.",
+          "photo": "explore/media/hawaii/oahu-waikiki.jpg",
+          "photoAlt": "Sunny Waikiki coastline and iconic Diamond Head crater under blue skies",
           "highlights": [
-            "Avoids $55–$65/nt taxed resort fees and $50–$64/nt resort parking traps — routinely saving $200+/nt before you even unpack.",
-            "Full condo kitchens and lanais make sunrise Kona coffee, tropical fruit breakfasts, and post-hike poke bowls effortless.",
-            "Frees up $1,500+ in budget for Manta Rays, VIP Fire-Knife Luau seats, Kualoa UTVs, and Nā Pali rafts or helicopters.",
-            "Targeted 1–2 day car rental on Oʻahu (Uber/walk Waikīkī Days 1–2) + full rental on Island #2 keeps ground costs lean."
+            "Zero resort fees & free condo parking",
+            "Full kitchen for coffee & poke bowls",
+            "Frees $1,500+ for VIP luau, mantas & heli"
           ],
-          "watchout": "No resort lagoon pool bars, daily housekeeping, or oceanfront cabana service — you're out chasing adventures from morning through sunset.",
-          "costNote": "Realistic 9-day all-in ground budget: ~$4,500–$5,800 for 2 adults (incl. 18.712% tax, cars, food & big tours)."
+          "watchout": "No resort lagoon pool bar or daily housekeeping.",
+          "costNote": "~$4.5k–$5.8k total ground for 2 adults."
         },
         {
           "id": "one-resort-splurge",
-          "badge": "Adventure + 5★ Pool Time",
-          "title": "1 Oceanfront Luxury Resort Splurge (3–4 Nights) + Value Base",
-          "tagline": "Stay smart in boutique lodging on your active sightseeing days, then check into a jaw-dropping oceanfront luxury resort (e.g., Grand Hyatt Kauaʻi, Kohala Coast, or Wailea) for 3–4 pampered nights.",
-          "photo": "explore/media/hawaii/oahu-waikiki.jpg",
-          "photoAlt": "Sunny Waikiki coastline and iconic Diamond Head crater under blue Hawaiian skies",
+          "badge": "Luxury Vibe",
+          "title": "Oceanfront Resort Splurge (3–4 Nights)",
+          "tagline": "Poolside cocktails, beach steps away & full vacation pampering.",
+          "photo": "explore/media/hawaii/hawaii-poke.jpg",
+          "photoAlt": "Fresh Hawaiian ahi poke bowl served with avocado and seaweed",
           "highlights": [
-            "Best of both worlds: all-out adventure Days 1–5, then lagoon pools, sunset cocktails, and oceanfront hammocks Days 6–9.",
-            "Zero vacation burnout before boarding the overnight red-eye flight home to the East Coast.",
-            "Contains Hawaii's steep 18.712% tax + resort-fee bite to just 3–4 celebratory nights instead of all 9.",
-            "Unlocks resort-grade beach access, lazy rivers, and sunset live music steps from your room."
+            "All-out adventure first, resort pampering last",
+            "Oceanfront pools, cabanas & sunset live music",
+            "Limits resort-fee bite to just 3–4 nights"
           ],
-          "watchout": "Flagship oceanfront resorts easily run $550–$900+/nt cash once 18.712% tax, $55–$65/nt resort fees, and valet parking stack up — watch partner transfer math closely.",
-          "costNote": "Adds roughly $1,200–$2,000+ total vs. all-condo pacing for 3–4 five-star oceanfront resort nights."
+          "watchout": "Adds $550–$900+/nt once 18.7% tax & fees stack up.",
+          "costNote": "Adds ~$1.2k–$2k total for 3–4 luxury nights."
         }
       ]
     }
@@ -411,231 +292,221 @@
     {
       "id": "fire-knife-luau",
       "category": "Fire & Culture",
-      "title": "Authentic Samoan Fire-Knife Luau (Toa / Chief's / Nutridge)",
-      "location": "Oʻahu (or Top Neighbor-Island Fire Shows)",
+      "title": "Samoan Fire-Knife Luau (Toa or Chief's)",
+      "location": "Oʻahu",
       "photo": "explore/media/hawaii/fire-knife-luau.jpg",
-      "photoAlt": "Samoan fire-knife warrior spinning twin blazing fire-knives at a Hawaiian night luau",
+      "photoAlt": "Samoan fire-knife warrior spinning twin blazing knives at night",
       "verdict": "Non-Negotiable #1",
-      "summary": "Live Polynesian drumming, traditional imu feast, and roaring Samoan siva afi fire-knife warriors spinning blazing blades under the palms — pure Lilo & Stitch magic.",
-      "redditTip": "Skip corporate hotel buffets AND remember Maui's Old Lahaina Luau has NO fire-knife! On Oʻahu, pick Chief's Luau for maximum fire-knife energy, Toa Luau for Waimea Falls + family-owned authenticity + fire finale, or Experience Nutridge for an ultra-intimate 50-guest sunset estate.",
-      "cost": "$145–$240/pp"
+      "summary": "Polynesian drumming, imu feast, and blazing Samoan fire-knife warriors under the palms.",
+      "redditTip": "Skip Old Lahaina (no fire-knife); pick Toa for authenticity or Chief's for max energy.",
+      "cost": "$140–$235/pp"
     },
     {
       "id": "manta-night-snorkel",
       "category": "Ocean & Wildlife",
-      "title": "Manta Ray Night Snorkel by Outrigger Canoe",
+      "title": "Manta Ray Night Snorkel",
       "location": "Kona, Big Island",
       "photo": "explore/media/hawaii/manta-rays.jpg",
-      "photoAlt": "Giant manta ray swimming gracefully through clear ocean water alongside tropical reef fish",
+      "photoAlt": "Giant manta ray gliding gracefully underwater with reef fish",
       "verdict": "Reddit's #1 Overall",
-      "summary": "Slip into dark Kona water holding an illuminated float while 12-foot reef manta rays swoop and barrel-roll inches below your mask to scoop up plankton.",
-      "redditTip": "Book direct with Anelakai Adventures (silent 6-person traditional outrigger canoe, no engine fumes) or Manta Ray Advocates (walk-in shore entry from Mauna Kea Resort for zero seasickness). Schedule it on Night 1 or 2 so you have a weather buffer.",
+      "summary": "Float after dark holding a light board while 12-ft manta rays swoop beneath you.",
+      "redditTip": "Book Anelakai's 6-person canoe on Night 1 so you have a weather backup.",
       "cost": "$140–$175/pp"
     },
     {
       "id": "kilauea-volcano-dusk",
       "category": "Volcanoes & Cliffs",
-      "title": "Hawaiʻi Volcanoes NP & Kīlauea Crater at Dusk",
+      "title": "Kīlauea Volcano Crater at Dusk",
       "location": "Volcano, Big Island",
       "photo": "explore/media/hawaii/big-island-volcano.jpg",
-      "photoAlt": "Molten glowing red lava erupting inside Halemaumau crater at night",
-      "verdict": "2027 Newly Reopened",
-      "summary": "Hike across the solidified lava lake of Kīlauea Iki Crater, walk through Nāhuku Lava Tube, drive Chain of Craters Road to Hōlei Sea Arch, and return to Uēkahuna Overlook at dusk for glowing summit activity.",
-      "redditTip": "Major 2027 bonus: the newly rebuilt Kīlauea Visitor Center and 5,000-sq-ft Hālau Lehuaʻula cultural pavilion reopened in Dec 2026! Check USGS HVO eruption updates the week of arrival — if Halemaʻumaʻu is fountaining, go after 8 PM to dodge sunset parking jams.",
-      "cost": "$30/car (7-day pass)"
+      "photoAlt": "Glowing molten lava erupting inside Halemaumau crater at night",
+      "verdict": "2027 Reopened",
+      "summary": "Walk Kīlauea Iki's lava lake floor, explore lava tubes, and watch dusk crater glow.",
+      "redditTip": "Newly rebuilt Visitor Center reopened Dec 2026; check USGS alerts and visit after sunset.",
+      "cost": "$30/car"
     },
     {
       "id": "napali-coast-raft",
       "category": "Volcanoes & Cliffs",
-      "title": "Nā Pali Coast Zodiac Raft or Doors-Off Helicopter",
+      "title": "Nā Pali Coast Raft or Heli",
       "location": "Kauaʻi",
       "photo": "explore/media/hawaii/kauai-napali.jpg",
-      "photoAlt": "Towering razor-sharp green sea cliffs of Kauai's Na Pali Coast meeting blue waves",
+      "photoAlt": "Towering razor-sharp green sea cliffs of Kauai's Na Pali Coast",
       "verdict": "Jaw-Dropping Icon",
-      "summary": "Experience 3,000-foot fluted emerald sea cliffs that cannot be reached by road — either skimming into sea caves at water level by raft or flying doors-off over hidden Jurassic waterfalls.",
-      "redditTip": "Only rafts can duck inside the sea caves (May–Oct calm seas); big catamarans are smoother if prone to seasickness. Visiting in winter? Skip the rough ocean chop and book a morning doors-off helicopter instead.",
+      "summary": "Experience roadless 3,000-ft emerald cliffs by sea-cave Zodiac raft or doors-off helicopter.",
+      "redditTip": "Rafts enter sea caves May–Oct; book a morning helicopter during rough winter swells.",
       "cost": "$200–$420/pp"
     },
     {
       "id": "kualoa-utv-raptor",
       "category": "Volcanoes & Cliffs",
-      "title": "Kualoa Ranch UTV Raptor Off-Road Tour",
+      "title": "Kualoa Ranch UTV Raptor",
       "location": "Windward Oʻahu",
       "photo": "explore/media/hawaii/kualoa-valley.jpg",
-      "photoAlt": "Dramatic emerald Koolau mountain ridges rising above Kualoa Ranch and turquoise bay",
-      "verdict": "Skip the Bus Tour",
-      "summary": "Pilot a rugged UTV through muddy creeks and dusty trails across Kaʻaʻawa ('Jurassic') Valley with 360-degree views of towering Koʻolau cliffs and iconic film locations.",
-      "redditTip": "Travelers overwhelmingly pick the UTV Raptor over the vintage Movie Sites bus — you see the same Jurassic sets while actually driving off-road. Pair it with nearby Hoʻomaluhia Botanical Garden (closes strictly at 4 PM) and Byodo-In Temple.",
+      "photoAlt": "Emerald Koolau mountain ridges rising above Kualoa Ranch",
+      "verdict": "Skip the Bus",
+      "summary": "Drive your own UTV through muddy Jurassic Park trails beneath towering emerald ridges.",
+      "redditTip": "Way better than the bus tour; wear dark clothes and book 4–6 weeks ahead.",
       "cost": "$145–$160/pp"
-    },
-    {
-      "id": "haleakala-sunset-stars",
-      "category": "Volcanoes & Cliffs",
-      "title": "Haleakalā 10,000-ft Sunset + Milky Way",
-      "location": "Upcountry Maui",
-      "photo": "explore/media/hawaii/maui-hana.jpg",
-      "photoAlt": "Golden sunset silhouette of Haleakala summit observatory floating above a sea of clouds",
-      "verdict": "Beats Sunrise!",
-      "summary": "Stand above the cloud deck atop a dormant 10,023-foot shield volcano as the sky burns orange and purple, then watch the Milky Way ignite overhead.",
-      "redditTip": "Reddit increasingly prefers Sunset over Sunrise: NO 60-day reservation lottery and NO 2:30 AM alarm! Drive up in daylight, hike Sliding Sands Trail at 2:30 PM, and bring real winter layers (temps drop near freezing after dark).",
-      "cost": "$30/car"
     },
     {
       "id": "iolani-bishop-culture",
       "category": "Fire & Culture",
-      "title": "ʻIolani Palace + Bishop Museum + Sunset Hula",
+      "title": "ʻIolani Palace & Sunset Hula",
       "location": "Honolulu, Oʻahu",
       "photo": "explore/media/hawaii/iolani-palace.jpg",
       "photoAlt": "Historic Iolani Palace surrounded by palm trees in downtown Honolulu",
-      "verdict": "Real Hawaiian History",
-      "summary": "Walk the throne room of America's only official royal palace, dive into Polynesian voyaging at Bishop Museum's Hawaiian Hall, and unwind with live sunset hula under a century-old kiawe tree.",
-      "redditTip": "This trio completely crushes the overpriced, alcohol-free Polynesian Cultural Center for adults. Cap the afternoon with a sunset mai tai and live Hawaiian music at Halekulani's House Without a Key.",
-      "cost": "$60/pp combined"
+      "verdict": "Real History",
+      "summary": "Tour America's only royal palace, Bishop Museum, and Waikīkī's live sunset hula.",
+      "redditTip": "Crushes the alcohol-free Polynesian Cultural Center; end with sunset drinks at Halekulani.",
+      "cost": "$60/pp"
     },
     {
       "id": "waimea-canyon-kokee",
       "category": "Hidden Gems",
-      "title": "Waimea Canyon & Kalalau Lookout Drive",
+      "title": "Waimea Canyon & Kalalau Lookout",
       "location": "West Kauaʻi",
       "photo": "explore/media/hawaii/waimea-canyon.jpg",
-      "photoAlt": "Deep red-and-green canyon gorge with a tall waterfall in Waimea Canyon, Kauai",
-      "verdict": "Best Free-ish View",
-      "summary": "Wind straight up the 'Grand Canyon of the Pacific' into misty Kōkeʻe State Park, ending at jaw-dropping ridge viewpoints staring 4,000 feet down into Kalalau Valley and the Pacific.",
-      "redditTip": "Arrive before 10:30 AM before afternoon clouds roll into Kalalau Lookout! If you love ridge hikes, tackle the Awaʻawapuhi Trail (6 mi RT) for mind-blowing knife-edge Nā Pali views without needing a Hāʻena permit.",
-      "cost": "$5/pp + $10 park"
-    },
-    {
-      "id": "humpback-whale-watch",
-      "category": "Ocean & Wildlife",
-      "title": "Winter Humpback Whale Breaching Cruise",
-      "location": "Maui & Kona Coast (Dec)",
-      "photo": "explore/media/hawaii/hawaii-whales.jpg",
-      "photoAlt": "Humpback whale breaching dramatically above bright blue Hawaiian ocean",
-      "verdict": "Dec–Mar Exclusive",
-      "summary": "Watch 40-ton North Pacific humpback whales breach, tail-slap, and sing beneath your boat in Hawaii's warm winter nursery waters.",
-      "redditTip": "Only book Hawaii in December if whales are a priority — official season begins Dec 15 and sightings surge mid-month, especially in Maui's shallow ʻAuʻau Channel. Small raft tours get you at eye level with hydrophones to hear whale song.",
-      "cost": "$75–$115/pp"
+      "photoAlt": "Deep red-and-green canyon gorge with a waterfall in Waimea Canyon",
+      "verdict": "Best Lookout",
+      "summary": "Drive the 'Grand Canyon of the Pacific' up to misty 4,000-ft Kalalau Valley views.",
+      "redditTip": "Arrive before 10:30 AM before afternoon clouds roll over Kalalau Lookout.",
+      "cost": "$15 total"
     },
     {
       "id": "local-poke-crawl",
       "category": "Hidden Gems",
-      "title": "Real Local Ahi Poke Counter & Windward Loop",
+      "title": "Local Ahi Poke Fish Counters",
       "location": "Oʻahu · Kauaʻi · Big Island",
       "photo": "explore/media/hawaii/hawaii-poke.jpg",
-      "photoAlt": "Fresh cubed Hawaiian ahi tuna poke bowl served with avocado, seaweed, and soy sauce",
+      "photoAlt": "Fresh Hawaiian ahi tuna poke bowl with avocado and seaweed",
       "verdict": "Half the Trip!",
-      "summary": "Ditch mainland salad-bar poke and eat fresh-never-frozen Hawaiian-style ahi tossed with crunchy ogo seaweed and roasted inamona (kukui nut) straight from neighborhood fish counters.",
-      "redditTip": "On Oʻahu hit Tamura's Fine Wine & Liquors (hidden back counter), Nico's Pier 38, Ono Seafood, or Off the Hook. On Big Island hit Suisan Fish Market (Hilo) & Da Poke Shack (Kona). On Kauaʻi hit Konohiki Seafoods & Pono Market. Always go before 1:30 PM before the best flavors sell out!",
+      "summary": "Eat fresh-never-frozen Hawaiian ahi poke tossed with limu seaweed from neighborhood fish counters.",
+      "redditTip": "Hit Tamura's, Ono Seafood, Suisan, or Da Poke Shack before 1:30 PM sellout.",
       "cost": "$14–$20/bowl"
+    },
+    {
+      "id": "humpback-whale-watch",
+      "category": "Ocean & Wildlife",
+      "title": "Humpback Whale Breaching Cruise",
+      "location": "Maui & Kona (Dec)",
+      "photo": "explore/media/hawaii/hawaii-whales.jpg",
+      "photoAlt": "Humpback whale breaching above bright blue Hawaiian ocean",
+      "verdict": "Dec Exclusive",
+      "summary": "Watch 40-ton humpback whales breach and sing off Maui and Kona in December.",
+      "redditTip": "Sightings surge in early–mid December; small raft tours include hydrophones for whale song.",
+      "cost": "$75–$115/pp"
+    },
+    {
+      "id": "haleakala-sunset-stars",
+      "category": "Volcanoes & Cliffs",
+      "title": "Haleakalā 10,000-ft Sunset & Stars",
+      "location": "Upcountry Maui",
+      "photo": "explore/media/hawaii/maui-hana.jpg",
+      "photoAlt": "Golden sunset above a sea of clouds at Haleakala summit",
+      "verdict": "Beats Sunrise!",
+      "summary": "Watch sunset above a sea of clouds at 10,000 ft, then stargaze the Milky Way.",
+      "redditTip": "Zero 60-day permit lottery unlike sunrise; pack winter jackets for 35°F summit winds.",
+      "cost": "$30/car"
     }
   ],
   "trapsToSkip": [
     {
-      "trap": "Booking Old Lahaina Luau (Maui) expecting fire-knife dancing",
-      "swap": "Toa Luau, Chief's Luau, Experience Nutridge (Oʻahu), or Feast at Mokapu / Smith Family / Voyagers",
-      "why": "Old Lahaina Luau is revered for pure Hawaiian hula kahiko, which intentionally has ZERO Samoan fire-knife dancing. If you want blazing fire knives, book one of the verified fire-knife shows in Decision 03 (H3)."
+      "trap": "Old Lahaina Luau (expecting fire-knife)",
+      "swap": "Toa Luau or Chief's Luau (Oʻahu)",
+      "why": "Pure Hawaiian hula only — zero Samoan fire-knife dancing."
     },
     {
       "trap": "Polynesian Cultural Center (Oʻahu)",
-      "swap": "ʻIolani Palace + Bishop Museum + Toa or Chief's Fire-Knife Luau",
-      "why": "LDS-owned theme park ('Epcot of the Pacific') that eats an entire day (noon–9 PM), serves zero alcohol, and costs a fortune. Adults get vastly deeper culture and way more fun splitting royal history + a real native-owned fire-knife luau."
+      "swap": "ʻIolani Palace + Toa or Chief's Luau",
+      "why": "Alcohol-free full-day theme park; split real royal history and a native fire-knife show instead."
     },
     {
-      "trap": "Dole Plantation & Waikīkī Chain Restaurants",
-      "swap": "Kapahulu Ave / Kakaʻako / Kalihi local food crawl + Kailua & Hoʻomaluhia Windward loop",
-      "why": "Dole Plantation is a slow tourist train and overpriced gift shop (you can get Dole Whip in Waikīkī in 2 minutes). Driving or Ubering 10 minutes outside Waikīkī cuts food bills in half while tripling flavor."
+      "trap": "Dole Plantation & Waikīkī Chains",
+      "swap": "Kapahulu / Kalihi local poke & malasadas",
+      "why": "Slow tourist train; eating 10 minutes outside Waikīkī halves costs and triples flavor."
     },
     {
-      "trap": "Molokini Crater Cattle-Call Snorkel Boats (Maui)",
-      "swap": "Captain Cook / Kealakekua Bay or Two Step (Big Island) — or Lānaʻi reef on Maui",
-      "why": "Dozens of giant boats pack Molokini Crater simultaneously over stressed coral. Captain Cook on the Big Island delivers far clearer water, healthier reefs, and frequent spinner dolphins."
-    },
-    {
-      "trap": "Cramming 3+ Islands in 9 Days & Checking Suitcases",
-      "swap": "2-Island Open-Jaw + Carry-On Only (1 roller + 1 backpack each)",
-      "why": "Every inter-island hop burns half a day in rental-car and TSA turnover, and since Southwest ended free bags in May 2025, checking 2 bags across a 2-island trip burns $240 in pure airline bag fees."
+      "trap": "3+ Islands in 9 Days & Checked Bags",
+      "swap": "2 Islands Open-Jaw + Carry-On Only",
+      "why": "Each hop eats half a day, and checking 2 bags burns $240 in airline fees."
     }
   ],
   "foodHits": [
     {
-      "dish": "Hawaiian-Style Ahi Poke",
-      "where": "Tamura's · Ono Seafood · Suisan · Da Poke Shack · Konohiki",
-      "note": "Always order 'Hawaiian Style' (limu/ogo seaweed + roasted kukui nut) over hot rice — never mainland mayo-heavy chains."
+      "dish": "Hawaiian Ahi Poke",
+      "where": "Tamura's · Ono Seafood · Suisan · Da Poke Shack",
+      "note": "Order 'Hawaiian Style' (limu seaweed + kukui nut) over hot rice before 1:30 PM."
     },
     {
       "dish": "Hot Malasadas",
       "where": "Leonard's Bakery & Pipeline Bakeshop (Oʻahu)",
-      "note": "Portuguese fried dough rolled in cinnamon sugar or li hing mui, or stuffed fresh with haupia/custard — eat them molten from the paper bag."
+      "note": "Portuguese fried dough rolled in cinnamon sugar or stuffed with fresh custard."
     },
     {
       "dish": "North Shore Garlic Shrimp",
-      "where": "Big Wave Shrimp & Jenny's Shrimp Truck (Oʻahu)",
-      "note": "Skip the 45-minute tourist queue at Giovanni's — locals swear by Big Wave's punchier garlic butter and Jenny's spicy plate."
+      "where": "Big Wave Shrimp & Jenny's (Oʻahu)",
+      "note": "Punchier garlic butter and way shorter lines than Giovanni's."
     },
     {
       "dish": "Snow-Fine Shave Ice",
-      "where": "Waiola Shave Ice (Honolulu) & Ululani's (Maui/Statewide)",
-      "note": "Real melt-on-your-tongue powder ice with real fruit syrups — always add azuki beans, ice cream bottom, and a condensed milk 'snow cap'."
+      "where": "Waiola (Honolulu) & Ululani's (Statewide)",
+      "note": "Real fruit syrups — add ice cream bottom and a condensed-milk snow cap."
     },
     {
-      "dish": "Traditional Hawaiian Feast",
-      "where": "Helena's Hawaiian Food (Kalihi) & Waiahole Poi Factory (Oʻahu)",
-      "note": "James Beard icon Helena's serves legendary pipikaula short ribs, kalua pig, squid luau, and lomi salmon — cash-friendly, unforgettable local flavor."
-    },
-    {
-      "dish": "Upcountry Bakery & Kona Coffee",
-      "where": "T. Komoda Store (Makawao, Maui) · Kona Coffee Farms (Big Island)",
-      "note": "Hit T. Komoda early AM for stick donuts & guava malasadas before sellout, or sip 100% single-estate Kona peaberry overlooking the coffee belt."
+      "dish": "Traditional Hawaiian Plate",
+      "where": "Helena's Hawaiian Food (Oʻahu)",
+      "note": "James Beard icon for pipikaula short ribs, kalua pig, and lomi salmon."
     }
   ],
   "sampleFlow": {
-    "title": "9 All-Out Days (Flexible 2027 Window): Oʻahu (4d) + Big Island (5d) Open-Jaw",
-    "note": "Preview of our #1 high-contrast 9-day, 2-island open-jaw flow for any 2027 window (May, Oct–Nov, or Early–Mid Dec) — swap Days 5–9 seamlessly to Kauaʻi for Nā Pali Cliffs + Waimea Canyon, or Maui for Haleakalā + Whales! Carry-on only = $0 bag fees; Oʻahu rental car only on Days 3–4 saves $250+ in Waikīkī parking.",
+    "title": "9 All-Out Days (Flexible 2027): Oʻahu (4d) + Big Island (5d)",
+    "note": "Default 2-island open-jaw flow — swap Days 5–9 to Kauaʻi for Nā Pali cliffs & Waimea Canyon. Carry-on only; rent an Oʻahu car only on Days 3–4.",
     "days": [
       {
         "day": "Day 1",
-        "title": "Touchdown HNL · Waikīkī Golden Hour & First Poke",
-        "detail": "Land in Honolulu (Saturday nonstop IAD→HNL or 1-stop), Uber to your Waikīkī boutique hotel (skip the airport car!), swim Waikīkī Beach at sunset, and Uber 10 mins to Kapahulu Ave for Ono Seafood ahi poke + hot malasadas at Leonard's Bakery."
+        "title": "Touchdown HNL · Waikīkī Sunset & First Poke",
+        "detail": "Uber to Waikīkī (skip airport car), swim at sunset, and grab Ono Seafood poke + Leonard's malasadas on Kapahulu."
       },
       {
         "day": "Day 2",
-        "title": "Royal Honolulu · ʻIolani Palace, Bishop Museum & Sunset Hula",
-        "detail": "Morning tour of ʻIolani Palace (America's only royal palace) and Bishop Museum's Hawaiian Hall. Lunch at legendary Helena's Hawaiian Food, afternoon shave ice at Waiola, and sunset mai tais with live Hawaiian music & hula at House Without a Key."
+        "title": "Royal Honolulu · ʻIolani Palace & Sunset Hula",
+        "detail": "Tour ʻIolani Palace and Bishop Museum, eat Helena's Hawaiian Food, and catch live sunset hula at Halekulani."
       },
       {
         "day": "Day 3",
-        "title": "Windward Jurassic Adventure · Kualoa UTVs, Kailua & Chief's/Nutridge Fire-Knife",
-        "detail": "Pick up your 2-day Oʻahu car early! Drive the emerald Pali Highway to Hoʻomaluhia Botanical Garden & Byodo-In Temple, then tear through Jurassic Valley on the Kualoa Ranch UTV Raptor tour. Evening option A: Chief's Luau or Experience Nutridge for an explosive fire-knife show!"
+        "title": "Windward Oʻahu · Kualoa UTVs & Chief's Luau",
+        "detail": "Grab your 2-day car, visit Hoʻomaluhia & Byodo-In, drive Kualoa UTV Raptors, or hit Chief's Luau."
       },
       {
         "day": "Day 4",
-        "title": "North Shore Beaches, Garlic Shrimp & Toa Luau Fire-Knife Finale",
-        "detail": "Cruise Oʻahu's North Shore: snorkel Shark's Cove (May–Oct) or watch monster surf at Pipeline/Waimea (Nov–Dec), smash garlic shrimp at Big Wave Shrimp, and spend the afternoon swimming under Waimea Falls before Toa Luau's intimate dinner & Samoan fire-knife finale!"
+        "title": "North Shore · Garlic Shrimp & Toa Fire-Knife Luau",
+        "detail": "Check out Pipeline/Shark's Cove, eat Big Wave garlic shrimp, swim Waimea Falls, and enjoy Toa Luau's fire-knife finale."
       },
       {
         "day": "Day 5",
-        "title": "Morning Hop to Big Island · Kona Coffee & Manta Ray Night Snorkel",
-        "detail": "Drop Oʻahu car, take a quick 45-min cash hop HNL→KOA (~$59–$89/pp, carry-on only!), grab your Big Island car, eat fresh poke at Da Poke Shack, sip Kona coffee, and paddle out after dark with Anelakai Adventures for the mind-blowing Manta Ray Night Snorkel."
+        "title": "Hop to Big Island · Manta Ray Night Snorkel",
+        "detail": "Quick 45-min hop HNL→KOA, eat Da Poke Shack, sip Kona coffee, and paddle out with Anelakai for night manta rays."
       },
       {
         "day": "Day 6",
-        "title": "Captain Cook Coral Reef Snorkel & Historic Hōnaunau",
-        "detail": "Morning small-boat Zodiac snorkel into glassy Kealakekua Bay (Captain Cook Monument) — Hawaii's #1 coral reef with spinner dolphins. Afternoon explore Puʻuhonua o Hōnaunau National Historical Park and shore-snorkel nearby Two Step."
+        "title": "Captain Cook Coral Reef & Hōnaunau",
+        "detail": "Morning boat snorkel at Hawaii's #1 coral reef (Kealakekua Bay), then visit Puʻuhonua o Hōnaunau and Two Step."
       },
       {
         "day": "Day 7",
-        "title": "South Point Cliffs, Black Sand Turtles & Kīlauea Volcano at Dusk",
-        "detail": "Drive south past Ka Lae (South Point sea cliffs) to Punaluʻu Black Sand Beach to spot basking green sea turtles (honu). Check into Volcano village, explore the brand-new Dec 2026 Kīlauea Visitor Center, hike Kīlauea Iki Crater, and watch Halemaʻumaʻu crater glow at dusk!"
+        "title": "Black Sand Turtles & Kīlauea Volcano at Dusk",
+        "detail": "Spot sea turtles at Punaluʻu Black Sand Beach, hike Kīlauea Iki Crater, and watch Halemaʻumaʻu glow at dusk."
       },
       {
         "day": "Day 8",
-        "title": "Lava Tubes, Chain of Craters, Hilo Poke & Waterfall Coast",
-        "detail": "Walk Nāhuku Lava Tube and drive Chain of Craters Road to Hōlei Sea Arch. Drop into lush Hilo for Hawaii's best-value poke bowls at Suisan Fish Market, check out 442-ft Akaka Falls, and drive the epic Saddle Road back across Mauna Kea's flank."
+        "title": "Lava Tubes, Hilo Poke & Akaka Falls",
+        "detail": "Walk Nāhuku Lava Tube, drive Chain of Craters Road, grab Suisan poke in Hilo, and visit 442-ft Akaka Falls."
       },
       {
         "day": "Day 9",
-        "title": "Kohala Beach Finale, Pololū Valley Lookout & Overnight Flight Home",
-        "detail": "Morning scenic drive to North Kohala's dramatic emerald Pololū Valley Lookout, final turquoise swim at Hapuna Beach or Mauna Kea Beach, one last shave ice + sunset dinner in Kona, then board the overnight open-jaw red-eye home (zero backtrack to Oʻahu!)."
+        "title": "Pololū Valley, Hapuna Beach & Overnight Home",
+        "detail": "Admire Pololū Valley Lookout, swim turquoise Hapuna Beach, and fly open-jaw home overnight (zero backtrack to Oʻahu)."
       }
     ]
   },
