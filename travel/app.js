@@ -30,7 +30,7 @@
   var PLANNER_JSON_MAP = {
     japan: 'explore/japan.json?v=4',
     hawaii: 'explore/hawaii.json?v=4',
-    'south-korea': 'explore/korea.json?v=3',
+    'south-korea': 'explore/korea.json?v=4',
     netherlands: 'explore/europe.json?v=3',
     france: 'explore/europe.json?v=3',
     alaska: 'explore/alaska.json?v=3'
