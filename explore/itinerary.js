@@ -2,7 +2,7 @@
   'use strict';
 
   var STORAGE_THEME = 'travel-theme';
-  var ROUTE_MAPS_URL = 'explore/route-maps.json?v=1';
+  var ROUTE_MAPS_URL = 'explore/route-maps.json?v=2';
 
   var ICON_SUN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>';
   var ICON_MOON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>';
@@ -565,11 +565,17 @@
 
     var L = window.L;
     var tilesMeta = (meta && meta.tiles) || {};
-    var lightTileUrl = tilesMeta.light || 'https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png';
-    var darkTileUrl = tilesMeta.dark || 'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png';
-    var tileSubdomains = tilesMeta.subdomains || 'abcd';
-    var tileMaxZoom = tilesMeta.maxZoom || 19;
-    var tileAttribution = tilesMeta.attribution || '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>';
+    var lightTileUrl = tilesMeta.light || 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}';
+    var lightRefUrl = tilesMeta.lightReference != null
+      ? tilesMeta.lightReference
+      : 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}';
+    var darkTileUrl = tilesMeta.dark || 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}';
+    var darkRefUrl = tilesMeta.darkReference != null
+      ? tilesMeta.darkReference
+      : 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}';
+    var tileSubdomains = tilesMeta.subdomains || '';
+    var tileMaxZoom = tilesMeta.maxZoom || 16;
+    var tileAttribution = tilesMeta.attribution || 'Tiles &copy; <a href="https://www.esri.com/">Esri</a> &mdash; Esri, HERE, Garmin, &copy; OpenStreetMap contributors';
 
     var currentTheme = getActiveTheme();
     var center = Array.isArray(routeData.defaultCenter) ? routeData.defaultCenter : [routeData.stops[0].lat, routeData.stops[0].lng];
@@ -579,15 +585,29 @@
     var map = L.map(mapEl, {
       center: center,
       zoom: defaultZoom,
+      maxZoom: tileMaxZoom,
       scrollWheelZoom: false,
       zoomControl: true
     });
 
-    var tileLayer = L.tileLayer(currentTheme === 'dark' ? darkTileUrl : lightTileUrl, {
-      subdomains: tileSubdomains,
+    var baseLayerOpts = {
       maxZoom: tileMaxZoom,
-      attribution: tileAttribution
-    }).addTo(map);
+      attribution: tileAttribution,
+      zIndex: 1
+    };
+    if (tileSubdomains) baseLayerOpts.subdomains = tileSubdomains;
+
+    var tileLayer = L.tileLayer(currentTheme === 'dark' ? darkTileUrl : lightTileUrl, baseLayerOpts).addTo(map);
+
+    var refLayerOpts = {
+      maxZoom: tileMaxZoom,
+      attribution: '',
+      zIndex: 2
+    };
+    if (tileSubdomains) refLayerOpts.subdomains = tileSubdomains;
+
+    var initialRefUrl = currentTheme === 'dark' ? darkRefUrl : lightRefUrl;
+    var refTileLayer = initialRefUrl ? L.tileLayer(initialRefUrl, refLayerOpts).addTo(map) : null;
 
     var stopById = Object.create(null);
     var markersById = Object.create(null);
@@ -745,6 +765,17 @@
       if (nextTheme === currentTheme) return;
       currentTheme = nextTheme;
       tileLayer.setUrl(currentTheme === 'dark' ? darkTileUrl : lightTileUrl);
+      var nextRefUrl = currentTheme === 'dark' ? darkRefUrl : lightRefUrl;
+      if (nextRefUrl) {
+        if (refTileLayer) {
+          refTileLayer.setUrl(nextRefUrl);
+        } else {
+          refTileLayer = L.tileLayer(nextRefUrl, refLayerOpts).addTo(map);
+        }
+      } else if (refTileLayer) {
+        map.removeLayer(refTileLayer);
+        refTileLayer = null;
+      }
       segmentEntries.forEach(function (entry) {
         entry.line.setStyle(getSegmentStyle(entry.seg, isFinalized, currentTheme));
       });
