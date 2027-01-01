@@ -9,7 +9,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
   <title>Austin Move Analysis | Eric Connelly</title>
-  <meta name="description" content="Austin, TX 2-bedroom apartment shortlist, Windsor Stay With Us transfer math vs. non-Windsor move-in specials, rush-hour commutes to Downtown 2nd St, and relative NoVA baseline cost deltas.">
+  <meta name="description" content="Austin, TX 2-bedroom apartment shortlist, Windsor Stay With Us transfer math vs. non-Windsor move-in specials, Google Downtown vs. No-Commute views, and relative NoVA baseline cost deltas.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
@@ -24,8 +24,8 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="move/styles.css?v=1">
-  <script defer src="move/app.js?v=1"></script>
+  <link rel="stylesheet" href="move/styles.css?v=2">
+  <script defer src="move/app.js?v=2"></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -37,11 +37,15 @@
         <span class="brand-sep" aria-hidden="true">/</span>
         <span class="brand-title">Austin Move</span>
       </div>
+      <div class="mode-switch" role="tablist" aria-label="Commute constraint mode">
+        <button type="button" role="tab" class="mode-tab is-active" data-mode-tab="commute" aria-selected="true">Google Downtown (&le;30m)</button>
+        <button type="button" role="tab" class="mode-tab" data-mode-tab="remote" aria-selected="false">No Commute (Remote)</button>
+      </div>
       <nav class="topbar-nav" aria-label="Move guide sections">
         <a href="#shortlist">Shortlist</a>
         <a href="#matrix">Cost Matrix</a>
         <a href="#windsor-all">All Windsor</a>
-        <a href="#playbook">Timing &amp; Strategy</a>
+        <a href="#playbook">Playbook</a>
       </nav>
       <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle color theme" title="Toggle light / dark theme">☾</button>
     </div>
@@ -53,12 +57,17 @@
       <div class="container">
         <p class="hero-eyebrow">NoVA &rarr; Austin, TX &middot; 2BR Search &middot; Updated Jan 1, 2027</p>
         <h1 class="hero-title">Austin Relocation &amp; Apartment Matrix</h1>
-        <p class="hero-subtitle">Comparing Windsor Communities&rsquo; <em>Stay With Us</em> transfer path against non-Windsor 2-bedroom apartments with active move-in specials. Filtered for safety, Arlington-style walkability, quiet WFH space, and &le;30-minute rush-hour commutes to Downtown West 2nd Street. All costs are shown relative to our NoVA monthly baseline.</p>
+        <p class="hero-subtitle" id="hero-subtitle">Comparing Windsor Communities&rsquo; <em>Stay With Us</em> transfer path against non-Windsor 2-bedroom apartments with active move-in specials. Filtered for safety, Arlington-style walkability, quiet WFH space, and &le;30-minute rush-hour commutes to Downtown West 2nd Street. All costs shown relative to our NoVA baseline.</p>
+
+        <div class="mode-banner" role="tablist" aria-label="Switch commute scenario">
+          <button type="button" role="tab" class="pill is-active" data-mode-tab="commute" aria-selected="true">View 1: Google Downtown (&le;30m Rush)</button>
+          <button type="button" role="tab" class="pill" data-mode-tab="remote" aria-selected="false">View 2: No Commute Constraint (Siena Park / Arlington Feel)</button>
+        </div>
 
         <div class="hero-stats">
           <div class="stat-card">
-            <strong class="stat-val">&le;30 min Rush Hour</strong>
-            <span class="stat-label">To Downtown 2nd St (15 min ideal)</span>
+            <strong class="stat-val" id="stat-commute-val">&le;30 min Rush Hour</strong>
+            <span class="stat-label" id="stat-commute-label">To Downtown 2nd St (15 min ideal)</span>
           </div>
           <div class="stat-card">
             <strong class="stat-val">True 2BR / 2BA</strong>
@@ -76,24 +85,26 @@
       </div>
     </section>
 
-    <!-- Ranked Shortlist -->
-    <section id="shortlist" class="section">
+    <!-- ================================================================ -->
+    <!-- PANEL 1: GOOGLE DOWNTOWN (<=30m RUSH HOUR)                       -->
+    <!-- ================================================================ -->
+    <section id="shortlist" class="section" data-mode-panel="commute">
       <div class="container">
         <div class="section-head">
           <div>
-            <p class="section-kicker">Ranked by Lifestyle Fit</p>
+            <p class="section-kicker">View 1 &middot; Google Downtown (&le;30m Rush Hour)</p>
             <h2 class="section-title">Top Shortlist: Windsor Transfer vs. Non-Windsor Specials</h2>
             <p class="section-desc">Live-checked pricing and active move-in promotions from official property portals (Jan 1, 2027). Costs show estimated monthly housing + utilities + internet + driving/tolls relative to our NoVA baseline (pre-income-tax).</p>
           </div>
-          <div class="filter-bar" role="group" aria-label="Filter shortlist">
-            <button type="button" class="pill is-active" data-filter-group="shortlist" data-filter="all" aria-pressed="true">All Top 6</button>
-            <button type="button" class="pill" data-filter-group="shortlist" data-filter="windsor" aria-pressed="false">Windsor Only</button>
-            <button type="button" class="pill" data-filter-group="shortlist" data-filter="non-windsor" aria-pressed="false">Non-Windsor Specials</button>
-            <button type="button" class="pill" data-filter-group="shortlist" data-filter="rush-pass" aria-pressed="false">&le;30m Rush Hour</button>
+          <div class="filter-bar" role="group" aria-label="Filter commute shortlist">
+            <button type="button" class="pill is-active" data-filter-group="shortlist-commute" data-filter="all" aria-pressed="true">All Top 7</button>
+            <button type="button" class="pill" data-filter-group="shortlist-commute" data-filter="windsor" aria-pressed="false">Windsor Only</button>
+            <button type="button" class="pill" data-filter-group="shortlist-commute" data-filter="non-windsor" aria-pressed="false">Non-Windsor Specials</button>
+            <button type="button" class="pill" data-filter-group="shortlist-commute" data-filter="rush-pass" aria-pressed="false">&le;30m Rush Hour</button>
           </div>
         </div>
 
-        <div class="picks-grid">
+        <div class="picks-grid" id="grid-commute">
           <!-- 1. Windsor South Lamar -->
           <article class="pick-card is-featured" data-track="windsor" data-rush="pass">
             <div class="pick-top">
@@ -125,9 +136,9 @@
               <strong>Active Bonus:</strong> $1,500 off first full month (select 15-mo units) + Stay With Us cuts break fee to 1 month &amp; waives ~$400 app/admin fees.
             </div>
             <ul class="pick-notes">
-              <li><strong>Why it&rsquo;s #1:</strong> Only Windsor in Austin that nails safety, 78704 walkability (Uchi, Merit Coffee, Lamar Union, Zilker Park, Lady Bird Lake), a 10-minute commute, and a late-20s/30s downtown tech-couple crowd.</li>
-              <li><strong>WFH check:</strong> No enclosed 1BR+den (open desk alcoves only), so target a true 2BR (B2/B3/B4, 1,078&ndash;1,125 sq ft) on a top floor or courtyard side away from S Lamar traffic.</li>
-              <li><strong>Caveat:</strong> Major grocery stores (H-E-B / Trader Joe&rsquo;s / Whole Foods) are a 5-min drive rather than 1 block away; verify elevator &amp; garage gate upkeep on tour.</li>
+              <li><strong>Siena Park twin:</strong> 2014 5-story wood-frame podium mid-rise (340 units) with rooftop deck, courtyard pool, garage, and 78704 dining/trails.</li>
+              <li><strong>Best live unit:</strong> <strong>Unit 365 (B2, 3rd floor, peaceful courtyard, $2,769 base)</strong> &mdash; split bedrooms, freestanding island, coat closet. Skip 129 (1st-fl pool noise) &amp; note 258 is ADA. None of the 6 units have walk-out balconies (Juliet or none).</li>
+              <li><strong>Grocery gap:</strong> Major grocery stores (H-E-B / Trader Joe&rsquo;s / Whole Foods) are a 5-min drive.</li>
             </ul>
             <div class="pick-foot">
               <span>5 standard 2BRs avail (Now &ndash; Feb 16)</span>
@@ -135,7 +146,48 @@
             </div>
           </article>
 
-          <!-- 2. Rivette Tower -->
+          <!-- 2. Eleven by Windsor -->
+          <article class="pick-card is-featured" data-track="windsor" data-rush="pass">
+            <div class="pick-top">
+              <div>
+                <span class="pick-rank">#2 Windsor Transfer &middot; Real Balconies &amp; Top Floors</span>
+                <h3 class="pick-name">Eleven by Windsor</h3>
+                <p class="pick-addr">811 E 11th St &middot; Central East Austin (78702)</p>
+              </div>
+              <div class="pick-badges">
+                <span class="badge badge-emerald">Windsor Transfer</span>
+                <span class="badge badge-cobalt">10&ndash;18m Rush</span>
+              </div>
+            </div>
+            <div class="pick-metrics">
+              <div>
+                <span class="metric-k">Live 2BR Base</span>
+                <span class="metric-v">$2,871&ndash;$2,993</span>
+              </div>
+              <div>
+                <span class="metric-k">Fixed Fees + Park</span>
+                <span class="metric-v warn">+$187/mo (no Wi-Fi)</span>
+              </div>
+              <div>
+                <span class="metric-k">vs. NoVA Baseline</span>
+                <span class="metric-v warn">Baseline -$10 to +$115</span>
+              </div>
+            </div>
+            <div class="pick-promo">
+              <strong>Live Special Catch:</strong> Current <em>&ldquo;1 Month Free&rdquo;</em> banner applies to <strong>1-bedrooms only</strong> (0 specials on 2BRs). Parking is $75/mo unreserved (2&times; South Lamar) and Wi-Fi is separate &mdash; making 2BRs ~$250&ndash;$350/mo pricier all-in than Windsor South Lamar.
+            </div>
+            <ul class="pick-notes">
+              <li><strong>Honest area verdict:</strong> <strong>Not a dangerous area</strong> &mdash; gentrified E 11th St right by Franklin BBQ, Hillside Farmacy, Paperboy &amp; Waterloo Park, with boutique 257-unit mid-rise feel (closer to Siena Park&rsquo;s scale).</li>
+              <li><strong>What to watch for:</strong> Sits ~1 block east of <strong>I-35</strong> during multi-year Capital Express highway construction, with visible transient foot traffic along the I-35 underpasses. <strong>Only pick an east- or courtyard-facing unit away from I-35.</strong></li>
+              <li><strong>Standout perk vs. South Lamar:</strong> Real walk-out balconies on all 3 available 2BRs (<strong>Unit 435 B1, 4th fl, 1,020 sq ft</strong> has an island + <strong>two balconies</strong>; <strong>Units 306 &amp; 406 B2, 1,160 sq ft</strong> have a balcony off the living room).</li>
+            </ul>
+            <div class="pick-foot">
+              <span>3 two-bedrooms avail (Fl 3&ndash;4, Now &ndash; Jan 25)</span>
+              <a class="pick-link" href="https://www.windsorcommunities.com/properties/eleven-by-windsor/" target="_blank" rel="noopener noreferrer">Official site &nearr;</a>
+            </div>
+          </article>
+
+          <!-- 3. Rivette Tower -->
           <article class="pick-card is-featured" data-track="non-windsor" data-rush="pass">
             <div class="pick-top">
               <div>
@@ -163,12 +215,12 @@
               </div>
             </div>
             <div class="pick-promo">
-              <strong>Active Bonus:</strong> 4 weeks FREE base rent (~$2,645&ndash;$3,055 value) &mdash; directly cancels out the extra 1-month buyout gap vs. a Windsor transfer. Includes a <strong>2BR + Dedicated Office</strong> floor plan (#1429B, 1,270 sq ft).
+              <strong>Active Bonus:</strong> 4 weeks FREE base rent (~$2,645&ndash;$3,055 value) &mdash; directly cancels out the extra 1-month buyout gap vs. a Windsor transfer. Includes a <strong>2BR + Dedicated Office</strong> unit (#1429B, 1,270 sq ft).
             </div>
             <ul class="pick-notes">
-              <li><strong>Why we&rsquo;d love it:</strong> Mueller is Austin&rsquo;s closest match to Arlington&rsquo;s safe, clean, walkable grid &mdash; walk directly to the flagship Mueller H-E-B (with Main Streat Food Hall), Alamo Drafthouse, L&rsquo;Oca d&rsquo;Oro, Mueller Lake Park, and Sunday Farmers Market.</li>
+              <li><strong>True Arlington / Siena Park replacement:</strong> Ultra-safe master-planned grid where you walk directly to the flagship <strong>Mueller H-E-B</strong> (with Main Streat Food Hall), Alamo Drafthouse, L&rsquo;Oca d&rsquo;Oro, Mueller Lake Park, and Sunday Farmers Market.</li>
               <li><strong>Commute:</strong> 20&ndash;30 min rush hour (12&ndash;15 min off-peak on West Coast hours) via East Austin streets or I-35.</li>
-              <li><strong>Caveat:</strong> Greystar-managed with $70/mo mandatory internet included in the $116 fee bundle; avoid units facing loading docks or Berkman trash pickup.</li>
+              <li><strong>Caveat:</strong> Greystar-managed with $70/mo mandatory internet inside the $116 bundle; avoid units facing loading docks or Berkman trash pickup.</li>
             </ul>
             <div class="pick-foot">
               <span>4 market-rate 2BRs avail (Jan 3+)</span>
@@ -176,7 +228,7 @@
             </div>
           </article>
 
-          <!-- 3. MAA South Lamar (Phase 2) -->
+          <!-- 4. MAA South Lamar (Phase 2) -->
           <article class="pick-card" data-track="non-windsor" data-rush="pass">
             <div class="pick-top">
               <div>
@@ -204,7 +256,7 @@
               </div>
             </div>
             <div class="pick-promo">
-              <strong>Active Bonus:</strong> Up to 4 weeks FREE base rent (~$1,840&ndash;$2,465 value) + dramatically lower fixed fees ($40 vs. $188 at Windsor South Lamar) &mdash; beats Windsor South Lamar by $4,000&ndash;$8,000+ in Year 1 even after a full 2-month buyout.
+              <strong>Active Bonus:</strong> Up to 4 weeks FREE base rent (~$1,840&ndash;$2,465 value) + tiny fixed fees ($40 vs. $188 at Windsor South Lamar) &mdash; beats Windsor South Lamar by $4,000&ndash;$8,000+ in Year 1 even after a full 2-month buyout.
             </div>
             <ul class="pick-notes">
               <li><strong>Location &amp; Commute:</strong> Identical 10&ndash;15 min rush-hour commute to Google Downtown and prime South Lamar walkability (right next to Alamo Drafthouse / Lamar Union).</li>
@@ -216,7 +268,7 @@
             </div>
           </article>
 
-          <!-- 4. SYNC at Mueller -->
+          <!-- 5. SYNC at Mueller -->
           <article class="pick-card" data-track="non-windsor" data-rush="pass">
             <div class="pick-top">
               <div>
@@ -244,7 +296,7 @@
               </div>
             </div>
             <div class="pick-promo">
-              <strong>Special Status:</strong> No public promo posted right now &mdash; ask leasing for unadvertised look-and-lease credits. Still undercuts Rivette Tower &amp; Windsor South Lamar by ~$250&ndash;$450/mo on entry 2BRs.
+              <strong>Special Status:</strong> No public promo posted right now &mdash; ask leasing for unadvertised look-and-lease credits. Still undercuts Rivette Tower &amp; Windsor South Lamar on entry 2BRs.
             </div>
             <ul class="pick-notes">
               <li><strong>Why it fits:</strong> Ultra-safe, walkable heart of Mueller (steps to H-E-B, Mueller Lake Park, and Aldrich St restaurants) with well-reviewed, responsive maintenance.</li>
@@ -256,7 +308,7 @@
             </div>
           </article>
 
-          <!-- 5. Fifteen15 South Lamar -->
+          <!-- 6. Fifteen15 South Lamar -->
           <article class="pick-card" data-track="non-windsor" data-rush="pass">
             <div class="pick-top">
               <div>
@@ -288,7 +340,7 @@
             </div>
             <ul class="pick-notes">
               <li><strong>Why it&rsquo;s #4:</strong> Directly across from MAA South Lamar with prime Zilker/SoLa walkability and a 10-minute rush-hour drive to Downtown 2nd St.</li>
-              <li><strong>Caveat:</strong> Rougher resident reviews on management communication, gate malfunctions, and strict towing &mdash; tour alongside Windsor South Lamar &amp; MAA Phase 2 to compare in person.</li>
+              <li><strong>Caveat:</strong> Rougher resident reviews on management communication, gate malfunctions, and strict towing &mdash; tour alongside Windsor South Lamar &amp; MAA Phase 2 to compare.</li>
             </ul>
             <div class="pick-foot">
               <span>6 two-bedrooms avail (1,064&ndash;1,139 sq ft)</span>
@@ -296,7 +348,7 @@
             </div>
           </article>
 
-          <!-- 6. Windsor Burnet -->
+          <!-- 7. Windsor Burnet -->
           <article class="pick-card" data-track="windsor" data-rush="fail">
             <div class="pick-top">
               <div>
@@ -328,7 +380,7 @@
             </div>
             <ul class="pick-notes">
               <li><strong>Why it&rsquo;s on the board:</strong> Massive monthly savings (~$800+/mo cheaper than Windsor South Lamar) inside Windsor&rsquo;s transfer network.</li>
-              <li><strong>Why it misses the core lifestyle bar:</strong> Fails peak rush hour (35&ndash;55+ min on MoPac; only 15&ndash;20 min strictly off-peak), skews younger/North-Austin-campus single crowd, and crossing Burnet Rd to The Domain feels like an outdoor mall rather than a walkable neighborhood.</li>
+              <li><strong>Commute tradeoff:</strong> Fails peak downtown rush hour (35&ndash;55+ min via MoPac; 15&ndash;20m off-peak) and feels more like an outdoor-mall perimeter than an Arlington neighborhood.</li>
             </ul>
             <div class="pick-foot">
               <span>7 two-bedrooms avail (1,090&ndash;1,197 sq ft)</span>
@@ -339,6 +391,309 @@
 
         <div class="callout">
           <strong>Evaluated &amp; Ruled Out (Non-Windsor Sweep):</strong> <strong>Coldwater</strong> (1717 Toomey Rd, Zilker &mdash; great thick walls &amp; 4 wks free, but 2BRs are $3,576&ndash;$3,676 base), <strong>AMLI Branch Park</strong> (Mueller &mdash; $3,192&ndash;$3,840 base, no public special), <strong>Townhollow</strong> (Zilker &mdash; 0 two-bedrooms available + train/thin-wall complaints), and <strong>Windsor Commons</strong> (Mueller &mdash; managed by Greystar, not Windsor Communities).
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- PANEL 2: NO COMMUTE CONSTRAINT (PURE SIENA PARK / ARLINGTON)     -->
+    <!-- ================================================================ -->
+    <section class="section" data-mode-panel="remote" hidden>
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">View 2 &middot; Google Office Constraint Removed</p>
+            <h2 class="section-title">Best Siena Park &amp; Arlington-Style 2BRs Anywhere in Austin</h2>
+            <p class="section-desc">Without a downtown rush-hour cap, <strong>Mueller</strong> jumps to #1 overall (walk directly to H-E-B, just like Giant across from Siena Park), and <strong>Central Burnet / Allandale</strong> plus <strong>inside Domain Northside</strong> open up as strong contenders.</p>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter remote shortlist">
+            <button type="button" class="pill is-active" data-filter-group="shortlist-remote" data-filter="all" aria-pressed="true">All Top 7</button>
+            <button type="button" class="pill" data-filter-group="shortlist-remote" data-filter="grocery-walk" aria-pressed="false">Walk to Grocery</button>
+            <button type="button" class="pill" data-filter-group="shortlist-remote" data-filter="windsor" aria-pressed="false">Windsor Only</button>
+            <button type="button" class="pill" data-filter-group="shortlist-remote" data-filter="non-windsor" aria-pressed="false">Non-Windsor</button>
+          </div>
+        </div>
+
+        <div class="picks-grid" id="grid-remote">
+          <!-- R1. Rivette Tower -->
+          <article class="pick-card is-featured" data-track="non-windsor" data-grocery="walk">
+            <div class="pick-top">
+              <div>
+                <span class="pick-rank">#1 Remote Pick &middot; Closest Match to Siena Park + Arlington</span>
+                <h3 class="pick-name">Rivette Tower</h3>
+                <p class="pick-addr">3901 Berkman Dr &middot; Mueller (78723)</p>
+              </div>
+              <div class="pick-badges">
+                <span class="badge badge-emerald">Walk to H-E-B</span>
+                <span class="badge badge-cobalt">4 Wks Free</span>
+              </div>
+            </div>
+            <div class="pick-metrics">
+              <div>
+                <span class="metric-k">Live 2BR Base</span>
+                <span class="metric-v">$2,865&ndash;$3,310</span>
+              </div>
+              <div>
+                <span class="metric-k">Fixed Fees + Park</span>
+                <span class="metric-v">+$116/mo ($0 park)</span>
+              </div>
+              <div>
+                <span class="metric-k">vs. NoVA Baseline</span>
+                <span class="metric-v good">Baseline -$340 to +$85</span>
+              </div>
+            </div>
+            <div class="pick-promo">
+              <strong>Why it jumps to #1 with no commute:</strong> Eliminating the downtown I-35 commute removes Mueller&rsquo;s only flaw. Newer podium mid-rise, <strong>4 weeks FREE</strong>, a live <strong>2BR + Office</strong> layout (#1429B), and easy walks to flagship H-E-B, Alamo Drafthouse, Mueller Lake Park, and restaurants.
+            </div>
+            <ul class="pick-notes">
+              <li><strong>Peer crowd:</strong> Highest concentration of married late-20s/30s remote tech couples in a clean, ultra-safe urban-village grid.</li>
+              <li><strong>Tour tip:</strong> Request a unit facing away from loading docks/Berkman trash routes.</li>
+            </ul>
+            <div class="pick-foot">
+              <span>Non-Windsor &middot; 4 market-rate 2BRs avail</span>
+              <a class="pick-link" href="https://rivettemueller.com/floorplans/" target="_blank" rel="noopener noreferrer">Official site &nearr;</a>
+            </div>
+          </article>
+
+          <!-- R2. Windsor South Lamar -->
+          <article class="pick-card is-featured" data-track="windsor" data-grocery="drive">
+            <div class="pick-top">
+              <div>
+                <span class="pick-rank">#2 Remote Pick &middot; #1 Windsor Transfer</span>
+                <h3 class="pick-name">Windsor South Lamar</h3>
+                <p class="pick-addr">809 S Lamar Blvd &middot; Zilker (78704)</p>
+              </div>
+              <div class="pick-badges">
+                <span class="badge badge-emerald">Windsor Transfer</span>
+                <span class="badge badge-neutral">Siena Park Twin</span>
+              </div>
+            </div>
+            <div class="pick-metrics">
+              <div>
+                <span class="metric-k">Live 2BR Base</span>
+                <span class="metric-v">$2,650&ndash;$2,769</span>
+              </div>
+              <div>
+                <span class="metric-k">Fixed Fees + Park</span>
+                <span class="metric-v">+$223/mo (w/ Wi-Fi)</span>
+              </div>
+              <div>
+                <span class="metric-k">vs. NoVA Baseline</span>
+                <span class="metric-v good">Baseline -$135 to -$355</span>
+              </div>
+            </div>
+            <div class="pick-promo">
+              <strong>Why it stays near the top:</strong> Virtually identical 5-story mixed-use podium building style to Siena Park (4 yrs newer), top-tier 78704 dining &amp; Zilker/Barton Springs trails, and 1-month Stay With Us transfer.
+            </div>
+            <ul class="pick-notes">
+              <li><strong>Target unit:</strong> <strong>Unit 365 (B2, 3rd fl, peaceful courtyard)</strong> for quiet West Coast calls.</li>
+              <li><strong>Only edge Mueller has over it:</strong> H-E-B / Trader Joe&rsquo;s are a 5-min drive rather than across the street.</li>
+            </ul>
+            <div class="pick-foot">
+              <span>Windsor &middot; $1,500 off select 2BRs</span>
+              <a class="pick-link" href="https://www.windsorcommunities.com/properties/windsor-south-lamar/" target="_blank" rel="noopener noreferrer">Official site &nearr;</a>
+            </div>
+          </article>
+
+          <!-- R3. Haus 5350 -->
+          <article class="pick-card" data-track="non-windsor" data-grocery="walk">
+            <div class="pick-top">
+              <div>
+                <span class="pick-rank">#3 Remote Pick &middot; Underrated Arlington-Style Corridor</span>
+                <h3 class="pick-name">Haus 5350 <span style="font-size:.82rem;color:var(--sub);font-family:var(--sans);font-weight:500;">(formerly AMLI 5350)</span></h3>
+                <p class="pick-addr">5350 Burnet Rd &middot; Allandale / Rosedale (78756)</p>
+              </div>
+              <div class="pick-badges">
+                <span class="badge badge-emerald">Walk to H-E-B (0.5m)</span>
+                <span class="badge badge-cobalt">Up to 4 Wks Free</span>
+              </div>
+            </div>
+            <div class="pick-metrics">
+              <div>
+                <span class="metric-k">Est. 2BR Base</span>
+                <span class="metric-v">~$2,400+</span>
+              </div>
+              <div>
+                <span class="metric-k">Walk Score</span>
+                <span class="metric-v good">84 (Very Walkable)</span>
+              </div>
+              <div>
+                <span class="metric-k">vs. NoVA Baseline</span>
+                <span class="metric-v good">Baseline -$450 to -$750</span>
+              </div>
+            </div>
+            <div class="pick-promo">
+              <strong>Why it shines with no downtown commute:</strong> Safe, settled Allandale/Rosedale neighborhood packed with married 30s couples, ~0.5 mi walk to H-E-B, and walkable to Burnet Rd&rsquo;s best local food &amp; coffee (Pinthouse, Barley Swine, Bird Bird Biscuit).
+            </div>
+            <ul class="pick-notes">
+              <li><strong>Building feel:</strong> Classic 5-story mixed-use podium mid-rise (4.2&ndash;4.4&starf; reviews) with 25-meter lap pool and responsive maintenance.</li>
+              <li><strong>Watch-out:</strong> Reviews flag thin floors/walls &mdash; insist on a <strong>top-floor unit</strong> and check cell reception on tour.</li>
+            </ul>
+            <div class="pick-foot">
+              <span>Non-Windsor (Greystar) &middot; Verify live 2BRs</span>
+              <span class="muted">Central Burnet / 78756</span>
+            </div>
+          </article>
+
+          <!-- R4. SYNC at Mueller -->
+          <article class="pick-card" data-track="non-windsor" data-grocery="walk">
+            <div class="pick-top">
+              <div>
+                <span class="pick-rank">#4 Remote Pick &middot; Budget Walkable Mueller</span>
+                <h3 class="pick-name">SYNC at Mueller</h3>
+                <p class="pick-addr">4646 Mueller Blvd &middot; Mueller (78723)</p>
+              </div>
+              <div class="pick-badges">
+                <span class="badge badge-emerald">Walk to H-E-B</span>
+                <span class="badge badge-neutral">Live Verified</span>
+              </div>
+            </div>
+            <div class="pick-metrics">
+              <div>
+                <span class="metric-k">Live 2BR Base</span>
+                <span class="metric-v">$2,249&ndash;$2,755</span>
+              </div>
+              <div>
+                <span class="metric-k">Fixed Fees + Park</span>
+                <span class="metric-v">+$222/mo ($0 park)</span>
+              </div>
+              <div>
+                <span class="metric-k">vs. NoVA Baseline</span>
+                <span class="metric-v good">Baseline -$100 to -$605</span>
+              </div>
+            </div>
+            <div class="pick-promo">
+              <strong>Value play in Mueller:</strong> Same ultra-safe walkable Mueller ecosystem (H-E-B, Mueller Lake Park, Aldrich St dining) at a lower entry rent than Rivette Tower, with responsive maintenance.
+            </div>
+            <ul class="pick-notes">
+              <li><strong>Tradeoff:</strong> Older interiors than Rivette Tower and $222/mo fixed fee bundle (includes $70 Wi-Fi).</li>
+            </ul>
+            <div class="pick-foot">
+              <span>Non-Windsor &middot; 6 market-rate 2BRs avail</span>
+              <a class="pick-link" href="https://www.syncatmueller.com/models" target="_blank" rel="noopener noreferrer">Official site &nearr;</a>
+            </div>
+          </article>
+
+          <!-- R5. The Standard at Domain -->
+          <article class="pick-card" data-track="non-windsor" data-grocery="walk">
+            <div class="pick-top">
+              <div>
+                <span class="pick-rank">#5 Remote Pick &middot; Inside-the-Domain Walkability</span>
+                <h3 class="pick-name">The Standard at Domain</h3>
+                <p class="pick-addr">11711 Domain Dr &middot; Domain Northside (78758)</p>
+              </div>
+              <div class="pick-badges">
+                <span class="badge badge-emerald">Walk to Whole Foods</span>
+                <span class="badge badge-cobalt">Up to 6 Wks Free</span>
+              </div>
+            </div>
+            <div class="pick-metrics">
+              <div>
+                <span class="metric-k">Est. 2BR Total</span>
+                <span class="metric-v">~$2,200&ndash;$2,600+</span>
+              </div>
+              <div>
+                <span class="metric-k">Specials</span>
+                <span class="metric-v good">Up to 6 Wks Free</span>
+              </div>
+              <div>
+                <span class="metric-k">vs. NoVA Baseline</span>
+                <span class="metric-v good">Baseline -$600 to -$1,000</span>
+              </div>
+            </div>
+            <div class="pick-promo">
+              <strong>Why it beats Windsor Burnet for walkability:</strong> Sits directly <em>inside</em> The Domain (walk straight to Whole Foods, restaurants, movies, retail without crossing wide Burnet Rd), with big concessions and ~4.0&starf; reviews.
+            </div>
+            <ul class="pick-notes">
+              <li><strong>Vibe check:</strong> Feels more like Ballston Quarter / Tysons mixed-use retail than a quiet residential street; pick an interior courtyard unit to avoid weekend Rock Rose noise.</li>
+            </ul>
+            <div class="pick-foot">
+              <span>Non-Windsor &middot; Domain Northside</span>
+              <span class="muted">True live-work-play core</span>
+            </div>
+          </article>
+
+          <!-- R6. Windsor Burnet -->
+          <article class="pick-card" data-track="windsor" data-grocery="drive">
+            <div class="pick-top">
+              <div>
+                <span class="pick-rank">#6 Remote Pick &middot; Maximum Windsor Transfer Savings</span>
+                <h3 class="pick-name">Windsor Burnet</h3>
+                <p class="pick-addr">10301 Burnet Rd &middot; Domain Edge (78758)</p>
+              </div>
+              <div class="pick-badges">
+                <span class="badge badge-emerald">Windsor Transfer</span>
+                <span class="badge badge-cobalt">$1,000 Off</span>
+              </div>
+            </div>
+            <div class="pick-metrics">
+              <div>
+                <span class="metric-k">Live 2BR Base</span>
+                <span class="metric-v">$1,807&ndash;$1,907</span>
+              </div>
+              <div>
+                <span class="metric-k">Fixed Fees + Park</span>
+                <span class="metric-v">+$154/mo (no Wi-Fi)</span>
+              </div>
+              <div>
+                <span class="metric-k">vs. NoVA Baseline</span>
+                <span class="metric-v good">Baseline -$930 to -$1,095</span>
+              </div>
+            </div>
+            <div class="pick-promo">
+              <strong>Becomes much more viable without MoPac rush hour:</strong> Eliminates its #1 disqualifier while saving ~$800+/mo vs. Windsor South Lamar inside the Windsor transfer network (9- or 15-mo terms save ~$200/mo vs. 12-mo).
+            </div>
+            <ul class="pick-notes">
+              <li><strong>Remaining tradeoff:</strong> Crossing Burnet Rd to reach Whole Foods/Domain isn&rsquo;t as seamless as Mueller or Domain Northside, and crowd skews younger/single.</li>
+            </ul>
+            <div class="pick-foot">
+              <span>Windsor &middot; 7 two-bedrooms avail</span>
+              <a class="pick-link" href="https://www.windsorcommunities.com/properties/windsor-burnet/" target="_blank" rel="noopener noreferrer">Official site &nearr;</a>
+            </div>
+          </article>
+
+          <!-- R7. Eleven by Windsor -->
+          <article class="pick-card" data-track="windsor" data-grocery="drive">
+            <div class="pick-top">
+              <div>
+                <span class="pick-rank">#7 Remote Pick &middot; Boutique East Side + Real Balconies</span>
+                <h3 class="pick-name">Eleven by Windsor</h3>
+                <p class="pick-addr">811 E 11th St &middot; Central East Austin (78702)</p>
+              </div>
+              <div class="pick-badges">
+                <span class="badge badge-emerald">Windsor Transfer</span>
+                <span class="badge badge-neutral">Real Balconies</span>
+              </div>
+            </div>
+            <div class="pick-metrics">
+              <div>
+                <span class="metric-k">Live 2BR Base</span>
+                <span class="metric-v">$2,871&ndash;$2,993</span>
+              </div>
+              <div>
+                <span class="metric-k">Fixed Fees + Park</span>
+                <span class="metric-v warn">+$187/mo (no Wi-Fi)</span>
+              </div>
+              <div>
+                <span class="metric-k">vs. NoVA Baseline</span>
+                <span class="metric-v warn">Baseline -$10 to +$115</span>
+              </div>
+            </div>
+            <div class="pick-promo">
+              <strong>Best if you love East Austin dining &amp; want a real balcony:</strong> Boutique 257-unit mid-rise with 4th-floor split 2BRs and walk-out balconies, though without needing a downtown commute you pay a location premium vs. Mueller or Burnet.
+            </div>
+            <ul class="pick-notes">
+              <li><strong>Unit filter:</strong> Insist on east- or courtyard-facing units away from I-35 construction/traffic; no 2BR special currently active.</li>
+            </ul>
+            <div class="pick-foot">
+              <span>Windsor &middot; 3 two-bedrooms avail (Fl 3&ndash;4)</span>
+              <a class="pick-link" href="https://www.windsorcommunities.com/properties/eleven-by-windsor/" target="_blank" rel="noopener noreferrer">Official site &nearr;</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="callout">
+          <strong>Two Remote Wildcards Worth Knowing:</strong> <strong>Residences at The Triangle</strong> (Hyde Park &mdash; 6 weeks free, 2BRs ~$1,650&ndash;$2,100+, Sprouts &amp; restaurants literally downstairs + Central Market nearby, though verify garage gate/maintenance upkeep) and <strong>Windsor Oak Hill / Rialto Hill</strong> (SW Austin &mdash; ultra-quiet, ultra-safe Hill Country WFH at <code>Baseline -$740 to -$1,240/mo</code> if you ever trade walkability for maximum peace &amp; savings).
         </div>
       </div>
     </section>
@@ -381,7 +736,16 @@
                 <td>$2,650&ndash;$2,769<span class="td-sub">+$188 fees (incl. Wi-Fi) +$35 park</span></td>
                 <td>$1,500 off 1st mo<span class="td-sub">+ 1-mo transfer fee</span></td>
                 <td class="delta-good">Baseline -$135 to -$355<span class="td-sub">Net of bonus; pre-tax</span></td>
-                <td>#1 Overall &mdash; right crowd, safe, walkable</td>
+                <td>#1 Downtown &mdash; Siena Park twin, right crowd</td>
+              </tr>
+              <tr data-track="windsor" data-rush="pass">
+                <td><strong>Eleven by Windsor</strong><span class="td-sub">East Austin (78702) &middot; Live</span></td>
+                <td><span class="badge badge-emerald">Windsor</span></td>
+                <td><strong>10&ndash;18 min</strong></td>
+                <td>$2,871&ndash;$2,993<span class="td-sub">+$112 fees +$75 park (no Wi-Fi)</span></td>
+                <td>None on 2BRs<span class="td-sub">1 mo free is 1BR only; +1-mo transfer</span></td>
+                <td class="delta-warn">Baseline -$10 to +$115<span class="td-sub">~$250&ndash;$350 pricier than S Lamar</span></td>
+                <td>Real balconies, boutique 257-unit; avoid I-35 side</td>
               </tr>
               <tr data-track="non-windsor" data-rush="pass">
                 <td><strong>Rivette Tower</strong><span class="td-sub">Mueller (78723) &middot; Live</span></td>
@@ -390,7 +754,7 @@
                 <td>$2,865&ndash;$3,310<span class="td-sub">+$116 fees (incl. Wi-Fi) +$0 park</span></td>
                 <td><strong>4 weeks FREE</strong><span class="td-sub">~$2,645&ndash;$3,055 value</span></td>
                 <td class="delta-good">Baseline -$340 to +$85<span class="td-sub">Net of 4 wks free</span></td>
-                <td>#1 Non-Windsor &mdash; best Arlington-like neighborhood</td>
+                <td>#1 Remote &amp; Non-Windsor &mdash; walk to H-E-B</td>
               </tr>
               <tr data-track="non-windsor" data-rush="pass">
                 <td><strong>MAA South Lamar (Phase 2)</strong><span class="td-sub">Zilker (78704) &middot; Live</span></td>
@@ -400,6 +764,15 @@
                 <td><strong>Up to 4 wks FREE</strong><span class="td-sub">~$1,840&ndash;$2,465 value</span></td>
                 <td class="delta-good">Baseline -$540 to -$1,160<span class="td-sub">Net of 4 wks free</span></td>
                 <td>Best pure value in 78704 (Phase 2 only)</td>
+              </tr>
+              <tr data-track="non-windsor" data-rush="fail">
+                <td><strong>Haus 5350 (fka AMLI 5350)</strong><span class="td-sub">Allandale / Burnet (78756) &middot; Est.</span></td>
+                <td><span class="badge badge-cobalt">Non-Windsor</span></td>
+                <td><span class="delta-warn">25&ndash;40 min</span><span class="td-sub">15m off-peak</span></td>
+                <td>~$2,400+<span class="td-sub">Greystar fee bundle</span></td>
+                <td><strong>Up to 4 wks FREE</strong></td>
+                <td class="delta-good">Baseline -$450 to -$750</td>
+                <td>Walk Score 84, walk to H-E-B; get top floor</td>
               </tr>
               <tr data-track="non-windsor" data-rush="pass">
                 <td><strong>SYNC at Mueller</strong><span class="td-sub">Mueller (78723) &middot; Live</span></td>
@@ -419,14 +792,14 @@
                 <td class="delta-good">Baseline -$320 to -$620<span class="td-sub">Net of 1 mo free</span></td>
                 <td>Prime 78704 location; mixed mgmt reviews</td>
               </tr>
-              <tr data-track="windsor" data-rush="pass">
-                <td><strong>Eleven by Windsor</strong><span class="td-sub">East Austin (78702) &middot; Est.</span></td>
-                <td><span class="badge badge-emerald">Windsor</span></td>
-                <td><strong>10&ndash;18 min</strong></td>
-                <td>~$2,100&ndash;$2,800+<span class="td-sub">Est. ~$190 fees/park</span></td>
-                <td>Varies + 1-mo transfer</td>
-                <td class="delta-good">Baseline -$175 to -$775</td>
-                <td>Walkable East Side; grittier I-35 edge</td>
+              <tr data-track="non-windsor" data-rush="fail">
+                <td><strong>The Standard at Domain</strong><span class="td-sub">Domain Northside (78758) &middot; Est.</span></td>
+                <td><span class="badge badge-cobalt">Non-Windsor</span></td>
+                <td><span class="delta-warn">35&ndash;55+ min</span><span class="td-sub">18m off-peak</span></td>
+                <td>~$2,200&ndash;$2,600+<span class="td-sub">Est. total w/ fees</span></td>
+                <td><strong>Up to 6 wks FREE</strong></td>
+                <td class="delta-good">Baseline -$600 to -$1,000</td>
+                <td>Inside Domain (walk to Whole Foods); lively</td>
               </tr>
               <tr data-track="windsor" data-rush="fail">
                 <td><strong>Windsor Burnet</strong><span class="td-sub">Domain Edge (78758) &middot; Live</span></td>
@@ -435,7 +808,7 @@
                 <td>$1,807&ndash;$1,907<span class="td-sub">+$134 fees +$20 park</span></td>
                 <td>$1,000 off 1st mo<span class="td-sub">+ 1-mo transfer fee</span></td>
                 <td class="delta-good">Baseline -$930 to -$1,095<span class="td-sub">Net of bonus</span></td>
-                <td>Big savings; wrong crowd/mall vibe &amp; MoPac</td>
+                <td>Max Windsor savings (works best if remote)</td>
               </tr>
               <tr data-track="windsor" data-rush="fail">
                 <td><strong>Windsor Oak Hill / Rialto Hill</strong><span class="td-sub">SW Austin (78735) &middot; Est.</span></td>
@@ -477,7 +850,7 @@
           <div>
             <p class="section-kicker">Complete Portfolio Sweep</p>
             <h2 class="section-title">All 12 Windsor Austin Properties Audited</h2>
-            <p class="section-desc">Every Windsor Communities site in Austin evaluated against the &le;30-minute rush-hour commute, 2BR pricing, safety, and walkability filters.</p>
+            <p class="section-desc">Every Windsor Communities site in Austin evaluated against rush-hour commute, 2BR pricing, safety, and walkability.</p>
           </div>
         </div>
 
@@ -485,15 +858,15 @@
           <div class="info-card">
             <h3>Passes &le;30m Rush Hour (3)</h3>
             <ul>
-              <li><strong>Windsor South Lamar (78704):</strong> Clear #1 fit &mdash; 10&ndash;15m rush, safe, walkable, right crowd.</li>
-              <li><strong>Eleven by Windsor (78702):</strong> 10&ndash;18m rush, walkable East Austin, grittier I-35 edge.</li>
+              <li><strong>Windsor South Lamar (78704):</strong> #1 overall &mdash; 10&ndash;15m rush, safe, walkable, best value of central Windsors.</li>
+              <li><strong>Eleven by Windsor (78702):</strong> 10&ndash;18m rush, real balconies, boutique 257 units; ~$250&ndash;$350/mo pricier all-in + next to I-35.</li>
               <li><strong>Windsor on the Lake (78701):</strong> 10&ndash;15m rush, high-rise prices + Rainey bar strip.</li>
             </ul>
           </div>
           <div class="info-card">
             <h3>Borderline / Fails Peak Rush (4)</h3>
             <ul>
-              <li><strong>Windsor Burnet (78758):</strong> 35&ndash;55+m rush via MoPac; cheap, Domain edge.</li>
+              <li><strong>Windsor Burnet (78758):</strong> 35&ndash;55+m rush via MoPac; great budget transfer if fully remote.</li>
               <li><strong>Windsor Oak Hill &amp; Rialto Hill (78735):</strong> 30&ndash;50m rush (new Oak Hill Pkwy flyovers help); ultra-safe, zero walkability.</li>
               <li><strong>Windsor South Congress (78745):</strong> 25&ndash;45m rush; 7 mi south of trendy SoCo.</li>
             </ul>
@@ -516,13 +889,41 @@
         <div class="section-head">
           <div>
             <p class="section-kicker">Execution Playbook</p>
-            <h2 class="section-title">Transfer Math, Seasonality &amp; Tour Checklist</h2>
-            <p class="section-desc">How to minimize lease-break costs and time the Austin market without overpaying on base rent.</p>
+            <h2 class="section-title">Building Comparisons, Transfer Math &amp; Tour Checklist</h2>
+            <p class="section-desc">How the buildings themselves compare to Siena Park, how to time the market, and unit-level notes.</p>
           </div>
         </div>
 
         <div class="drawer-stack">
           <details class="drawer" open>
+            <summary>
+              <div>
+                <span>Building Structure Benchmark: Siena Park (Arlington) vs. Windsor South Lamar vs. Eleven by Windsor</span>
+                <span class="drawer-sub">Year built, podium wood-frame acoustics, unit density, and grocery integration</span>
+              </div>
+            </summary>
+            <div class="drawer-body">
+              <p><strong>Siena Park (Arlington):</strong> 2010, 6 stories, <strong>188 units</strong>, wood-frame residential over concrete underground garage, ground-floor retail + Giant directly across the street.</p>
+              <p><strong>Windsor South Lamar:</strong> 2014, 5 stories, <strong>340 units</strong> (~1.8&times; bigger than Siena Park), same wood-frame-over-podium-garage structure, rooftop terrace + courtyard pool. Familiar daily feel, just higher elevator/gate wear and groceries are a 5-min drive.</p>
+              <p><strong>Eleven by Windsor:</strong> 2013, 4 residential stories over P1 garage, <strong>257 units</strong> (closer to Siena Park&rsquo;s boutique density), real walk-out balconies on all available 2BRs, 4th-floor sky terrace. Tradeoff: ~1 block from I-35 construction and no full supermarket right downstairs.</p>
+              <p><strong>Mueller (Rivette Tower / SYNC):</strong> Closest match to Siena Park&rsquo;s <em>neighborhood</em> &mdash; newer podium mid-rises where the flagship Mueller H-E-B replaces Giant across the street.</p>
+            </div>
+          </details>
+
+          <details class="drawer">
+            <summary>
+              <div>
+                <span>Windsor South Lamar &amp; Eleven by Windsor Unit-Level Notes (Jan 1, 2027)</span>
+                <span class="drawer-sub">Exact floor plans compared for quiet West Coast WFH</span>
+              </div>
+            </summary>
+            <div class="drawer-body">
+              <p><strong>Windsor South Lamar:</strong> <strong>Unit 365 (B2, 3rd fl, courtyard, 1,080 sq ft, $2,769 base)</strong> is the #1 pick &mdash; quiet courtyard + split bedrooms + kitchen island + coat closet (Juliet balcony). <strong>Unit 368 (B3, 3rd fl, $2,752)</strong> adds a walk-in shower &amp; larger primary bed but has a narrower living room. <strong>Unit 164 (B4, 1st fl, $2,650)</strong> has the biggest living room (17&prime;4&Prime;&times;19&prime;1&Prime;) but 1st-floor noise risk. Watch-outs: <strong>258</strong> is ADA Accessible; <strong>129</strong> is 1st-floor facing the pool; <strong>238 (B10, 1,513 sq ft, $3,419 base)</strong> has a built-in desk &amp; full laundry room but jumps +$650&ndash;$770/mo.</p>
+              <p><strong>Eleven by Windsor:</strong> <strong>Unit 435 (B1, 4th fl, 1,020 sq ft, $2,871 base / $2,983 Clear Price)</strong> has split bedrooms, kitchen island, walk-in shower + tub, and <strong>two real balconies</strong>. <strong>Units 306 &amp; 406 (B2, Fl 3&ndash;4, 1,160 sq ft, $2,963&ndash;$2,993 base)</strong> have a real balcony off the living room &amp; peninsula kitchen. Verify unit faces away from I-35 before signing.</p>
+            </div>
+          </details>
+
+          <details class="drawer">
             <summary>
               <div>
                 <span>Windsor &ldquo;Stay With Us&rdquo; Transfer vs. Non-Windsor Break-Even Rule</span>
@@ -531,35 +932,22 @@
             </summary>
             <div class="drawer-body">
               <p><strong>Standard Buy-Out vs. Windsor Transfer:</strong> Standard early lease buyout is <strong>2 months&rsquo; rent</strong> (60 days&rsquo; notice). Under Windsor&rsquo;s corporate <em>Stay With Us</em> coast-to-coast program (for standard NAA leases), transferring to another Windsor property typically cuts the fee to <strong>1 month&rsquo;s rent</strong>, waives/credits destination app &amp; admin fees (~$400), and may reduce notice to 30 days (subject to written confirmation &amp; any 6-month residency rule).</p>
-              <p><strong>The Break-Even Math:</strong> Saving 1 month&rsquo;s rent only wins if the Windsor Austin unit isn&rsquo;t &gt;~$200/mo pricier than an equivalent non-Windsor unit. Non-Windsor buildings offering <strong>4+ weeks free</strong> (like <strong>Rivette Tower</strong> or <strong>MAA South Lamar Phase 2</strong>) wipe out that 1-month fee gap immediately.</p>
-              <p><strong>State Tax Payback:</strong> Switching from Virginia (5.75% state income tax) to Texas (0%) plus cutting commute/utility spend pays back a 1-month transfer fee in <strong>~1.5&ndash;2.5 months</strong> &mdash; and even pays back a full 2-month buyout in <strong>~3&ndash;5 months</strong>. Waiting out the full lease until fall actually loses money relative to moving in late winter/early spring.</p>
+              <p><strong>The Break-Even Math:</strong> Saving 1 month&rsquo;s rent only wins if the Windsor Austin unit isn&rsquo;t &gt;~$200/mo pricier than an equivalent non-Windsor unit. Non-Windsor buildings offering <strong>4+ weeks free</strong> (like <strong>Rivette Tower</strong>, <strong>MAA South Lamar Phase 2</strong>, or <strong>Haus 5350</strong>) wipe out that 1-month fee gap immediately.</p>
+              <p><strong>State Tax Payback:</strong> Switching from Virginia (5.75% state income tax) to Texas (0%) plus cutting commute/utility spend pays back a 1-month transfer fee in <strong>~1.5&ndash;2.5 months</strong> &mdash; and even pays back a full 2-month buyout in <strong>~3&ndash;5 months</strong>.</p>
             </div>
           </details>
 
           <details class="drawer">
             <summary>
               <div>
-                <span>Best Months to Sign &amp; Lease-Length Hacks</span>
-                <span class="drawer-sub">Austin seasonality curve + yield-management term pricing</span>
+                <span>Best Months to Sign, Lease-Length Hacks &amp; Tour Checklist</span>
+                <span class="drawer-sub">Austin seasonality curve + yield-management term pricing + move-out protection</span>
               </div>
             </summary>
             <div class="drawer-body">
-              <p><strong>Best Windows:</strong> <strong>January (#1)</strong> and <strong>February (#2)</strong> offer Austin&rsquo;s lowest base rents and deepest concessions (Nov&ndash;Dec is also strong; <strong>October</strong> is the best non-winter sweet spot). <strong>Avoid June&ndash;August</strong>, when summer relocations and UT demand push rents to annual highs.</p>
-              <p><strong>Odd Lease Terms:</strong> Both Windsor South Lamar and Windsor Burnet dynamically price <strong>9-, 14-, and 15-month leases</strong> $100&ndash;$200/mo cheaper than standard 12-month terms. Aim your expiration for <strong>Nov&ndash;Feb</strong> so your renewal lands in Austin&rsquo;s cheapest winter window.</p>
-              <p><strong>End-of-Month Timing:</strong> Apply during the final 3&ndash;5 days of the month (especially quarter-end in March) when leasing teams push to hit occupancy quotas.</p>
-            </div>
-          </details>
-
-          <details class="drawer">
-            <summary>
-              <div>
-                <span>In-Person Tour &amp; Move-Out Checklist</span>
-                <span class="drawer-sub">What to verify before signing in Austin or turning in keys in NoVA</span>
-              </div>
-            </summary>
-            <div class="drawer-body">
-              <p><strong>On Every Austin Tour:</strong> Confirm exact unit orientation (top floor or interior courtyard away from S Lamar / Berkman traffic &amp; 5 AM commercial trash trucks); test garage gates and elevators; verify whether concessions are upfront or prorated (and ask about early-termination clawback); confirm pet fees (~$40/mo + $500 fee unless ESA-exempt); and if touring MAA South Lamar, insist on <strong>Phase 2</strong>.</p>
-              <p><strong>NoVA Move-Out Protection:</strong> Request your statutory Virginia right <em>in writing</em> to attend the move-out inspection within 3 business days of key turn-in, and return every fob, key, parking decal, and valet trash bin to avoid surprise direct billing.</p>
+              <p><strong>Best Windows:</strong> <strong>January (#1)</strong> and <strong>February (#2)</strong> offer Austin&rsquo;s lowest base rents and deepest concessions (<strong>October</strong> is the best fall sweet spot). <strong>Avoid June&ndash;August</strong>, when summer relocations and UT demand push rents to annual highs.</p>
+              <p><strong>Odd Lease Terms:</strong> Dynamically priced <strong>9-, 13-, 14-, and 15-month leases</strong> are frequently $100&ndash;$200/mo cheaper than 12-month terms. Aim your expiration for <strong>Nov&ndash;Feb</strong> so your renewal lands in Austin&rsquo;s cheapest winter window, and apply in the final 3&ndash;5 days of the month.</p>
+              <p><strong>On Every Tour:</strong> Confirm top-floor or courtyard orientation (away from I-35, S Lamar traffic, or 5 AM commercial trash trucks); test garage gates and elevators; verify whether concessions are upfront or prorated (and clawback rules); confirm pet fees (~$40/mo + $500 fee unless ESA-exempt). For NoVA move-out, request your statutory Virginia right <em>in writing</em> to attend the inspection within 3 business days of key turn-in.</p>
             </div>
           </details>
         </div>

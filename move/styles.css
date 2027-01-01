@@ -165,6 +165,46 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 
 .topbar-nav a:hover { color: var(--ink); }
 
+.mode-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  padding: 0.22rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--line);
+  background: var(--band);
+}
+
+.mode-tab {
+  border: 0;
+  background: transparent;
+  color: var(--sub);
+  border-radius: var(--radius-pill);
+  padding: 0.34rem 0.8rem;
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+}
+
+.mode-tab:hover { color: var(--ink); }
+
+.mode-tab.is-active {
+  background: var(--card);
+  color: var(--ink);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.mode-banner {
+  margin-top: 1.25rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
 .icon-btn {
   width: 34px;
   height: 34px;
