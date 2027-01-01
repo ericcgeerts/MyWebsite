@@ -52,6 +52,13 @@
     '#drawer-checklist': 'drawer-checklist'
   };
 
+  const VISUAL_PLANNER_URLS = {
+    japan: 'japan.html',
+    hawaii: 'hawaii.html',
+    'south-korea': 'korea.html',
+    alaska: 'alaska.html'
+  };
+
   var state = {
     data: null,
     destMap: Object.create(null),
@@ -828,6 +835,7 @@
     var fBadgeCls = fxBadgeClass(d.fx);
     var isFav = isDestinationFavorite(d.id);
     var isCompared = state.compareIds.indexOf(d.id) !== -1;
+    var plannerUrl = VISUAL_PLANNER_URLS[d.id] || '';
     var compareDisabled = !isCompared && state.compareIds.length >= MAX_COMPARE;
 
     var fxShort = d.fx.vs2019Pct === 0
@@ -883,7 +891,10 @@
         '</div>' +
 
         '<div class="dest-footer">' +
-          '<button type="button" class="card-open-link" data-open-dest="' + esc(d.id) + '">Open Playbook &rarr;</button>' +
+          '<div style="display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap">' +
+            '<button type="button" class="card-open-link" data-open-dest="' + esc(d.id) + '">Open Playbook &rarr;</button>' +
+            (plannerUrl ? '<a class="btn btn-ghost btn-sm" href="' + esc(plannerUrl) + '" data-visual-planner="1">Visual Planner &rarr;</a>' : '') +
+          '</div>' +
           '<label class="compare-check' + (isCompared ? ' is-active' : '') + '">' +
             '<input type="checkbox" data-compare-toggle="' + esc(d.id) + '"' + (isCompared ? ' checked' : '') + (compareDisabled ? ' disabled' : '') + '>' +
             '<span>' + (isCompared ? 'Pinned' : 'Compare') + '</span>' +
@@ -1077,6 +1088,11 @@
 
     var destGrid = document.getElementById('dest-grid');
     if (destGrid) {
+      destGrid.addEventListener('click', function (e) {
+        if (e.target.closest('[data-visual-planner]')) {
+          e.stopPropagation();
+        }
+      });
       destGrid.addEventListener('change', function (e) {
         var cb = e.target.closest('[data-compare-toggle]');
         if (!cb) return;
@@ -1182,6 +1198,7 @@
     var fBadgeCls = fxBadgeClass(d.fx);
     var isFav = isDestinationFavorite(d.id);
     var isCompared = state.compareIds.indexOf(d.id) !== -1;
+    var plannerUrl = VISUAL_PLANNER_URLS[d.id] || '';
 
     var econ = d.points.economy;
     var biz = d.points.business;
@@ -1341,6 +1358,7 @@
         '</div>' +
 
         '<div class="action-links">' +
+          (plannerUrl ? '<a class="btn btn-primary" href="' + esc(plannerUrl) + '">Visual Photo Planner &amp; Picks &rarr;</a>' : '') +
           (d.links && d.links.seatsAeroUrl ? '<a class="btn btn-emerald btn-sm" href="' + esc(d.links.seatsAeroUrl) + '" target="_blank" rel="noopener noreferrer">Search on Seats.aero &nearr;</a>' : '') +
           (d.links && d.links.googleFlights ? '<a class="btn btn-primary btn-sm" href="' + esc(d.links.googleFlights) + '" target="_blank" rel="noopener noreferrer">Google Flights &nearr;</a>' : '') +
           (d.links && d.links.awardSearch ? '<a class="btn btn-sm" href="' + esc(d.links.awardSearch) + '" target="_blank" rel="noopener noreferrer">Award Site &nearr;</a>' : '') +
@@ -1614,7 +1632,7 @@
 
   function initModalsAndDelegation() {
     document.addEventListener('click', function (e) {
-      if (e.target.closest('.compare-check')) {
+      if (e.target.closest('.compare-check') || e.target.closest('[data-visual-planner]')) {
         return;
       }
 

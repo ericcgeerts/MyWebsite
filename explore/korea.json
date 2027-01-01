@@ -1,0 +1,538 @@
+{
+  "slug": "korea",
+  "title": "South Korea",
+  "eyebrow": "2027 Visual Trip Planner · 12–13 Nights · 10 PTO Days",
+  "subtitle": "Neon-lit Euljiro alleys, roaring KBO baseball with fried chicken and beer, night-lit Silla palaces in Gyeongju, Busan coastal spas, and optional volcanic Jeju — all with zero tipping and high-speed KTX rail.",
+  "heroPhoto": {
+    "src": "explore/media/korea/hero.jpg",
+    "alt": "Blue-hour view along a traditional curved-roof hanok lane in Bukchon Hanok Village, Seoul",
+    "credit": "Basile Morin · Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  "stats": [
+    {
+      "value": "12–13 Nights",
+      "label": "10 PTO Days · Sun→Sun Nonstop"
+    },
+    {
+      "value": "May vs. Late Oct",
+      "label": "Baseball + Lanterns vs. Fall Foliage"
+    },
+    {
+      "value": "$175–$260/day",
+      "label": "4★ Hotels, KTX Rail & Zero Tipping"
+    },
+    {
+      "value": "0 pts Needed",
+      "label": "Air Premia Nonstop IAD↔ICN Cash Play"
+    }
+  ],
+  "callout": {
+    "badge": "2027 Big Fork & Entry Check",
+    "title": "Pick Your Season First — and Keep Your Points Untouched",
+    "body": "May 1–28, 2027 delivers peak KBO baseball plus the free UNESCO Lotus Lantern Parade (Sat May 8–Sun May 9), whereas Oct 20–Nov 5, 2027 swaps baseball (off-season before Nov Premier12) for crimson autumn foliage across Seoraksan, Seoul, and Gyeongju. Air Premia nonstop IAD↔ICN cash fares (~$1,930–$2,100 total for 2 RT with 33\"–35\" legroom and a 23 kg bag included) beat mediocre 1-stop points redemptions. Entry note: US & Canadian passports are K-ETA exempt through Dec 31, 2027 (submit the free e-Arrival Card within 72h), while visa-free passports outside the 22-country waiver (such as Brazil) must apply for K-ETA (₩10,000 / ~$8) at k-eta.go.kr at least 72h prior."
+  },
+  "questions": [
+    {
+      "id": "K1",
+      "kicker": "Decision 01 · 2027 Calendar Fork",
+      "title": "May Baseball & Lanterns vs. Late-October Autumn Foliage",
+      "subtitle": "2027 KBO starts early (March 20) and wraps playoffs before November — so this single choice decides whether you catch live Korean baseball or peak crimson maples.",
+      "multiSelect": false,
+      "options": [
+        {
+          "id": "may-2027",
+          "badge": "Baseball + UNESCO Lanterns",
+          "title": "May 1–28, 2027 (Spring Sweet Spot)",
+          "tagline": "Peak KBO chimaek baseball, the May 8–9 Lotus Lantern Parade, and warm coastal nights before summer monsoon.",
+          "photo": "explore/media/korea/lantern-festival.jpg",
+          "photoAlt": "Hundreds of glowing rainbow lotus lanterns hanging above Jogyesa Temple in Seoul at night",
+          "highlights": [
+            "Peak KBO regular season: easy Tue–Thu walk-up tickets at Seoul's Jamsil Stadium or Busan's Sajik Stadium.",
+            "UNESCO Yeon Deung Hoe (Lotus Lantern Festival): Grand Parade Sat May 8 – Sun May 9, 2027 (Buddha's Birthday Thu May 13).",
+            "Warm, lush 15–24°C weather with long daylight — ideal for Busan beaches, Jeju driving, and outdoor chimaek.",
+            "Post-cherry-blossom hotel rates drop sharply while dodging late-June monsoon rains."
+          ],
+          "watchout": "Wed May 5 (Children's Day) and Thu May 13 (Buddha's Birthday) bring domestic travel surges — reserve KTX seats 2–4 weeks ahead.",
+          "costNote": "Air Premia nonstop IAD↔ICN ~$1,930–$2,100 cash for 2 RT (0 pts); 4★ boutique hotels $95–$145/nt."
+        },
+        {
+          "id": "oct-2027",
+          "badge": "Peak Danpung Foliage",
+          "title": "Oct 20 – Nov 5, 2027 (Crimson Autumn)",
+          "tagline": "Blazing red maples and golden ginkgos in Seoraksan, Seoul palaces, and Gyeongju under crisp blue skies.",
+          "photo": "explore/media/korea/seoraksan-autumn.jpg",
+          "photoAlt": "Fiery red and golden autumn maple trees lining a granite boulder valley in Seoraksan National Park",
+          "highlights": [
+            "Timed to catch Seoraksan (Oct 20–28), Seoul palaces (Oct 30–Nov 5), and Gyeongju/Bulguksa (Nov 1–10) in one trip.",
+            "Crisp, ultra-dry 6–18°C hiking weather with the clearest blue skies of the entire year.",
+            "Cleanly avoids 2027 Chuseok (Sep 14–16) and early-October national holidays."
+          ],
+          "watchout": "Zero KBO baseball — 2027 regular season ends late August and playoffs finish before November for WBSC Premier12. Avoid Seoraksan and Gyeongju on weekends (go Tue–Thu).",
+          "costNote": "Comparable ~$175–$260/day ground budget; reserve Gyeongju hanoks and Sokcho hotels early for peak foliage."
+        }
+      ]
+    },
+    {
+      "id": "K2",
+      "kicker": "Decision 02 · Route Shape",
+      "title": "Train-Only KTX Mainland vs. Adding Jeju Island",
+      "subtitle": "In 12–13 nights, decide between a zero-flight high-speed rail loop or flying south to rent a car around Korea's volcanic island.",
+      "multiSelect": false,
+      "options": [
+        {
+          "id": "ktx-mainland",
+          "badge": "Zero Domestic Flights",
+          "title": "Train-Only KTX Mainland (Seoul + Gyeongju + Busan + Suwon)",
+          "tagline": "Effortless 300 km/h rail pacing with deeper neighborhood food, hanok nights, and zero airport transfers.",
+          "photo": "explore/media/korea/gyeongju-hanok.jpg",
+          "photoAlt": "Illuminated Donggung Palace pavilions reflected like a mirror in Wolji Pond at twilight in Gyeongju",
+          "highlights": [
+            "Seamless KTX rail spine: Seoul → Gyeongju (2h05m) → Busan (30m) → Seoul (2h30m).",
+            "Room to slow down for 2 unhurried nights in Gyeongju, 3 nights in Busan, plus Suwon Hwaseong Fortress (35m from Seoul).",
+            "In late October, easily swap in a weekday overnight to Seoraksan National Park & Sokcho for peak foliage."
+          ],
+          "watchout": "Skip the Korail Pass — point-to-point tickets booked 30 days ahead on letskorail.com cost far less for a 3-leg loop.",
+          "costNote": "Total KTX loop is ~$165–$180 for 2 adults combined; zero rental car, parking, or flight-baggage fees."
+        },
+        {
+          "id": "add-jeju",
+          "badge": "Volcanic Island Contrast",
+          "title": "Add 3–4 Nights on Jeju Island (Flight + Rental Car)",
+          "tagline": "Dramatic volcanic tuff cones, reopened Manjanggul Lava Tube, Haenyeo women divers, and black pork BBQ.",
+          "photo": "explore/media/korea/jeju-island.jpg",
+          "photoAlt": "Aerial view of Jeju Island's emerald Seongsan Ilchulbong volcanic crater rising from deep blue ocean",
+          "highlights": [
+            "Hike UNESCO Seongsan Ilchulbong crater, ferry to turquoise Udo Island, and tour O'sulloc green tea fields.",
+            "Explore Manjanggul Lava Tube — newly reopened May 30, 2026 (1 km walk to the 7.6m lava column; closed 1st Wed).",
+            "Watch legendary Haenyeo free-diving women harvest fresh seafood and feast on charcoal-grilled Jeju black pork."
+          ],
+          "watchout": "Requires an International Driving Permit (IDP) for car rental, Hallasan summit trails require free QR permits opening at 9 AM KST on the 1st of the prior month, and Jeju weather is famously windy/finicky (cap at 3–4 nights).",
+          "costNote": "Weekday LCC flights (Busan→Jeju→Seoul Gimpo) run $15–$42 OW/pp + ~$50–$75/day rental car; trims ~2 mainland nights."
+        }
+      ]
+    },
+    {
+      "id": "K3",
+      "kicker": "Decision 03 · Experience Anchors",
+      "title": "Must-Do Cultural & Modern Anchors (Pick 3–5)",
+      "subtitle": "Mix roaring stadiums, ancient Silla ruins, world-class spas, and Cold War history — click any card to lock it in or expand for insider tips.",
+      "multiSelect": true,
+      "options": [
+        {
+          "id": "kbo-chimaek",
+          "badge": "#1 Crowd Favorite",
+          "title": "KBO Baseball Chimaek Night",
+          "tagline": "Nonstop batter fight songs, elevated cheer podiums, and fried chicken + draft beer in the stands.",
+          "photo": "explore/media/korea/kbo-baseball.jpg",
+          "photoAlt": "Packed stands of cheering KBO baseball fans waving thundersticks with fried chicken at Jamsil Stadium in Seoul",
+          "highlights": [
+            "Jamsil Stadium (Seoul: LG Twins / Doosan Bears) or Sajik Stadium (Busan: Lotte Giants' legendary loud fan section).",
+            "Bring in outside fried chicken, beer (chimaek), and pizza from stalls right outside the gates."
+          ],
+          "watchout": "Online KBO apps block foreign cards/phones — walk up to the box office 1.5–2 hrs pre-pitch Tue–Thu with physical passports, or use a small-fee proxy for Fri–Sun cheering seats. May window only!",
+          "costNote": "~$10–$20 per ticket + ~$20–$30 for a full fried chicken & beer spread for two."
+        },
+        {
+          "id": "gyeongju-night",
+          "badge": "2-Night Minimum",
+          "title": "Gyeongju Hanok & Night-Lit Wolji Pond",
+          "tagline": "Bike flat Silla royal tomb parks by day and walk mirrored illuminated palaces after dusk.",
+          "photo": "explore/media/korea/gyeongju-hanok.jpg",
+          "photoAlt": "Golden reflections of Donggung Palace and Wolji Pond against a twilight blue sky in Gyeongju",
+          "highlights": [
+            "Arrive at Donggung Palace & Wolji Pond right at dusk, then loop past Cheomseongdae Observatory and illuminated Woljeonggyo Bridge.",
+            "Stay 2 nights in a boutique hanok near indie Hwangnidan-gil cafés and pair with UNESCO Bulguksa Temple."
+          ],
+          "watchout": "Don't reduce Gyeongju to a rushed Busan day trip — the night illumination and quiet mornings are the whole magic. Pick Gyeongju over Jeonju for a first trip.",
+          "costNote": "Boutique hanok stays $95–$160/nt; Wolji Pond & tomb entries $2–$4 each."
+        },
+        {
+          "id": "busan-spa-drone",
+          "badge": "Busan Signature",
+          "title": "Busan Spa Land + Saturday Gwangalli Drone Show",
+          "tagline": "Luxury co-ed Korean jjimjilbang sauna rooms by afternoon, thousands of drones over Gwangan Bridge by night.",
+          "photo": "explore/media/korea/busan-coast.jpg",
+          "photoAlt": "Gwangan Diamond Bridge illuminated at night above shimmering Gwangalli Beach waves in Busan",
+          "highlights": [
+            "Spa Land (Shinsegae Centum City): separate hot baths followed by massive co-ed salt, ice, pyramid, and outdoor foot-bath rooms with baked eggs & sikhye.",
+            "Free Gwangalli Beach Drone Show every Saturday night (8 PM & 10 PM May–Sep; 7 PM & 9 PM Oct–Apr)."
+          ],
+          "watchout": "Watch the drone show from a window table at a multi-story Gwangalli café/bar instead of packed sand. For Haeundae Sky Capsule, book sunset via Trip.com or walk the free boardwalk right underneath.",
+          "costNote": "Spa Land ~$17/pp (₩23,000 for 4 hours); Gwangalli Drone Show is 100% free."
+        },
+        {
+          "id": "head-spa-color",
+          "badge": "Viral Couple Hit",
+          "title": "Seoul 15-Step Head Spa & Personal Color Analysis",
+          "tagline": "Microscopic scalp spa waterfall treatments paired with tailored seasonal color draping for both travelers.",
+          "photo": "explore/media/korea/hero.jpg",
+          "photoAlt": "Traditional tiled roofs and warm lanterns in Seoul's Bukchon district at twilight",
+          "highlights": [
+            "15-step Korean head spa: scalp camera diagnosis, herbal steam, deep acupressure, and halo waterfall rinse in private side-by-side rooms.",
+            "Personal color analysis studios (Cocory, Color Society, Hybrid Rainbow) tailor palettes for menswear, suits, and frames too."
+          ],
+          "watchout": "Skip assembly-line Myeongdong spots — book private Apgujeong/Gangnam studios (e.g., Scalpit, WT Methode) weeks ahead when monthly slots drop.",
+          "costNote": "Head spa ~$55–$115/pp (₩70k–₩150k); personal color analysis ~$90–$140/pp."
+        },
+        {
+          "id": "dmz-suwon",
+          "badge": "History & Views",
+          "title": "DMZ Third Tunnel + Suwon Hwaseong Fortress",
+          "tagline": "Surreal Cold War border reality north of Seoul paired with walkable 18th-century UNESCO fortress walls.",
+          "photo": "explore/media/korea/dmz-fortress.jpg",
+          "photoAlt": "Curving stone battlements and watchtower of Suwon Hwaseong Fortress winding over green hills",
+          "highlights": [
+            "DMZ morning tour (1h north): descend into the Third Infiltration Tunnel, peer into North Korea from Dora Observatory, and cross a suspension bridge.",
+            "Suwon Hwaseong Fortress (35m KTX / 1h subway): walk sunlit stone ramparts above Haenggung-dong's mural cafés and eat famous Suwon Wang Galbi ribs."
+          ],
+          "watchout": "JSA Panmunjom (blue huts) remains CLOSED to tourists — beware shady tours advertising 'DMZ + JSA.' Original physical passport is mandatory at military checkpoints, and DMZ is closed Mondays.",
+          "costNote": "DMZ guided half-day ~$45–$65/pp; Suwon Fortress walk ~$2 + $6 KTX."
+        },
+        {
+          "id": "templestay",
+          "badge": "Monastic Reset",
+          "title": "Overnight Buddhist Templestay",
+          "tagline": "Trade city neon for vegan monastic cuisine, dawn temple bells, tea with monks, and peaceful mountain air.",
+          "photo": "explore/media/korea/lantern-festival.jpg",
+          "photoAlt": "Vibrant lotus lanterns illuminating a traditional Korean Buddhist temple courtyard at night",
+          "highlights": [
+            "Book official English-friendly programs via templestay.com across mountain and coastal temples.",
+            "Golgulsa Temple near Gyeongju uniquely adds Sunmudo (traditional Buddhist martial arts) and fits seamlessly into your Gyeongju stop."
+          ],
+          "watchout": "Expect early 4:30 AM wake-ups for dawn chanting (usually optional on 'Rest' programs) and simple floor futon bedding.",
+          "costNote": "~$55–$85/pp all-inclusive (lodging, temple meals, and programs)."
+        }
+      ]
+    },
+    {
+      "id": "K4",
+      "kicker": "Decision 04 · Honest Theme Park Check",
+      "title": "Theme Parks in South Korea — Skip or Add Everland?",
+      "subtitle": "Brutally honest verdict: compared to Tokyo DisneySea or Universal Studios Japan, Korea's parks are a clear step down — skip Lotte World and only consider Everland for one world-class coaster.",
+      "multiSelect": false,
+      "options": [
+        {
+          "id": "skip-parks",
+          "badge": "Recommended",
+          "title": "Skip Completely — Save Theme Parks for Japan",
+          "tagline": "Reclaim a full day for KBO baseball, Suwon Fortress, or unhurried Gyeongju and Busan exploring.",
+          "photo": "explore/media/korea/kbo-baseball.jpg",
+          "photoAlt": "Energetic crowd enjoying an evening KBO baseball game under stadium lights in Seoul",
+          "highlights": [
+            "Lotte World feels dated with punishing ride queues and a younger/family tilt — keep strictly as a rainy-day backup.",
+            "Instead of Lotte World rides, pair Lotte World Tower's Seoul Sky observation deck with an evening KBO game at neighboring Jamsil Stadium."
+          ],
+          "watchout": "If you already plan to visit Japan's DisneySea or USJ on another trip, Korean theme parks won't come close in immersion.",
+          "costNote": "Saves ~$100–$180+ for two in park tickets, express add-ons, and suburban transit."
+        },
+        {
+          "id": "everland-day",
+          "badge": "Coaster & Panda Fix",
+          "title": "Add 1 Day at Everland for T-Express & Pandas",
+          "tagline": "Worth the excursion only if you crave one of the world's steepest wooden coasters plus Panda & Safari World.",
+          "photo": "explore/media/korea/everland-coaster.jpg",
+          "photoAlt": "Massive wooden trestle structure of the T-Express roller coaster at Everland in South Korea",
+          "highlights": [
+            "T-Express: an elite, steep, high-speed Intamin wooden roller coaster built into a forested hillside.",
+            "Panda World & Safari World are consistently ranked by visitors as the surprise best part of the park."
+          ],
+          "watchout": "Located in Yongin (1+ hr bus each way from Seoul) and consumes a full day — visit Tue–Thu in mild May or October weather to dodge weekend crowds.",
+          "costNote": "Tickets ~$40–$55/pp (~$80–$110 for 2) + ~$15 RT shuttle bus; optional Q-Pass upgrades."
+        }
+      ]
+    },
+    {
+      "id": "K5",
+      "kicker": "Decision 05 · Evening & Neighborhood Pace",
+      "title": "Retro Alleyways & Indie Cafés vs. Palaces & Scenic Walks",
+      "subtitle": "How do you want your Seoul & Busan evenings to feel — hunting unmarked vinyl bars and street-food gems, or soaking in historic walks and sunset viewpoints?",
+      "multiSelect": false,
+      "options": [
+        {
+          "id": "euljiro-seongsu",
+          "badge": "Night Owl & Foodie",
+          "title": "Food, Euljiro Retro Bars & Seongsu Cafés",
+          "tagline": "Gritty-cool 'Hipjiro' hidden LP bars, plastic-table beer alleys, weekday Seongsu coffee roasters, and neighborhood K-BBQ.",
+          "photo": "explore/media/korea/seoul-euljiro.jpg",
+          "photoAlt": "Atmospheric neon-lit Euljiro alleyway at night in Seoul lined with hidden LP bars and late-night eateries",
+          "highlights": [
+            "Euljiro ('Hipjiro') after 6 PM: hardware/printing alleys transform into unmarked craft-beer dens, LP bars, and Nogari Alley grilled-snack patios.",
+            "Weekday mornings in Seongsu-dong for design cafés & Seoul Forest, followed by Mangwon Market snacks + Han River sunset ramyeon picnics."
+          ],
+          "watchout": "Skip Seongsu-dong and Ikseon-dong on weekends when alleys gridlock with pop-up mall crowds — hit them Tue–Thu instead.",
+          "costNote": "Pocha & market dinners $12–$25 for 2; neighborhood K-BBQ $25–$35 for 2; zero tipping."
+        },
+        {
+          "id": "markets-palaces-hikes",
+          "badge": "Classic & Scenic",
+          "title": "Balanced Markets, Palaces & Scenic Hikes",
+          "tagline": "Royal gardens, twilight stream strolls, Seoul City Wall panoramas, and cliffside ocean trails in Busan.",
+          "photo": "explore/media/korea/dmz-fortress.jpg",
+          "photoAlt": "Historic Korean stone fortress ramparts overlooking green hills and wooded mountain ridgelines",
+          "highlights": [
+            "Gyeongbokgung Palace + pre-booked Changdeokgung Secret Garden, quiet Seochon hanok alleys, and evening walks along Cheonggyecheon Stream.",
+            "Scenic city & coastal walks: Seoul City Wall (Naksan/Inwangsan), Namsan via Bus 01A (skip the cable car line!), and Busan's Huinnyeoul cliff walk."
+          ],
+          "watchout": "Bukchon Hanok Village enforces a strict 10 AM – 5 PM residential curfew (₩100,000 fines outside hours) — visit midday only, never sunrise or sunset.",
+          "costNote": "Palaces $2–$4 (free in hanbok); City Wall, Cheonggyecheon, and Busan coastal boardwalks are free."
+        }
+      ]
+    }
+  ],
+  "mustDos": [
+    {
+      "id": "kbo-baseball",
+      "category": "Iconic",
+      "title": "KBO Korean Baseball & Chimaek Night",
+      "location": "Jamsil Stadium (Seoul) or Sajik Stadium (Busan)",
+      "photo": "explore/media/korea/kbo-baseball.jpg",
+      "photoAlt": "Supporters waving thundersticks and eating fried chicken in packed stands at Jamsil Baseball Stadium",
+      "verdict": "Unanimous #1 Highlight (May)",
+      "summary": "Even non-baseball fans call KBO the most electric night of their Korea trip: custom fight songs for every batter, nonstop standing choreography, and bringing outside fried chicken & beer straight to your seats.",
+      "redditTip": "Foreign cards fail on Korean ticket apps — show up at the box office 1.5–2 hrs pre-pitch Tue–Thu with physical passports for held walk-up blocks, or use a proxy like Go Wonderfully for weekend cheering-zone seats.",
+      "cost": "$10–$20/ticket + $25 chimaek spread"
+    },
+    {
+      "id": "gyeongju-wolji",
+      "category": "Iconic",
+      "title": "Gyeongju Night-Lit Wolji Pond & Hanok Stay",
+      "location": "Gyeongju (2h05m KTX from Seoul)",
+      "photo": "explore/media/korea/gyeongju-hanok.jpg",
+      "photoAlt": "Donggung Palace pavilions glowing gold over mirror-still Wolji Pond at blue hour in Gyeongju",
+      "verdict": "Beats Jeonju · 2-Night Stay",
+      "summary": "Korea's flat, bikeable 'Museum Without Walls': grassy Silla royal tomb mounds, UNESCO Bulguksa Temple, indie Hwangnidan-gil cafés, and golden palace reflections floating on Wolji Pond after dark.",
+      "redditTip": "Stay 2 nights (not a Busan day trip). Enter Donggung & Wolji Pond 20 minutes before sunset so you see blue-hour reflections, then walk past Cheomseongdae Observatory to lit-up Woljeonggyo Bridge.",
+      "cost": "$95–$160/nt boutique hanok · $2–$4 sites"
+    },
+    {
+      "id": "lotus-lanterns",
+      "category": "Iconic",
+      "title": "UNESCO Lotus Lantern Festival (Yeon Deung Hoe)",
+      "location": "Jogyesa Temple, Jongno & Cheonggyecheon, Seoul",
+      "photo": "explore/media/korea/lantern-festival.jpg",
+      "photoAlt": "Canopy of illuminated multicolored lotus lanterns hanging above Jogyesa Temple's golden Buddhas",
+      "verdict": "2027 May Signature Event",
+      "summary": "For Buddha's Birthday (Thu May 13, 2027), Jogyesa and Bongeunsa temples vanish beneath seas of glowing rainbow lanterns, climaxing in the massive Sat May 8 – Sun May 9 Jongno lantern parade.",
+      "redditTip": "Even if you arrive a week after the parade, Jogyesa Temple's full overhead lantern canopy stays lit every night throughout May — visit right after dusk for surreal photos.",
+      "cost": "100% Free"
+    },
+    {
+      "id": "busan-trio",
+      "category": "Coast & Nature",
+      "title": "Busan Spa Land, Gwangalli Drone Show & Huinnyeoul",
+      "location": "Centum City, Gwangalli & Yeongdo, Busan",
+      "photo": "explore/media/korea/busan-coast.jpg",
+      "photoAlt": "Gwangan Bridge glowing across Busan's Gwangalli Beach at night",
+      "verdict": "Best Couple Trio in Korea",
+      "summary": "Reunite in Spa Land's vast co-ed themed sauna halls after traditional hot baths, stroll whitewashed Huinnyeoul's cliffside boardwalk above crashing waves, and cap Saturday night with thousands of drones over Gwangan Bridge.",
+      "redditTip": "Skip Gamcheon's midday tour-bus gridlock for sunset at Huinnyeoul Culture Village. For Haeundae Sky Capsule, book sunset via Trip.com — or walk the scenic ocean boardwalk right underneath for free.",
+      "cost": "Spa Land ~$17/pp · Drone Show & boardwalk free"
+    },
+    {
+      "id": "jeju-volcanic",
+      "category": "Coast & Nature",
+      "title": "Jeju Volcanic Crater, Reopened Lava Tube & Haenyeo",
+      "location": "Jeju Island (1h10m flight from Busan or Seoul GMP)",
+      "photo": "explore/media/korea/jeju-island.jpg",
+      "photoAlt": "Seongsan Ilchulbong volcanic tuff cone crater overlooking turquoise Jeju ocean waters",
+      "verdict": "Optional 3–4n Driving Loop",
+      "summary": "Ring an emerald volcanic island by rental car: climb Seongsan Ilchulbong, step inside newly reopened Manjanggul Lava Tube (reopened May 30, 2026), watch Haenyeo women divers, and savor sizzling Jeju black pork.",
+      "redditTip": "Bring an International Driving Permit (IDP), fly midweek to dodge Fri–Sun domestic fare surges, and set an alarm for 9 AM KST on the 1st of the prior month if you want free Hallasan summit QR permits.",
+      "cost": "$15–$42 OW flights · $50–$75/day car"
+    },
+    {
+      "id": "seoraksan-foliage",
+      "category": "Coast & Nature",
+      "title": "Seoraksan Granite Peaks & Sokcho Overnight",
+      "location": "Sokcho, Gangwon Province (2.5h bus from Seoul)",
+      "photo": "explore/media/korea/seoraksan-autumn.jpg",
+      "photoAlt": "Blazing red and gold maple forest carpeting rugged granite valleys in Seoraksan National Park",
+      "verdict": "#1 October Foliage Show",
+      "summary": "Jagged granite spires, bronze Buddha statues at Sinheungsa Temple, and the Gwongeumseong cable car framed by fiery crimson maples — paired with Sokcho's lively seafood market and icy buckwheat makguksu.",
+      "redditTip": "Never do Seoraksan as a 6-hour round-trip day bus from Seoul. Stay 1 night in Sokcho on a Tuesday–Thursday in mid-to-late October to enter the park at 7 AM before weekend traffic gridlocks.",
+      "cost": "$12 RT bus · $11 cable car · $75–$120 hotel"
+    },
+    {
+      "id": "euljiro-hipjiro",
+      "category": "Hidden Gem",
+      "title": "Euljiro ('Hipjiro') Retro Alleys & Hidden Bars",
+      "location": "Euljiro 3-ga, Central Seoul",
+      "photo": "explore/media/korea/seoul-euljiro.jpg",
+      "photoAlt": "Narrow neon-lit Euljiro alleyway in Seoul with glowing Korean signs and an LP bar",
+      "verdict": "Best After-Dark Atmosphere",
+      "summary": "By day it's gritty printing and lighting-supply workshops; after 6 PM unmarked stairways open into atmospheric vinyl LP bars, craft-beer rooftops, and outdoor plastic tables along Nogari Alley.",
+      "redditTip": "Skip central tourist pojangmacha tents without printed prices; Euljiro's Nogari Alley and Euljiro 3-ga side streets serve icy draft beer and grilled snacks at true local prices.",
+      "cost": "$15–$35 for two (drinks + snacks)"
+    },
+    {
+      "id": "neighborhood-kbbq-mangwon",
+      "category": "Hidden Gem",
+      "title": "Mangwon Market, Han River Sunset & Local K-BBQ",
+      "location": "Mangwon-dong & Mapo / Sinsa / Jamsil, Seoul",
+      "photo": "explore/media/korea/korean-bbq.jpg",
+      "photoAlt": "Overhead spread of thick-cut samgyeopsal pork belly sizzling on a tabletop grill surrounded by colorful banchan",
+      "verdict": "Crushes Myeongdong & Gwangjang",
+      "summary": "Graze zero-attitude neighborhood market stalls for crispy croquettes and sweet-spicy dakgangjeong, carry instant ramyeon 10 minutes to Mangwon Hangang Park for sunset, and feast on thick-cut charcoal K-BBQ.",
+      "redditTip": "Skip Gwangjang's viral main strip and Myeongdong's overpriced grills. Hit Mangwon Market + Hangang Park before sunset, and book top-tier neighborhood K-BBQ like Ggupdang (Sinsa/Jamsil) via CatchTable.",
+      "cost": "$12–$35 for two · Zero tipping"
+    },
+    {
+      "id": "seoul-wellness",
+      "category": "History & Wellness",
+      "title": "15-Step Korean Head Spa & Personal Color Analysis",
+      "location": "Apgujeong / Gangnam / Hongdae, Seoul",
+      "photo": "explore/media/korea/hero.jpg",
+      "photoAlt": "Twilight lane of curved hanok eaves and glowing stone walls in Seoul",
+      "verdict": "Viral Couple Splurge That Delivers",
+      "summary": "Experience Korea's famously meticulous beauty wellness together: a 15-step microscopic scalp scan, herbal steam, acupressure, and halo waterfall rinse, plus seasonal color draping tailored for both partners.",
+      "redditTip": "Avoid touristy Myeongdong assembly-line spas; reserve private side-by-side couple rooms in Apgujeong/Gangnam (Scalpit, WT Methode) and book color studios (Cocory, Color Society) weeks ahead when monthly calendars open.",
+      "cost": "Head spa $55–$115/pp · Color $90–$140/pp"
+    },
+    {
+      "id": "dmz-suwon-history",
+      "category": "History & Wellness",
+      "title": "DMZ Third Tunnel + Suwon Hwaseong Fortress",
+      "location": "Paju Border (1h north) & Suwon (35m KTX south)",
+      "photo": "explore/media/korea/dmz-fortress.jpg",
+      "photoAlt": "Restored stone walls and watchtower of Suwon Hwaseong Fortress winding over green hills",
+      "verdict": "Two Essential Half-Days",
+      "summary": "Descend into the DMZ's Third Infiltration Tunnel & Dora Observatory one morning, and spend another half-day walking Suwon's UNESCO stone ramparts above Haenggung-dong cafés and famous Wang Galbi ribs.",
+      "redditTip": "JSA Panmunjom (blue huts) remains CLOSED — beware fake 'DMZ + JSA' ads, bring your physical passport, and note DMZ is closed Mondays. At Suwon, start at Janganmun Gate and walk east to Banghwasuryujeong Pavilion.",
+      "cost": "DMZ $45–$65/pp · Suwon ~$2 + $6 KTX"
+    }
+  ],
+  "trapsToSkip": [
+    {
+      "trap": "Lotte World Theme Park (Seoul)",
+      "swap": "Jamsil KBO Baseball + Lotte World Tower Seoul Sky (or Everland only for T-Express)",
+      "why": "Feels dated and family-skewed with punishing ride lines — noticeably below Japan's DisneySea or USJ. Keep strictly as a rainy-day fallback."
+    },
+    {
+      "trap": "Shady 'DMZ + JSA' Tour Listings",
+      "swap": "Vetted Third Tunnel + Dora Observatory + Suspension Bridge Tour",
+      "why": "JSA Panmunjom (the blue huts) remains closed to tourists since July 2023. Tours still advertising 'JSA' only stop at an exhibition hall outside the zone."
+    },
+    {
+      "trap": "Myeongdong Street Food & Gwangjang Viral Strip",
+      "swap": "Mangwon Market, Tongin Market (coin lunchbox) & Euljiro Nogari Alley",
+      "why": "Hyper-commercialized ₩10k–15k tourist skewers, aggressive turnover, and inflated K-BBQ prices — local markets deliver far better food at half the cost."
+    },
+    {
+      "trap": "Bukchon Hanok Village at Sunrise or Sunset",
+      "swap": "Midday Visit (10 AM–5 PM) or Quiet Seochon Hanok Lanes",
+      "why": "Outdated travel blogs ignore the strict 10:00 AM – 5:00 PM residential Red Zone curfew enforced by Bukchon Rangers with fines up to ₩100,000."
+    },
+    {
+      "trap": "Gamcheon Midday Gridlock & Jagalchi Upstairs Dining",
+      "swap": "Huinnyeoul Culture Village (sunset) + Millak Raw Fish Town",
+      "why": "Gamcheon clogs with tour buses and 45-min photo lines, while Jagalchi's upstairs stalls aggressively overcharge tourists. Huinnyeoul & Millak offer ocean views with zero stress."
+    }
+  ],
+  "foodHits": [
+    {
+      "dish": "Stadium Chimaek (Crispy Fried Chicken + Draft Beer)",
+      "where": "Jamsil Stadium (Seoul) & Sajik Stadium (Busan)",
+      "note": "Grab half-and-half garlic-soy & spicy yangnyeom chicken outside the gate and carry it right to your KBO cheering seats."
+    },
+    {
+      "dish": "Thick-Cut Charcoal Samgyeopsal & Moksal K-BBQ",
+      "where": "Ggupdang (Sinsa/Jamsil), Mapo, or Euljiro local joints",
+      "note": "Staff grill aged pork shoulder and belly tableside over glowing charcoal with pickled perilla, kimchi, and steaming gyeranjjim ($25–$35 for two, zero tip)."
+    },
+    {
+      "dish": "Market Croquettes, Dakgangjeong & Han River Ramyeon",
+      "where": "Mangwon Market → Mangwon Hangang Park",
+      "note": "Load up on ₩1,500 croquettes and glazed crispy chicken, then cook instant ramyeon on riverside induction machines at sunset."
+    },
+    {
+      "dish": "Suwon Wang Galbi (King-Sized Marinated Beef Ribs)",
+      "where": "Suwon (Bon Suwon Galbi / Gapojeong near Hwaseong)",
+      "note": "Sweet-savory marinated bone-in short ribs seared over hardwood charcoal — the ideal post-walk reward after Suwon Hwaseong Fortress."
+    },
+    {
+      "dish": "Busan Dwaeji Gukbap, Milmyeon & Ocean Sashimi",
+      "where": "Haeundae, Gwangalli & Millak Raw Fish Town",
+      "note": "Rich simmering pork-bone soup, chewy cold wheat noodles, and stress-free live-tank sashimi overlooking Gwangan Bridge."
+    },
+    {
+      "dish": "Jeju Black Pork BBQ or Gyeongju Hwangnam-ppang",
+      "where": "Jeju Island (if added) · Hwangnidan-gil, Gyeongju",
+      "note": "Smoky melt-in-your-mouth Jeju heukdwaeji grilled with meljeot anchovy dip — or warm red-bean pastries and indie hanok espresso in Gyeongju."
+    }
+  ],
+  "sampleFlow": {
+    "title": "Sample 13-Night May 2027 Flow (10 PTO Days · Sun→Sun Nonstop)",
+    "note": "Built around Air Premia's Mon/Wed/Fri/Sun nonstop IAD↔ICN schedule so you fly out Sunday, spend 13 full nights on the ground, and land back home Sunday morning. Want Jeju? Trim 1n Seoul + 1n Busan/Suwon to fly Busan→Jeju (3n)→Seoul Gimpo. Prefer October? Swap KBO & Lanterns for an overnight Tue–Thu Seoraksan foliage detour!",
+    "days": [
+      {
+        "day": "Day 1",
+        "title": "Arrive Seoul (ICN) → Euljiro / Jongno Base",
+        "detail": "Take the 43-min AREX Express train into Seoul Station, check into your central Euljiro or Seochon hotel, shake off jet lag along Cheonggyecheon Stream, and grab a casual draft beer + grilled snacks in Nogari Alley."
+      },
+      {
+        "day": "Day 2",
+        "title": "Royal Palaces, Midday Bukchon & Seochon Cafés",
+        "detail": "Explore Gyeongbokgung Palace in the morning (free entry in hanbok), stroll Bukchon Hanok Village strictly within its 10 AM–5 PM window, grab a brass-coin dosirak lunch at Tongin Market, and linger in quiet Seochon cafés."
+      },
+      {
+        "day": "Day 3",
+        "title": "Weekday Seongsu-dong + 15-Step Head Spa & Color Analysis",
+        "detail": "Beat weekend crowds with a Tuesday/Wednesday morning café crawl in Seongsu-dong & Seoul Forest, then unwind in Gangnam/Apgujeong with your private side-by-side 15-step Korean head spa and personal color session."
+      },
+      {
+        "day": "Day 4",
+        "title": "DMZ Third Tunnel Morning → Mangwon Market & Han River Sunset",
+        "detail": "Take a vetted half-day DMZ tour (Third Tunnel, Dora Observatory, Gamaksan Suspension Bridge — physical passport required!). Return mid-afternoon to graze Mangwon Market and watch sunset with instant ramyeon at Mangwon Hangang Park."
+      },
+      {
+        "day": "Day 5",
+        "title": "Changdeokgung Secret Garden + KBO Baseball Chimaek Night",
+        "detail": "Tour the pre-booked Changdeokgung Secret Garden and Ikseon-dong before heading east to Jamsil Stadium. Grab crispy fried chicken and beer outside the gate and sing along in the roaring KBO cheering section."
+      },
+      {
+        "day": "Day 6",
+        "title": "UNESCO Lotus Lantern Festival (May 8–9 Weekend)",
+        "detail": "Visit Jogyesa Temple's glowing rainbow lantern canopy, browse traditional street craft booths, and claim a spot along Jongno for the spectacular evening Yeon Deung Hoe illuminated parade."
+      },
+      {
+        "day": "Day 7",
+        "title": "KTX to Gyeongju (2h05m) → Hwangnidan-gil & Night-Lit Wolji Pond",
+        "detail": "Check into your boutique hanok, rent e-bikes along Hwangnidan-gil and Daereungwon's grassy royal burial mounds, then enter Donggung Palace & Wolji Pond at blue hour before walking to illuminated Woljeonggyo Bridge."
+      },
+      {
+        "day": "Day 8",
+        "title": "UNESCO Bulguksa Temple, Seokguram & Slow Hanok Evening",
+        "detail": "Morning bus to forested Bulguksa Temple and mountain-top Seokguram Grotto, afternoon coffee in a renovated hanok courtyard, or swap tonight for an overnight Sunmudo Templestay at nearby Golgulsa."
+      },
+      {
+        "day": "Day 9",
+        "title": "KTX to Busan (30m) → Spa Land Centum City & Haeundae Dusk",
+        "detail": "Hop a quick 30-min KTX south to Busan, drop bags near Haeundae or Gwangalli, spend 3–4 blissful hours cycling through Spa Land's co-ed heat/ice rooms with baked eggs & sikhye, and catch sunset along Haeundae's coastal boardwalk (or Sky Capsule)."
+      },
+      {
+        "day": "Day 10",
+        "title": "Haedong Yonggungsa, Huinnyeoul Cliff Walk & Saturday Drone Show",
+        "detail": "Beat crowds early at cliffside Haedong Yonggungsa seaside temple, spend golden hour along Yeongdo's whitewashed Huinnyeoul Culture Village, dine on fresh sashimi at Millak Raw Fish Town, and watch the Saturday Gwangalli Beach Drone Show."
+      },
+      {
+        "day": "Day 11",
+        "title": "Busan Morning Dwaeji Gukbap → KTX Back to Seoul (2h30m)",
+        "detail": "Slow beachside coffee and steaming Busan pork-bone soup before a sleek midday KTX return to Seoul. Spend your evening hunting hidden LP bars and craft beer rooftops in Euljiro ('Hipjiro')."
+      },
+      {
+        "day": "Day 12",
+        "title": "Suwon Hwaseong Fortress & Wang Galbi (or Optional Everland Day)",
+        "detail": "Take a 35-min KTX to walk Suwon's UNESCO stone fortress ramparts, café-hop Haenggung-dong, and feast on Suwon Wang Galbi ribs — or swap this full day for Everland's T-Express wooden coaster and Panda World."
+      },
+      {
+        "day": "Day 13",
+        "title": "Seoul Finale, Tax-Free Skincare Haul & Sunday Nonstop Home",
+        "detail": "Hit Namsan via Bus 01A (skipping the cable car line) or Lotte World Tower Seoul Sky, grab instant-tax-refund skincare at Olive Young, celebrate with farewell charcoal K-BBQ (e.g., Ggupdang), and fly home Sunday morning arriving the same day."
+      }
+    ]
+  },
+  "links": {
+    "travelGuideDest": "travel.html?dest=south-korea",
+    "googleFlights": "https://www.google.com/travel/flights?q=Flights+to+ICN+from+WAS+roundtrip"
+  }
+}

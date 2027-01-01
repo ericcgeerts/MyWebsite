@@ -1,0 +1,562 @@
+{
+  "slug": "alaska",
+  "title": "Alaska 2027",
+  "eyebrow": "10–12 Nights · Southcentral, Denali & Interior",
+  "subtitle": "The honest Northern Lights fork: pair the historic 92-mile Denali Park Road reopening and calving tidewater glaciers with a late-summer aurora shot — or commit to a crystal-clear winter aurora expedition.",
+  "heroPhoto": {
+    "src": "explore/media/alaska/hero.jpg",
+    "alt": "Snow-capped Chugach mountain peaks rising above luminous turquoise Eklutna Lake in Southcentral Alaska",
+    "credit": "Photo: Frank K. (CC BY 2.0, Wikimedia Commons)"
+  },
+  "stats": [
+    {
+      "value": "92 Miles",
+      "label": "Full Denali Road Reopens 2027"
+    },
+    {
+      "value": "0% vs 85%",
+      "label": "Summer vs. Feb–Mar Aurora Odds"
+    },
+    {
+      "value": "10–12 Nights",
+      "label": "Ideal Southcentral & Interior Pace"
+    },
+    {
+      "value": "Zero Visa",
+      "label": "100% Domestic US · Direct IAD–ANC"
+    }
+  ],
+  "callout": {
+    "badge": "2027 Centerpiece Decision",
+    "title": "The Honest Northern Lights vs. Denali Fork",
+    "body": "Alaska is two completely different worlds depending on the month. May through mid-August has 0% Northern Lights because of the Midnight Sun — yet Summer 2027 marks the historic reopening of the full 92-mile Denali Park Road to Wonder Lake (June 8–September 16, 2027, the first time since 2021 after the Pretty Rocks Bridge completion). Late Aug–Sep 15 is the rare hybrid window combining crimson autumn tundra, full Denali, Kenai Fjords whales/glaciers, and a realistic ~25–45% bonus aurora shot in Fairbanks. For 70–90% Northern Lights odds, dedicate a separate Feb–Mar winter trip."
+  },
+  "questions": [
+    {
+      "id": "A1",
+      "kicker": "Timing & Aurora Reality Check",
+      "title": "The Northern Lights vs. Denali Fork",
+      "subtitle": "You cannot guarantee high-odds aurora AND summer whale cruises/Denali in one week — pick which trade-off fits your heart best.",
+      "multiSelect": false,
+      "options": [
+        {
+          "id": "a1-hybrid",
+          "badge": "Rare 2027 Hybrid",
+          "title": "Late Aug – Sep 15 Hybrid: 92-Mi Denali + Glaciers + Aurora Bonus",
+          "tagline": "The only window where full Denali, Kenai Fjords cruises, crimson fall tundra, and Fairbanks aurora season overlap.",
+          "photo": "explore/media/alaska/denali-tundra.jpg",
+          "photoAlt": "Mount Denali towering over fiery crimson autumn tundra and an alpine tarn",
+          "highlights": [
+            "Historic full 92-mile Denali Park Road to Wonder Lake open through Sep 16, 2027",
+            "Peak crimson-and-gold tundra, snow-free Harding Icefield, and far fewer mosquitoes",
+            "Fairbanks aurora season opens Aug 21 (Solar Cycle 25 active tail + Fall Equinox ramp)",
+            "Kenai Fjords glacier cruises and Talkeetna flightseeing still running daily"
+          ],
+          "watchout": "Fairbanks averages ~20 cloudy days/month in Aug–Sep: treat a 3–4 night stay as a ~25–45% electric bonus shot, not a guarantee.",
+          "costNote": "Early-booked awards from 66k–70k Avios RT · Lower late-Aug lodging pressure"
+        },
+        {
+          "id": "a1-winter",
+          "badge": "Highest Aurora Odds",
+          "title": "Pure Winter Aurora (Feb–Mar Clearest Skies or Nov–Dec)",
+          "tagline": "Go all-in on dancing green skies, steaming geothermal hot springs, dog mushing, and glowing blue ice caves.",
+          "photo": "explore/media/alaska/northern-lights.jpg",
+          "photoAlt": "Vivid green Aurora Borealis sweeping across a starry night sky over snowy Alaska evergreens",
+          "highlights": [
+            "Feb–Mar delivers ~70–90% aurora hit rate over 4–5 nights (~14 cloudy days/mo, clearest of the year)",
+            "10–12 hours of usable winter daylight in Feb–Mar for mushing, ice caves, and snowmobiling",
+            "Steam in 106°F Chena Hot Springs at sub-zero air temps (day soak) + optional 1-night glass igloo",
+            "Nov–Dec alternative offers 17–20h darkness and cozy snowpack (watch valley ice fog & 3–4h daylight)"
+          ],
+          "watchout": "ZERO Denali Park Road past Mile 3 and ZERO summer whale/glacier boat cruises; pack serious sub-zero layers.",
+          "costNote": "Lower winter car rates · Book Feb–Mar Spring Break lodging & mushing early"
+        },
+        {
+          "id": "a1-summer",
+          "badge": "Classic Icons Only",
+          "title": "Peak Summer (Jun–Jul): Midnight Sun, Bears & Glaciers",
+          "tagline": "Maximum daylight, booming salmon runs, peak coastal brown bears, and full Denali — saving Northern Lights for a separate Feb–Mar trip.",
+          "photo": "explore/media/alaska/kenai-glacier.jpg",
+          "photoAlt": "Massive blue tidewater wall of Holgate Glacier with waterfall in Kenai Fjords National Park",
+          "highlights": [
+            "19–22 hours of Midnight Sun daylight with drier mid-June skies and warm 60s–70s°F July days",
+            "Peak July salmon runs at Katmai Brooks Falls and dense humpback/orca feeding in Kenai Fjords",
+            "Full 92-mile Denali Wonder Lake & Kantishna buses open starting June 8, 2027",
+            "Direct seasonal IAD–ANC nonstop flights operating throughout June and July"
+          ],
+          "watchout": "0% Northern Lights (skies never reach true darkness), peak July hotel/rental car rates, and upper Harding Icefield snow until late July.",
+          "costNote": "Highest ground costs in July ($150–$220+/day cars if booked late)"
+        }
+      ]
+    },
+    {
+      "id": "A2",
+      "kicker": "Once-in-a-Lifetime Experiences",
+      "title": "Bucket-List Splurges (Pick 1–3)",
+      "subtitle": "Alaska rewards picking 1–3 unforgettable hero days instead of spreading your budget thin on generic bus tours.",
+      "multiSelect": true,
+      "options": [
+        {
+          "id": "a2-flightseeing",
+          "badge": "Reddit #1 Splurge",
+          "title": "Talkeetna Flightseeing + Denali Glacier Landing",
+          "tagline": "Soar beside sheer granite spires and step out of a ski-plane onto the silent snowfield of Ruth Glacier's Great Gorge.",
+          "photo": "explore/media/alaska/glacier-flight.jpg",
+          "photoAlt": "Red K2 Aviation ski-equipped bush plane parked on a bright white Denali glacier ringed by towering peaks",
+          "highlights": [
+            "Universally voted the single most jaw-dropping experience in Alaska on r/alaska",
+            "Always 'full send' and add the 30-minute snowfield glacier landing",
+            "Gold-standard operators: Talkeetna Air Taxi (TAT) and K2 Aviation",
+            "Book early in your trip or stay 2 nights in Talkeetna to buffer weather cancellations"
+          ],
+          "watchout": "Mountain weather cancels flights frequently — never schedule this on your final morning before a flight home.",
+          "costNote": "~$525–$650/person (plus $15 NPS fee if no pass)"
+        },
+        {
+          "id": "a2-kenai-cruise",
+          "badge": "Summer / Hybrid Essential",
+          "title": "Kenai Fjords 6–8.5h Glacier & Whale Cruise",
+          "tagline": "Spend a full day deep inside Kenai Fjords watching thunderous tidewater glaciers calve alongside humpbacks, orcas, and puffins.",
+          "photo": "explore/media/alaska/kenai-glacier.jpg",
+          "photoAlt": "Towering blue crevassed tidewater glacier face meeting ocean water in Kenai Fjords",
+          "highlights": [
+            "Top operators: Major Marine Tours and Kenai Fjords Tours out of Seward harbor",
+            "Go deep: 6h National Park, 7.5h Two-Glacier, or 8.5h Northwestern Fjord small-boat",
+            "Regular sightings of humpbacks, orcas, Steller sea lions, sea otters, and horned puffins",
+            "Prefer calmer water? Whittier's 26 Glacier Cruise trades open-ocean whales for glassy fjords"
+          ],
+          "watchout": "Skip 4-hour Resurrection Bay tours (they barely enter the park) and take Dramamine/Bonine BEFORE boarding.",
+          "costNote": "~$259–$329/person depending on 6h vs. 8.5h route"
+        },
+        {
+          "id": "a2-matanuska",
+          "badge": "Open Year-Round",
+          "title": "Matanuska Glacier Guided Ice Walk",
+          "tagline": "Strap on crampons and helmets just 2 hours northeast of Anchorage to hike straight across electric-blue crevasses and meltwater pools.",
+          "photo": "explore/media/alaska/matanuska-ice.jpg",
+          "photoAlt": "Sculpted blue glacial ice walls and alpine peaks at Matanuska Glacier, Alaska",
+          "highlights": [
+            "Tactile, boots-on-blue-ice exploration — pairs effortlessly with Talkeetna's aerial views",
+            "Accessible in both Summer/Hybrid (seracs & blue pools) and Winter (glowing blue ice caves)",
+            "Trusted local outfitters: MICA Guides, NOVA, and Glacier Tours along the scenic Glenn Hwy",
+            "Self-driving saves over $150/person compared to full-day Anchorage bus packages"
+          ],
+          "watchout": "Matanuska is 5+ hours from Fairbanks — on Fairbanks-only winter trips, use Castner Glacier Ice Cave (~2.5–3h south) instead.",
+          "costNote": "~$125–$160/person self-drive (~$297–$395/pp with ANC transport)"
+        },
+        {
+          "id": "a2-bears",
+          "badge": "Wilderness Wildlife",
+          "title": "Katmai or Lake Clark Brown Bear Fly-Out",
+          "tagline": "Board a floatplane into roadless coastal wilderness to watch wild Alaskan brown bears catch salmon or clam on quiet sedge meadows.",
+          "photo": "explore/media/alaska/alaska-wildlife.jpg",
+          "photoAlt": "Wild Alaskan brown bears fishing for salmon at Brooks Falls in Katmai National Park",
+          "highlights": [
+            "Katmai (Brooks Falls): iconic waterfall salmon-catching peak in July and September",
+            "Lake Clark (Silver Salmon Creek / Chinitna Bay): closer to Anchorage/Homer and far more intimate",
+            "Guided small-group floatplane departures from Anchorage, Homer, or Soldotna",
+            "Build a weather flex day — coastal fog can shift flight times"
+          ],
+          "watchout": "Brooks Falls viewing platforms get elbow-to-elbow at peak July/Sep salmon runs; choose Lake Clark for solitude.",
+          "costNote": "~$800–$1,200/person all-in floatplane + guide"
+        },
+        {
+          "id": "a2-winter-package",
+          "badge": "Winter Splurge",
+          "title": "1-Night Glass Igloo + Guided Aurora Chase & Dog Mushing",
+          "tagline": "Combine one cozy geodesic dome night under the stars with mobile aurora-chasing nights and an authentic local Fairbanks sled-dog run.",
+          "photo": "explore/media/alaska/winter-dogsled.jpg",
+          "photoAlt": "Frost-whiskered Alaskan sled dogs harnessed on a bright snowy winter trail with boreal evergreens",
+          "highlights": [
+            "Run real local kennels (Trail Breaker Kennels, Rod's, Paws for Adventure, Sluice Box) — not resort loops",
+            "Add Running Reindeer Ranch for a magical boreal forest walk beside loose reindeer (book months ahead)",
+            "Pair 1 glass-igloo novelty night with 3+ mobile nights so clouds never ruin your trip",
+            "Dedicated aurora-chase photographer vans handle dark 2 AM icy roads and camera settings"
+          ],
+          "watchout": "Never lock an entire week at Borealis Basecamp ($700–$1,000+/nt) — if clouds park overhead, you are stuck staring at gray fiberglass.",
+          "costNote": "Igloo ~$700–$1,000/nt (1 night max) · Mushing ~$150–$250/pp"
+        }
+      ]
+    },
+    {
+      "id": "A3",
+      "kicker": "Getting Around the Last Frontier",
+      "title": "Self-Driving vs. Scenic Trains & Guided Pickups",
+      "subtitle": "All main Southcentral and Denali corridors are 100% paved — decide how much time you want behind the wheel.",
+      "multiSelect": false,
+      "options": [
+        {
+          "id": "a3-selfdrive",
+          "badge": "Max Freedom",
+          "title": "Full Self-Drive Road Trip (AWD in Winter)",
+          "tagline": "Pull over at every Turnagain Arm overlook, reach Hatcher Pass and Matanuska on your schedule, and chase clear aurora ridges freely.",
+          "photo": "explore/media/alaska/hatcher-pass.jpg",
+          "photoAlt": "Scenic mountain road winding through golden-red alpine tundra and historic Independence Mine at Hatcher Pass",
+          "highlights": [
+            "100% paved route across Seward, Anchorage, Talkeetna, Healy/Denali, and Fairbanks",
+            "Essential for hitting Hatcher Pass, Independence Mine, Healy dinners, and Costco grocery runs",
+            "In Winter/Hybrid Fairbanks, an AWD car lets you chase clear skies to Cleary Summit or Murphy Dome",
+            "Book early via Costco Travel + AutoSlash; use primary credit-card CDW"
+          ],
+          "watchout": "Standard rental contracts ban unpaved roads (Denali Hwy, McCarthy Rd, Dalton Hwy). In winter, icy 2 AM driving requires confidence.",
+          "costNote": "$90–$150/day early-booked ($220–$300+/day if booked in spring!)"
+        },
+        {
+          "id": "a3-hybrid-rail",
+          "badge": "Best of Both Worlds",
+          "title": "Hybrid: Alaska Railroad Glass-Dome + Selective Car",
+          "tagline": "Relax in a GoldStar glass-dome railcar hugging Turnagain Arm and glacier valleys to Seward, then drive inland for Denali and Hatcher Pass.",
+          "photo": "explore/media/alaska/alaska-train.jpg",
+          "photoAlt": "Blue-and-gold Alaska Railroad scenic train winding along a turquoise glacial river beneath snowy mountains",
+          "highlights": [
+            "Coastal Classic (Anchorage → Seward) is widely ranked one of North America's best train rides",
+            "GoldStar upper-deck viewing platform, included meals, and zero eyes-on-the-road fatigue",
+            "Denali Star links Anchorage, Talkeetna, Denali, and Fairbanks cleanly",
+            "Pick up a rental car for just the inland days to slash rental days and parking hassle"
+          ],
+          "watchout": "Train schedules run once daily and luggage transfers take coordination — still pair with a car for Hatcher Pass or Healy.",
+          "costNote": "Coastal Classic Adventure ~$135/pp · GoldStar Glass Dome ~$290+/pp"
+        },
+        {
+          "id": "a3-guided",
+          "badge": "Zero Driving Stress",
+          "title": "Guided Pickups & Minimal Driving",
+          "tagline": "Let local drivers, railcars, and seasoned winter aurora guides handle every mile while you soak in the views.",
+          "photo": "explore/media/alaska/northern-lights.jpg",
+          "photoAlt": "Green Northern Lights arcing over a snow-packed Alaska highway and spruce forest",
+          "highlights": [
+            "Ideal for Winter Aurora trips if uncomfortable driving dark, sub-zero, icy Fairbanks roads at 2 AM",
+            "Dedicated aurora-chase vans actively track satellite cloud maps and dial in your camera settings",
+            "Summer Anchorage-based tour shuttles cover Matanuska Glacier, Seward, and Denali",
+            "Zero rental-car drop fees, fuel stops, or winter tire worries"
+          ],
+          "watchout": "Guided transport packages add $150–$250/person over self-drive pricing and limit spontaneous hidden-gem stops.",
+          "costNote": "Higher per-excursion cost, offset by $0 rental car & drop fee"
+        }
+      ]
+    },
+    {
+      "id": "A4",
+      "kicker": "Daily Energy & Sweat Level",
+      "title": "Trail & Adventure Intensity",
+      "subtitle": "Do you want to earn Ice Age views on 3,500-foot climbs and iceberg kayaks, or savor Alaska from boats, trains, and easy trails?",
+      "multiSelect": false,
+      "options": [
+        {
+          "id": "a4-high-adventure",
+          "badge": "Active Explorer",
+          "title": "High-Adventure: Harding Icefield, Glacier Kayak & Ice Walk",
+          "tagline": "Trade the tourist viewpoints for big vertical climbs, crampons on Matanuska, and sea-kayaking past house-sized icebergs.",
+          "photo": "explore/media/alaska/harding-icefield.jpg",
+          "photoAlt": "Sweeping sunlit Ice Age panorama across the massive white Harding Icefield above Exit Glacier",
+          "highlights": [
+            "Harding Icefield Trail (8.2 mi / 3,500 ft gain): peer across a 700-sq-mile Ice Age sea of ice",
+            "Matanuska Glacier guided crampon trek + Reed Lakes Trail in Hatcher Pass",
+            "Guided sea-kayaking around Columbia Glacier icebergs (Valdez) or Grewingk Glacier Lake (Homer)",
+            "Hop off the Denali Green Transit Bus anywhere past Mile 43 to roam open off-trail tundra"
+          ],
+          "watchout": "Carry bear spray on every trail, pack waterproof shells, and check snowpack if hiking Harding before late July.",
+          "costNote": "Big-payoff trails are free; guided kayak/ice walks ~$135–$260/pp"
+        },
+        {
+          "id": "a4-moderate",
+          "badge": "Scenic & Balanced",
+          "title": "Moderate Scenic: Cruises, Denali Green Bus & Easy Walks",
+          "tagline": "Maximum jaw-dropping scale with zero grueling climbs — pair glacier cruises, flightseeing, scenic drives, and flat valley trails.",
+          "photo": "explore/media/alaska/hero.jpg",
+          "photoAlt": "Turquoise glacial lake framed by snow-covered Chugach mountains under crisp blue skies",
+          "highlights": [
+            "Kenai Fjords 6–7.5h glacier & whale cruise + Talkeetna flightseeing glacier landing",
+            "Full 92-mile Denali Green Transit Bus to Wonder Lake (wildlife right from the window!)",
+            "Easy showstopper walks: Exit Glacier overlook, Byron Glacier (1.5 mi flat), Worthington Glacier",
+            "Marmot Meadows halfway turnaround on Harding Icefield still delivers huge views without the full grind"
+          ],
+          "watchout": "Long boat and bus days (6–11 hours) still feel full — pack layered fleece, binoculars, and good road snacks.",
+          "costNote": "Focuses budget on 2–3 iconic boat/air/bus days (~$800–$1,400/pp)"
+        }
+      ]
+    },
+    {
+      "id": "A5",
+      "kicker": "Summer & Late-Aug Geography",
+      "title": "Route Shape: Open-Jaw vs. Anchorage Loop",
+      "subtitle": "Skip backtracking to reach Fairbanks for aurora season — or loop back to Anchorage to save car drop fees and add Valdez or Homer.",
+      "multiSelect": false,
+      "options": [
+        {
+          "id": "a5-openjaw",
+          "badge": "Best for Late Aug – Sep 15",
+          "title": "Open-Jaw: ANC → Seward → Talkeetna → Denali → FAI",
+          "tagline": "One clean northbound arc with zero backtracking (~620 miles), finishing in Fairbanks for Northern Lights and Chena Hot Springs.",
+          "photo": "explore/media/alaska/northern-lights.jpg",
+          "photoAlt": "Vibrant green Aurora Borealis ribbons glowing above snow-dusted Alaska pine trees near Fairbanks",
+          "highlights": [
+            "Zero wasted return miles (~620 mi total vs. ~840+ mi loop) — maximizes park & glacier time",
+            "Finishes in Fairbanks right inside the auroral oval for Aug 21–Sep 15 bonus aurora nights",
+            "Easy open-jaw flight awards on Alaska Airlines via SEA (70k Avios RT for 2, $22.40 tax)",
+            "Include Museum of the North, Creamer's Field, and a Chena Hot Springs day soak"
+          ],
+          "watchout": "One-way ANC→FAI car drop fees run $150–$400+ (check Costco Travel early; worth it if delta ≤ $300 since it saves a 4.5h return drive).",
+          "costNote": "+$150–$400 one-way car drop fee · No nonstop FAI→DC flight"
+        },
+        {
+          "id": "a5-loop",
+          "badge": "Best Value & Coastal Add-Ons",
+          "title": "Anchorage Loop (ANC ↔ ANC): Add Matanuska, Valdez or Homer",
+          "tagline": "Keep $300–$500+ in your pocket, unlock nonstop IAD↔ANC flights both ways, and loop back via Matanuska Glacier, Valdez, or Homer.",
+          "photo": "explore/media/alaska/hero.jpg",
+          "photoAlt": "Snow-draped Southcentral Alaska peaks overlooking a shimmering turquoise glacial lake",
+          "highlights": [
+            "$0 one-way rental-car drop fee — saves $300–$600 in peak summer",
+            "Unlocks United's seasonal nonstop IAD↔ANC in both directions (~7h45m)",
+            "Natural fit for Matanuska Glacier ice walk, Hatcher Pass, Valdez (Thompson Pass), or Homer/Grewingk",
+            "Clear winner for Jun–mid-Aug when Midnight Sun means 0% aurora in Fairbanks anyway"
+          ],
+          "watchout": "Skips Fairbanks aurora territory and adds ~4–5 hours of return driving unless you turn the loop into a Matanuska/Valdez highlight.",
+          "costNote": "Saves $300–$500+ on rental car · Best nonstop flight synergy"
+        }
+      ]
+    }
+  ],
+  "mustDos": [
+    {
+      "id": "md-flightseeing",
+      "category": "Bucket-List Splurge",
+      "title": "Talkeetna Flightseeing + Denali Glacier Landing",
+      "location": "Talkeetna · Alaska Range",
+      "photo": "explore/media/alaska/glacier-flight.jpg",
+      "photoAlt": "Red ski-equipped K2 Aviation bush plane landed on snowy Ruth Glacier beneath towering Denali peaks",
+      "verdict": "Unanimous #1 Splurge",
+      "summary": "Fly inches past 5,000-foot granite walls in the Great Gorge of the Ruth Glacier and step straight onto high-altitude Denali snow.",
+      "redditTip": "Always pay extra for the glacier landing (Talkeetna Air Taxi or K2 Aviation) and stay 2 nights in Talkeetna so weather cancellations don't kill your shot.",
+      "cost": "~$525–$650/pp"
+    },
+    {
+      "id": "md-kenai-cruise",
+      "category": "Core Icon",
+      "title": "Kenai Fjords 6–8.5h Tidewater Glacier & Whale Cruise",
+      "location": "Seward · Kenai Fjords NP",
+      "photo": "explore/media/alaska/kenai-glacier.jpg",
+      "photoAlt": "Massive blue crevassed tidewater face of Holgate Glacier in Kenai Fjords National Park",
+      "verdict": "Essential Coastal Day",
+      "summary": "Watch house-sized slabs of blue ice thunder into the fjord from Holgate, Aialik, or Northwestern Glacier alongside humpbacks, orcas, and puffins.",
+      "redditTip": "Skip 4-hour Resurrection Bay tours — book Major Marine's 6h, 7.5h Two-Glacier, or 8.5h Northwestern Fjord trip, and take Bonine/Dramamine before boarding.",
+      "cost": "~$259–$329/pp"
+    },
+    {
+      "id": "md-denali-bus",
+      "category": "Core Icon",
+      "title": "Full 92-Mile Denali Green Transit Bus to Wonder Lake",
+      "location": "Denali National Park · Reopens 2027!",
+      "photo": "explore/media/alaska/denali-tundra.jpg",
+      "photoAlt": "Mount Denali gleaming in sunlight above vibrant crimson autumn tundra and a mountain tarn",
+      "verdict": "Historic 2027 Reopening",
+      "summary": "For the first time since 2021, the Pretty Rocks Bridge reopens deep-interior buses to Wonder Lake (Mile 85) and Kantishna (Mile 92) from June 8 to September 16, 2027.",
+      "redditTip": "Book the NPS Green Transit Bus ($81.50 RT) on reservedenali.com instead of $221–$330 narrated tours — same road, same wildlife stops, plus hop-off tundra hiking. Pack lunch from Healy.",
+      "cost": "$81.50/pp (+$15 park fee)"
+    },
+    {
+      "id": "md-matanuska",
+      "category": "Core Icon",
+      "title": "Matanuska Glacier Guided Blue-Ice Walk",
+      "location": "Glacier View · 2h NE of Anchorage",
+      "photo": "explore/media/alaska/matanuska-ice.jpg",
+      "photoAlt": "Deep blue sculpted ice walls and crevasses of Matanuska Glacier beneath snowy Chugach peaks",
+      "verdict": "Open Year-Round",
+      "summary": "Strap on crampons and hike directly across Alaska's largest car-accessible glacier — vivid turquoise ice sculptures in summer and glowing ice caves in winter.",
+      "redditTip": "Self-drive the ultra-scenic Glenn Highway and meet MICA Guides or NOVA directly to pay ~$125–$160/pp instead of $300–$395 Anchorage bus packages.",
+      "cost": "~$125–$160/pp self-drive"
+    },
+    {
+      "id": "md-aurora-ridges",
+      "category": "Winter & Aurora",
+      "title": "Fairbanks Aurora Ridges: Cleary Summit & Murphy Dome",
+      "location": "Fairbanks Interior · Aug 21–Apr 21",
+      "photo": "explore/media/alaska/northern-lights.jpg",
+      "photoAlt": "Brilliant green Aurora Borealis ribbons dancing across starry skies over snowy Alaska trees",
+      "verdict": "Best Free Aurora Views",
+      "summary": "Climb above city light pollution and winter valley ice fog for unobstructed 360-degree northern horizons right underneath the auroral oval.",
+      "redditTip": "Track the UAF Geophysical Institute aurora forecast and real-time satellite clouds. Feb–Mar averages ~14 cloudy days/mo vs. ~20–22 in Sep–Oct; verify rental road rules before heading out.",
+      "cost": "Free (AWD rental) or ~$175–$250/pp chase van"
+    },
+    {
+      "id": "md-winter-mushing",
+      "category": "Winter & Aurora",
+      "title": "Local Dog Mushing, Reindeer Walk & Chena Day Soak",
+      "location": "Fairbanks · Nov–Mar Winter Magic",
+      "photo": "explore/media/alaska/winter-dogsled.jpg",
+      "photoAlt": "Two frost-whiskered Alaskan sled dogs in blue harnesses on a snowy winter trail with musher behind",
+      "verdict": "Unbeatable Winter Trio",
+      "summary": "Mush through silent snowy spruce trails with passionate local kennels, stroll with loose reindeer in boreal woods, and soak in 106°F geothermal pools as your hair freezes.",
+      "redditTip": "Book Trail Breaker Kennels or Rod's for mushing, reserve Running Reindeer Ranch months ahead, and do Chena Hot Springs as a DAY PASS ONLY (never sleep overnight there).",
+      "cost": "$20 Chena soak · $150–$250/pp mushing"
+    },
+    {
+      "id": "md-harding",
+      "category": "Hidden Gem",
+      "title": "Harding Icefield Trail Above Exit Glacier",
+      "location": "Seward · Kenai Fjords NP",
+      "photo": "explore/media/alaska/harding-icefield.jpg",
+      "photoAlt": "Expansive white glacial expanse of the Harding Icefield stretching toward distant snowy peaks",
+      "verdict": "Top Day Hike in Alaska",
+      "summary": "Climb 3,500 feet past cottonwood forest and alpine heather to stand at the rim of a 700-square-mile Pleistocene icefield untouched by roads.",
+      "redditTip": "Most tourists stop at Exit Glacier's base for 15 minutes — even going halfway to Marmot Meadows delivers epic views. 100% snow-free late July through mid-September; carry bear spray.",
+      "cost": "Free (NPS parking)"
+    },
+    {
+      "id": "md-hatcher",
+      "category": "Hidden Gem",
+      "title": "Hatcher Pass, Independence Mine & Valdez / Homer Wildcards",
+      "location": "Talkeetna Mtns · 1.5h N of Anchorage",
+      "photo": "explore/media/alaska/hatcher-pass.jpg",
+      "photoAlt": "Golden-red alpine tundra and historic red wooden Independence Mine buildings in Hatcher Pass",
+      "verdict": "Pure Alpine Magic",
+      "summary": "Wander historic 1930s gold-mine ruins ringed by jagged alpine tundra and hike the turquoise Reed Lakes Trail — or extend an Anchorage loop to Valdez's waterfalls or Homer's Grewingk Glacier water taxi.",
+      "redditTip": "Reed Lakes is routinely called 'pure magic' on r/alaska. Note that high-elevation Hatcher Pass can catch early snow by mid-September. Skip entering Portage/Byron Glacier's unstable melting snow tunnels.",
+      "cost": "$5 parking · Water taxi ~$95/pp in Homer"
+    },
+    {
+      "id": "md-train",
+      "category": "Core Icon",
+      "title": "Alaska Railroad Coastal Classic (GoldStar Glass Dome)",
+      "location": "Anchorage ↔ Seward",
+      "photo": "explore/media/alaska/alaska-train.jpg",
+      "photoAlt": "Blue-and-gold Alaska Railroad train winding above a turquoise glacial river and snow-dusted mountains",
+      "verdict": "Iconic Rail Journey",
+      "summary": "Glide along Turnagain Arm's dramatic bore-tide cliffs and through roadless glacier canyons from an open-air upper viewing platform.",
+      "redditTip": "Southbound seats on the right side hug Turnagain Arm's water; pair an early morning Coastal Classic arrival directly with a same-day Seward Kenai Fjords cruise.",
+      "cost": "~$135 Adventure · ~$290+ GoldStar"
+    },
+    {
+      "id": "md-bears",
+      "category": "Bucket-List Splurge",
+      "title": "Lake Clark or Katmai Brown Bear Fly-Out",
+      "location": "Remote Bush Floatplane · Jun–Sep",
+      "photo": "explore/media/alaska/alaska-wildlife.jpg",
+      "photoAlt": "Multiple wild brown bears fishing in the foaming cascade of Brooks Falls in Katmai National Park",
+      "verdict": "Raw Wild Alaska",
+      "summary": "Land on a remote beach or lake to watch massive coastal brown bears fish, clam, and roam undisturbed in their natural ecosystem.",
+      "redditTip": "Choose Katmai (Brooks Falls) for iconic waterfall salmon shots in July or September, or pick Lake Clark (Silver Salmon Creek / Chinitna Bay) for closer, far less crowded coastal meadows.",
+      "cost": "~$800–$1,200/pp floatplane day trip"
+    }
+  ],
+  "trapsToSkip": [
+    {
+      "trap": "Sleeping Overnight at Chena Hot Springs Resort",
+      "swap": "Stay in Fairbanks or a hilltop cabin; drive out for a Day-Pass Soak + Ice Museum only",
+      "why": "One of the #1 regrets on r/AskAlaska: rooms are dated/worn, food is pricey and mediocre, dry cabins catch people off guard, and valley hills block low-horizon Northern Lights."
+    },
+    {
+      "trap": "Booking a Full Week at Borealis Basecamp Glass Igloos ($700–$1,000+/nt)",
+      "swap": "Do 1 splurge night max, and spend 3+ nights mobile with AWD or a chase van",
+      "why": "Instagram-famous, but poor aurora odds-per-dollar — if clouds park over the ridge, you're trapped in one spot staring at gray fiberglass instead of driving 45 minutes to clear skies."
+    },
+    {
+      "trap": "Denali Narrated 'Tundra Wilderness' / Kantishna Tour Buses ($221–$330/pp)",
+      "swap": "Book the NPS Green Transit Bus to Wonder Lake ($81.50/pp) or Kantishna ($89/pp)",
+      "why": "Same 92-mile road, same drivers radioing every grizzly and Dall sheep sighting, less than HALF the cost (saves $280–$480 for two!), and lets you hop off to hike the tundra."
+    },
+    {
+      "trap": "Sleeping in Denali 'Glitter Gulch' or >1 Night in Downtown Anchorage",
+      "swap": "Base in Healy (12 min north of Denali) or Talkeetna; use Anchorage for airport + Costco only",
+      "why": "Glitter Gulch is an overpriced neon motel strip and downtown Anchorage eats pricey hotel nights without delivering wild Alaska. Healy saves $100–$150/nt with better local food."
+    },
+    {
+      "trap": "4-Hour Resurrection Bay Boat Tours & Cruise-Port Trinket Strips",
+      "swap": "Book a 6–8.5h deep Kenai Fjords cruise & independent Southcentral road trip",
+      "why": "4-hour bay tours barely reach the open ocean or major calving glaciers, and Southeast cruise-port jewelry strips miss Alaska's interior wilderness entirely (plus summer cruises have 0% aurora)."
+    }
+  ],
+  "foodHits": [
+    {
+      "dish": "Alaskan King Crab & Fresh Halibut Fish & Chips",
+      "where": "Seward Harbor (The Cookery / Ray's Waterfront)",
+      "note": "Order wild Pacific halibut pulled straight off Resurrection Bay boats — crispy beer-battered cheeks and oysters at The Cookery are worth booking ahead."
+    },
+    {
+      "dish": "Craft Beers & Wood-Fired Mountain Pizza",
+      "where": "Talkeetna (Denali Brewing Co. & Mountain High Pizza Pie)",
+      "note": "Skip touristy cafeterias for Denali Brewing's Spur Rd tasting room or downtown Twister Creek Brewpub, then grab a slice and watch sunset light hit Denali from the river bar."
+    },
+    {
+      "dish": "Reindeer Sausage, Yak Burgers & House Ales",
+      "where": "Healy (49th State Brewing Co.)",
+      "note": "Just 12 minutes north of Denali's entrance — way better vibe, food, and prices than Glitter Gulch, with huge patios and Alaska-sourced comfort classics."
+    },
+    {
+      "dish": "Wild Sockeye Salmon & Famous Pizzeria Pies",
+      "where": "Anchorage (Moose's Tooth Pub & Snow City Cafe)",
+      "note": "If you have one dinner in Anchorage, Moose's Tooth craft beer + spicy pizza is an institution; hit Snow City Cafe for crab-cake benedicts before heading south."
+    },
+    {
+      "dish": "Sourdough Pastries, Halibut Tacos & Harbor Coffee",
+      "where": "Homer Spit & Seward (Two Sisters / Resurrect Art)",
+      "note": "Fuel up at Resurrect Art Coffee House (a converted historic church in Seward) or Two Sisters Bakery in Homer before hopping a Kachemak Bay water taxi."
+    },
+    {
+      "dish": "Road-Trip Cooler Hack + Fairbanks Thai Food",
+      "where": "Anchorage Costco / Fred Meyer & Fairbanks",
+      "note": "Stock a cooler on Day 1 for breakfasts and Denali/Harding trail lunches to save $80+/day — and in Fairbanks, don't miss the surprisingly legendary local Thai restaurants before late-night aurora chases."
+    }
+  ],
+  "sampleFlow": {
+    "title": "10-Night Late-Aug / Early-Sep Hybrid Blueprint (ANC → FAI)",
+    "note": "Captures the historic 92-mile Denali reopening (open through Sep 16, 2027), snow-free Harding Icefield, crimson tundra, and early Fairbanks aurora season (Aug 21+). Choosing an Anchorage Loop swaps Days 8–9 to Matanuska Glacier, Hatcher Pass, or Valdez/Homer; choosing Pure Winter centers 5–6 nights around Fairbanks + optional Matanuska/Girdwood.",
+    "days": [
+      {
+        "day": "Day 1",
+        "title": "Arrive Anchorage → Turnagain Arm Drive → Seward",
+        "detail": "Pick up rental car, stock cooler/snacks at Anchorage Costco or Fred Meyer, and cruise the 2.5-hour Seward Highway along Turnagain Arm (optional 1.5-mi Byron Glacier walk en route). Sleep Seward."
+      },
+      {
+        "day": "Day 2",
+        "title": "Kenai Fjords 6–7.5h Glacier & Wildlife Cruise",
+        "detail": "Full day aboard Major Marine into Kenai Fjords NP for calving tidewater glaciers, humpbacks, orcas, puffins, and sea otters. Celebrate with halibut or king crab at The Cookery. Sleep Seward."
+      },
+      {
+        "day": "Day 3",
+        "title": "Harding Icefield Trail (or Exit Glacier + Kayak)",
+        "detail": "Tackle the 8.2-mi Harding Icefield climb (100% snow-free by late August!) or turn around at Marmot Meadows for huge glacial views without the full grind. Optional evening stroll at Seward harbor."
+      },
+      {
+        "day": "Day 4",
+        "title": "Seward → Hatcher Pass Detour → Talkeetna",
+        "detail": "Scenic northbound drive (~4.5h direct, or add Independence Mine at Hatcher Pass). Check in to riverside Talkeetna, grab Denali Brewing Co. & Mountain High Pizza Pie, and watch Denali at sunset."
+      },
+      {
+        "day": "Day 5",
+        "title": "Talkeetna Flightseeing + Glacier Landing → Healy",
+        "detail": "Morning ski-plane flightseeing with Ruth Glacier snowfield landing (Talkeetna Air Taxi / K2 Aviation), then drive 2.5 hours north to Healy (12 min from Denali gate) for dinner at 49th State Brewing."
+      },
+      {
+        "day": "Day 6",
+        "title": "Full 92-Mile Denali Green Transit Bus to Wonder Lake",
+        "detail": "The 2027 centerpiece: ride the $81.50 Green Transit Bus past the newly completed Pretty Rocks Bridge all the way to Wonder Lake (Mile 85) or Kantishna (Mile 92) amid crimson autumn tundra, grizzlies, caribou, and Dall sheep."
+      },
+      {
+        "day": "Day 7",
+        "title": "Savage Alpine Trail & Denali Sled-Dog Kennel Demo",
+        "detail": "Drive your own car to Mile 15 for the sweeping 4-mile Savage Alpine Trail, catch the free NPS sled-dog ranger demonstration, and recharge in Healy after your long bus day."
+      },
+      {
+        "day": "Day 8",
+        "title": "Healy → Fairbanks · First Aurora Hunt",
+        "detail": "Easy 2-hour drive north into Interior Alaska. Visit Museum of the North and Creamer's Field, grab hot Fairbanks Thai dinner, then drive to Cleary Summit or Murphy Dome for the midnight–3:30 AM dark aurora window."
+      },
+      {
+        "day": "Day 9",
+        "title": "Chena Hot Springs Day Soak & Bonus Aurora Night",
+        "detail": "Sleep in after aurora chasing, take an afternoon day pass to steam in Chena Hot Springs + Ice Museum (do not sleep overnight), and return to Fairbanks ridges for a second clear-sky Northern Lights shot."
+      },
+      {
+        "day": "Day 10",
+        "title": "Fairbanks Riverfront & Red-Eye Flight Home",
+        "detail": "Leisurely morning coffee and souvenir stop along the Chena River before an evening/overnight flight home from FAI (most East Coast returns are red-eyes arriving Day 11 morning)."
+      }
+    ]
+  },
+  "links": {
+    "travelGuideDest": "travel.html?dest=alaska",
+    "googleFlights": "https://www.google.com/travel/flights?q=Flights+to+ANC+from+WAS+roundtrip"
+  }
+}

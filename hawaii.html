@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#FAF8F3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#131210" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+  <title>Hawaii · 2027 Visual Trip Planner</title>
+  <meta name="description" content="Interactive 2027 Hawaii visual trip planner — island choices, pace, must-do experiences, food hits, and traps to skip.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500;1,6..72,600&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('travel-theme');
+        var theme = (saved === 'light' || saved === 'dark')
+          ? saved
+          : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.dataset.theme = theme;
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="explore/planner.css?v=1">
+  <script defer src="explore/planner.js?v=1"></script>
+</head>
+<body data-planner-slug="hawaii" data-json-url="explore/hawaii.json?v=1">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="topbar-back" href="travel.html">&larr; Travel Guide</a>
+      <nav class="dest-tabs" aria-label="Destination planners">
+        <a class="dest-tab" href="japan.html">Japan</a>
+        <a class="dest-tab is-active" href="hawaii.html" aria-current="page">Hawaii</a>
+        <a class="dest-tab" href="korea.html">South Korea</a>
+        <a class="dest-tab" href="alaska.html">Alaska</a>
+      </nav>
+      <div class="topbar-actions">
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Switch color theme" title="Toggle light / dark theme"></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div id="planner-root">
+      <div class="skeleton-hero" aria-hidden="true"></div>
+      <div class="planner-status">
+        <div class="planner-status-card">
+          <h2>Loading Hawaii Planner&hellip;</h2>
+          <p>Fetching visual decision cards, curated must-dos, and sample flow.</p>
+        </div>
+      </div>
+    </div>
+    <noscript>
+      <div class="planner-status">
+        <div class="planner-status-card">
+          <h2>JavaScript Required</h2>
+          <p>Enable JavaScript to browse the interactive Hawaii visual trip planner and save your picks.</p>
+        </div>
+      </div>
+    </noscript>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>2027 Interactive Visual Trip Planner &middot; Picks save locally in your browser.</p>
+      <div class="footer-links">
+        <a href="travel.html">Travel Guide</a>
+        <a href="japan.html">Japan</a>
+        <a href="hawaii.html">Hawaii</a>
+        <a href="korea.html">South Korea</a>
+        <a href="alaska.html">Alaska</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Bottom Selection Dock -->
+  <aside id="picks-dock" class="picks-dock" aria-label="Trip picks summary">
+    <div class="picks-dock-inner">
+      <div class="dock-summary">
+        <span class="dock-dot" aria-hidden="true"></span>
+        <span id="dock-counts" class="dock-counts" aria-live="polite">0 / 0 Decisions Picked &middot; 0 Must-Dos Starred</span>
+      </div>
+      <div class="dock-actions">
+        <button type="button" id="dock-copy-btn" class="dock-copy-btn">Copy Our Answers</button>
+        <button type="button" id="dock-reset-btn" class="dock-reset-btn">Reset</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Photo + Details Lightbox Modal -->
+  <div id="photo-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="photo-modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal="photo-modal"></div>
+    <div id="photo-modal-panel" class="modal-panel"></div>
+  </div>
+
+  <!-- Clipboard Fallback Modal -->
+  <div id="copy-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="copy-modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal="copy-modal"></div>
+    <div class="modal-panel modal-panel-compact">
+      <div class="modal-header-simple">
+        <h3 id="copy-modal-title">Copy Your Trip Picks</h3>
+        <button type="button" class="modal-close-btn" data-close-modal="copy-modal" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-lead">Copy the formatted summary below and paste it straight back into chat.</p>
+        <textarea id="copy-fallback-textarea" class="copy-textarea" readonly aria-label="Formatted trip picks"></textarea>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn" data-close-modal="copy-modal">Close</button>
+        <button type="button" id="copy-modal-select-btn" class="btn btn-emerald">Select &amp; Copy</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
