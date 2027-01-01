@@ -348,21 +348,65 @@
     return html;
   }
 
+  function renderLockedDecisions(d) {
+    var locked = safeArray(d && d.lockedDecisions).filter(function (item) {
+      return item && (item.label || item.value);
+    });
+    if (!locked.length) return '';
+
+    return '<aside class="locked-panel" aria-label="Already Locked In Trip Decisions">' +
+      '<div class="locked-panel-head">' +
+        '<div class="locked-panel-title-group">' +
+          '<span class="locked-panel-badge">&#10003; Already Locked In</span>' +
+          '<h3 class="locked-panel-title">Your Confirmed Trip Foundations</h3>' +
+        '</div>' +
+        '<p class="locked-panel-sub">Already set &mdash; the open decisions below build directly on these.</p>' +
+      '</div>' +
+      '<div class="locked-grid">' +
+        locked.map(function (item) {
+          return '<div class="locked-item">' +
+            '<span class="locked-check" aria-hidden="true">' + ICON_CHECK + '</span>' +
+            '<div class="locked-item-text">' +
+              (item.label ? '<span class="locked-label">' + esc(item.label) + '</span>' : '') +
+              (item.value ? '<span class="locked-value">' + esc(item.value) + '</span>' : '') +
+            '</div>' +
+          '</div>';
+        }).join('') +
+      '</div>' +
+    '</aside>';
+  }
+
   function renderOptionCard(q, opt, optIndex) {
     var selected = isOptionSelected(q.id, opt.id);
-    var highlights = safeArray(opt.highlights);
-    var shownHighlights = highlights.slice(0, 3);
-    var extraCount = highlights.length - shownHighlights.length;
+    var highlights = safeArray(opt.highlights).filter(Boolean);
     var photoAlt = opt.photoAlt || opt.title || 'Option photo';
 
     var highlightsHtml = '';
-    if (shownHighlights.length) {
-      highlightsHtml = '<ul class="option-highlights">' +
-        shownHighlights.map(function (h) {
-          return '<li>' + esc(h) + '</li>';
-        }).join('') +
-        (extraCount > 0 ? '<li><em>+' + extraCount + ' more in Expand</em></li>' : '') +
-      '</ul>';
+    if (highlights.length) {
+      highlightsHtml = '<div class="option-section-pros">' +
+        '<span class="option-micro-label option-micro-pros">Why People Love It</span>' +
+        '<ul class="option-highlights">' +
+          highlights.map(function (h) {
+            return '<li>' + esc(h) + '</li>';
+          }).join('') +
+        '</ul>' +
+      '</div>';
+    }
+
+    var watchoutHtml = '';
+    if (opt.watchout) {
+      watchoutHtml = '<div class="option-watchout">' +
+        '<span class="option-micro-label option-micro-amber">Honest Trade-Off</span>' +
+        '<p class="option-watchout-text">' + esc(opt.watchout) + '</p>' +
+      '</div>';
+    }
+
+    var logisticsHtml = '';
+    if (opt.costNote) {
+      logisticsHtml = '<div class="option-logistics">' +
+        '<span class="option-micro-label option-micro-neutral">Cost &amp; Logistics</span>' +
+        '<p class="option-cost">' + esc(opt.costNote) + '</p>' +
+      '</div>';
     }
 
     return '<article class="option-card' + (selected ? ' is-selected' : '') + '" ' +
@@ -372,19 +416,24 @@
         (opt.photo ? '<img src="' + esc(opt.photo) + '" alt="' + esc(photoAlt) + '" loading="lazy" data-fallback-img="true">' : '') +
         '<div class="option-media-scrim" aria-hidden="true"></div>' +
         (opt.badge ? '<span class="photo-badge">' + esc(opt.badge) + '</span>' : '') +
-        '<span class="select-indicator" aria-hidden="true">' + ICON_CHECK + '</span>' +
         '<button type="button" class="card-zoom-btn" data-action="open-option-modal" data-qid="' + esc(q.id) + '" data-oid="' + esc(opt.id) + '" data-idx="' + optIndex + '" aria-label="Expand photo and details for ' + esc(opt.title || 'option') + '">' +
           ICON_ZOOM + '<span>Expand</span>' +
         '</button>' +
+        '<span class="select-indicator" aria-hidden="true">' + ICON_CHECK + '<span class="select-indicator-text">Selected</span></span>' +
       '</div>' +
       '<div class="option-body">' +
-        '<h3 class="option-title">' + esc(opt.title || 'Option') + '</h3>' +
-        (opt.tagline ? '<p class="option-tagline">' + esc(opt.tagline) + '</p>' : '') +
+        '<div class="option-head">' +
+          '<h3 class="option-title">' + esc(opt.title || 'Option') + '</h3>' +
+          (opt.tagline ? '<p class="option-tagline">' + esc(opt.tagline) + '</p>' : '') +
+        '</div>' +
         highlightsHtml +
-        (opt.watchout ? '<p class="option-watchout"><strong>Watch-out:</strong> ' + esc(opt.watchout) + '</p>' : '') +
+        watchoutHtml +
         '<div class="option-footer">' +
-          '<span class="option-cost">' + esc(opt.costNote || 'Tap Expand for full details') + '</span>' +
-          '<span class="option-pick-label">' + (selected ? '&#10003; Picked' : (q.multiSelect ? '+ Pick' : 'Choose')) + '</span>' +
+          logisticsHtml +
+          '<div class="option-action-row">' +
+            '<span class="option-pick-hint">' + (selected ? 'Tap card to unselect' : 'Tap card to pick') + '</span>' +
+            '<span class="option-pick-label">' + (selected ? '&#10003; Picked' : (q.multiSelect ? '+ Pick Option' : 'Choose Option')) + '</span>' +
+          '</div>' +
         '</div>' +
       '</div>' +
     '</article>';
@@ -392,21 +441,30 @@
 
   function renderQuestions(d) {
     var questions = safeArray(d.questions);
-    if (!questions.length) return '';
+    var lockedHtml = renderLockedDecisions(d);
+    if (!questions.length && !lockedHtml) return '';
 
     var html = '<section id="decisions" class="section section-tight-top">' +
       '<div class="container">' +
-        '<div class="section-head">' +
-          '<p class="section-kicker">Interactive Visual Decisions</p>' +
-          '<h2 class="section-title">Tap Your Favorites &mdash; Click Expand for Full Details</h2>' +
-          '<p class="section-desc">Every pick saves automatically in your browser. When you&rsquo;re done, hit <strong>Copy Our Answers</strong> in the bottom bar to paste straight back into chat.</p>' +
-        '</div>' +
-        '<div class="questions-stack">';
+        lockedHtml +
+        (questions.length
+          ? '<div class="section-head">' +
+              '<p class="section-kicker">Interactive Visual Decisions</p>' +
+              '<h2 class="section-title">Compare Every Option Side-by-Side &amp; Tap Your Favorites</h2>' +
+              '<p class="section-desc">Key pros, honest trade-offs, and logistics are visible right on each card &mdash; click <strong>Expand</strong> anytime for full-size photos. Picks save automatically; hit <strong>Copy Our Answers</strong> below when ready.</p>' +
+            '</div>' +
+            '<div class="questions-stack">'
+          : '');
 
     questions.forEach(function (q, idx) {
       if (!q || !q.id) return;
       var opts = safeArray(q.options);
-      var gridClass = (opts.length === 2 || opts.length === 4) ? 'options-grid cols-2' : 'options-grid';
+      var gridClass = 'options-grid';
+      if (opts.length === 2 || opts.length === 4) {
+        gridClass = 'options-grid cols-2';
+      } else if (opts.length === 3 || opts.length === 6) {
+        gridClass = 'options-grid cols-3';
+      }
       var pickedArr = safeArray(state.picks[q.id]);
       var noteVal = state.notes[q.id] || '';
       var modeLabel = q.multiSelect ? 'Pick 1 or More' : 'Pick 1';
@@ -441,7 +499,7 @@
       '</div>';
     });
 
-    html += '</div></div></section>';
+    html += (questions.length ? '</div>' : '') + '</div></section>';
     return html;
   }
 
@@ -468,7 +526,7 @@
           (m.location ? '<div class="mustdo-loc">' + esc(m.location) + '</div>' : '') +
           '<button type="button" class="mustdo-title-btn" data-action="open-mustdo-modal" data-mid="' + esc(m.id) + '">' + esc(m.title || 'Highlight') + '</button>' +
           (m.summary ? '<p class="mustdo-summary">' + esc(m.summary) + '</p>' : '') +
-          (m.redditTip ? '<p class="mustdo-tip-preview"><strong>Insider Tip:</strong> ' + esc(m.redditTip) + '</p>' : '') +
+          (m.redditTip ? '<div class="mustdo-tip-preview"><p class="mustdo-tip-text"><strong>Insider Tip:</strong> ' + esc(m.redditTip) + '</p></div>' : '') +
           '<div class="mustdo-footer">' +
             '<button type="button" class="star-btn' + (starred ? ' is-starred' : '') + '" data-action="toggle-mustdo" data-mid="' + esc(m.id) + '" aria-pressed="' + (starred ? 'true' : 'false') + '">' +
               (starred ? '&#9733; Must-Do' : '&#9734; Must-Do') +
@@ -680,7 +738,11 @@
       cards[c].setAttribute('aria-pressed', sel ? 'true' : 'false');
       var pickLbl = cards[c].querySelector('.option-pick-label');
       if (pickLbl) {
-        pickLbl.innerHTML = sel ? '&#10003; Picked' : (q.multiSelect ? '+ Pick' : 'Choose');
+        pickLbl.innerHTML = sel ? '&#10003; Picked' : (q.multiSelect ? '+ Pick Option' : 'Choose Option');
+      }
+      var pickHint = cards[c].querySelector('.option-pick-hint');
+      if (pickHint) {
+        pickHint.textContent = sel ? 'Tap card to unselect' : 'Tap card to pick';
       }
     }
   }
@@ -811,15 +873,15 @@
           '<h3 id="photo-modal-title" class="modal-title">' + esc(opt.title) + '</h3>' +
           (opt.tagline ? '<p class="modal-lead">' + esc(opt.tagline) + '</p>' : '') +
           (highlights.length
-            ? '<ul class="modal-highlights">' + highlights.map(function (h) {
+            ? '<div><span class="option-micro-label option-micro-pros">Why People Love It</span><ul class="modal-highlights">' + highlights.map(function (h) {
                 return '<li>' + esc(h) + '</li>';
-              }).join('') + '</ul>'
+              }).join('') + '</ul></div>'
             : '') +
           (opt.watchout
-            ? '<div class="modal-callout modal-callout-amber"><span class="modal-callout-label">Watch-Out / Trade-Off</span>' + esc(opt.watchout) + '</div>'
+            ? '<div class="modal-callout modal-callout-amber"><span class="modal-callout-label">Honest Trade-Off</span>' + esc(opt.watchout) + '</div>'
             : '') +
           (opt.costNote
-            ? '<div class="modal-callout modal-callout-neutral"><span class="modal-callout-label">Cost &amp; Logistics Note</span>' + esc(opt.costNote) + '</div>'
+            ? '<div class="modal-callout modal-callout-neutral"><span class="modal-callout-label">Cost &amp; Logistics</span>' + esc(opt.costNote) + '</div>'
             : '') +
         '</div>' +
         '<div class="modal-footer">' +
@@ -943,6 +1005,21 @@
     var lines = [];
     lines.push('### ' + (d.title || state.slug.toUpperCase()) + ' — Our Trip Picks');
     lines.push('');
+
+    var locked = safeArray(d.lockedDecisions).filter(function (item) {
+      return item && (item.label || item.value);
+    });
+    if (locked.length) {
+      lines.push('**Already Locked In**');
+      locked.forEach(function (item) {
+        if (item.label && item.value) {
+          lines.push('- **' + item.label + ':** ' + item.value);
+        } else {
+          lines.push('- ' + (item.label || item.value));
+        }
+      });
+      lines.push('');
+    }
 
     var questions = safeArray(d.questions);
     questions.forEach(function (q, idx) {

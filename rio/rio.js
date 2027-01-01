@@ -5,11 +5,14 @@
     {
       id: 'jan',
       name: 'January 2027',
+      cardName: 'Jan 2027',
       short: 'Jan',
+      pill: 'Good Cash',
       verdict: 'Good Cash · Mid-Mo',
       badgeClass: 'badge-cobalt',
-      barClass: 'bar-cobalt',
-      barPct: 48,
+      actionShort: 'Pay Cash',
+      cardTag: 'Summer · Wet',
+      pointsCard: '60k–80k',
       filters: ['all'],
       cashHeadline: '$740–$854',
       cashDates: '$740 (Jan 31) · $777 (Jan 16–26) · $854 (Jan 12–24)',
@@ -23,7 +26,6 @@
       airlines: 'AA (DCA–MIA–GIG), UA (IAD–IAH–GIG), DL/LA (DCA–ATL–GIG), COPA (IAD/BWI–PTY–GIG $892), plus Air Canada seasonal AC84/85 (YYZ–GIG, 3x/wk).',
       travelTime: '~12.5–15h (1 stop); Basic Economy includes 1 full carry-on (AA checked bag +$140 RT).',
       events: 'Réveillon spillover (Jan 1–5) + Brazilian summer vacation all month; pre-Carnival street blocos start warming up late January.',
-      cardNote: 'Mid-Jan $777 cash ok; avoid Jan 1–5 NYE tail & humid peak',
       action: 'Wait until Jan 16–31 ($740–$777) for cash, or push to post-Carnival mid-February for $684–$688 fares and lighter crowds.',
       isSpikeAction: false,
       gfQuery: 'Flights from WAS to GIG on 2027-01-16 through 2027-01-28 roundtrip economy 1 stop or fewer'
@@ -31,11 +33,14 @@
     {
       id: 'feb',
       name: 'February 2027',
+      cardName: 'Feb 2027',
       short: 'Feb',
+      pill: 'Spike',
       verdict: 'Split · Carnival Spike',
       badgeClass: 'badge-crimson',
-      barClass: 'bar-crimson',
-      barPct: 86,
+      actionShort: 'Burn Points',
+      cardTag: 'Carnival Spike',
+      pointsCard: '60k–80k',
       filters: ['all', 'sweet', 'spike'],
       cashHeadline: '$684 / $1,190+',
       cashDates: '$684–$688 post-Carnival (Feb 19–Mar 5) · $1,190–$1,627 Carnival',
@@ -49,7 +54,6 @@
       airlines: 'Post-Carnival: COPA ($684–$688 PTY), DL/LA ($697–$701 ATL), AA ($700 MIA Basic / $879 Main Cabin +$179), AC seasonal AC84/85 (YYZ–GIG).',
       travelTime: '12.5–15h (1 stop); Basic includes 1 carry-on. AA Main Cabin adds $179 RT vs +$140 RT for 1 checked bag on Basic.',
       events: 'Rio Carnival 2027 (Fri Feb 5–Ash Wed Feb 10; Sambadrome Special Group Feb 7–9; Carnival Tuesday Feb 9; Champions’ Parade Sat Feb 13) + Rio Open ATP 500 (Feb 13–21, Jockey Club Gávea).',
-      cardNote: 'Carnival Feb 5–13 spikes hard; post-Feb 17 drops to $684!',
       action: 'Two totally different months: burn fixed points early if visiting for Carnival (Feb 2–10), or fly Feb 19+ on $684–$700 cash.',
       isSpikeAction: true,
       gfQuery: 'Flights from WAS to GIG on 2027-02-19 through 2027-03-03 roundtrip economy 1 stop or fewer'
@@ -57,11 +61,14 @@
     {
       id: 'mar',
       name: 'March 2027',
+      cardName: 'Mar 2027',
       short: 'Mar',
+      pill: 'Best Cash',
       verdict: '★ Best Value Cash',
       badgeClass: 'badge-emerald',
-      barClass: 'bar-emerald',
-      barPct: 24,
+      actionShort: 'Pay Cash',
+      cardTag: 'Post-Carnival',
+      pointsCard: '60k–80k',
       filters: ['all', 'sweet'],
       cashHeadline: '$688–$713',
       cashDates: '$688 (Mar 4–6, 11) · ~$700 early-to-mid month',
@@ -75,7 +82,6 @@
       airlines: 'COPA ($688–$713 PTY), DL/LA (~$700 ATL), AA (~$700 MIA), plus final weeks of Air Canada seasonal AC84/85 (YYZ–GIG runs through Mar 27, 2027!).',
       travelTime: '12.5–15h (1 stop); Basic Economy includes 1 carry-on.',
       events: 'Easter / Semana Santa (Good Friday Mar 26, Easter Sunday Mar 28). Air Canada YYZ–GIG seasonal service wraps Mar 27.',
-      cardNote: 'Early Mar $688 floor; watch Mar 15–28 Spring Break & Easter',
       action: 'Book cash for Mar 4–12 departures ($688–$700) to dodge both Carnival heat and late-March Easter/Spring Break fares.',
       isSpikeAction: false,
       gfQuery: 'Flights from WAS to GIG on 2027-03-04 through 2027-03-16 roundtrip economy 1 stop or fewer'
@@ -83,11 +89,14 @@
     {
       id: 'apr',
       name: 'April 2027',
+      cardName: 'Apr 2027',
       short: 'Apr',
+      pill: 'Best Cash',
       verdict: '★ Best Value Cash',
       badgeClass: 'badge-emerald',
-      barClass: 'bar-emerald',
-      barPct: 24,
+      actionShort: 'Pay Cash',
+      cardTag: 'Shoulder · Mild',
+      pointsCard: '60k–80k',
       filters: ['all', 'sweet', 'weather'],
       cashHeadline: '$688',
       cashDates: '$688 (Apr 7, 11, 13–17, 28)',
@@ -101,7 +110,6 @@
       airlines: 'COPA ($688 PTY, 14h03m–14h14m), AV+G3 ($855 BOG), UA ($866 IAH), AA ($970 MIA).',
       travelTime: '13–14.5h (COPA PTY cleanest & cheapest); Basic Economy includes 1 carry-on.',
       events: 'Tiradentes Day (Wed Apr 21, midweek national holiday — minimal fare or hotel pressure).',
-      cardNote: 'Warm ocean, dropping humidity, quiet city & wide $688 cash',
       action: 'Great spring family-visit window: lock $688 COPA cash for Apr 11–28 once 2–4 months out.',
       isSpikeAction: false,
       gfQuery: 'Flights from WAS to GIG on 2027-04-13 through 2027-04-25 roundtrip economy 1 stop or fewer'
@@ -109,11 +117,14 @@
     {
       id: 'may',
       name: 'May 2027',
+      cardName: 'May 2027',
       short: 'May',
+      pill: 'Best Cash',
       verdict: '★ Best Value Cash',
       badgeClass: 'badge-emerald',
-      barClass: 'bar-emerald',
-      barPct: 30,
+      actionShort: 'Pay Cash',
+      cardTag: 'Crisp · Dry',
+      pointsCard: '60k–80k',
       filters: ['all', 'sweet', 'weather'],
       cashHeadline: '$700–$738',
       cashDates: '$700 (May 12) · $732–$738 Sundays',
@@ -127,7 +138,6 @@
       airlines: 'AA ($700 DCA–MIA–GIG, 12h21m!), UA ($755–$793 IAH), COPA ($765 PTY), AV+G3 ($855 BOG).',
       travelTime: '12.3–15.3h (AA DCA–MIA–GIG is the fastest 1-stop option); Basic includes 1 carry-on.',
       events: 'Labour Day (Sat May 1), Corpus Christi long weekend (Thu May 27), and Maratona do Rio (May 27–30; full marathon Sun May 30 closes Copacabana/Ipanema/Flamengo roads).',
-      cardNote: 'Fast 12h21m AA $700 cash & crisp 79°F weather (skip May 27–30)',
       action: 'Target May 5–24 on $700 AA cash (12h21m via MIA) before Marathon & Memorial Day weekend surge.',
       isSpikeAction: false,
       gfQuery: 'Flights from WAS to GIG on 2027-05-12 through 2027-05-24 roundtrip economy 1 stop or fewer'
@@ -135,11 +145,14 @@
     {
       id: 'jun',
       name: 'June 2027',
+      cardName: 'Jun 2027',
       short: 'Jun',
+      pill: 'Spike',
       verdict: 'Split · FIFA WWC Jun 24',
       badgeClass: 'badge-amber',
-      barClass: 'bar-amber',
-      barPct: 68,
+      actionShort: 'Burn Points',
+      cardTag: 'FIFA WWC',
+      pointsCard: '60k–80k',
       filters: ['all', 'sweet', 'spike', 'weather'],
       cashHeadline: '$700 / $1,090',
       cashDates: '$700 (Jun 3) · $738 (Jun 6, 13, 20) · Late Jun $890–$1,090',
@@ -153,7 +166,6 @@
       airlines: 'AA (MIA), COPA (PTY), UA (IAH). Aeroplan 40k fixed & UA 40k–49.5k saver observed on US hubs in early June.',
       travelTime: '12.5–15h (1 stop); Basic Economy includes 1 carry-on.',
       events: 'MAJOR 2027 EVENT: FIFA Women’s World Cup Brazil 2027 kicks off Thu Jun 24 at Estádio do Maracanã (Brazil vs. New Zealand)! Traditional Festa Junina celebrations throughout June.',
-      cardNote: 'Early Jun (1–20) = $700 dry bliss; Jun 24 kicks off FIFA WWC!',
       action: 'Fly Jun 3–20 on $700–$738 cash and exit before Jun 24 — or book award seats 6–10 months ahead if attending World Cup.',
       isSpikeAction: true,
       gfQuery: 'Flights from WAS to GIG on 2027-06-03 through 2027-06-15 roundtrip economy 1 stop or fewer'
@@ -161,11 +173,14 @@
     {
       id: 'jul',
       name: 'July 2027',
+      cardName: 'Jul 2027',
       short: 'Jul',
+      pill: 'Spike',
       verdict: 'Spike · Burn Points',
       badgeClass: 'badge-crimson',
-      barClass: 'bar-crimson',
-      barPct: 96,
+      actionShort: 'Burn Points',
+      cardTag: 'FIFA WWC Final',
+      pointsCard: '60k–80k',
       filters: ['all', 'spike', 'weather'],
       cashHeadline: '$982–$1,323+',
       cashDates: 'Peak Jul 3–21 ($982–$2,629) · $688 post-Final Jul 25!',
@@ -179,7 +194,6 @@
       airlines: 'COPA ($982–$1,079 peak, 13h19m at $1,039), UA+G3 ($1,323 GRU), UA ($1,321+ IAH), AA ($2,629 peak). Rare Jul 11 dip ($738) & Jul 25 drop ($688).',
       travelTime: '13.3–19.6h on peak COPA; watch long PTY layovers on cheaper peak fares.',
       events: 'FIFA Women’s World Cup Brazil 2027 runs all month, culminating in The Final on Sun Jul 25 at Estádio do Maracanã! Overlaps Brazilian recesso escolar (mid-to-late July).',
-      cardNote: 'FIFA WWC Final Jul 25 + school break; Jul 25+ drops to $688!',
       action: 'Avoid Jul 3–24 unless visiting for the World Cup (lock fixed awards 6–10 months out). Otherwise depart Jul 25+ for $688 cash!',
       isSpikeAction: true,
       gfQuery: 'Flights from WAS to GIG on 2027-07-25 through 2027-08-06 roundtrip economy 1 stop or fewer'
@@ -187,11 +201,14 @@
     {
       id: 'aug',
       name: 'August 2027',
+      cardName: 'Aug 2027',
       short: 'Aug',
+      pill: 'Best Cash',
       verdict: '★ Best Value Cash',
       badgeClass: 'badge-emerald',
-      barClass: 'bar-emerald',
-      barPct: 26,
+      actionShort: 'Pay Cash',
+      cardTag: 'Driest · Calm',
+      pointsCard: '60k–80k',
       filters: ['all', 'sweet', 'weather'],
       cashHeadline: '$688–$785',
       cashDates: '$688 (Aug 1, 15, 22, 29–30) · $785–$855 mid-week',
@@ -205,7 +222,6 @@
       airlines: 'COPA (PTY), AA (MIA), UA (IAH), AV+G3 (BOG).',
       travelTime: '12.5–15h (1 stop); Basic Economy includes 1 carry-on.',
       events: 'No major national holidays or mega-festivals — clean post-FIFA World Cup lull across Rio.',
-      cardNote: 'Driest skies, post-World Cup lull & $688 Sunday departures',
       action: 'Top dry-weather pick: book $688 cash on Aug 15, 22, or 29–30 for sunshine, zero crowds, and low hotel/airfare rates.',
       isSpikeAction: false,
       gfQuery: 'Flights from WAS to GIG on 2027-08-15 through 2027-08-27 roundtrip economy 1 stop or fewer'
@@ -213,11 +229,14 @@
     {
       id: 'sep',
       name: 'September 2027',
+      cardName: 'Sep 2027',
       short: 'Sep',
+      pill: 'Best Cash',
       verdict: '★ #1 Sweet Spot',
       badgeClass: 'badge-emerald',
-      barClass: 'bar-emerald',
-      barPct: 18,
+      actionShort: 'Pay Cash',
+      cardTag: 'Shoulder · Dry',
+      pointsCard: '60k–80k',
       filters: ['all', 'sweet', 'weather'],
       cashHeadline: '$684–$688',
       cashDates: '$684–$700 nearly all month (Sep 2–24 widest floor of 2027!)',
@@ -231,7 +250,6 @@
       airlines: 'COPA ($684–$688 PTY, 14h14m), AA ($700 DCA–MIA–GIG, 12h14m!), AV+G3 ($839 BOG), UA+G3 ($899).',
       travelTime: '12.2–14.2h (AA $700 is 12h14m total!); Basic Economy includes 1 carry-on.',
       events: 'Independence Day (Tue Sep 7, light midweek bump). Critically, Rock in Rio is biennial and skips 2027 (next Sep 2028) — unlocking the cleanest September in years!',
-      cardNote: '#1 month of 2027: $684–$700 daily, 79°F & NO Rock in Rio!',
       action: 'Gold-standard family visit month: book AA $700 (12h14m via MIA) or COPA $684–$688 cash 2–4 months ahead.',
       isSpikeAction: false,
       gfQuery: 'Flights from WAS to GIG on 2027-09-09 through 2027-09-21 roundtrip economy 1 stop or fewer'
@@ -239,11 +257,14 @@
     {
       id: 'oct',
       name: 'October 2027',
+      cardName: 'Oct 2027',
       short: 'Oct',
+      pill: 'Best Cash',
       verdict: '★ #1 Sweet Spot',
       badgeClass: 'badge-emerald',
-      barClass: 'bar-emerald',
-      barPct: 20,
+      actionShort: 'Pay Cash',
+      cardTag: 'Warm · Dry',
+      pointsCard: '60k–80k',
       filters: ['all', 'sweet', 'weather'],
       cashHeadline: '$688–$700',
       cashDates: '$688–$700 nearly all month (7-week streak through Nov 19!)',
@@ -257,7 +278,6 @@
       airlines: 'COPA ($688 PTY), AA ($700 MIA, 12h14m), AV+G3 (~$839 BOG).',
       travelTime: '12.2–14.2h (1 stop); Basic Economy includes 1 carry-on.',
       events: 'Nossa Senhora Aparecida / Children’s Day (Tue Oct 12 — minor domestic travel bump only).',
-      cardNote: '7 straight weeks of $688–$700 cash & warm 80°F beach weather',
       action: 'Tied with September for best overall value — grab $688 COPA or $700 AA cash with zero spike risk.',
       isSpikeAction: false,
       gfQuery: 'Flights from WAS to GIG on 2027-10-14 through 2027-10-26 roundtrip economy 1 stop or fewer'
@@ -265,11 +285,14 @@
     {
       id: 'nov',
       name: 'November 2027',
+      cardName: 'Nov 2027',
       short: 'Nov',
+      pill: 'Spike',
       verdict: 'Split · Thanksg. Spike',
       badgeClass: 'badge-amber',
-      barClass: 'bar-amber',
-      barPct: 76,
+      actionShort: 'Burn Points',
+      cardTag: 'Thanksgiving',
+      pointsCard: '60k–80k',
       filters: ['all', 'sweet', 'spike'],
       cashHeadline: '$688 / $1,320+',
       cashDates: '$688–$700 (Nov 1–19, 21) · $1,320–$1,420 (Nov 20–23)',
@@ -283,7 +306,6 @@
       airlines: 'COPA ($688/$713 PTY), AA ($700 MIA — 11h59m from BWI / 13h31m from DCA!), AV+G3 ($839 BOG).',
       travelTime: '12–14h (BWI–MIA–GIG hits 11h59m!); Basic Economy includes 1 carry-on.',
       events: 'All Souls’ Day (Tue Nov 2), Republic Day (Mon Nov 15 — 3-day Brazilian weekend), US Thanksgiving (Thu Nov 25).',
-      cardNote: 'Nov 1–19 sits at $688–$700; Nov 20–23 doubles for Thanksgiving',
       action: 'Depart by Nov 19 on $688–$700 cash (even returning after Thanksgiving if needed), or burn 60k–68k points for Nov 20–23.',
       isSpikeAction: true,
       gfQuery: 'Flights from WAS to GIG on 2027-11-05 through 2027-11-17 roundtrip economy 1 stop or fewer'
@@ -291,11 +313,14 @@
     {
       id: 'dec',
       name: 'December 2027',
+      cardName: 'Dec 2027',
       short: 'Dec',
+      pill: 'Opens Jan',
       verdict: 'Opens Jan ’27 · Peak NYE',
       badgeClass: 'badge-crimson',
-      barClass: 'bar-crimson',
-      barPct: 92,
+      actionShort: 'Burn Points',
+      cardTag: 'NYE Peak',
+      pointsCard: '60k–80k',
       filters: ['all', 'spike'],
       cashHeadline: 'Opens Jan ’27',
       cashDates: 'Early Dec hist. $720–$850 · Late Dec / NYE $1,260–$1,800+',
@@ -309,7 +334,6 @@
       airlines: 'All year-round carriers (COPA, AA, DL/LA, UA, AV) PLUS Air Canada seasonal AC84/85 (YYZ–GIG) resuming in December 2027!',
       travelTime: '12.5–15h (1 stop); book early for nonstop-hub 1-stop connections before holiday sellouts.',
       events: 'Brazilian school year ends Dec 15–20; Christmas (Sat Dec 25); Copacabana Réveillon New Year’s Eve fireworks (Dec 28–Jan 3 — highest demand of the year).',
-      cardNote: 'Inventory opens Jan ’27 (330–355d); burn points for Dec 18–31!',
       action: 'Set calendar alerts for mid-to-late January 2027 (330–355d out): pay cash for Dec 1–10 (~$720–$850), or snipe fixed awards immediately for Christmas/Réveillon.',
       isSpikeAction: true,
       gfQuery: 'Flights from WAS to GIG roundtrip economy 1 stop or fewer'
@@ -365,44 +389,39 @@
 
     if (countEl) {
       var labelMap = {
-        all: 'Showing all 12 months of 2027',
-        sweet: 'Showing ' + visible.length + ' sweet-spot cash months ($684–$738 floor)',
-        spike: 'Showing ' + visible.length + ' spike / burn-points months',
-        weather: 'Showing ' + visible.length + ' best-weather months (77°F–83°F, drier skies)'
+        all: 'Showing all 12 months',
+        sweet: 'Showing ' + visible.length + ' best-cash months ($684–$738)',
+        spike: 'Showing ' + visible.length + ' burn-points / spike months',
+        weather: 'Showing ' + visible.length + ' best-weather months (77°F–83°F)'
       };
       countEl.textContent = labelMap[currentFilter] || ('Showing ' + visible.length + ' months');
     }
 
     gridEl.innerHTML = visible.map(function (m) {
       var idx = MONTHS.indexOf(m);
+      var verdictClass = m.isSpikeAction ? 'is-points' : 'is-cash';
       return (
         '<button type="button" class="month-card" data-idx="' + idx + '">' +
           '<div class="month-card-top">' +
-            '<span class="month-name">' + esc(m.name) + '</span>' +
-            '<span class="badge ' + esc(m.badgeClass) + '">' + esc(m.verdict) + '</span>' +
+            '<span class="month-name">' + esc(m.cardName) + '</span>' +
+            '<span class="badge ' + esc(m.badgeClass) + '">' + esc(m.pill) + '</span>' +
           '</div>' +
-          '<div class="month-metrics">' +
-            '<div>' +
-              '<span class="month-cash">' + esc(m.cashHeadline) + '</span>' +
-              '<span class="month-cash-sub">1-Adult RT Economy (&le;1 stop)</span>' +
+          '<div class="month-nums">' +
+            '<div class="month-num-col">' +
+              '<span class="num-label">Base Cash</span>' +
+              '<span class="num-val">' + esc(m.cashHeadline) + '</span>' +
             '</div>' +
-            '<span class="month-spike-tag">' + esc(m.spikeTag) + '</span>' +
-          '</div>' +
-          '<div class="month-bar-track" aria-hidden="true">' +
-            '<div class="month-bar-fill ' + esc(m.barClass) + '" style="width:' + m.barPct + '%"></div>' +
-          '</div>' +
-          '<div class="month-meta-rows">' +
-            '<div class="month-meta-line">' +
-              '<span class="month-meta-label">Points</span>' +
-              '<span class="month-meta-val">' + esc(m.pointsShort) + '</span>' +
-            '</div>' +
-            '<div class="month-meta-line">' +
-              '<span class="month-meta-label">Weather</span>' +
-              '<span class="month-meta-val">' + esc(m.weatherShort) + '</span>' +
+            '<div class="month-num-col">' +
+              '<span class="num-label">Points</span>' +
+              '<span class="num-val">' + esc(m.pointsCard) + '</span>' +
             '</div>' +
           '</div>' +
-          '<div class="month-highlight">' +
-            '<span>' + esc(m.cardNote) + '</span>' +
+          '<div class="month-foot">' +
+            '<span class="month-foot-left">' +
+              '<span class="month-verdict ' + verdictClass + '">' + esc(m.actionShort) + '</span>' +
+              '<span class="month-foot-sep" aria-hidden="true">&middot;</span>' +
+              '<span class="month-tag">' + esc(m.cardTag) + '</span>' +
+            '</span>' +
             '<span class="month-cta">Details &rarr;</span>' +
           '</div>' +
         '</button>'
