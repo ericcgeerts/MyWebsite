@@ -5,7 +5,7 @@
 (function () {
   'use strict';
 
-  var STORAGE_KEY = 'budget-2027-state-v3';
+  var STORAGE_KEY = 'budget-2027-state-v4';
   var THEME_KEY = 'travel-theme';
 
   var SUN_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>';
@@ -291,7 +291,7 @@
               '<span class="toggle-name">' + esc(t.label) + '</span>' +
               '<span class="toggle-price">' + esc(t.amountLabel) + '</span>' +
             '</span>' +
-            '<span class="toggle-note">' + esc(t.note) + '</span>' +
+            '<span class="toggle-note">' + esc(t.note) + (t.linkHref ? ' <a class="trip-link toggle-inline-link" href="' + esc(t.linkHref) + '">' + esc(t.linkLabel || 'Open guide →') + '</a>' : '') + '</span>' +
           '</span>' +
         '</label>'
       );
@@ -671,6 +671,10 @@
 
     // Tier buttons
     root.addEventListener('click', function (e) {
+      if (e.target.closest('a.toggle-inline-link')) {
+        e.stopPropagation();
+        return;
+      }
       var tierBtn = e.target.closest('.tier-btn[data-tier]');
       if (tierBtn) {
         var nextTier = tierBtn.getAttribute('data-tier');
@@ -742,7 +746,7 @@
 
   function boot() {
     initTheme();
-    fetch('explore/budget-data.json?v=4')
+    fetch('explore/budget-data.json?v=5')
       .then(function (res) {
         if (!res.ok) throw new Error('HTTP ' + res.status);
         return res.json();

@@ -13,7 +13,7 @@
     japan: {
       slug: 'japan',
       label: 'Japan',
-      jsonUrl: 'explore/japan.json?v=9',
+      jsonUrl: 'explore/japan.json?v=10',
       optionsUrl: 'japan.html',
       travelId: 'japan'
     },
@@ -867,6 +867,7 @@
             '<a class="btn btn-hero-secondary" href="' + esc(flightsUrl) + '">Flights &amp; Points &rarr;</a>' +
             ((slug === 'japan' || slug === 'hawaii')
               ? '<a class="btn btn-hero-secondary" href="skincare.html#' + esc(slug) + '">Skincare &amp; Head Spas &rarr;</a>' +
+                (slug === 'japan' ? '<a class="btn btn-hero-secondary" href="shopping.html">Shopping Guide &rarr;</a>' : '') +
                 '<a class="btn btn-hero-secondary" href="budget.html">Real Budget &rarr;</a>'
               : '') +
           '</div>' +
