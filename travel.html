@@ -8,8 +8,8 @@
   <meta name="theme-color" content="#131210" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
-  <title>2027 Optimal Points &amp; Airfare Guide | Eric Connelly</title>
-  <meta name="description" content="9 finalist 2027 travel destinations from DC local airports (IAD/DCA/BWI) for 2 adults — Top 4 Priority playbooks, Wave 3 live Seats.aero Pro award dates, pure-points math at 0% transfer bonuses, raw cash baselines, USD FX power, and visa rules.">
+  <title>2027 Travel Guide | Eric Connelly</title>
+  <meta name="description" content="Ultra-minimal 2027 travel hub from DC local airports (IAD/DCA/BWI) for 2 adults — 4 top finalists with live Flights &amp; Itinerary modals and 1-click access to visual options.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500;1,6..72,600&display=swap" rel="stylesheet">
@@ -24,8 +24,8 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="travel/styles.css?v=7">
-  <script defer src="travel/app.js?v=10"></script>
+  <link rel="stylesheet" href="travel/styles.css?v=8">
+  <script defer src="travel/app.js?v=11"></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -35,20 +35,13 @@
       <div class="topbar-brand">
         <a href="/">&larr; Eric Connelly</a>
         <span class="brand-sep" aria-hidden="true">/</span>
-        <span class="brand-title">2027 Travel Guide</span>
+        <span class="brand-title">2027 Travel</span>
       </div>
-      <div class="topbar-bar">
+      <div class="topbar-right">
         <div class="view-tabs" role="tablist" aria-label="Destination scope">
           <button type="button" role="tab" id="view-tab-top4" class="view-tab is-active" data-view-mode="top4" aria-selected="true">Top 4</button>
           <button type="button" role="tab" id="view-tab-all" class="view-tab" data-view-mode="expanded" aria-selected="false">Expanded (All 9)</button>
         </div>
-        <nav class="topbar-nav" aria-label="Guide sections">
-          <a href="#spotlight">Top Deals</a>
-          <a href="#explorer">Destinations</a>
-          <a href="#toolkit">Toolkit</a>
-        </nav>
-      </div>
-      <div class="topbar-actions">
         <button type="button" id="theme-toggle" class="icon-btn" aria-label="Switch color theme" title="Toggle light / dark theme"></button>
       </div>
     </div>
@@ -61,21 +54,20 @@
       </div>
       <div class="hero-scrim" aria-hidden="true"></div>
       <div class="hero-inner">
-        <p class="hero-eyebrow" id="hero-eyebrow">IAD &middot; DCA &middot; BWI &middot; May &ndash; December 2027 &middot; 2 Adults</p>
-        <h1 class="hero-title" id="hero-title">2027 Optimal Points &amp; Airfare Guide</h1>
-        <p class="hero-subtitle" id="hero-subtitle">9 Finalists &middot; Top 4 Priority Playbooks &middot; Wave 3 Seats.aero Pro Live Dates &middot; Zero Fluff</p>
+        <h1 class="hero-title" id="hero-title">2027 Travel Guide</h1>
+        <p class="hero-subtitle" id="hero-subtitle">4 Finalists &middot; Click any tile for Flights &amp; Itinerary &middot; One more click for Options</p>
         <div class="hero-stats" id="hero-stats">
           <div class="hero-stat">
-            <strong class="stat-val" id="hero-stat-count">4</strong>
-            <span class="stat-label" id="hero-stat-label">Top 4 Finalists</span>
-          </div>
-          <div class="hero-stat">
-            <strong class="stat-val">Seats.aero Pro</strong>
-            <span class="stat-label">Wave 3 Live Dates &middot; <span id="hero-stat-updated">2027-01-01</span></span>
+            <strong class="stat-val" id="hero-stat-count">4 Top Finalists</strong>
+            <span class="stat-label" id="hero-stat-label">Priority Shortlist</span>
           </div>
           <div class="hero-stat">
             <strong class="stat-val">IAD / DCA / BWI</strong>
-            <span class="stat-label">2 Adults &middot; 0% Bonus</span>
+            <span class="stat-label">DC Local Airports</span>
+          </div>
+          <div class="hero-stat">
+            <strong class="stat-val">2 Adults &middot; 0% Bonus</strong>
+            <span class="stat-label">Live Seats.aero Pro &middot; <span id="hero-stat-updated">2027-01-01</span></span>
           </div>
         </div>
       </div>
@@ -86,32 +78,19 @@
 
     <div id="app-error" class="container" hidden></div>
 
-    <!-- Section 1: Top Deal Breakdowns -->
-    <section id="spotlight" class="section">
+    <!-- Main Destination Tiles -->
+    <section id="explorer" class="section section-band" aria-labelledby="explorer-sr-title">
       <div class="container">
-        <div class="section-head">
-          <div>
-            <p class="section-kicker">Top Deal Breakdowns</p>
-            <h2 class="section-title" id="spotlight-title">Top 4 Priority Plays</h2>
-            <p class="section-desc">Live-verified Seats.aero Pro award dates priced strictly at 0% transfer bonuses. Click any breakdown to open the full destination playbook.</p>
-          </div>
-        </div>
-        <div id="spotlight-grid" class="spotlight-grid is-top4" aria-live="polite"></div>
-      </div>
-    </section>
+        <h2 class="sr-only" id="explorer-sr-title">2027 Travel Destinations</h2>
 
-    <!-- Section 2: 9 Finalist Destinations Explorer -->
-    <section id="explorer" class="section section-band">
-      <div class="container">
-        <div class="section-head">
+        <div id="explorer-head" class="section-head" hidden>
           <div>
-            <p class="section-kicker" id="explorer-kicker">Top 4 Priority Finalists</p>
-            <h2 class="section-title" id="explorer-title">Top 4 Destinations</h2>
-            <p class="section-desc">Scan live 2-adult cash baselines versus pure-points sweet spots, then click any card to expand live Seats.aero Pro dates, 2027 trip blueprints, transfer steps, seasonality, and entry rules.</p>
+            <p class="section-kicker" id="explorer-kicker">9 Finalist Destinations</p>
+            <h2 class="section-title" id="explorer-title">All 9 Destinations</h2>
           </div>
         </div>
 
-        <div class="controls-bar" role="region" aria-label="Destination filters and sorting">
+        <div id="explorer-controls" class="controls-bar" role="region" aria-label="Destination filters and sorting" hidden>
           <div class="controls-row controls-row-primary">
             <div class="search-wrap">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -142,8 +121,8 @@
 
           <div class="controls-row controls-row-pills">
             <div id="strategy-pills" class="pill-group" role="group" aria-label="Filter by strategy">
-              <button type="button" id="strategy-all-btn" class="pill is-active" data-strategy="all" aria-pressed="true">All 4</button>
-              <button type="button" id="strategy-priority-btn" class="pill pill-priority" data-strategy="priority" aria-pressed="false" hidden>Top 4 Priority</button>
+              <button type="button" id="strategy-all-btn" class="pill is-active" data-strategy="all" aria-pressed="true">All 9</button>
+              <button type="button" id="strategy-priority-btn" class="pill pill-priority" data-strategy="priority" aria-pressed="false">Top 4 Priority</button>
               <button type="button" class="pill" data-strategy="live-dates" aria-pressed="false">Live Dates</button>
               <button type="button" class="pill" data-strategy="points-win" aria-pressed="false">Points Wins</button>
               <button type="button" class="pill" data-strategy="business-steal" aria-pressed="false">Business Steals</button>
@@ -168,7 +147,7 @@
           </div>
         </div>
 
-        <div class="results-meta">
+        <div id="explorer-results-meta" class="results-meta" hidden>
           <span id="results-count">Loading destinations&hellip;</span>
           <div class="footer-actions">
             <button type="button" id="copy-view-link" class="btn btn-ghost btn-sm" title="Copy shareable link to current filters">Copy Link</button>
@@ -185,7 +164,7 @@
       </div>
     </section>
 
-    <!-- Independent Solo Rio de Janeiro Guide Tile -->
+    <!-- Independent Solo Rio de Janeiro Guide Strip -->
     <section id="solo-rio" class="section solo-strip" aria-label="Separate Solo Rio de Janeiro Guide">
       <div class="container">
         <div class="solo-strip-card">
@@ -203,240 +182,11 @@
         </div>
       </div>
     </section>
-
-    <!-- Section 3: Minimalist Collapsible Planning Toolkit -->
-    <section id="toolkit" class="section">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <p class="section-kicker">Planning Toolkit</p>
-            <h2 class="section-title">Reference Tables, Calculators &amp; Checklists</h2>
-            <p class="section-desc">Everything stays tucked away until you need it &mdash; expand any drawer for the transfer partner truth table, live CPP evaluator, seasonality heatmap, stopover hacks, or execution checklist.</p>
-          </div>
-        </div>
-
-        <div class="toolkit-stack">
-          <!-- Drawer 1: Transfer Partners Truth Table & 2027 Intel -->
-          <details id="drawer-intel" class="tool-drawer">
-            <summary class="tool-drawer-summary">
-              <div class="tool-drawer-head">
-                <span class="tool-drawer-title">Transfer Partners Truth Table &amp; 2027 Intel</span>
-                <span class="tool-drawer-sub">Chase UR, Amex MR &amp; Cap1 ratios, 2026&ndash;2027 devaluations, pro loopholes, bonus status &amp; search stack</span>
-              </div>
-              <div class="tool-drawer-meta">
-                <span class="badge badge-points" id="badge-intel-count">11 Partners &middot; 0% Bonuses</span>
-                <span class="tool-drawer-chevron" aria-hidden="true"></span>
-              </div>
-            </summary>
-            <div class="tool-drawer-body" id="tools">
-              <div class="intel-tabs" role="tablist" aria-label="2027 intelligence sections">
-                <button type="button" role="tab" class="is-active" id="tab-truth" data-intel-tab="truth" aria-selected="true" aria-controls="panel-truth">Transfer Partners (11)</button>
-                <button type="button" role="tab" id="tab-devals" data-intel-tab="devals" aria-selected="false" aria-controls="panel-devals">Devaluations (7)</button>
-                <button type="button" role="tab" id="tab-hacks" data-intel-tab="hacks" aria-selected="false" aria-controls="panel-hacks">Pro Hacks (6)</button>
-                <button type="button" role="tab" id="tab-bonuses" data-intel-tab="bonuses" aria-selected="false" aria-controls="panel-bonuses">Bonus Status (4)</button>
-                <button type="button" role="tab" id="tab-tools" data-intel-tab="tools" aria-selected="false" aria-controls="panel-tools">Search Stack (8)</button>
-              </div>
-
-              <div id="panel-truth" class="intel-panel" role="tabpanel" aria-labelledby="tab-truth">
-                <div class="truth-callout">
-                  <strong>Jan 1, 2027 Baseline:</strong> 0 live public bank transfer bonuses entering 2027 &middot; Chase UR added <strong>Cathay Pacific (1:1)</strong> &amp; <strong>Qantas (1:1)</strong> &middot; Amex cut Cathay to <strong>5:4</strong> &amp; dropped Etihad &middot; Chase Aeroplan +10% bonus sunset Dec 31, 2026.
-                </div>
-                <div id="transfer-truth-wrap" class="transfer-table-wrap"></div>
-              </div>
-              <div id="panel-devals" class="intel-panel" role="tabpanel" aria-labelledby="tab-devals" hidden>
-                <div id="deval-grid" class="deval-grid"></div>
-              </div>
-              <div id="panel-hacks" class="intel-panel" role="tabpanel" aria-labelledby="tab-hacks" hidden>
-                <div id="hacks-grid" class="hacks-grid"></div>
-              </div>
-              <div id="panel-bonuses" class="intel-panel" role="tabpanel" aria-labelledby="tab-bonuses" hidden>
-                <div id="bonus-grid" class="bonus-grid"></div>
-              </div>
-              <div id="panel-tools" class="intel-panel" role="tabpanel" aria-labelledby="tab-tools" hidden>
-                <div id="tools-wrap"></div>
-              </div>
-            </div>
-          </details>
-
-          <!-- Drawer 2: Live Points vs. Cash Deal Evaluator -->
-          <details id="drawer-evaluator" class="tool-drawer">
-            <summary class="tool-drawer-summary">
-              <div class="tool-drawer-head">
-                <span class="tool-drawer-title">Live Points vs. Cash Deal Evaluator</span>
-                <span class="tool-drawer-sub">Pure-points CPP gauge after award taxes &mdash; 6 live presets at 0% transfer bonuses</span>
-              </div>
-              <div class="tool-drawer-meta">
-                <span class="badge badge-biz" id="badge-eval-count">6 Live Presets</span>
-                <span class="tool-drawer-chevron" aria-hidden="true"></span>
-              </div>
-            </summary>
-            <div class="tool-drawer-body" id="evaluator">
-              <div class="eval-panel">
-                <div class="eval-presets-bar">
-                  <span class="eval-presets-label">Quick-Fill Real Deals:</span>
-                  <div id="eval-presets" class="eval-presets pill-group" role="group" aria-label="Deal evaluator presets"></div>
-                </div>
-
-                <div class="eval-layout">
-                  <div class="eval-inputs">
-                    <div class="eval-field-grid">
-                      <div class="eval-input-card">
-                        <label for="eval-cash">Live Cash Fare (2 Adults RT, $)</label>
-                        <input id="eval-cash" type="number" min="0" max="50000" step="10" inputmode="numeric" value="7400">
-                        <small class="eval-hint">Total all-in raw cash price for 2 adults</small>
-                      </div>
-                      <div class="eval-input-card">
-                        <label for="eval-points">Award Points Quote (2 Adults RT)</label>
-                        <input id="eval-points" type="number" min="0" max="2000000" step="1000" inputmode="numeric" value="240000">
-                        <small class="eval-hint">Total program points before any bonus</small>
-                      </div>
-                      <div class="eval-input-card">
-                        <label for="eval-taxes">Award Taxes &amp; YQ (2 Adults, $)</label>
-                        <input id="eval-taxes" type="number" min="0" max="10000" step="10" inputmode="numeric" value="260">
-                        <small class="eval-hint">Total taxes + carrier surcharges for 2</small>
-                      </div>
-                    </div>
-
-                    <div class="eval-bonus-row">
-                      <span class="eval-sublabel">Optional Transfer Bonus %</span>
-                      <div id="eval-bonus-pills" class="pill-group" role="group" aria-label="Transfer bonus percentage">
-                        <button type="button" class="pill is-active" data-eval-bonus="0" aria-pressed="true">0%</button>
-                        <button type="button" class="pill" data-eval-bonus="15" aria-pressed="false">+15%</button>
-                        <button type="button" class="pill" data-eval-bonus="20" aria-pressed="false">+20%</button>
-                        <button type="button" class="pill" data-eval-bonus="25" aria-pressed="false">+25%</button>
-                        <button type="button" class="pill" data-eval-bonus="30" aria-pressed="false">+30%</button>
-                        <button type="button" class="pill" data-eval-bonus="40" aria-pressed="false">+40%</button>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div class="eval-output" aria-live="polite">
-                    <div id="eval-verdict-banner" class="eval-verdict verdict-smash">
-                      <div class="eval-verdict-top">
-                        <span id="eval-verdict-badge" class="badge badge-points">Smash Points</span>
-                        <span id="eval-raw-cpp" class="eval-raw-note">0% transfer bonus baseline</span>
-                      </div>
-                      <div class="eval-cpp-hero">
-                        <strong id="eval-cpp-main" class="tabular">2.98&cent;/pt</strong>
-                        <span id="eval-cpp-caption">Pure-Points CPP vs. Live Cash</span>
-                      </div>
-                      <div class="eval-gauge" aria-hidden="true">
-                        <div class="eval-gauge-track">
-                          <div id="eval-gauge-fill" class="eval-gauge-fill"></div>
-                          <div class="eval-gauge-marker" style="left: 32.5%" title="1.3¢ Cash/Solid threshold"></div>
-                          <div class="eval-gauge-marker" style="left: 45%" title="1.8¢ Smash Points threshold"></div>
-                        </div>
-                        <div class="eval-gauge-labels">
-                          <span>0&cent; Cash</span>
-                          <span>1.3&cent; Solid</span>
-                          <span>1.8&cent;+ Smash</span>
-                          <span>4.0&cent;+</span>
-                        </div>
-                      </div>
-                      <p id="eval-verdict-copy" class="eval-verdict-copy"></p>
-                    </div>
-
-                    <div class="eval-metrics-grid">
-                      <div class="eval-metric">
-                        <span class="metric-label">Effective Points</span>
-                        <strong class="metric-val" id="eval-out-pts">240,000</strong>
-                        <small id="eval-out-pts-sub">0% bonus applied</small>
-                      </div>
-                      <div class="eval-metric">
-                        <span class="metric-label">Award Taxes &amp; YQ</span>
-                        <strong class="metric-val" id="eval-out-taxes">$260</strong>
-                        <small id="eval-out-taxes-sub">Saves $7,140 vs live cash</small>
-                      </div>
-                      <div class="eval-metric">
-                        <span class="metric-label">Live Cash Fare</span>
-                        <strong class="metric-val" id="eval-out-cash">$7,400</strong>
-                        <small id="eval-out-cash-sub">$3,700/pp all-in raw cash</small>
-                      </div>
-                      <div class="eval-metric">
-                        <span class="metric-label">Max Pts for 1.5&cent;/pt</span>
-                        <strong class="metric-val" id="eval-out-breakeven">476,000</strong>
-                        <small id="eval-out-breakeven-sub">Beats 1.5&cent;/pt target</small>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </details>
-
-          <!-- Drawer 3: May–Dec 2027 Seasonality Heatmap -->
-          <details id="drawer-calendar" class="tool-drawer">
-            <summary class="tool-drawer-summary">
-              <div class="tool-drawer-head">
-                <span class="tool-drawer-title">May&ndash;Dec 2027 Seasonality Heatmap</span>
-                <span class="tool-drawer-sub">Tap any cell for month-by-month weather &amp; pricing notes, click a destination to open its playbook, or click a month to filter</span>
-              </div>
-              <div class="tool-drawer-meta">
-                <span class="badge badge-fx-neutral" id="badge-calendar-count">4 &times; 8 Matrix</span>
-                <span class="tool-drawer-chevron" aria-hidden="true"></span>
-              </div>
-            </summary>
-            <div class="tool-drawer-body" id="calendar">
-              <div class="heatmap-legend" aria-label="Heatmap status legend">
-                <span class="badge hm-peak">Peak Value</span>
-                <span class="badge hm-good">Good</span>
-                <span class="badge hm-caution">Caution</span>
-                <span class="badge hm-avoid">Avoid</span>
-              </div>
-              <div id="heatmap-readout" class="heatmap-readout" aria-live="polite"></div>
-              <div id="heatmap-wrap" class="heatmap-wrap"></div>
-            </div>
-          </details>
-
-          <!-- Drawer 4: Free & 5k Airline Stopover Hacks -->
-          <details id="drawer-stopovers" class="tool-drawer">
-            <summary class="tool-drawer-summary">
-              <div class="tool-drawer-head">
-                <span class="tool-drawer-title">Free &amp; 5k Airline Stopover Hacks</span>
-                <span class="tool-drawer-sub">Turn one DC ticket into 2 countries &mdash; free cash stopovers, +5k Aeroplan awards, and free/subsidized hub hotels</span>
-              </div>
-              <div class="tool-drawer-meta">
-                <span class="badge badge-cash" id="badge-stopover-count">6 Verified Hacks</span>
-                <span class="tool-drawer-chevron" aria-hidden="true"></span>
-              </div>
-            </summary>
-            <div class="tool-drawer-body" id="stopovers">
-              <div class="stopover-toolbar">
-                <div id="stopover-filter-pills" class="stopover-filters pill-group" role="group" aria-label="Filter stopover type">
-                  <button type="button" class="pill is-active" data-stopover-type="all" aria-pressed="true">All Hacks</button>
-                  <button type="button" class="pill" data-stopover-type="free-cash" aria-pressed="false">Free Cash</button>
-                  <button type="button" class="pill" data-stopover-type="award" aria-pressed="false">Award Stopover</button>
-                  <button type="button" class="pill" data-stopover-type="hotel-perk" aria-pressed="false">Hotel Perks</button>
-                </div>
-              </div>
-              <div id="stopover-grid" class="stopover-grid"></div>
-            </div>
-          </details>
-
-          <!-- Drawer 5: 2027 Action Checklist & Scratchpad -->
-          <details id="drawer-checklist" class="tool-drawer">
-            <summary class="tool-drawer-summary">
-              <div class="tool-drawer-head">
-                <span class="tool-drawer-title">2027 Action Checklist &amp; Scratchpad</span>
-                <span class="tool-drawer-sub">Account setups, live booking priorities, pre-trip permits &amp; private browser-saved trip notes</span>
-              </div>
-              <div class="tool-drawer-meta">
-                <span class="badge badge-fx-neutral" id="badge-checklist-count">0 / 8 Done</span>
-                <span class="tool-drawer-chevron" aria-hidden="true"></span>
-              </div>
-            </summary>
-            <div class="tool-drawer-body" id="checklist">
-              <div id="checklist-wrap" class="checklist-wrap"></div>
-            </div>
-          </details>
-        </div>
-      </div>
-    </section>
   </main>
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <p id="footer-meta">2027 Optimal Points &amp; Airfare Guide &middot; 9 Finalist Destinations &middot; Wave 3 Seats.aero Pro verified Jan 1, 2027 &middot; IAD / DCA / BWI.</p>
+      <p id="footer-meta">2027 Travel Guide &middot; 4 Top Finalists (9 All) &middot; Live Seats.aero Pro verified Jan 1, 2027 &middot; IAD / DCA / BWI.</p>
       <div class="footer-actions">
         <a href="/" class="btn btn-ghost btn-sm">&larr; ericconnelly.me</a>
         <button type="button" id="print-guide-btn" class="btn btn-ghost btn-sm">Print Guide</button>

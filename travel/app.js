@@ -2,9 +2,7 @@
   'use strict';
 
   var STORAGE_THEME = 'travel-theme';
-  var STORAGE_CHECKLIST = 'travel-checklist-v1';
   var STORAGE_FAVORITES = 'travel-favorites-v2';
-  var STORAGE_NOTES = 'travel-notes-v2';
 
   var MONTHS = ['May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   var MAX_COMPARE = 3;
@@ -13,13 +11,6 @@
   var ICON_SUN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>';
   var ICON_MOON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>';
 
-  var CURRENCY_LABELS = {
-    ur: 'UR',
-    c1: 'C1',
-    mr: 'MR',
-    aeroplan: 'Aeroplan'
-  };
-
   var VERDICT_BADGE_CLASS = {
     'points-win': 'badge-points',
     'business-steal': 'badge-biz',
@@ -27,39 +18,26 @@
     'cash-flip': 'badge-cash'
   };
 
-  var STOPOVER_BADGE_CLASS = {
-    'free-cash': 'badge-points',
-    'award': 'badge-biz',
-    'hotel-perk': 'badge-cash'
-  };
-
-  var TOOL_TIER_META = [
-    { key: 'paid-sniper', label: 'Primary Live Award Engine' },
-    { key: 'no-login', label: 'Zero-Login Fast Scanners' },
-    { key: 'free-login', label: 'Free Account Power Tools' }
-  ];
-
-  var HASH_TO_DRAWER = {
-    '#tools': 'drawer-intel',
-    '#drawer-intel': 'drawer-intel',
-    '#evaluator': 'drawer-evaluator',
-    '#drawer-evaluator': 'drawer-evaluator',
-    '#calendar': 'drawer-calendar',
-    '#drawer-calendar': 'drawer-calendar',
-    '#stopovers': 'drawer-stopovers',
-    '#drawer-stopovers': 'drawer-stopovers',
-    '#checklist': 'drawer-checklist',
-    '#drawer-checklist': 'drawer-checklist'
-  };
-
-  const VISUAL_PLANNER_URLS = {
+  var VISUAL_PLANNER_URLS = {
     japan: 'japan.html',
     hawaii: 'hawaii.html',
     'south-korea': 'korea.html',
-    alaska: 'alaska.html',
     netherlands: 'europe.html',
-    france: 'europe.html'
+    france: 'europe.html',
+    alaska: 'alaska.html'
   };
+
+  var PLANNER_JSON_MAP = {
+    japan: 'explore/japan.json?v=4',
+    hawaii: 'explore/hawaii.json?v=4',
+    'south-korea': 'explore/korea.json?v=3',
+    netherlands: 'explore/europe.json?v=3',
+    france: 'explore/europe.json?v=3',
+    alaska: 'explore/alaska.json?v=3'
+  };
+
+  var plannerCache = Object.create(null);
+  var plannerInflight = Object.create(null);
 
   var state = {
     data: null,
@@ -73,22 +51,8 @@
       cabin: 'economy',
       sort: 'rank'
     },
-    evaluator: {
-      cash: 7400,
-      points: 240000,
-      taxes: 260,
-      bonus: 0,
-      activePreset: null
-    },
-    stopoverType: 'all',
-    heatmapSelection: { destId: null, month: null },
     favorites: Object.create(null),
     compareIds: [],
-    checklistDone: Object.create(null),
-    checklistClearArmed: false,
-    checklistClearTimer: null,
-    notesText: '',
-    activeIntelTab: 'truth',
     openDetailId: null,
     lastModalTrigger: null
   };
@@ -233,22 +197,7 @@
     }
   }
 
-  function openToolkitDrawer(drawerId, shouldScroll) {
-    var drawer = document.getElementById(drawerId);
-    if (!drawer) return;
-    drawer.open = true;
-    if (shouldScroll) {
-      drawer.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
-  }
-
-  function openDrawerForHash(hash, shouldScroll) {
-    if (!hash) return;
-    var drawerId = HASH_TO_DRAWER[hash];
-    if (drawerId) {
-      openToolkitDrawer(drawerId, shouldScroll);
-    }
-  }
+  /* ── View Mode (Top 4 vs Expanded All 9) ─────────────────── */
 
   function getScopeDestinations() {
     var all = (state.data && state.data.destinations) || [];
@@ -258,19 +207,12 @@
     return all;
   }
 
-  function getScopePlays() {
-    var all = (state.data && state.data.topPlays) || [];
-    if (state.viewMode === 'top4') {
-      return all.filter(function (p) { return Boolean(p.isPriority); });
-    }
-    return all;
-  }
-
   function syncViewChrome() {
     var isTop4 = state.viewMode === 'top4';
     var allDests = (state.data && state.data.destinations) || [];
     var scopeDests = getScopeDestinations();
-    var allPlays = (state.data && state.data.topPlays) || [];
+    var totalCount = allDests.length || 9;
+    var topCount = scopeDests.length || 4;
 
     var tabTop4 = document.getElementById('view-tab-top4');
     var tabAll = document.getElementById('view-tab-all');
@@ -283,45 +225,39 @@
       tabAll.setAttribute('aria-selected', String(!isTop4));
     }
 
-    var elCount = document.getElementById('hero-stat-count');
-    var elCountLabel = document.getElementById('hero-stat-label');
-    if (elCount) elCount.textContent = String(scopeDests.length);
-    if (elCountLabel) elCountLabel.textContent = isTop4 ? 'Top 4 Finalists' : ('All ' + allDests.length + ' Finalists');
-
-    var elSpotTitle = document.getElementById('spotlight-title');
-    if (elSpotTitle) {
-      elSpotTitle.textContent = isTop4
-        ? 'Top 4 Priority Plays'
-        : (allPlays.length + ' Highest-Value 2027 Plays');
+    var elSub = document.getElementById('hero-subtitle');
+    if (elSub) {
+      elSub.textContent = (isTop4 ? topCount : totalCount) + ' Finalists \u00b7 Click any tile for Flights & Itinerary \u00b7 One more click for Options';
     }
 
+    var elCount = document.getElementById('hero-stat-count');
+    var elCountLabel = document.getElementById('hero-stat-label');
+    if (elCount) {
+      elCount.textContent = isTop4
+        ? (topCount + ' Top Finalists')
+        : (totalCount + ' All Finalists');
+    }
+    if (elCountLabel) {
+      elCountLabel.textContent = isTop4 ? 'Priority Shortlist' : 'Full 2027 Matrix';
+    }
+
+    var elHead = document.getElementById('explorer-head');
+    var elControls = document.getElementById('explorer-controls');
+    var elResultsMeta = document.getElementById('explorer-results-meta');
     var elKicker = document.getElementById('explorer-kicker');
     var elExpTitle = document.getElementById('explorer-title');
     var elAllBtn = document.getElementById('strategy-all-btn');
     var elPriorityBtn = document.getElementById('strategy-priority-btn');
     var elExpandBanner = document.getElementById('expand-banner');
-    var elCalCount = document.getElementById('badge-calendar-count');
 
-    if (elKicker) {
-      elKicker.textContent = isTop4
-        ? 'Top 4 Priority Finalists'
-        : (allDests.length + ' Finalist Destinations');
-    }
-    if (elExpTitle) {
-      elExpTitle.textContent = isTop4 ? 'Top 4 Destinations' : 'All Destinations';
-    }
-    if (elAllBtn) {
-      elAllBtn.textContent = 'All ' + scopeDests.length;
-    }
-    if (elPriorityBtn) {
-      elPriorityBtn.hidden = isTop4;
-    }
-    if (elExpandBanner) {
-      elExpandBanner.hidden = !isTop4;
-    }
-    if (elCalCount) {
-      elCalCount.textContent = scopeDests.length + ' \u00d7 8 Matrix';
-    }
+    if (elHead) elHead.hidden = isTop4;
+    if (elControls) elControls.hidden = isTop4;
+    if (elResultsMeta) elResultsMeta.hidden = isTop4;
+    if (elKicker) elKicker.textContent = totalCount + ' Finalist Destinations';
+    if (elExpTitle) elExpTitle.textContent = 'All ' + totalCount + ' Destinations';
+    if (elAllBtn) elAllBtn.textContent = 'All ' + totalCount;
+    if (elPriorityBtn) elPriorityBtn.hidden = isTop4;
+    if (elExpandBanner) elExpandBanner.hidden = !isTop4;
   }
 
   function setViewMode(mode) {
@@ -337,9 +273,7 @@
     populateRegions();
     syncViewChrome();
     syncUrlState();
-    renderSpotlight();
     renderExplorer();
-    renderHeatmap();
   }
 
   function initViewSwitcher() {
@@ -377,13 +311,15 @@
     try {
       var params = new URLSearchParams();
       var f = state.filters;
-      if (state.viewMode === 'expanded') params.set('view', 'expanded');
-      if (f.cabin && f.cabin !== 'economy') params.set('cabin', f.cabin);
-      if (f.strategy && f.strategy !== 'all') params.set('strategy', f.strategy);
-      if (f.region && f.region !== 'all') params.set('region', f.region);
-      if (f.month && f.month !== 'all') params.set('month', f.month);
-      if (f.sort && f.sort !== 'rank') params.set('sort', f.sort);
-      if (f.search && f.search.trim()) params.set('q', f.search.trim());
+      if (state.viewMode === 'expanded') {
+        params.set('view', 'expanded');
+        if (f.cabin && f.cabin !== 'economy') params.set('cabin', f.cabin);
+        if (f.strategy && f.strategy !== 'all') params.set('strategy', f.strategy);
+        if (f.region && f.region !== 'all') params.set('region', f.region);
+        if (f.month && f.month !== 'all') params.set('month', f.month);
+        if (f.sort && f.sort !== 'rank') params.set('sort', f.sort);
+        if (f.search && f.search.trim()) params.set('q', f.search.trim());
+      }
       if (state.openDetailId) params.set('dest', state.openDetailId);
 
       var qs = params.toString();
@@ -459,7 +395,7 @@
     return null;
   }
 
-  /* ── Theme Toggle & Scroll-Spy ───────────────────────────── */
+  /* ── Theme Toggle ────────────────────────────────────────── */
 
   function getActiveTheme() {
     var t = document.documentElement.dataset.theme;
@@ -487,54 +423,6 @@
       safeStorageSet(STORAGE_THEME, next);
       updateThemeButton();
     });
-  }
-
-  function initScrollSpy() {
-    var nav = document.querySelector('.topbar-nav');
-    if (!nav || typeof window.IntersectionObserver !== 'function') return;
-    var links = nav.querySelectorAll('a[href^="#"]');
-    var linkById = Object.create(null);
-    var sections = [];
-
-    for (var i = 0; i < links.length; i++) {
-      var id = links[i].getAttribute('href').slice(1);
-      var sec = document.getElementById(id);
-      if (sec) {
-        linkById[id] = links[i];
-        sections.push(sec);
-      }
-    }
-    if (sections.length === 0) return;
-
-    var activeId = null;
-    function setActive(id) {
-      if (id === activeId) return;
-      activeId = id;
-      for (var j = 0; j < links.length; j++) {
-        var isMatch = links[j] === linkById[id];
-        links[j].classList.toggle('is-active', isMatch);
-        if (isMatch) links[j].setAttribute('aria-current', 'location');
-        else links[j].removeAttribute('aria-current');
-      }
-    }
-
-    var observer = new IntersectionObserver(function (entries) {
-      var best = null;
-      for (var k = 0; k < entries.length; k++) {
-        if (entries[k].isIntersecting) {
-          if (!best || entries[k].boundingClientRect.top < best.boundingClientRect.top) {
-            best = entries[k];
-          }
-        }
-      }
-      if (best && best.target && best.target.id) {
-        setActive(best.target.id);
-      }
-    }, { rootMargin: '-18% 0px -65% 0px', threshold: 0 });
-
-    for (var m = 0; m < sections.length; m++) {
-      observer.observe(sections[m]);
-    }
   }
 
   /* ── Favorites Persistence ───────────────────────────────── */
@@ -566,7 +454,6 @@
     state.favorites[id] = !state.favorites[id];
     safeStorageSet(STORAGE_FAVORITES, JSON.stringify(state.favorites));
     renderExplorer();
-    renderHeatmap();
   }
 
   /* ── Option & Cash Helpers ───────────────────────────────── */
@@ -651,7 +538,7 @@
     return 'badge-fx-neutral';
   }
 
-  /* ── Hero & Section 1: Top Deal Breakdowns ───────────────── */
+  /* ── Compact Hero Hydration ──────────────────────────────── */
 
   function renderHero() {
     var meta = state.data.meta || {};
@@ -664,73 +551,22 @@
       bindImageFallback(heroImg.parentElement);
     }
 
-    var elTitle = document.getElementById('hero-title');
-    var elSub = document.getElementById('hero-subtitle');
-    var elEyebrow = document.getElementById('hero-eyebrow');
     var elCredit = document.getElementById('hero-credit');
     var elUpdated = document.getElementById('hero-stat-updated');
     var elFooter = document.getElementById('footer-meta');
 
-    if (elTitle && meta.title) elTitle.textContent = meta.title;
-    if (elSub && meta.subtitle) elSub.textContent = meta.subtitle;
-    if (elEyebrow && meta.originAirports) {
-      elEyebrow.textContent = meta.originAirports.join(' \u00b7 ') + ' \u00b7 ' + (meta.targetWindow || 'May \u2013 Dec 2027') + ' \u00b7 2 Adults';
-    }
     if (elCredit && meta.heroPhoto) {
       elCredit.textContent = 'Photo: ' + (meta.heroPhoto.credit || 'Unsplash');
       elCredit.href = meta.heroPhoto.creditUrl || 'https://unsplash.com/license';
     }
     if (elUpdated && meta.updated) elUpdated.textContent = meta.updated;
     syncViewChrome();
-    if (elFooter && meta.routingRule) {
-      elFooter.textContent = (meta.title || '2027 Travel Guide') + ' \u00b7 ' + totalDests + ' Finalists \u00b7 Updated ' + (meta.updated || '2027-01-01') + ' \u00b7 ' + meta.routingRule + '.';
+    if (elFooter) {
+      elFooter.textContent = '2027 Travel Guide \u00b7 4 Top Finalists (' + totalDests + ' All) \u00b7 Updated ' + (meta.updated || '2027-01-01') + ' \u00b7 IAD / DCA / BWI.';
     }
   }
 
-  function renderSpotlight() {
-    var grid = document.getElementById('spotlight-grid');
-    if (!grid || !state.data) return;
-    var isTop4 = state.viewMode === 'top4';
-    var plays = getScopePlays();
-    grid.classList.toggle('is-top4', isTop4);
-
-    grid.innerHTML = plays.map(function (play) {
-      var secIds = Array.isArray(play.secondaryIds) ? play.secondaryIds : [];
-      var secHtml = '';
-      if (secIds.length > 0) {
-        var pills = secIds.map(function (sid) {
-          var sd = state.destMap[sid];
-          if (!sd) return '';
-          var shortName = sd.name.replace(/\s*\([^)]*\)/g, '');
-          return '<button type="button" class="spotlight-sec-pill" data-open-dest="' + esc(sid) + '">' + esc(shortName) + '</button>';
-        }).join('');
-        if (pills) {
-          secHtml = '<div class="spotlight-secondary"><span class="spotlight-sec-label">Also inside:</span>' + pills + '</div>';
-        }
-      }
-
-      return (
-        '<article class="spotlight-card' + (play.isPriority ? ' is-priority' : '') + '" data-category="' + esc(play.category) + '" role="button" tabindex="0" data-open-dest="' + esc(play.id) + '" aria-label="Open playbook for ' + esc(play.title) + '">' +
-          '<div class="spotlight-top">' +
-            '<span class="spotlight-cat">' + esc(play.categoryLabel) + '</span>' +
-            '<span class="spotlight-cpp">' + esc(play.cpp) + '</span>' +
-          '</div>' +
-          '<h3>' + esc(play.title) + '</h3>' +
-          '<div class="spotlight-headline">' + esc(play.headline) + '</div>' +
-          '<div class="spotlight-window"><span class="live-dot is-live" aria-hidden="true"></span><span>' + esc(play.window) + '</span></div>' +
-          '<p class="spotlight-summary" title="' + esc(play.summary) + '">' + esc(play.summary) + '</p>' +
-          '<div class="spotlight-footer">' +
-            secHtml +
-            '<div class="spotlight-cta-row">' +
-              '<span class="spotlight-cta">Open Playbook &rarr;</span>' +
-            '</div>' +
-          '</div>' +
-        '</article>'
-      );
-    }).join('');
-  }
-
-  /* ── Section 2: Minimalist Explorer ──────────────────────── */
+  /* ── Destination Grid & Expanded Filters ─────────────────── */
 
   function populateRegions() {
     var select = document.getElementById('region-select');
@@ -764,6 +600,12 @@
   }
 
   function getFilteredDestinations() {
+    if (state.viewMode === 'top4') {
+      return getScopeDestinations().slice().sort(function (a, b) {
+        return a.rank - b.rank;
+      });
+    }
+
     var f = state.filters;
     var q = f.search.trim().toLowerCase();
 
@@ -830,14 +672,13 @@
   }
 
   function renderDestinationCard(d) {
-    var cabin = state.filters.cabin;
+    var cabin = state.viewMode === 'top4' ? 'economy' : state.filters.cabin;
     var opt = getActiveOption(d, cabin);
     var cash = getLiveCashView(d);
     var vBadgeCls = VERDICT_BADGE_CLASS[d.verdictType] || 'badge-points';
     var fBadgeCls = fxBadgeClass(d.fx);
     var isFav = isDestinationFavorite(d.id);
     var isCompared = state.compareIds.indexOf(d.id) !== -1;
-    var plannerUrl = VISUAL_PLANNER_URLS[d.id] || '';
     var compareDisabled = !isCompared && state.compareIds.length >= MAX_COMPARE;
 
     var fxShort = d.fx.vs2019Pct === 0
@@ -850,7 +691,7 @@
     var cppVal = Number(opt.cpp) ? (Number(opt.cpp).toFixed(2) + '\u00a2/pt') : '';
 
     return (
-      '<article class="dest-card' + (d.isPriority ? ' is-priority' : '') + '" data-dest-id="' + esc(d.id) + '" data-open-dest="' + esc(d.id) + '" tabindex="0" aria-label="Open playbook for ' + esc(d.name) + '">' +
+      '<article class="dest-card' + (d.isPriority ? ' is-priority' : '') + '" data-dest-id="' + esc(d.id) + '" data-open-dest="' + esc(d.id) + '" tabindex="0" aria-label="Open Flights and Itinerary for ' + esc(d.name) + '">' +
         '<div class="dest-photo-wrap">' +
           '<img class="dest-photo is-loading" loading="lazy" decoding="async" width="1200" height="800" src="' + esc(d.photo.src) + '" data-fallback="' + esc(d.photo.fallbackUrl || '') + '" alt="' + esc(d.photo.alt) + '">' +
           '<div class="photo-overlay-top">' +
@@ -893,10 +734,7 @@
         '</div>' +
 
         '<div class="dest-footer">' +
-          '<div style="display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap">' +
-            '<button type="button" class="card-open-link" data-open-dest="' + esc(d.id) + '">Open Playbook &rarr;</button>' +
-            (plannerUrl ? '<a class="btn btn-ghost btn-sm" href="' + esc(plannerUrl) + '" data-visual-planner="1">Visual Planner &rarr;</a>' : '') +
-          '</div>' +
+          '<button type="button" class="card-open-link" data-open-dest="' + esc(d.id) + '">Flights &amp; Itinerary &rarr;</button>' +
           '<label class="compare-check' + (isCompared ? ' is-active' : '') + '">' +
             '<input type="checkbox" data-compare-toggle="' + esc(d.id) + '"' + (isCompared ? ' checked' : '') + (compareDisabled ? ' disabled' : '') + '>' +
             '<span>' + (isCompared ? 'Pinned' : 'Compare') + '</span>' +
@@ -918,41 +756,28 @@
     var filtered = getFilteredDestinations();
     var total = getScopeDestinations().length;
 
-    if (countEl) {
-      var baseLabel = isTop4
-        ? ('Showing ' + filtered.length + ' of ' + total + ' top finalists')
-        : ('Showing ' + filtered.length + ' of ' + total + ' destinations');
-      var parts = [baseLabel];
-      if (!isTop4 && state.filters.strategy === 'priority') parts.push('Top 4 Priority finalists');
+    if (countEl && !isTop4) {
+      var parts = ['Showing ' + filtered.length + ' of ' + total + ' destinations'];
+      if (state.filters.strategy === 'priority') parts.push('Top 4 Priority finalists');
       if (state.filters.strategy === 'live-dates') parts.push('Seats.aero Pro live dates');
       if (state.filters.month !== 'all') parts.push('Good/Peak in ' + state.filters.month);
       countEl.textContent = parts.join(' \u00b7 ');
     }
     if (resetBtn) {
-      resetBtn.hidden = !hasActiveFilters();
+      resetBtn.hidden = isTop4 || !hasActiveFilters();
     }
 
     if (filtered.length === 0) {
-      var expandAction = isTop4
-        ? ' <button type="button" class="btn btn-sm" id="empty-expand-btn">Switch to Expanded (All ' + state.data.destinations.length + ')</button>'
-        : '';
       grid.innerHTML = (
         '<div class="empty-state">' +
           '<h3>No destinations match these filters</h3>' +
-          '<p>' + (isTop4 ? 'Try clearing filters or switching to Expanded View to search all ' + state.data.destinations.length + ' finalists.' : 'Try clearing your search query or switching strategy and month filters.') + '</p>' +
+          '<p>Try clearing your search query or switching strategy and month filters.</p>' +
           '<button type="button" class="btn btn-primary btn-sm" id="empty-reset-btn">Reset All Filters</button>' +
-          expandAction +
         '</div>'
       );
       var emptyBtn = document.getElementById('empty-reset-btn');
       if (emptyBtn) {
         emptyBtn.addEventListener('click', resetFilters);
-      }
-      var emptyExpandBtn = document.getElementById('empty-expand-btn');
-      if (emptyExpandBtn) {
-        emptyExpandBtn.addEventListener('click', function () {
-          setViewMode('expanded');
-        });
       }
       return;
     }
@@ -1090,11 +915,6 @@
 
     var destGrid = document.getElementById('dest-grid');
     if (destGrid) {
-      destGrid.addEventListener('click', function (e) {
-        if (e.target.closest('[data-visual-planner]')) {
-          e.stopPropagation();
-        }
-      });
       destGrid.addEventListener('change', function (e) {
         var cb = e.target.closest('[data-compare-toggle]');
         if (!cb) return;
@@ -1104,7 +924,118 @@
     }
   }
 
-  /* ── THE "BLOW IT UP" Playbook Modal ─────────────────────── */
+  /* ── Planner JSON Loader & Saved Itinerary Renderer ──────── */
+
+  function fetchPlannerData(destId) {
+    var jsonUrl = PLANNER_JSON_MAP[destId];
+    if (!jsonUrl) return Promise.resolve(null);
+    if (plannerCache[jsonUrl]) return Promise.resolve(plannerCache[jsonUrl]);
+    if (plannerInflight[jsonUrl]) return plannerInflight[jsonUrl];
+
+    var req = fetch(jsonUrl)
+      .then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.json();
+      })
+      .then(function (json) {
+        plannerCache[jsonUrl] = json;
+        delete plannerInflight[jsonUrl];
+        return json;
+      })
+      .catch(function () {
+        delete plannerInflight[jsonUrl];
+        return null;
+      });
+
+    plannerInflight[jsonUrl] = req;
+    return req;
+  }
+
+  function renderPlannerItineraryHtml(planner, plannerUrl) {
+    if (!planner) return '';
+    var locked = Array.isArray(planner.lockedDecisions) ? planner.lockedDecisions : [];
+    var flow = planner.sampleFlow || null;
+    var days = flow && Array.isArray(flow.days) ? flow.days : [];
+    if (locked.length === 0 && days.length === 0) return '';
+
+    var isFinal = Boolean(flow && flow.isFinalized);
+    var statusBadgeHtml = isFinal
+      ? '<span class="badge badge-points itinerary-status-badge">&check; Finalized Itinerary</span>'
+      : (plannerUrl
+          ? '<a class="badge badge-biz itinerary-status-badge itinerary-status-link" href="' + esc(plannerUrl) + '">Sample Itinerary (Customize in Options &rarr;)</a>'
+          : '<span class="badge badge-biz itinerary-status-badge">Sample Itinerary</span>');
+
+    var lockedHtml = '';
+    if (locked.length > 0) {
+      lockedHtml = (
+        '<div class="locked-decisions-box">' +
+          '<div class="locked-decisions-head">' +
+            '<h4>Locked-In Trip Choices (' + locked.length + ')</h4>' +
+            '<span class="badge badge-points">&check; Confirmed</span>' +
+          '</div>' +
+          '<dl class="locked-decisions-grid">' +
+            locked.map(function (item) {
+              return (
+                '<div class="locked-decision-item">' +
+                  '<dt>' + esc(item.label) + '</dt>' +
+                  '<dd>' + esc(item.value) + '</dd>' +
+                '</div>'
+              );
+            }).join('') +
+          '</dl>' +
+        '</div>'
+      );
+    }
+
+    var daysHtml = '';
+    if (days.length > 0) {
+      daysHtml = (
+        '<div class="itinerary-days-wrap">' +
+          '<div class="itinerary-head">' +
+            '<div class="itinerary-head-top">' +
+              statusBadgeHtml +
+              '<span class="itinerary-day-count">' + days.length + ' Days</span>' +
+            '</div>' +
+            (flow && flow.title ? '<h4 class="itinerary-title">' + esc(flow.title) + '</h4>' : '') +
+            (flow && flow.note ? '<p class="itinerary-note">' + esc(flow.note) + '</p>' : '') +
+          '</div>' +
+          '<ol class="itinerary-days">' +
+            days.map(function (step) {
+              return (
+                '<li class="itinerary-day">' +
+                  '<div class="itinerary-day-head">' +
+                    '<span class="itinerary-day-pill">' + esc(step.day) + '</span>' +
+                    '<h5 class="itinerary-day-title">' + esc(step.title) + '</h5>' +
+                  '</div>' +
+                  '<p class="itinerary-day-detail">' + esc(step.detail) + '</p>' +
+                '</li>'
+              );
+            }).join('') +
+          '</ol>' +
+        '</div>'
+      );
+    }
+
+    var bottomCtaHtml = plannerUrl ? (
+      '<div class="itinerary-cta-bar">' +
+        '<div class="itinerary-cta-copy">' +
+          '<strong>' + (isFinal ? 'Want to revisit photos, food hits &amp; hotel options?' : 'Want to pick your favorites &amp; customize this flow?') + '</strong>' +
+          '<span>Browse curated photo cards, Reddit tips, traps to skip &amp; neighborhood picks.</span>' +
+        '</div>' +
+        '<a class="btn btn-primary" href="' + esc(plannerUrl) + '">Customize &amp; See All Possible Options &rarr;</a>' +
+      '</div>'
+    ) : '';
+
+    return (
+      '<div class="itinerary-panel' + (isFinal ? ' is-finalized' : '') + '">' +
+        lockedHtml +
+        daysHtml +
+        bottomCtaHtml +
+      '</div>'
+    );
+  }
+
+  /* ── LAYER 2: Flights + Itinerary Blow-Up Modal ──────────── */
 
   function renderLiveSeatsPanel(dest) {
     var ls = dest.liveSeats;
@@ -1201,6 +1132,8 @@
     var isFav = isDestinationFavorite(d.id);
     var isCompared = state.compareIds.indexOf(d.id) !== -1;
     var plannerUrl = VISUAL_PLANNER_URLS[d.id] || '';
+    var plannerJsonUrl = PLANNER_JSON_MAP[d.id] || '';
+    var cachedPlanner = plannerJsonUrl ? plannerCache[plannerJsonUrl] : null;
 
     var econ = d.points.economy;
     var biz = d.points.business;
@@ -1252,6 +1185,30 @@
       '</div>'
     );
 
+    var topActionStripHtml = (
+      '<div class="modal-action-strip" role="region" aria-label="Quick destination actions">' +
+        '<div class="modal-action-primary">' +
+          (plannerUrl
+            ? '<a class="btn btn-primary modal-options-cta" href="' + esc(plannerUrl) + '">Explore Possible Options &amp; Photos &rarr;</a>'
+            : '<button type="button" class="btn btn-primary modal-options-cta" data-scroll-modal="modal-itinerary-section">Jump to Trip Blueprint &darr;</button>') +
+          (plannerUrl
+            ? '<button type="button" class="btn btn-ghost btn-sm" data-scroll-modal="modal-itinerary-section">Saved Itinerary &darr;</button>'
+            : '') +
+        '</div>' +
+        '<div class="modal-action-flights">' +
+          (d.links && d.links.seatsAeroUrl ? '<a class="btn btn-emerald btn-sm" href="' + esc(d.links.seatsAeroUrl) + '" target="_blank" rel="noopener noreferrer">Seats.aero &nearr;</a>' : '') +
+          (d.links && d.links.googleFlights ? '<a class="btn btn-sm" href="' + esc(d.links.googleFlights) + '" target="_blank" rel="noopener noreferrer">Google Flights &nearr;</a>' : '') +
+        '</div>' +
+      '</div>'
+    );
+
+    var itinerarySlotHtml = '';
+    if (plannerJsonUrl) {
+      itinerarySlotHtml = cachedPlanner
+        ? renderPlannerItineraryHtml(cachedPlanner, plannerUrl)
+        : '<div class="itinerary-loading" aria-live="polite">Loading saved day-by-day itinerary&hellip;</div>';
+    }
+
     sheet.innerHTML = (
       '<div class="modal-hero">' +
         '<img src="' + esc(d.photo.src) + '" data-fallback="' + esc(d.photo.fallbackUrl || '') + '" alt="' + esc(d.photo.alt) + '" width="1200" height="800">' +
@@ -1273,9 +1230,16 @@
         '<div class="hero-credit"><a href="' + esc(d.photo.creditUrl || 'https://unsplash.com/license') + '" target="_blank" rel="noopener noreferrer">Photo: ' + esc(d.photo.credit || 'Unsplash') + '</a></div>' +
       '</div>' +
 
+      topActionStripHtml +
+
       '<div class="modal-body">' +
+        /* Section A: Flights & Points Playbook */
+        '<div class="modal-part-head">' +
+          '<span class="modal-part-kicker">Section A</span>' +
+          '<h3>Flights &amp; Points Playbook</h3>' +
+        '</div>' +
+
         renderLiveSeatsPanel(d) +
-        renderTripBlueprintPanel(d) +
 
         '<div class="info-box">' +
           '<h4>2027 Pure-Points Verdict &amp; Optimal Timing</h4>' +
@@ -1286,7 +1250,6 @@
         '<div>' +
           '<div class="modal-section-head">' +
             '<h3>Full Cabin &amp; Live Cash Breakdown (2 Adults RT)</h3>' +
-            '<button type="button" class="btn btn-sm" data-send-evaluator="' + esc(d.id) + '">Evaluate Live Fare &rarr;</button>' +
           '</div>' +
           '<div class="modal-grid">' +
             '<div class="info-box">' +
@@ -1316,10 +1279,20 @@
           '</div>' +
         '</div>' +
 
-        '<div class="info-box">' +
-          '<h4>May &ndash; December 2027 Seasonality (Click Any Month)</h4>' +
-          '<div class="month-strip" id="modal-month-strip">' + monthStripHtml + '</div>' +
-          '<p class="month-tip-readout" id="modal-month-readout"><strong>' + esc(defaultMonth) + ' (' + esc(monthStatusLabel(defaultMonthInfo.status)) + '):</strong> ' + esc(defaultMonthInfo.tip) + '</p>' +
+        '<div class="modal-grid">' +
+          '<div class="info-box">' +
+            '<h4>Step-by-Step Transfer Paths</h4>' +
+            '<ol class="path-list">' + (d.transferPaths || []).map(function (step) {
+              return '<li>' + esc(step) + '</li>';
+            }).join('') + '</ol>' +
+          '</div>' +
+
+          '<div class="info-box">' +
+            '<h4>Critical Watch-Outs</h4>' +
+            '<ul class="watchout-list">' + (d.watchouts || []).map(function (w) {
+              return '<li>' + esc(w) + '</li>';
+            }).join('') + '</ul>' +
+          '</div>' +
         '</div>' +
 
         '<div class="modal-grid">' +
@@ -1337,35 +1310,35 @@
           '</div>' +
         '</div>' +
 
-        '<div class="modal-grid">' +
-          '<div class="info-box">' +
-            '<h4>Step-by-Step Transfer Paths</h4>' +
-            '<ol class="path-list">' + (d.transferPaths || []).map(function (step) {
-              return '<li>' + esc(step) + '</li>';
-            }).join('') + '</ol>' +
-          '</div>' +
-
-          '<div class="info-box">' +
-            '<h4>Critical Watch-Outs</h4>' +
-            '<ul class="watchout-list">' + (d.watchouts || []).map(function (w) {
-              return '<li>' + esc(w) + '</li>';
-            }).join('') + '</ul>' +
-          '</div>' +
-        '</div>' +
-
         '<div class="info-box">' +
           '<h4>DC Routing &amp; Operating Days</h4>' +
           '<p><strong>Primary Routing:</strong> ' + esc(d.routing.primary) + '</p>' +
           '<small>' + esc(d.operatingDaysNote) + '</small>' +
         '</div>' +
 
+        /* Section B: Saved Itinerary */
+        '<div id="modal-itinerary-section" class="modal-part-head modal-part-divider">' +
+          '<span class="modal-part-kicker">Section B</span>' +
+          '<h3>Saved Itinerary</h3>' +
+        '</div>' +
+
+        renderTripBlueprintPanel(d) +
+        (plannerJsonUrl ? '<div id="modal-itinerary-slot">' + itinerarySlotHtml + '</div>' : '') +
+
+        /* Seasonality Strip */
+        '<div class="info-box">' +
+          '<h4>May &ndash; December 2027 Seasonality (Click Any Month)</h4>' +
+          '<div class="month-strip" id="modal-month-strip">' + monthStripHtml + '</div>' +
+          '<p class="month-tip-readout" id="modal-month-readout"><strong>' + esc(defaultMonth) + ' (' + esc(monthStatusLabel(defaultMonthInfo.status)) + '):</strong> ' + esc(defaultMonthInfo.tip) + '</p>' +
+        '</div>' +
+
+        /* Footer Utility Actions */
         '<div class="action-links">' +
-          (plannerUrl ? '<a class="btn btn-primary" href="' + esc(plannerUrl) + '">Visual Photo Planner &amp; Picks &rarr;</a>' : '') +
-          (d.links && d.links.seatsAeroUrl ? '<a class="btn btn-emerald btn-sm" href="' + esc(d.links.seatsAeroUrl) + '" target="_blank" rel="noopener noreferrer">Search on Seats.aero &nearr;</a>' : '') +
-          (d.links && d.links.googleFlights ? '<a class="btn btn-primary btn-sm" href="' + esc(d.links.googleFlights) + '" target="_blank" rel="noopener noreferrer">Google Flights &nearr;</a>' : '') +
+          (plannerUrl ? '<a class="btn btn-primary btn-sm" href="' + esc(plannerUrl) + '">Explore Possible Options &amp; Photos &rarr;</a>' : '') +
+          (d.links && d.links.seatsAeroUrl ? '<a class="btn btn-emerald btn-sm" href="' + esc(d.links.seatsAeroUrl) + '" target="_blank" rel="noopener noreferrer">Seats.aero &nearr;</a>' : '') +
+          (d.links && d.links.googleFlights ? '<a class="btn btn-sm" href="' + esc(d.links.googleFlights) + '" target="_blank" rel="noopener noreferrer">Google Flights &nearr;</a>' : '') +
           (d.links && d.links.awardSearch ? '<a class="btn btn-sm" href="' + esc(d.links.awardSearch) + '" target="_blank" rel="noopener noreferrer">Award Site &nearr;</a>' : '') +
           (d.links && d.links.airlineDirect ? '<a class="btn btn-sm" href="' + esc(d.links.airlineDirect) + '" target="_blank" rel="noopener noreferrer">Airline Site &nearr;</a>' : '') +
-          '<button type="button" class="btn btn-sm" data-send-evaluator="' + esc(d.id) + '">Evaluate Live Fare &rarr;</button>' +
           '<button type="button" class="btn btn-ghost btn-sm" data-modal-compare="' + esc(d.id) + '">' + (isCompared ? 'Pinned in Compare' : '+ Compare') + '</button>' +
           '<button type="button" class="btn btn-ghost btn-sm" data-modal-fav="' + esc(d.id) + '">' + (isFav ? '&#9733; Favorited' : '&#9734; Favorite') + '</button>' +
           '<button type="button" class="btn btn-ghost btn-sm" data-copy-dest="' + esc(d.id) + '">Copy Link</button>' +
@@ -1390,6 +1363,21 @@
           readout.innerHTML = '<strong>' + esc(btn.getAttribute('data-month-name')) + ' (' + esc(btn.getAttribute('data-month-status')) + '):</strong> ' + esc(btn.getAttribute('data-month-tip'));
         });
       }
+    }
+
+    if (plannerJsonUrl && !cachedPlanner) {
+      fetchPlannerData(destId).then(function (planner) {
+        if (state.openDetailId !== destId) return;
+        var slot = document.getElementById('modal-itinerary-slot');
+        if (!slot) return;
+        if (planner) {
+          slot.innerHTML = renderPlannerItineraryHtml(planner, plannerUrl);
+        } else {
+          slot.innerHTML = plannerUrl
+            ? '<div class="itinerary-cta-bar"><div class="itinerary-cta-copy"><strong>View full visual itinerary &amp; choices</strong><span>Open the dedicated options page for photos and day-by-day flow.</span></div><a class="btn btn-primary" href="' + esc(plannerUrl) + '">Customize &amp; See All Possible Options &rarr;</a></div>'
+            : '';
+        }
+      });
     }
   }
 
@@ -1451,7 +1439,7 @@
           '<div>#' + esc(d.rank) + ' ' + esc(d.name) + '</div>' +
           '<div class="dest-airports">' + esc((d.airports || []).join(' \u00b7 ')) + ' &middot; ' + esc(d.region) + '</div>' +
           '<div class="compare-col-actions">' +
-            '<button type="button" class="btn btn-ghost btn-sm" data-open-dest="' + esc(d.id) + '">Playbook</button>' +
+            '<button type="button" class="btn btn-ghost btn-sm" data-open-dest="' + esc(d.id) + '">Flights &amp; Itinerary</button>' +
             '<button type="button" class="btn btn-ghost btn-sm" data-remove-compare="' + esc(d.id) + '">Remove</button>' +
           '</div>' +
         '</th>'
@@ -1634,7 +1622,7 @@
 
   function initModalsAndDelegation() {
     document.addEventListener('click', function (e) {
-      if (e.target.closest('.compare-check') || e.target.closest('[data-visual-planner]')) {
+      if (e.target.closest('.compare-check')) {
         return;
       }
 
@@ -1649,9 +1637,13 @@
         return;
       }
 
-      var sendEvalBtn = e.target.closest('[data-send-evaluator]');
-      if (sendEvalBtn) {
-        sendDestinationToEvaluator(sendEvalBtn.getAttribute('data-send-evaluator'));
+      var scrollModalBtn = e.target.closest('[data-scroll-modal]');
+      if (scrollModalBtn) {
+        var targetId = scrollModalBtn.getAttribute('data-scroll-modal');
+        var targetEl = document.getElementById(targetId);
+        if (targetEl) {
+          targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
         return;
       }
 
@@ -1694,6 +1686,7 @@
       if (openTrigger) {
         var destId = openTrigger.getAttribute('data-open-dest');
         if (!state.destMap[destId]) return;
+        state.openDetailId = destId;
         renderDetailModal(destId);
         openModal('detail-modal', openTrigger, destId);
       }
@@ -1737,743 +1730,12 @@
           e.preventDefault();
           var id = active.getAttribute('data-open-dest');
           if (!state.destMap[id]) return;
+          state.openDetailId = id;
           renderDetailModal(id);
           openModal('detail-modal', active, id);
         }
       }
     });
-  }
-
-  /* ── Toolkit Drawer 1: Transfer Partners Truth Table & Intel ── */
-
-  function renderRatioCell(val) {
-    var text = String(val == null ? '\u2014' : val).trim();
-    if (!text || text === '\u2014' || text === '-') {
-      return '<span class="ratio-none">&mdash;</span>';
-    }
-    var lower = text.toLowerCase();
-    var cls = 'ratio-std';
-    if (lower.indexOf('new') !== -1) cls = 'ratio-new';
-    else if (lower.indexOf('5:4') !== -1 || lower.indexOf('cut') !== -1) cls = 'ratio-cut';
-    else if (lower.indexOf('excise') !== -1 || lower.indexOf('via') !== -1) cls = 'ratio-warn';
-    return '<span class="ratio-pill ' + cls + '">' + esc(text) + '</span>';
-  }
-
-  function renderIntelHub() {
-    var truthWrap = document.getElementById('transfer-truth-wrap');
-    var bonusGrid = document.getElementById('bonus-grid');
-    var devalGrid = document.getElementById('deval-grid');
-    var hacksGrid = document.getElementById('hacks-grid');
-    var toolsWrap = document.getElementById('tools-wrap');
-
-    var truthList = state.data.transferTruth || [];
-    var devalList = state.data.devaluations || [];
-    var hackList = state.data.proHacks || [];
-    var bonusList = state.data.bonusCalendar || [];
-    var toolList = state.data.toolsStack || [];
-
-    var badgeIntel = document.getElementById('badge-intel-count');
-    if (badgeIntel) badgeIntel.textContent = truthList.length + ' Partners \u00b7 0% Bonuses';
-
-    var tabLabels = [
-      ['tab-truth', 'Transfer Partners (' + truthList.length + ')'],
-      ['tab-devals', 'Devaluations (' + devalList.length + ')'],
-      ['tab-hacks', 'Pro Hacks (' + hackList.length + ')'],
-      ['tab-bonuses', 'Bonus Status (' + bonusList.length + ')'],
-      ['tab-tools', 'Search Stack (' + toolList.length + ')']
-    ];
-    for (var tl = 0; tl < tabLabels.length; tl++) {
-      var tabEl = document.getElementById(tabLabels[tl][0]);
-      if (tabEl) tabEl.textContent = tabLabels[tl][1];
-    }
-
-    if (truthWrap && truthList.length > 0) {
-      var rowsHtml = truthList.map(function (row) {
-        var slow = String(row.speed || '').toUpperCase().indexOf('NON-INSTANT') !== -1;
-        return (
-          '<tr>' +
-            '<td class="transfer-prog">' + esc(row.program) + '</td>' +
-            '<td>' + renderRatioCell(row.chaseRatio) + '</td>' +
-            '<td>' + renderRatioCell(row.amexRatio) + '</td>' +
-            '<td>' + renderRatioCell(row.cap1Ratio) + '</td>' +
-            '<td class="transfer-speed' + (slow ? ' is-slow' : '') + '">' + esc(row.speed) + '</td>' +
-            '<td class="transfer-notes">' +
-              '<p class="transfer-notes-best"><strong>Best for:</strong> ' + esc(row.bestFor) + '</p>' +
-              '<p class="transfer-notes-watch"><strong>Watch-out:</strong> ' + esc(row.watchout) + '</p>' +
-            '</td>' +
-          '</tr>'
-        );
-      }).join('');
-
-      truthWrap.innerHTML = (
-        '<table class="transfer-table">' +
-          '<thead>' +
-            '<tr>' +
-              '<th>Program</th>' +
-              '<th>Chase UR</th>' +
-              '<th>Amex MR</th>' +
-              '<th>Cap1</th>' +
-              '<th>Speed</th>' +
-              '<th>Best For &amp; Watch-Out</th>' +
-            '</tr>' +
-          '</thead>' +
-          '<tbody>' + rowsHtml + '</tbody>' +
-        '</table>'
-      );
-    }
-
-    if (bonusGrid && bonusList.length > 0) {
-      bonusGrid.innerHTML = bonusList.map(function (b) {
-        var banks = (b.banks || []).map(function (bk) {
-          return '<span class="badge badge-fx-neutral">' + esc(CURRENCY_LABELS[bk] || bk.toUpperCase()) + '</span>';
-        }).join(' ');
-        return (
-          '<article class="bonus-card">' +
-            '<div class="card-meta-row">' +
-              '<small>' + esc(b.window) + '</small>' +
-              '<span class="badge badge-points">' + esc(b.projectedBonus) + '</span>' +
-            '</div>' +
-            '<h3>' + esc(b.program) + '</h3>' +
-            '<p>' + esc(b.impact) + '</p>' +
-            '<div class="card-meta-row">' +
-              '<div>' + banks + '</div>' +
-              '<small>' + esc(b.confidence) + '</small>' +
-            '</div>' +
-          '</article>'
-        );
-      }).join('');
-    }
-
-    if (devalGrid && devalList.length > 0) {
-      devalGrid.innerHTML = devalList.map(function (dv) {
-        var sevCls = dv.severity === 'critical' ? 'badge-fx-trap' : (dv.severity === 'high' ? 'badge-cash' : 'badge-fx-neutral');
-        return (
-          '<article class="deval-card" data-severity="' + esc(dv.severity) + '">' +
-            '<div class="card-meta-row">' +
-              '<span class="badge ' + sevCls + '">' + esc(dv.severity.toUpperCase()) + '</span>' +
-              '<small>' + esc(dv.effectiveDate) + '</small>' +
-            '</div>' +
-            '<h3>' + esc(dv.title) + '</h3>' +
-            '<p><strong>Impact:</strong> ' + esc(dv.impact) + '</p>' +
-            '<p><strong>Workaround:</strong> ' + esc(dv.workaround) + '</p>' +
-          '</article>'
-        );
-      }).join('');
-    }
-
-    if (hacksGrid && hackList.length > 0) {
-      hacksGrid.innerHTML = hackList.map(function (hk) {
-        var chips = (hk.relatedDestIds || []).map(function (id) {
-          var d = state.destMap[id];
-          if (!d) return '';
-          return '<button type="button" class="pill" data-open-dest="' + esc(id) + '">' + esc(d.name) + '</button>';
-        }).join('');
-        return (
-          '<article class="hack-card">' +
-            '<div class="card-meta-row">' +
-              '<span class="badge badge-cash">' + esc(hk.badge) + '</span>' +
-              '<small>' + esc(hk.category) + '</small>' +
-            '</div>' +
-            '<h3>' + esc(hk.title) + '</h3>' +
-            '<p><strong>' + esc(hk.summary) + '</strong></p>' +
-            '<p>' + esc(hk.detail) + '</p>' +
-            (chips ? '<div class="stopover-related"><div class="stopover-related-chips">' + chips + '</div></div>' : '') +
-          '</article>'
-        );
-      }).join('');
-    }
-
-    if (toolsWrap && toolList.length > 0) {
-      toolsWrap.innerHTML = TOOL_TIER_META.map(function (tierObj) {
-        var items = toolList.filter(function (t) { return t.tier === tierObj.key; });
-        if (items.length === 0) return '';
-        return (
-          '<div class="tools-tier-group">' +
-            '<h3 class="tools-tier-heading">' + esc(tierObj.label) + '</h3>' +
-            '<div class="tools-grid">' +
-              items.map(function (t) {
-                return (
-                  '<article class="tool-card">' +
-                    '<div class="card-meta-row">' +
-                      '<h3>' + esc(t.name) + '</h3>' +
-                      '<span class="badge badge-fx-neutral">' + esc(t.cost) + '</span>' +
-                    '</div>' +
-                    '<p><strong>' + esc(t.role) + '</strong></p>' +
-                    '<p>' + esc(t.tip) + '</p>' +
-                    '<a href="' + esc(t.url) + '" target="_blank" rel="noopener noreferrer">Open ' + esc(t.name) + ' &nearr;</a>' +
-                  '</article>'
-                );
-              }).join('') +
-            '</div>' +
-          '</div>'
-        );
-      }).join('');
-    }
-
-    var tabBtns = document.querySelectorAll('.intel-tabs [data-intel-tab]');
-    for (var i = 0; i < tabBtns.length; i++) {
-      tabBtns[i].addEventListener('click', function (e) {
-        var target = e.currentTarget.getAttribute('data-intel-tab');
-        state.activeIntelTab = target;
-        for (var j = 0; j < tabBtns.length; j++) {
-          var isMatch = tabBtns[j].getAttribute('data-intel-tab') === target;
-          tabBtns[j].classList.toggle('is-active', isMatch);
-          tabBtns[j].setAttribute('aria-selected', String(isMatch));
-        }
-        var panels = ['truth', 'devals', 'hacks', 'bonuses', 'tools'];
-        for (var k = 0; k < panels.length; k++) {
-          var p = document.getElementById('panel-' + panels[k]);
-          if (p) p.hidden = panels[k] !== target;
-        }
-      });
-    }
-  }
-
-  /* ── Toolkit Drawer 2: Live Points vs. Cash Deal Evaluator ── */
-
-  function renderEvaluatorPresets() {
-    var wrap = document.getElementById('eval-presets');
-    if (!wrap || !state.data) return;
-    var presets = state.data.evaluatorPresets || [];
-    var badgeEval = document.getElementById('badge-eval-count');
-    if (badgeEval) badgeEval.textContent = presets.length + ' Live Presets';
-
-    wrap.innerHTML = presets.map(function (p) {
-      var active = state.evaluator.activePreset === p.id;
-      return '<button type="button" class="pill' + (active ? ' is-active' : '') + '" data-eval-preset="' + esc(p.id) + '" aria-pressed="' + String(active) + '">' + esc(p.label) + '</button>';
-    }).join('');
-  }
-
-  function applyEvaluatorPreset(presetId) {
-    var presets = (state.data && state.data.evaluatorPresets) || [];
-    var found = presets.find(function (p) { return p.id === presetId; });
-    if (!found) return;
-    state.evaluator.cash = Number(found.cash) || 0;
-    state.evaluator.points = Number(found.points) || 0;
-    state.evaluator.taxes = Number(found.taxes) || 0;
-    state.evaluator.bonus = Number(found.bonus) || 0;
-    state.evaluator.activePreset = found.id;
-    syncEvaluatorInputs();
-    renderEvaluatorPresets();
-    renderEvaluator();
-  }
-
-  function syncEvaluatorInputs() {
-    var ev = state.evaluator;
-    var elCash = document.getElementById('eval-cash');
-    var elPts = document.getElementById('eval-points');
-    var elTax = document.getElementById('eval-taxes');
-
-    if (elCash && document.activeElement !== elCash) elCash.value = String(ev.cash);
-    if (elPts && document.activeElement !== elPts) elPts.value = String(ev.points);
-    if (elTax && document.activeElement !== elTax) elTax.value = String(ev.taxes);
-
-    syncPillGroup('#eval-bonus-pills', 'data-eval-bonus', String(ev.bonus));
-  }
-
-  function renderEvaluator() {
-    var ev = state.evaluator;
-    var cash = Math.max(0, Number(ev.cash) || 0);
-    var points = Math.max(0, Number(ev.points) || 0);
-    var taxes = Math.max(0, Number(ev.taxes) || 0);
-    var bonusPct = Math.max(0, Number(ev.bonus) || 0);
-
-    var effectivePts = bonusPct > 0 ? Math.ceil(points / (1 + bonusPct / 100)) : points;
-    var ptsSavedByBonus = Math.max(0, points - effectivePts);
-    var netSavingsVsCash = cash - taxes;
-    var cpp = effectivePts > 0 ? ((cash - taxes) / effectivePts) * 100 : 0;
-    var maxPtsAt15 = netSavingsVsCash > 0 ? Math.floor(netSavingsVsCash / 0.015) : 0;
-    var diffVs15 = maxPtsAt15 - effectivePts;
-
-    var banner = document.getElementById('eval-verdict-banner');
-    var badge = document.getElementById('eval-verdict-badge');
-    var rawNote = document.getElementById('eval-raw-cpp');
-    var cppMain = document.getElementById('eval-cpp-main');
-    var cppCap = document.getElementById('eval-cpp-caption');
-    var fill = document.getElementById('eval-gauge-fill');
-    var copy = document.getElementById('eval-verdict-copy');
-
-    var verdictClass = 'verdict-neutral';
-    var badgeClass = 'badge-fx-neutral';
-    var badgeText = 'Enter Cash & Points';
-    var copyText = 'Enter a live 2-adult cash fare and award points quote to evaluate pure-points cents per point.';
-
-    if (effectivePts > 0 && cash > 0) {
-      if (taxes >= cash) {
-        verdictClass = 'verdict-trap';
-        badgeClass = 'badge-fx-trap';
-        badgeText = 'Avoid Points \u2014 Tax Trap!';
-        copyText = 'Award taxes (' + fmtUsd(taxes) + ') equal or exceed your raw live cash fare (' + fmtUsd(cash) + '). Buy cash instead of burning points!';
-      } else if (cpp >= 1.8) {
-        verdictClass = 'verdict-smash';
-        badgeClass = 'badge-points';
-        badgeText = '\u2605 Smash Points';
-        copyText = 'Elite pure-points redemption at ' + cpp.toFixed(2) + '\u00a2/pt! Saves ' + fmtUsd(netSavingsVsCash) + ' in cash for ' + fmtNum(effectivePts) + ' effective points.';
-      } else if (cpp >= 1.3) {
-        verdictClass = 'verdict-solid';
-        badgeClass = 'badge-biz';
-        badgeText = 'Solid Points Value';
-        copyText = 'Clean ' + cpp.toFixed(2) + '\u00a2/pt return (saves ' + fmtUsd(netSavingsVsCash) + ' vs live cash). Strong pure-points play to conserve cash.';
-      } else {
-        verdictClass = 'verdict-cash';
-        badgeClass = 'badge-cash';
-        badgeText = 'Cash Beats Points';
-        copyText = 'Below 1.3\u00a2/pt (' + cpp.toFixed(2) + '\u00a2/pt). Paying ' + fmtUsd(cash) + ' raw cash (' + fmtUsd(cash / 2) + '/pp) beats burning ' + fmtNum(effectivePts) + ' points \u2014 save points for 2\u00a2\u20133.5\u00a2 plays.';
-      }
-    }
-
-    if (banner) banner.className = 'eval-verdict ' + verdictClass;
-    if (badge) {
-      badge.className = 'badge ' + badgeClass;
-      badge.textContent = badgeText;
-    }
-    if (rawNote) {
-      rawNote.textContent = bonusPct > 0
-        ? ('With +' + bonusPct + '% live transfer bonus')
-        : '0% transfer bonus baseline';
-    }
-    if (cppMain) cppMain.textContent = (effectivePts > 0 && cash > 0) ? (cpp.toFixed(2) + '\u00a2/pt') : '\u2014';
-    if (cppCap) cppCap.textContent = 'Pure-Points CPP vs. Live Cash';
-    if (fill) {
-      var pct = (effectivePts > 0 && cash > 0) ? Math.max(0, Math.min(100, (cpp / 4.0) * 100)) : 0;
-      fill.style.width = pct.toFixed(1) + '%';
-    }
-    if (copy) copy.textContent = copyText;
-
-    var elPts = document.getElementById('eval-out-pts');
-    var elPtsSub = document.getElementById('eval-out-pts-sub');
-    var elTax = document.getElementById('eval-out-taxes');
-    var elTaxSub = document.getElementById('eval-out-taxes-sub');
-    var elCash = document.getElementById('eval-out-cash');
-    var elCashSub = document.getElementById('eval-out-cash-sub');
-    var elBreak = document.getElementById('eval-out-breakeven');
-    var elBreakSub = document.getElementById('eval-out-breakeven-sub');
-
-    if (elPts) elPts.textContent = fmtNum(effectivePts);
-    if (elPtsSub) {
-      elPtsSub.textContent = bonusPct > 0
-        ? ('+' + bonusPct + '% bonus saves ' + fmtNum(ptsSavedByBonus) + ' pts')
-        : '0% bonus applied';
-    }
-    if (elTax) elTax.textContent = fmtUsd(taxes);
-    if (elTaxSub) {
-      elTaxSub.textContent = netSavingsVsCash >= 0
-        ? ('Saves ' + fmtUsd(netSavingsVsCash) + ' vs live cash')
-        : ('Costs ' + fmtUsd(Math.abs(netSavingsVsCash)) + ' MORE than cash!');
-    }
-    if (elCash) elCash.textContent = fmtUsd(cash);
-    if (elCashSub) elCashSub.textContent = fmtUsd(cash / 2) + '/pp all-in raw cash';
-    if (elBreak) elBreak.textContent = fmtNum(maxPtsAt15);
-    if (elBreakSub) {
-      if (effectivePts <= 0 || cash <= 0) {
-        elBreakSub.textContent = 'Target cap for 1.5\u00a2/pt';
-      } else if (diffVs15 >= 0) {
-        elBreakSub.textContent = 'Beats 1.5\u00a2/pt by ' + fmtNum(diffVs15) + ' pts';
-      } else {
-        elBreakSub.textContent = fmtNum(Math.abs(diffVs15)) + ' pts over 1.5\u00a2 cap';
-      }
-    }
-  }
-
-  function sendDestinationToEvaluator(destId) {
-    var d = state.destMap[destId];
-    if (!d) return;
-    var opt = getActiveOption(d, state.filters.cabin);
-    state.evaluator.cash = Number(d.liveCash.lowTotal) || 0;
-    state.evaluator.points = Number(opt.pts) || 0;
-    state.evaluator.taxes = Number(opt.taxes) || 0;
-    state.evaluator.bonus = 0;
-    state.evaluator.activePreset = null;
-
-    closeModal('detail-modal');
-    syncEvaluatorInputs();
-    renderEvaluatorPresets();
-    renderEvaluator();
-
-    openToolkitDrawer('drawer-evaluator', true);
-  }
-
-  function initEvaluatorControls() {
-    var presetsWrap = document.getElementById('eval-presets');
-    if (presetsWrap) {
-      presetsWrap.addEventListener('click', function (e) {
-        var btn = e.target.closest('[data-eval-preset]');
-        if (!btn) return;
-        applyEvaluatorPreset(btn.getAttribute('data-eval-preset'));
-      });
-    }
-
-    var fieldMap = [
-      ['eval-cash', 'cash', 50000],
-      ['eval-points', 'points', 2000000],
-      ['eval-taxes', 'taxes', 10000]
-    ];
-    for (var i = 0; i < fieldMap.length; i++) {
-      (function (id, key, maxVal) {
-        var input = document.getElementById(id);
-        if (!input) return;
-        input.addEventListener('input', function () {
-          state.evaluator[key] = Math.max(0, Math.min(maxVal, parseInt(input.value, 10) || 0));
-          state.evaluator.activePreset = null;
-          renderEvaluatorPresets();
-          renderEvaluator();
-        });
-      })(fieldMap[i][0], fieldMap[i][1], fieldMap[i][2]);
-    }
-
-    var bonusWrap = document.getElementById('eval-bonus-pills');
-    if (bonusWrap) {
-      bonusWrap.addEventListener('click', function (e) {
-        var btn = e.target.closest('[data-eval-bonus]');
-        if (!btn) return;
-        state.evaluator.bonus = parseInt(btn.getAttribute('data-eval-bonus'), 10) || 0;
-        state.evaluator.activePreset = null;
-        syncPillGroup('#eval-bonus-pills', 'data-eval-bonus', String(state.evaluator.bonus));
-        renderEvaluatorPresets();
-        renderEvaluator();
-      });
-    }
-  }
-
-  /* ── Toolkit Drawer 3: Seasonality Heatmap ───────────────── */
-
-  function selectHeatmapCell(destId, month) {
-    var d = state.destMap[destId];
-    if (!d) return;
-    var info = (d.months && d.months[month]) || { status: 'caution', tip: '' };
-    state.heatmapSelection = { destId: destId, month: month };
-
-    var readout = document.getElementById('heatmap-readout');
-    if (readout) {
-      readout.innerHTML =
-        '<div class="heatmap-readout-text">' +
-          '<span class="badge ' + monthStatusClass(info.status, 'hm') + '">' + esc(monthStatusLabel(info.status)) + '</span> ' +
-          '<strong>' + esc(d.name) + ' &mdash; ' + esc(month) + ' 2027:</strong> ' + esc(info.tip) +
-        '</div>' +
-        '<div class="heatmap-readout-actions">' +
-          '<button type="button" class="btn btn-primary btn-sm" data-open-dest="' + esc(d.id) + '">Open Playbook &rarr;</button>' +
-          '<button type="button" class="btn btn-ghost btn-sm" data-hm-filter-month="' + esc(month) + '">Filter Explorer to ' + esc(month) + '</button>' +
-        '</div>';
-    }
-
-    var wrap = document.getElementById('heatmap-wrap');
-    if (wrap) {
-      var prev = wrap.querySelectorAll('.hm-cell-btn.is-selected');
-      for (var i = 0; i < prev.length; i++) {
-        prev[i].classList.remove('is-selected');
-        prev[i].setAttribute('aria-pressed', 'false');
-      }
-      var target = wrap.querySelector('.hm-cell-btn[data-hm-dest="' + destId + '"][data-hm-month="' + month + '"]');
-      if (target) {
-        target.classList.add('is-selected');
-        target.setAttribute('aria-pressed', 'true');
-      }
-    }
-  }
-
-  function filterExplorerToMonth(month) {
-    state.filters.month = month;
-    syncPillGroup('#month-pills', 'data-month', month);
-    syncUrlState();
-    renderExplorer();
-    var explorer = document.getElementById('explorer');
-    if (explorer) {
-      explorer.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
-  }
-
-  function renderHeatmap() {
-    var wrap = document.getElementById('heatmap-wrap');
-    if (!wrap || !state.data) return;
-
-    var scopeDests = getScopeDestinations();
-    var monthHeaders = MONTHS.map(function (m) {
-      return (
-        '<th>' +
-          '<button type="button" data-hm-month-header="' + esc(m) + '" title="Filter Explorer to ' + esc(m) + '">' + esc(m) + '</button>' +
-        '</th>'
-      );
-    }).join('');
-
-    var rows = scopeDests.map(function (d) {
-      var cells = MONTHS.map(function (m) {
-        var info = (d.months && d.months[m]) || { status: 'caution', tip: '' };
-        var cls = monthStatusClass(info.status, 'hm');
-        var isSel = state.heatmapSelection.destId === d.id && state.heatmapSelection.month === m;
-        return (
-          '<td class="hm-cell ' + cls + '">' +
-            '<button type="button" class="hm-cell-btn' + (isSel ? ' is-selected' : '') + '" data-hm-dest="' + esc(d.id) + '" data-hm-month="' + esc(m) + '" aria-pressed="' + String(isSel) + '" aria-label="' + esc(d.name + ' in ' + m + ': ' + monthStatusLabel(info.status)) + '" title="' + esc(d.name + ' \u2014 ' + m + ' (' + monthStatusLabel(info.status) + '): ' + info.tip) + '">' +
-              esc(monthStatusShort(info.status)) +
-            '</button>' +
-          '</td>'
-        );
-      }).join('');
-
-      return (
-        '<tr>' +
-          '<th scope="row" class="hm-dest">' +
-            '<button type="button" data-open-dest="' + esc(d.id) + '" aria-label="Open playbook for ' + esc(d.name) + '">' +
-              '#' + esc(d.rank) + ' ' + esc(d.name) +
-              (isDestinationFavorite(d.id) ? ' &#9733;' : '') +
-            '</button>' +
-          '</th>' +
-          cells +
-        '</tr>'
-      );
-    }).join('');
-
-    wrap.innerHTML = (
-      '<table class="heatmap-table">' +
-        '<thead><tr><th>Destination</th>' + monthHeaders + '</tr></thead>' +
-        '<tbody>' + rows + '</tbody>' +
-      '</table>'
-    );
-
-    if (!wrap.dataset.hmBound) {
-      wrap.dataset.hmBound = '1';
-      wrap.addEventListener('click', function (e) {
-        var mHeader = e.target.closest('[data-hm-month-header]');
-        if (mHeader) {
-          e.stopPropagation();
-          filterExplorerToMonth(mHeader.getAttribute('data-hm-month-header'));
-          return;
-        }
-        var cellBtn = e.target.closest('.hm-cell-btn');
-        if (cellBtn) {
-          e.stopPropagation();
-          selectHeatmapCell(cellBtn.getAttribute('data-hm-dest'), cellBtn.getAttribute('data-hm-month'));
-        }
-      });
-
-      var readout = document.getElementById('heatmap-readout');
-      if (readout) {
-        readout.addEventListener('click', function (e) {
-          var fm = e.target.closest('[data-hm-filter-month]');
-          if (fm) {
-            filterExplorerToMonth(fm.getAttribute('data-hm-filter-month'));
-          }
-        });
-      }
-    }
-
-    var hasSelInScope = scopeDests.some(function (d) {
-      return d.id === state.heatmapSelection.destId;
-    });
-    if ((!state.heatmapSelection.destId || !hasSelInScope) && scopeDests.length > 0) {
-      var firstDest = scopeDests[0];
-      var peakM = MONTHS.find(function (m) {
-        return firstDest.months && firstDest.months[m] && firstDest.months[m].status === 'peak-value';
-      }) || 'May';
-      selectHeatmapCell(firstDest.id, peakM);
-    }
-  }
-
-  /* ── Toolkit Drawer 4: Free & 5k Airline Stopover Hacks ──── */
-
-  function renderStopovers() {
-    var grid = document.getElementById('stopover-grid');
-    if (!grid || !state.data) return;
-    var all = state.data.stopoverHacks || [];
-    var badgeStop = document.getElementById('badge-stopover-count');
-    if (badgeStop) badgeStop.textContent = all.length + ' Verified Hacks';
-
-    var list = all.filter(function (s) {
-      return state.stopoverType === 'all' || s.type === state.stopoverType;
-    });
-
-    if (list.length === 0) {
-      grid.innerHTML = '<div class="empty-state"><h3>No stopover hacks in this category</h3></div>';
-      return;
-    }
-
-    grid.innerHTML = list.map(function (hack) {
-      var badgeCls = STOPOVER_BADGE_CLASS[hack.type] || 'badge-biz';
-      var chips = (hack.relatedDestIds || []).map(function (id) {
-        var d = state.destMap[id];
-        if (!d) return '';
-        return '<button type="button" class="pill" data-open-dest="' + esc(id) + '">' + esc(d.name) + '</button>';
-      }).join('');
-
-      return (
-        '<article class="stopover-card" data-type="' + esc(hack.type) + '">' +
-          '<div class="card-meta-row">' +
-            '<small>' + esc(hack.airline) + '</small>' +
-            '<span class="badge ' + badgeCls + '">' + esc(hack.typeBadge) + '</span>' +
-          '</div>' +
-          '<h3>' + esc(hack.title) + '</h3>' +
-          '<div class="route-diagram" aria-label="Example route ' + esc(hack.origin) + ' to ' + esc(hack.stopHub) + ' (' + esc(hack.stopLabel) + ') to ' + esc(hack.onward) + '">' +
-            '<span class="route-node">' + esc(hack.origin) + '</span>' +
-            '<span class="route-line" aria-hidden="true"></span>' +
-            '<span class="route-node route-stop">' + esc(hack.stopHub) + ' <em>' + esc(hack.stopLabel) + '</em></span>' +
-            '<span class="route-line" aria-hidden="true"></span>' +
-            '<span class="route-node">' + esc(hack.onward) + '</span>' +
-          '</div>' +
-          '<p class="stopover-cost">' + esc(hack.costSummary) + '</p>' +
-          '<ul class="stopover-rules">' + (hack.rules || []).map(function (r) {
-            return '<li>' + esc(r) + '</li>';
-          }).join('') + '</ul>' +
-          '<div class="stopover-related">' +
-            '<div class="stopover-related-chips">' + chips + '</div>' +
-            (hack.url ? '<a class="btn btn-ghost btn-sm" href="' + esc(hack.url) + '" target="_blank" rel="noopener noreferrer">' + esc(hack.linkLabel || 'Program Rules') + ' &nearr;</a>' : '') +
-          '</div>' +
-        '</article>'
-      );
-    }).join('');
-  }
-
-  function initStopoverControls() {
-    var filterWrap = document.getElementById('stopover-filter-pills');
-    if (!filterWrap) return;
-    filterWrap.addEventListener('click', function (e) {
-      var btn = e.target.closest('[data-stopover-type]');
-      if (!btn) return;
-      state.stopoverType = btn.getAttribute('data-stopover-type');
-      syncPillGroup('#stopover-filter-pills', 'data-stopover-type', state.stopoverType);
-      renderStopovers();
-    });
-  }
-
-  /* ── Toolkit Drawer 5: Action Checklist & Scratchpad ─────── */
-
-  function loadChecklist() {
-    var raw = safeStorageGet(STORAGE_CHECKLIST);
-    if (raw) {
-      try {
-        var parsed = JSON.parse(raw);
-        if (parsed && typeof parsed === 'object') {
-          state.checklistDone = parsed;
-        }
-      } catch (e) {}
-    }
-    var notes = safeStorageGet(STORAGE_NOTES);
-    if (typeof notes === 'string') {
-      state.notesText = notes;
-    }
-  }
-
-  function saveChecklist() {
-    safeStorageSet(STORAGE_CHECKLIST, JSON.stringify(state.checklistDone));
-  }
-
-  function renderChecklist(refocusId) {
-    var wrap = document.getElementById('checklist-wrap');
-    if (!wrap || !state.data || !state.data.checklist) return;
-
-    var items = state.data.checklist;
-    var total = items.length;
-    var doneCount = items.filter(function (it) { return Boolean(state.checklistDone[it.id]); }).length;
-    var pct = total > 0 ? Math.round((doneCount / total) * 100) : 0;
-
-    var badgeCheck = document.getElementById('badge-checklist-count');
-    if (badgeCheck) {
-      badgeCheck.textContent = doneCount + ' / ' + total + ' Done';
-      badgeCheck.className = 'badge ' + (doneCount === total && total > 0 ? 'badge-points' : 'badge-fx-neutral');
-    }
-
-    var phases = [];
-    var phaseMap = Object.create(null);
-    items.forEach(function (it) {
-      if (!phaseMap[it.phase]) {
-        phaseMap[it.phase] = [];
-        phases.push(it.phase);
-      }
-      phaseMap[it.phase].push(it);
-    });
-
-    var groupsHtml = phases.map(function (phaseName) {
-      var groupItems = phaseMap[phaseName].map(function (it) {
-        var checked = Boolean(state.checklistDone[it.id]);
-        return (
-          '<label class="check-item' + (checked ? ' is-done' : '') + '">' +
-            '<input type="checkbox" data-check-id="' + esc(it.id) + '"' + (checked ? ' checked' : '') + '>' +
-            '<div>' +
-              '<div class="check-item-head">' +
-                '<strong>' + esc(it.title) + '</strong>' +
-                (it.urgent ? '<span class="badge badge-urgent">Urgent</span>' : '') +
-              '</div>' +
-              '<p>' + esc(it.detail) + '</p>' +
-            '</div>' +
-          '</label>'
-        );
-      }).join('');
-
-      return (
-        '<div class="checklist-group">' +
-          '<h3>' + esc(phaseName) + '</h3>' +
-          groupItems +
-        '</div>'
-      );
-    }).join('');
-
-    var clearLabel = state.checklistClearArmed ? 'Confirm Clear?' : 'Clear Progress';
-
-    wrap.innerHTML = (
-      '<div class="checklist-progress">' +
-        '<div class="card-meta-row">' +
-          '<strong>' + doneCount + ' / ' + total + ' completed (' + pct + '%)</strong>' +
-          (doneCount > 0 ? '<button type="button" id="checklist-clear-btn" class="btn btn-ghost btn-sm">' + esc(clearLabel) + '</button>' : '') +
-        '</div>' +
-        '<div class="progress-bar" role="progressbar" aria-valuenow="' + doneCount + '" aria-valuemin="0" aria-valuemax="' + total + '">' +
-          '<div class="progress-fill" style="width: ' + pct + '%"></div>' +
-        '</div>' +
-      '</div>' +
-      groupsHtml +
-      '<div class="checklist-notes">' +
-        '<div class="checklist-notes-head">' +
-          '<label for="checklist-notes">Personal 2027 Trip Planning Notes</label>' +
-          '<span id="checklist-notes-status" class="checklist-notes-status">' + (state.notesText ? 'Saved locally in this browser' : 'Auto-saves to browser localStorage') + '</span>' +
-        '</div>' +
-        '<textarea id="checklist-notes" placeholder="Jot down target flight numbers, award hold deadlines, or hotel shortlists (stays private on this device)...">' + esc(state.notesText) + '</textarea>' +
-      '</div>'
-    );
-
-    if (!wrap.dataset.bound) {
-      wrap.dataset.bound = '1';
-      wrap.addEventListener('change', function (e) {
-        var cb = e.target.closest('[data-check-id]');
-        if (!cb) return;
-        var id = cb.getAttribute('data-check-id');
-        state.checklistDone[id] = cb.checked;
-        state.checklistClearArmed = false;
-        saveChecklist();
-        renderChecklist(id);
-      });
-
-      wrap.addEventListener('input', function (e) {
-        if (e.target && e.target.id === 'checklist-notes') {
-          state.notesText = e.target.value;
-          safeStorageSet(STORAGE_NOTES, state.notesText);
-          var st = document.getElementById('checklist-notes-status');
-          if (st) st.textContent = 'Saved just now';
-        }
-      });
-
-      wrap.addEventListener('click', function (e) {
-        var clearBtn = e.target.closest('#checklist-clear-btn');
-        if (!clearBtn) return;
-        if (!state.checklistClearArmed) {
-          state.checklistClearArmed = true;
-          clearBtn.textContent = 'Confirm Clear?';
-          if (state.checklistClearTimer) window.clearTimeout(state.checklistClearTimer);
-          state.checklistClearTimer = window.setTimeout(function () {
-            state.checklistClearArmed = false;
-            var btn = document.getElementById('checklist-clear-btn');
-            if (btn) btn.textContent = 'Clear Progress';
-          }, 4000);
-          return;
-        }
-        if (state.checklistClearTimer) window.clearTimeout(state.checklistClearTimer);
-        state.checklistClearArmed = false;
-        state.checklistDone = Object.create(null);
-        saveChecklist();
-        renderChecklist();
-      });
-    }
-
-    if (refocusId) {
-      var targetCb = wrap.querySelector('[data-check-id="' + refocusId + '"]');
-      if (targetCb) targetCb.focus({ preventScroll: true });
-    }
   }
 
   /* ── Error Fallback & Bootstrap ──────────────────────────── */
@@ -2508,18 +1770,10 @@
   function bootstrap() {
     initThemeToggle();
     initViewSwitcher();
-    initScrollSpy();
-    initEvaluatorControls();
     initExplorerControls();
-    initStopoverControls();
     initCompareControls();
     initModalsAndDelegation();
     initPrintButton();
-    loadChecklist();
-
-    window.addEventListener('hashchange', function () {
-      openDrawerForHash(window.location.hash, false);
-    });
 
     fetch('travel/data.json?v=7')
       .then(function (res) {
@@ -2536,27 +1790,11 @@
         loadFavorites();
         var initialDestId = hydrateStateFromUrl();
         renderHero();
-
-        if (data.evaluatorPresets && data.evaluatorPresets.length > 0) {
-          applyEvaluatorPreset(data.evaluatorPresets[0].id);
-        } else {
-          syncEvaluatorInputs();
-          renderEvaluator();
-        }
-
-        renderSpotlight();
         renderExplorer();
-        renderStopovers();
         renderCompareDock();
-        renderHeatmap();
-        renderIntelHub();
-        renderChecklist();
-
-        if (window.location.hash) {
-          openDrawerForHash(window.location.hash, false);
-        }
 
         if (initialDestId && state.destMap[initialDestId]) {
+          state.openDetailId = initialDestId;
           renderDetailModal(initialDestId);
           openModal('detail-modal', null, initialDestId);
         }
