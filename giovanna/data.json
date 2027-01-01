@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "month": "2027-01",
+  "monthLabel": "January 2027",
+  "updatedAt": "2027-01-01T13:50:00-05:00",
+  "source": "Monarch Money",
+  "currency": "USD",
+  "groups": [
+    {
+      "id": "personal",
+      "label": "Personal",
+      "subtitle": "Your monthly spending budget"
+    },
+    {
+      "id": "shared",
+      "label": "Everyday Shared",
+      "subtitle": "Food, home, pets & outings together"
+    },
+    {
+      "id": "funds",
+      "label": "Monthly Funds",
+      "subtitle": "Set aside each month"
+    }
+  ],
+  "categories": [
+    {
+      "id": "263919440479507150",
+      "monarchName": "Giovanna – Personal",
+      "label": "Giovanna Personal",
+      "group": "personal",
+      "variability": "flexible",
+      "budget": 500.0,
+      "spent": 0.0,
+      "note": "Clothes, skincare, coffee runs, personal shopping & solo treats"
+    },
+    {
+      "id": "187284251341345186",
+      "monarchName": "Groceries",
+      "label": "Groceries",
+      "group": "shared",
+      "variability": "flexible",
+      "budget": 850.0,
+      "spent": 0.0,
+      "note": "Food, snacks, drinks & everyday household staples (paper towels, soap, cleaning)"
+    },
+    {
+      "id": "187284251341345187",
+      "monarchName": "Restaurants & Bars",
+      "label": "Restaurants & Bars",
+      "group": "shared",
+      "variability": "flexible",
+      "budget": 350.0,
+      "spent": 0.0,
+      "note": "Date nights, dining out & takeout together"
+    },
+    {
+      "id": "187284251341345192",
+      "monarchName": "Pets",
+      "label": "Pets",
+      "group": "shared",
+      "variability": "flexible",
+      "budget": 150.0,
+      "spent": 0.0,
+      "note": "Cat food, litter & pet supplies"
+    },
+    {
+      "id": "187284251341345190",
+      "monarchName": "Entertainment & Recreation",
+      "label": "Entertainment & Recreation",
+      "group": "shared",
+      "variability": "flexible",
+      "budget": 150.0,
+      "spent": 0.0,
+      "note": "Movies, outings & shared fun"
+    },
+    {
+      "id": "187284251341345196",
+      "monarchName": "Furniture & Housewares",
+      "label": "Furniture & Housewares",
+      "group": "shared",
+      "variability": "flexible",
+      "budget": 50.0,
+      "spent": 0.0,
+      "note": "Home decor, wall calendar, kitchenware, frames & organizers"
+    },
+    {
+      "id": "187284251341345189",
+      "monarchName": "Travel & Vacation",
+      "label": "Travel & Vacation",
+      "group": "funds",
+      "variability": "non_monthly",
+      "budget": 150.0,
+      "spent": 0.0,
+      "note": "Monthly trip & getaway allowance"
+    },
+    {
+      "id": "187284251341345171",
+      "monarchName": "Gifts",
+      "label": "Gifts",
+      "group": "funds",
+      "variability": "non_monthly",
+      "budget": 30.0,
+      "spent": 0.0,
+      "note": "Birthdays & small gifts"
+    }
+  ],
+  "recentTransactions": []
+}

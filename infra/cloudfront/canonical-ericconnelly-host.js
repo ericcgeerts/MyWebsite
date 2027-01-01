@@ -9,6 +9,11 @@ var REDIRECTS = {
   "/now/": "/now.html",
 };
 
+var REWRITES = {
+  "/giovanna": "/giovanna.html",
+  "/giovanna/": "/giovanna.html",
+};
+
 function queryString(query) {
   var parts = [];
 
@@ -46,7 +51,8 @@ function redirect(location) {
 function handler(event) {
   var request = event.request;
   var host = request.headers.host.value.toLowerCase();
-  var target = REDIRECTS[request.uri.toLowerCase()];
+  var lowerUri = request.uri.toLowerCase();
+  var target = REDIRECTS[lowerUri];
 
   if (host !== "ericconnelly.me" || target) {
     return redirect(
@@ -54,6 +60,11 @@ function handler(event) {
         (target || request.uri) +
         queryString(request.querystring)
     );
+  }
+
+  var rewrite = REWRITES[lowerUri];
+  if (rewrite) {
+    request.uri = rewrite;
   }
 
   return request;

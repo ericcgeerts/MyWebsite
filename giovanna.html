@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#FAF8F3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#131210" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+  <title>Monthly Budget · Giovanna</title>
+  <meta name="description" content="Private monthly budget snapshot.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('giovanna-budget-theme');
+        var theme = (saved === 'light' || saved === 'dark')
+          ? saved
+          : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.dataset.theme = theme;
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/giovanna/styles.css?v=1">
+  <script defer src="/giovanna/app.js?v=1"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-name">Giovanna</span>
+        <span class="brand-sep" aria-hidden="true">&middot;</span>
+        <span class="brand-month" id="topbar-month">January 2027</span>
+      </div>
+      <div class="topbar-actions">
+        <button type="button" id="refresh-btn" class="icon-btn" aria-label="Refresh budget numbers" title="Refresh">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
+            <path d="M3 3v5h5"/>
+            <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/>
+            <path d="M16 16h5v5"/>
+          </svg>
+          <span>Refresh</span>
+        </button>
+        <button type="button" id="theme-toggle" class="icon-btn is-square" aria-label="Switch color theme" title="Toggle light / dark theme"></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="shell">
+    <section class="hero" aria-label="Budget overview">
+      <p class="hero-eyebrow">Monthly Budget Tracker</p>
+      <h1 class="hero-title" id="hero-title">January 2027 Budget</h1>
+      <div class="hero-meta">
+        <span class="meta-pill" id="pace-meta">Loading month pace&hellip;</span>
+        <span id="updated-meta">Loading snapshot&hellip;</span>
+      </div>
+    </section>
+
+    <div id="budget-root">
+      <div class="state-card">Loading budget snapshot&hellip;</div>
+    </div>
+
+    <details class="guide-card">
+      <summary class="guide-summary">
+        <span>
+          Quick Guide: What goes where?
+          <span class="guide-summary-sub">Target, Costco, Walmart &amp; Amazon</span>
+        </span>
+        <svg class="guide-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m6 9 6 6 6-6"/>
+        </svg>
+      </summary>
+      <div class="guide-body">
+        <ul class="guide-list">
+          <li class="guide-item">
+            <strong>Giovanna Personal ($500)</strong>
+            <span>Clothes, skincare, coffee runs, solo treats, and personal Target / Amazon buys.</span>
+          </li>
+          <li class="guide-item">
+            <strong>Groceries ($850)</strong>
+            <span>Food, snacks, drinks, plus routine household staples (paper towels, toilet paper, dish &amp; laundry soap, trash bags, cleaning spray).</span>
+          </li>
+          <li class="guide-item">
+            <strong>Restaurants &amp; Bars ($350)</strong>
+            <span>Date nights, dining out, and takeout together.</span>
+          </li>
+          <li class="guide-item">
+            <strong>Furniture &amp; Housewares ($50)</strong>
+            <span>Shared home items like wall calendars, frames, hooks, kitchenware, organizers, and decor.</span>
+          </li>
+          <li class="guide-item">
+            <strong>Pets ($150)</strong>
+            <span>Cat food, litter, toys, and pet supplies.</span>
+          </li>
+          <li class="guide-item">
+            <strong>Entertainment ($150)</strong>
+            <span>Movies, outings, and shared activities.</span>
+          </li>
+        </ul>
+        <p class="guide-tip">
+          <strong>Mixed-cart tip:</strong> For Target, Costco, Walmart, or Amazon trips that mix groceries, home items, and personal buys, just keep the receipt (or scan Target Circle) so we can split it cleanly in Monarch.
+        </p>
+      </div>
+    </details>
+
+    <noscript>
+      <div class="state-card" style="margin-top:1rem;">Enable JavaScript to view the live monthly budget snapshot.</div>
+    </noscript>
+
+    <footer class="page-footer">
+      <span class="pace-legend">
+        <span class="pace-swatch" aria-hidden="true"></span>
+        Vertical tick marks current day of the month
+      </span>
+      <span>Synced from Monarch Money</span>
+    </footer>
+  </main>
+</body>
+</html>
