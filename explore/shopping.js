@@ -16,8 +16,8 @@
       eyebrow: 'May 2027 Japan Shopping Guide \u00b7 Tokyo, Hakone, Kyoto & Osaka',
       title: 'What to Bring Home from Japan',
       subtitle: 'Zero watches, zero raw denim, zero filler. Audited 35\u201365% Japan arbitrage across value-holding design pieces, frame-worthy wall art, Japanese spirits, fountain pens, eyewear, and everyday BIFL upgrades.',
-      storageCart: 'japan-nowatch-cart-v2',
-      storageCap: 'japan-nowatch-cap-v2',
+      storageCart: 'japan-nowatch-cart-v3',
+      storageCap: 'japan-nowatch-cap-v3',
       fxRate: 160,
       costLabel: 'Japan Tax-Free Est.',
       costShort: 'JP',
@@ -28,7 +28,7 @@
       footerMeta: 'May 2027 Watch-Free Japan Shopping Guide \u00b7 Prices estimated at \u00a5160/$1 post-refund \u00b7 Cart saved locally in your browser',
       drawerKicker: 'May 2027 Watch-Free Plan',
       drawerTitle: 'Your Japan Shopping Cart',
-      defaultPreset: 'couple-850',
+      defaultPreset: 'artifacts-2500',
       metaChips: [
         { text: 'FX Baseline: <strong>\u00a5160 / $1</strong> (2026\u201327 audit)' },
         { text: 'Nov 1, 2026 Tax-Free: <strong>Pay tax-in &middot; HND kiosk refund</strong>', alert: true },
@@ -64,17 +64,17 @@
       sections: [
         {
           id: 'sec-jp-style',
-          kicker: 'Section 1 \u00b7 Watch-Free Heirlooms, Eyewear & Non-Denim Style',
-          title: 'Holds Value, Fine Jewelry, Eyewear & Design',
-          desc: 'Without watches or raw denim, Japan\u2019s widest 35\u201360% spreads sit in Issey Miyake, AACD-licensed pre-owned Cartier/LV/Celine, Tsuchiya Kaban leather, Sabae optical craft, and Western-fit Montbell.',
-          badge: '9 High-Spread Picks'
+          kicker: 'Section 1 \u00b7 Watch-Free Design, Eyewear & Heritage Leather',
+          title: 'Holds Value, Eyewear & Non-Denim Design',
+          desc: 'Without watches or raw denim, Japan\u2019s widest 35\u201360% spreads sit in Issey Miyake, AACD-licensed vintage LV/Celine/Bottega, Tsuchiya Kaban leather, Sabae optical craft, and Western-fit Montbell.',
+          badge: '8 High-Spread Picks'
         },
         {
           id: 'sec-jp-art',
-          kicker: 'Section 2 \u00b7 Frame, Pour & Cook at Home',
-          title: 'Wall Art, Bar-Cart Objects, Kitchen & Spirits',
-          desc: 'Museum-grade 1800s woodblock prints, $3 sumo rankings, Edo Kiriko crystal, precision petty knives (complementing a full-size MAC chef knife), and real Japanese spirits arbitrage.',
-          badge: '10 Display & Bar Picks'
+          kicker: 'Section 2 \u00b7 Uniquely Japanese Artifacts, Wall Art, Kitchen & Spirits',
+          title: 'Samurai Artifacts, Wall Art, Kitchen & Spirits',
+          desc: 'Unmistakably Japanese statement pieces ("like a sword, not a sword"): authentic Edo samurai tsuba, Kuniyoshi woodblocks, master Yosegi boxes, 24K hon-kintsugi, Seki Damascus folders, vintage B2 film posters, wooden masks, plus precision knives & real Japanese spirits.',
+          badge: '17 Artifact & Bar Picks'
         },
         {
           id: 'sec-jp-daily',
@@ -121,24 +121,6 @@
           isValueAnchor: true,
           desc: 'Iconic geometric prism tote (\u00a549,500 tax-in \u2192 ~$281 post-refund vs. $695 US). Folds flat inside a carry-on and retains strong secondary demand.',
           tip: '<strong>Straight talk:</strong> Classic black, matte white, and seasonal earth tones vanish before afternoon. Check opening inventory across Ginza &amp; Shibuya counters.'
-        },
-        {
-          id: 'cartier-rings',
-          section: 'sec-jp-style',
-          tags: ['holds-value'],
-          packType: 'carry',
-          packBadges: [{ label: '83\u2013112% Resale', tone: 'is-hold' }, { label: 'Personal Item Only', tone: '' }],
-          title: 'Pre-Owned Cartier LOVE / Trinity / JUC Ring (18K)',
-          where: 'Komehyo / ALLU \u00b7 Shinjuku, Ginza & Osaka Shinsaibashi',
-          image: 'explore/media/shopping/jp-cartier-ring.jpg',
-          alt: 'Solid 18-karat gold rings representing heirloom fine jewelry',
-          badge: 'Top Watch-Free Anchor',
-          badgeTone: 'is-hold',
-          jpPrice: 950,
-          usPrice: 1650,
-          isValueAnchor: true,
-          desc: 'Typ. $750\u2013$1,450 net vs. $1,340\u2013$2,700 US retail (Trinity classic retails $2,350!). Near-zero counterfeit risk under Japan\u2019s Kobutsusho &amp; AACD licensing.',
-          tip: '<strong>Store move:</strong> Start at <strong>Komehyo</strong> for algorithmic fair pricing, then cross-shop <strong>ALLU</strong> for pristine boxed rings. Skip Amore/Qoo\u2019s 25\u201350% Instagram markup!'
         },
         {
           id: 'vintage-luxury-bag',
@@ -247,7 +229,135 @@
           tip: '<strong>Skip standard Mexico 66</strong> ($94 paper-thin sole tourist uniform). Above US Men\u2019s 10.5\u201311 sells out fast; never break in new shoes mid-trip.'
         },
 
-        // Section 2: Wall Art, Ceramics, Kitchen & Spirits
+        // Section 2: Uniquely Japanese Artifacts, Wall Art, Ceramics, Kitchen & Spirits
+        {
+          id: 'samurai-tsuba',
+          section: 'sec-jp-art',
+          tags: ['holds-value', 'wall-art'],
+          packType: 'checked',
+          packBadges: [{ label: '0% US Antique Duty', tone: 'is-hold' }, { label: 'Checked Bag Only', tone: 'is-warn' }],
+          title: 'Authentic 1700s\u20131800s Edo Samurai Tsuba (Sword Guard)',
+          where: 'Day 3 Sat \u00b7 Ginza Seiyudo / Ginza Choshuya / Ginza Seikodo',
+          image: 'explore/media/shopping/jp-samurai-tsuba.jpg',
+          alt: 'Authentic Edo-period forged samurai iron tsuba sword guard',
+          badge: 'No Sword Permit \u00b7 0% Duty',
+          badgeTone: 'is-hold',
+          isArtDutyFree: true,
+          jpPrice: 380,
+          usPrice: 750,
+          isValueAnchor: true,
+          desc: 'Literally \u201ca sword, without the sword.\u201d Genuine 200-year-old forged iron or shakud\u014d samurai handguard ($250\u2013$900) that mounts like museum sculpture in a desk easel or shadow box.',
+          tip: '<strong>2027 Audit Catch:</strong> Antique Mall Ginza permanently closed \u2014 go to <strong>Ginza Seiyudo</strong> (daily 10\u20137) or <strong>Ginza Choshuya</strong>. Pack strictly in checked luggage (never carry-on!).'
+        },
+        {
+          id: 'kuniyoshi-ukiyoe',
+          section: 'sec-jp-art',
+          tags: ['holds-value', 'wall-art'],
+          packType: 'flat-carry',
+          packBadges: [{ label: '0% US Duty!', tone: 'is-hold' }, { label: 'Flat Carry-On', tone: '' }],
+          title: '1800s Kuniyoshi Samurai / Yokai Ukiyo-e Upgrade',
+          where: 'Day 3 Sat \u00b7 Hara Shobo (2F) & Yamada Shoten (Jimbocho)',
+          image: 'explore/media/shopping/jp-kuniyoshi-print.jpg',
+          alt: 'Bold 1800s Utagawa Kuniyoshi samurai woodblock print on mulberry washi paper',
+          badge: 'Museum Centerpiece \u00b7 0% Duty',
+          badgeTone: 'is-hold',
+          isArtDutyFree: true,
+          jpPrice: 420,
+          usPrice: 850,
+          isValueAnchor: true,
+          desc: 'Bold 1840s\u20131860s Utagawa Kuniyoshi warrior, dragon, or ghostly yokai sheet on original mulberry washi paper ($250\u2013$815 vs. $700\u2013$1,400 US galleries). Enters at 0% US duty (HTSUS 9702).',
+          tip: '<strong>Never roll antique washi:</strong> Both Jimbocho dealers pack flat in archival cardboard for your carry-on (CLOSED Sun/Mon \u2014 go Day 3 Saturday!).'
+        },
+        {
+          id: 'yosegi-master-box',
+          section: 'sec-jp-art',
+          tags: ['holds-value', 'wall-art'],
+          packType: 'carry',
+          packBadges: [{ label: 'Solid Muku-Zukuri', tone: 'is-hold' }, { label: 'Zero Nails / Paint', tone: '' }],
+          title: 'Master-Signed 27-to-54-Step Hakone Yosegi Secret Box',
+          where: 'Day 4 Sun \u00b7 Hatajuku (Kanazashi Woodcraft / Hamamatsuya)',
+          image: 'explore/media/shopping/jp-yosegi-master.jpg',
+          alt: 'Master-crafted Hakone Yosegi-zaiku solid natural-wood geometric secret puzzle box',
+          badge: '35\u201345% Off US \u00b7 Master Signed',
+          badgeTone: 'is-hold',
+          jpPrice: 260,
+          usPrice: 550,
+          isValueAnchor: true,
+          desc: 'Step up from $40 souvenir veneers to a signed master-craftsman 27- or 54-step Himitsu-bako secret puzzle box ($138\u2013$438 vs. $350\u2013$750+ US) crafted from solid natural colored woods.',
+          tip: '<strong>Day 4 Hakone tip:</strong> Quick Bus Route K hop from Hakone-Yumoto to historic Hatajuku craft village (Kanazashi Woodcraft / Hamamatsuya) or Honma Yosegi Museum!'
+        },
+        {
+          id: 'hon-kintsugi',
+          section: 'sec-jp-art',
+          tags: ['holds-value', 'wall-art', 'spirits-kitchen'],
+          packType: 'carry',
+          packBadges: [{ label: 'Real Urushi + 24K Gold', tone: 'is-hold' }, { label: 'Food-Safe Art', tone: '' }],
+          title: 'Authentic Hon-Kintsugi Vessel (Real Urushi + 24K Gold)',
+          where: 'Tsugu Tsugu (Ebisu / Asakusa / Kyoto) \u00b7 POJ Studio Kyoto',
+          image: 'explore/media/shopping/jp-hon-kintsugi.jpg',
+          alt: 'Ceramic vessel repaired with traditional urushi lacquer and 24-karat gold kintsugi seams',
+          badge: '100% One-of-a-Kind',
+          badgeTone: 'is-hold',
+          jpPrice: 260,
+          usPrice: 520,
+          isValueAnchor: true,
+          desc: 'Genuine ceramic sake cup or tea bowl repaired with natural tree-sap urushi lacquer and pure 24K gold dust ($150\u2013$450) \u2014 NOT fake epoxy/brass tourist craft.',
+          tip: '<strong>Verify before buying:</strong> Ask explicitly for \u201chon-kintsugi (natural urushi + pure gold)\u201d so it is 100% food-safe and holds real craft value.'
+        },
+        {
+          id: 'damascus-folder',
+          section: 'sec-jp-art',
+          tags: ['holds-value', 'everyday'],
+          packType: 'checked',
+          packBadges: [{ label: 'Katana-Lineage Steel', tone: 'is-hold' }, { label: 'Checked Bag ONLY!', tone: 'is-warn' }],
+          title: 'Mcusta Seki Damascus / Nagao Aogami Higonokami',
+          where: 'Ginza Kikufuji \u00b7 Kappabashi \u00b7 Tower Knives Osaka',
+          image: 'explore/media/shopping/jp-damascus-folder.jpg',
+          alt: 'Hand-forged Japanese Higonokami folding pocket blade with traditional brass handle',
+          badge: 'Forged in Seki / Miki',
+          badgeTone: 'is-hold',
+          jpPrice: 185,
+          usPrice: 320,
+          isValueAnchor: true,
+          desc: 'Modern katana-lineage steel you can actually hold \u2014 33-layer VG-10 Damascus Mcusta \u201cKatana\u201d folder ($205\u2013$240) or genuine Nagao Kanekoma blue-paper-steel Damascus Higonokami ($95\u2013$165).',
+          tip: '<strong>STRICT JAPAN LAW:</strong> Never carry a folding knife loose in your pocket in Japan (&gt;6 cm = arrest!). Keep shop-sealed in box \u2192 straight to hotel \u2192 checked bag ONLY!'
+        },
+        {
+          id: 'b2-cinema-poster',
+          section: 'sec-jp-art',
+          tags: ['holds-value', 'wall-art'],
+          packType: 'carry',
+          packBadges: [{ label: 'Appreciating Art', tone: 'is-hold' }, { label: '22" Carry-On Tube', tone: '' }],
+          title: 'Original Vintage Japanese B2 Cinema Poster',
+          where: 'Day 3 Sat \u00b7 Jimbocho Poster Trio (Vintage / Yaguchi / @Wonder)',
+          image: 'explore/media/shopping/vintage-poster.jpg',
+          alt: 'Vintage Japanese movie poster artwork with bold retro typography',
+          badge: 'Steps From Hara Shobo!',
+          badgeTone: 'is-hold',
+          jpPrice: 180,
+          usPrice: 420,
+          isValueAnchor: true,
+          desc: 'Theater-issued 1970s\u201390s Japanese B2 movie posters (515\u00d7728mm, $63\u2013$450) \u2014 Kurosawa, Godzilla, Ghibli, or classic Hollywood-in-Japan with killer Japanese katakana typography.',
+          tip: '<strong>Zero detour:</strong> Literally next door to Hara Shobo on Day 3 Sat! Bring cash for Yaguchi Shoten (est. 1918); rolls into a 22\u2033 rigid tube right inside your carry-on.'
+        },
+        {
+          id: 'kitsune-noh-mask',
+          section: 'sec-jp-art',
+          tags: ['wall-art'],
+          packType: 'carry',
+          packBadges: [{ label: 'Dramatic Wall Art', tone: 'is-hold' }, { label: 'Sat\u2013Sun 1\u20136 PM Only!', tone: 'is-warn' }],
+          title: 'Hand-Carved Wooden Kitsune / Noh Mask (or Tailor Toyo Sukajan)',
+          where: 'Day 3 Sat \u00b7 Kamenya Omote (15m From Sumo!) \u00b7 Hinoya Ueno',
+          image: 'explore/media/shopping/jp-kitsune-mask.jpg',
+          alt: 'Traditional hand-carved Japanese wooden Noh theater mask',
+          badge: '15 Min From Ryogoku Sumo',
+          badgeTone: 'is-hold',
+          jpPrice: 220,
+          usPrice: 480,
+          isValueAnchor: true,
+          desc: 'Hand-crafted Japanese wooden Kitsune (fox) or vintage carved hinoki Hannya/Noh wall mask ($95\u2013$400) \u2014 OR a reversible embroidered Tailor Toyo Sukajan jacket ($375\u2013$500) you can wear &amp; hang!',
+          tip: '<strong>Perfect Day 3 Sat fit:</strong> Kamenya Omote in Sumida is open <strong>SAT\u2013SUN ONLY 1\u20136 PM</strong> right near Ryogoku Kokugikan!'
+        },
         {
           id: 'ukiyoe-1800s',
           section: 'sec-jp-art',
@@ -599,6 +709,11 @@
         }
       ],
       presets: {
+        'artifacts-2500': {
+          cap: 2500,
+          label: '$2.5k Japan Artifacts Dream Cart',
+          ids: ['samurai-tsuba', 'kuniyoshi-ukiyoe', 'yosegi-master-box', 'hon-kintsugi', 'damascus-folder', 'b2-cinema-poster', 'kitsune-noh-mask', 'sumo-banzuke', 'petty-knife', 'yamazaki-umeshu', 'jp-spirits-trio', 'matcha-chasen', 'everyday-bifl-top5']
+        },
         'couple-850': {
           cap: 850,
           label: '$850 High-ROI Couple Mix',
@@ -608,11 +723,6 @@
           cap: 1500,
           label: '$1.5k Style, Pens & Scent',
           ids: ['issey-homme-plisse', 'bao-bao-tote', 'sailor-pro-gear', 'kakimori-ink-nib', 'jp-scent-trio', 'montbell-down', 'onitsuka-asics', 'jins-express', 'cult-beauty-top5', 'everyday-bifl-top5']
-        },
-        'heirloom-2500': {
-          cap: 2500,
-          label: '$2.5k Heirloom & Luxury',
-          ids: ['cartier-rings', 'sabae-eyewear', 'tsuchiya-kaban', 'pilot-custom-823', 'ukiyoe-1800s', 'yamazaki-umeshu', 'jp-spirits-trio', 'jp-scent-trio', 'matcha-chasen', 'sumo-banzuke']
         },
         'clear': { cap: null, label: 'Clear', ids: [] }
       },
@@ -647,9 +757,9 @@
       routeHeaders: ['Trip Day & Base', 'Exact Verified Stops', 'Closed-Day & Packing Notes'],
       routeRows: [
         { col1: '<strong>Day 1 (Thu, May 20)</strong><br>Shibuya / Aoyama', col2: 'Minami-Aoyama optical triangle (<em>Kaneko, Eyevan 7285, Masunaga</em>) + Imabari Towel &middot; Issey Miyake &middot; Snow Peak &middot; Disk Union Shibuya &middot; JINS', col3: 'Order Sabae Rx lenses early (7\u201310 day lab window!). Grab 2\u00d7 \u00a5110 Daiso 80\u00d7100cm vacuum bags if eyeing the Nintendo cushion.' },
-        { col1: '<strong>Day 3 (Sat, May 22)</strong><br>East-Central Axis', col2: '<strong>Jimbocho:</strong> Hara Shobo / Yamada Shoten (<em>1800s ukiyo-e</em>) &middot; <strong>Ginza/Nihonbashi:</strong> Kagami / Hanashyo (<em>Edo Kiriko</em>), Liquor Mtn 777 &amp; Hasegawa &middot; <strong>2:15 PM Ryogoku:</strong> Banzuke sheet', col3: '<span class="status-pill is-warn">Hara Shobo CLOSED Sun/Mon!</span> Pack spirits Sat night for Sun 8 AM Yamato Leg #1 to Kyoto.' },
-        { col1: '<strong>Day 4 (Sun, May 23)</strong><br>Hakone', col2: '<strong>Hakone-Yumoto station arcade</strong> (<em>Hakone Maruyama / Hamamatsuya</em>): 5-sun Yosegi-zaiku puzzle box', col3: '2-min walk off the Romancecar; fits effortlessly inside your overnight daypack.' },
-        { col1: '<strong>Day 5 (Mon, May 24)</strong><br>Kyoto (Ace Hotel)', col2: '<strong>Aritsugu</strong> (Nishiki): Petty knife + copper oroshigane &middot; <strong>Eirakuya</strong>: tenugui + rod &middot; <strong>Ippodo Main</strong> (10\u20135): matcha + Takayama chasen', col3: '<span class="status-pill is-fail">House of Ki No Bi CLOSED Mon/Tue!</span> Buy Ki No Bi Sei/Tea at Liquor Mountain instead.' },
+        { col1: '<strong>Day 3 (Sat, May 22)</strong><br>East-Central Axis', col2: '<strong>Jimbocho:</strong> Hara Shobo / Yamada Shoten (<em>Kuniyoshi ukiyo-e</em>) + Poster Trio (<em>B2 cinema posters</em>) &middot; <strong>Ginza:</strong> Seiyudo / Choshuya (<em>Edo tsuba</em>), Kikufuji (<em>Damascus folder</em>), Kagami &amp; Liquor Mtn 777 &middot; <strong>Sumida/Ryogoku:</strong> Kamenya Omote (<em>wooden masks, Sat\u2013Sun 1\u20136</em>) &amp; 2:15 PM Banzuke sheet', col3: '<span class="status-pill is-warn">Hara Shobo CLOSED Sun/Mon!</span> Pack tsuba, blade &amp; spirits in checked luggage Sat night for Sun 8 AM Yamato Leg #1 to Kyoto.' },
+        { col1: '<strong>Day 4 (Sun, May 23)</strong><br>Hakone', col2: '<strong>Hakone-Yumoto &amp; Hatajuku</strong> (Bus Route K \u2192 <em>Kanazashi Woodcraft / Hamamatsuya</em>): Master-signed 27\u201354-step Yosegi secret box', col3: 'Solid <em>muku-zukuri</em> wood craft; fits effortlessly inside your overnight daypack.' },
+        { col1: '<strong>Day 5 (Mon, May 24)</strong><br>Kyoto (Ace Hotel)', col2: '<strong>Aritsugu</strong> (Nishiki): Petty knife + copper oroshigane &middot; <strong>POJ Studio / Tsugu Tsugu</strong> (<em>24K hon-kintsugi</em>) &middot; <strong>Eirakuya</strong>: tenugui + rod &middot; <strong>Ippodo Main</strong> (10\u20135): matcha + Takayama chasen', col3: '<span class="status-pill is-fail">House of Ki No Bi CLOSED Mon/Tue!</span> Buy Ki No Bi Sei/Tea at Liquor Mountain instead.' },
         { col1: '<strong>Day 6 (Tue, May 25)</strong><br>Kyoto &rarr; Nara', col2: '<strong>Kitano Tenmangu Tenjin-san</strong> (8\u201311 AM, 25th only!): vintage sake sets &middot; Nara Higashimuki backup Takayama chasen', col3: 'Bring \u00a510k\u2013\u00a515k cash for flea stalls. Pack wrapped ceramics into big suitcase tonight.' },
         { col1: '<strong>Day 7 (Wed, May 26)</strong><br>Uji &rarr; Osaka', col2: '<strong>10 AM Nintendo Museum Bonus Stage</strong> (small exclusives / cushion) &middot; <strong>Tower Knives Osaka</strong> (Shinsekai) &middot; <strong>Doguyasuji</strong> &middot; <strong>Shinsaibashi luxury cluster</strong> (Komehyo, Brand Off, ALLU, Ragtag)', col3: 'Load heavy/fragile Kansai haul (knives, ceramics, vacuumed cushion, bottles) into big bags for Fri AM Yamato Leg #2.' },
         { col1: '<strong>Day 10 (Sat, May 29)</strong><br>Final Tokyo Night', col2: 'Pick up finished Sabae Rx glasses &middot; <strong>Loft/Hands</strong> (BIFL) &middot; <strong>Matsumoto Kiyoshi / @cosme</strong> (Top-5 beauty) &middot; <strong>MEGA DonKi / Liquor Mtn</strong> final spirits + sleeves', col3: 'Keep all tax-free items <strong>unopened &amp; accessible</strong> near the top of checked bags for tomorrow\u2019s HND T3 kiosk!' },
@@ -662,7 +772,7 @@
         { col1: '<strong>Original Ukiyo-e Prints</strong> (pre-1927 / signed originals)', col2: '<span class="status-pill is-pass">Carry-On Flat</span>', col3: '<strong>0% US duty</strong> under HTSUS 9702 (original prints) / 9706 (antiques &gt;100 yrs). Ask shop for artist, title &amp; year on receipt.' },
         { col1: '<strong>Spirits &le;24% ABV</strong> (<em>Yamazaki Umeshu, sake</em>)', col2: '<span class="status-pill is-pass">Checked Sleeves</span>', col3: '<strong>NO FAA 5L cap!</strong> Counts toward 1L/pp (2L couple) CBP duty-free allowance; overage is only ~$3\u2013$6/bottle.' },
         { col1: '<strong>Spirits 24\u201370% ABV</strong> (<em>Whisky, Ki No Bi gin</em>)', col2: '<span class="status-pill is-warn">Checked (&le;5L/pp)</span>', col3: 'Factory-sealed only; max 5L/adult (10L/couple) checked. <strong>Skip airside HND T3 duty-free on 1-stop Air Canada!</strong>' },
-        { col1: '<strong>Petty Knife &amp; Sharp Tools</strong>', col2: '<span class="status-pill is-fail">Checked ONLY</span>', col3: 'Keep boxed/unopened until clearing HND T3 Tax-Free Kiosk. TSA prohibits blades in carry-on.' },
+        { col1: '<strong>Edo Tsuba, Petty Knife &amp; Folding Blades</strong>', col2: '<span class="status-pill is-fail">Checked ONLY</span>', col3: 'Keep blades shop-sealed in box in Japan (&gt;6 cm pocket carry = arrest!). Edo <em>tsuba</em> enter at <strong>0% US antique duty</strong> (HTSUS 9706), checked bag only.' },
         { col1: '<strong>Luxury Jewelry, Eyewear &amp; High-Ticket Bags</strong>', col2: '<span class="status-pill is-pass">Personal Item</span>', col3: 'Hauls near/above \u00a51M (~$6,250) often trigger <strong>Red Check</strong> inspection before bag drop \u2014 keep boxes &amp; receipts handy.' },
         { col1: '<strong>Matcha, Beauty, Incense &amp; BIFL</strong>', col2: '<span class="status-pill is-pass">No Sealed Bags!</span>', col3: 'Nov 2026 abolished sealed plastic bags &amp; \u00a5500k cap \u2014 just don\u2019t open/use consumables before clearing airport customs.' }
       ]
