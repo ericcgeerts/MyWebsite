@@ -2,7 +2,7 @@
   "slug": "japan",
   "title": "Japan",
   "eyebrow": "2027 Visual Trip Planner · May 2027 · ~7 PTO Days · ~10 Nights",
-  "subtitle": "Your core May 2027 decisions are locked in — DisneySea, USJ Donkey Kong Country, NPB baseball, a luxury onsen ryokan night, and the Golden Route + local gems. Now dial in the 7 neighborhood, rhythm, food, and experience choices that shape the exact day-by-day plan.",
+  "subtitle": "All May 2027 trip choices are locked in — 4n Tokyo (Shibuya/Shinjuku-Sanchome), 1n Hakone private kashikiri ryokan, 2n Kyoto (Kawaramachi), 3n Osaka (Shinsaibashi/Namba), Tokyo DisneySea, USJ Donkey Kong, and curated sit-down dinners every night. Jump straight to the finalized date-flexible itinerary below or browse the reference cards.",
   "heroPhoto": {
     "src": "explore/media/japan/hero.jpg",
     "alt": "Lantern-lit wooden machiya street along Yasaka-dori leading to Yasaka Pagoda (Hokan-ji Temple) in Kyoto at dawn",
@@ -10,20 +10,20 @@
   },
   "stats": [
     {
-      "value": "~7 PTO / ~10 Nights",
+      "value": "~7 PTO / 10 Nights",
       "label": "May 2027 Sweet Spot (Flexible Dates · Post-Golden Week)"
     },
     {
-      "value": "Tokyo · Hakone · Kyoto · Osaka",
-      "label": "~5d Tokyo · 1n Hakone Ryokan · Kyoto & Osaka"
+      "value": "4n Tokyo · 1n Hakone · 2n Kyoto · 3n Osaka",
+      "label": "3-Base Golden Route + Private Kashikiri Ryokan"
     },
     {
       "value": "162 JPY/USD",
       "label": "+49% Buying Power vs. Pre-2022"
     },
     {
-      "value": "4 Splurges Baked In",
-      "label": "Ryokan · USJ DK · DisneySea · A5 Kobe"
+      "value": "~$5,850–$6,000 / 2 Adults",
+      "label": "All-In w/ Nightly Dinners, Ryokan & Parks"
     }
   ],
   "callout": {
@@ -33,28 +33,36 @@
   },
   "lockedDecisions": [
     {
-      "label": "Timing",
-      "value": "May 2027 (~10 nights / ~7 PTO sweet spot — flexible dates, ~5 days Tokyo + Hakone + Kyoto + Osaka)"
+      "label": "Timing & Window",
+      "value": "May 2027 (~10 nights / ~7 PTO sweet spot — flexible dates, ~4–5 days Tokyo + Hakone + Kyoto + Osaka)"
     },
     {
       "label": "Theme Parks",
-      "value": "2 Best Adult Parks — Tokyo DisneySea (Fantasy Springs) + USJ Osaka (Donkey Kong Express Pass)"
+      "value": "Tokyo DisneySea (Fantasy Springs DPA) + USJ Osaka (Donkey Kong Express Pass)"
     },
     {
-      "label": "Baseball",
-      "value": "1 Casual NPB Game Night (fun experience, flexible stadium)"
+      "label": "Onsen Ryokan",
+      "value": "1n Hakone Kashikiri (Lockable Private Outdoor Hot Spring + Kaiseki — zero public nudity, ~$280–$460 for 2)"
     },
     {
-      "label": "Traditional Stay",
-      "value": "1 Luxury Onsen Ryokan Night (unforgettable hot spring experience)"
+      "label": "Route",
+      "value": "3-Base Golden Route + Hakone (Tokyo → Hakone → Kyoto → Osaka; Skip Hiroshima/Miyajima)"
     },
     {
-      "label": "Pace & Splurges",
-      "value": "Action-Packed Balanced · 3–4 Worth-It Bucket-List Splurges"
+      "label": "Tokyo Base",
+      "value": "Shibuya / Shinjuku-Sanchome (sequence MIYASHITA PARK / all day place shibuya / Tokyu Stay Shinjuku)"
     },
     {
-      "label": "Core Route",
-      "value": "Golden Route + Path-Less-Traveled Gems & Old Town Osaka"
+      "label": "Kyoto Rhythm",
+      "value": "Balanced Mix — 6 AM Fushimi Inari & Higashiyama + Uji Matcha, Fushimi Sake & Kurama/Nara"
+    },
+    {
+      "label": "Dining",
+      "value": "Curated Sit-Down Dinners Every Night + A5 Kobe Lunch + Tokyo Omakase Lunch + Guided Osaka Izakaya Tour"
+    },
+    {
+      "label": "Add-Ons & Baseball",
+      "value": "Shimokitazawa/Koenji/Nakazakicho Thrifting + Shibuya PARCO/Akihabara + teamLab Borderless + Flexible NPB Game"
     }
   ],
   "questions": [
@@ -672,73 +680,64 @@
     }
   ],
   "sampleFlow": {
-    "title": "Sample ~10-Night May 2027 Golden Route + 4 Splurges Flow (~7 PTO Days)",
-    "note": "Flexible May 2027 ~10-night / ~7 PTO sweet spot (e.g., leveraging Memorial Day Mon May 31 = 0 PTO) built around ~5 days Tokyo + 1n Hakone Ryokan + Kyoto + Osaka — days below also include bonus optional stretch ideas if you extend a couple extra nights! Swap Hakone for Kinosaki Onsen (between Kyoto & Osaka) if you choose the 7-bathhouse canal town.",
+    "isFinalized": true,
+    "title": "Finalized Custom 10-Night Japan Itinerary (Flexible May 2027 Dates)",
+    "note": "4-Base Flow: 4n Tokyo (Shibuya / Shinjuku-Sanchome) → 1n Hakone Kashikiri Ryokan → 2n Kyoto (Kawaramachi) → 3n Osaka (Shinsaibashi / Namba) → Morning Nozomi Straight to Haneda (HND). Hotel Shortlist: sequence MIYASHITA PARK / all day place shibuya / Tokyu Stay Shinjuku · Hakone Suimeisou / Tensui Saryo / Tokinoyu Setsugetsuka / Mount View Hakone · Cross Hotel Kyoto / Good Nature Hotel Kyoto · Hotel The Flag Shinsaibashi / Cross Hotel Osaka. All-In 2-Adult Cash Budget (~162 JPY/USD): ~$5,850–$6,000 total covering award flight taxes, boutique hotels + private kashikiri ryokan w/ kaiseki, curated sit-down dinners every night, A5 Kobe & Tokyo Edomae omakase lunches, Guided Old Town Osaka Izakaya Tour, USJ Donkey Kong Express Pass, DisneySea Fantasy Springs DPA, NPB baseball, and SmartEX Hayatoku 21 Shinkansen (saves ~$296 vs. 7-Day JR Pass; forward big suitcases Tokyo→Kyoto on Night 4 via Yamato Takkyubin ~$15/bag).",
     "days": [
       {
         "day": "Day 1",
-        "title": "Arrive Tokyo → Meiji Jingu Forest, Ura-Harajuku & Free Shinjuku Views",
-        "detail": "Clear arrival smoothly with Visit Japan Web QR + Apple Wallet Suica, fight jet lag in Meiji Jingu's cedar forest and indie Ura-Harajuku (skip Takeshita St!), catch free sunset views from Tokyo Metro Gov Bldg, walk Omoide Yokocho for photos, and grab rich ramen + your first konbini egg sando run."
+        "title": "Arrive Tokyo & Shibuya Night",
+        "detail": "Land at HND (Keikyu/Monorail ~30 min) or NRT (N'EX ~80 min) using Visit Japan Web QR + Apple Wallet Suica and drop bags in Shibuya or Shinjuku-Sanchome. Kick off late afternoon at Shibuya PARCO 6F (Nintendo TOKYO, Pokémon Center Shibuya, Capcom Store, JUMP SHOP), Shibuya Scramble Crossing & rooftop MIYASHITA PARK. Sit-Down Dinner #1: Ride 1 stop to leafy Nakameguro for binchotan charcoal yakitori at Yakitori Toriyoshi (arrive ~5:00–5:30 PM) or Toritake (Shibuya), followed by a lantern-lit canal stroll and your first 7-Eleven/FamilyMart run."
       },
       {
         "day": "Day 2",
-        "title": "7:30 AM Senso-ji, Yanaka Ginza Croquettes & NPB Baseball Night!",
-        "detail": "Beat crowds early at Asakusa's Senso-ji, wander pre-war Yanaka Ginza for piping-hot menchi-katsu beef croquettes, swing past Akihabara retro arcades, and spend a breezy May evening cheering with umbrellas and seat-side draft beer at Meiji Jingu Stadium (Tokyo Yakult Swallows)."
+        "title": "Tokyo DisneySea + Fantasy Springs (Weekday Target)",
+        "detail": "Target a weekday to beat weekend crowd surges! Ride JR Keiyo Line to Maihama (~40 min) and arrive at gates by 7:45–8:00 AM. Splurge #4 Playbook: Within 60 seconds of scanning in, buy DPA #1 for Anna & Elsa's Frozen Journey (¥2,000/pp) and Mobile Order lunch at Royal Banquet of Arendelle or Lookout Cookout. Rope-drop Journey to the Center of the Earth or Soaring, enjoy open-entry Fantasy Springs (zero Standby Pass needed in 2027; Fantasy Springs gate open for general re-entry after 11 AM) with stacked DPAs for Rapunzel & Peter Pan, dusk Venetian Gondolas, Garlic Shrimp popcorn & Believe! Sea of Dreams. Sit-Down Dinner #2: Reserve Magellan's fortress dining room or canal-side Ristorante di Canaletto inside DisneySea."
       },
       {
         "day": "Day 3",
-        "title": "9 AM teamLab Borderless, Tokyo Omakase Lunch & Koenji Izakayas",
-        "detail": "Book the first 9:00 AM opening slot at shoes-on teamLab Borderless (Azabudai Hills), celebrate with Splurge #3B Tokyo Edomae omakase lunch, raid Ginza Mitsukoshi's basement depachika, see Shibuya Crossing from MAGNET, and ride 10 min west to Koenji's smoky under-the-tracks local izakayas."
+        "title": "teamLab Borderless, Counter Omakase, Akihabara & NPB Baseball Night",
+        "detail": "Book the first 9:00 AM opening slot at shoes-on teamLab Borderless (Azabudai Hills — wear pants/shorts for mirrored floors) + terrace Tokyo Tower views. Sit-Down Lunch (Splurge #3B): Intimate hinoki-counter Tokyo Edomae omakase lunch at 40–50% off dinner prices (Sushi Tokyo Ten, Sushi Sho Issekisanchou, or Sushi Fuku in Shibuya, or Sushi Hatsume in Shinjuku). Afternoon: Akihabara retro gaming & collectibles — Super Potato, GiGO arcades, Radio Kaikan & Mandarake Complex. Evening: Flexible NPB Pro Baseball game — Tokyo Yakult Swallows at 1926 open-air Meiji Jingu Stadium (10 min away; umbrella dance & seat-side draft beer; indoor backup: Yomiuri Giants at Tokyo Dome, or swap to Hanshin Tigers at Koshien in Osaka). Sit-Down Dinner #3: Post-game stone-grilled beef at Gyukatsu Motomura (Shibuya) or seafood izakaya Kaikaya by the Sea."
       },
       {
         "day": "Day 4",
-        "title": "Tokyo DisneySea Full Day (Splurge #4: Fantasy Springs DPA!)",
-        "detail": "Arrive by 7:45 AM; the second your ticket scans in, grab DPA #1 for Frozen Journey (¥2,000/pp) and Mobile Order Arendelle lunch. Enjoy free open entry into Fantasy Springs, Venetian Gondolas at dusk, Garlic Shrimp popcorn, and Believe! Sea of Dreams. Tonight: ship big bags Tokyo→Kyoto via Yamato Takkyubin (~$15/bag)!"
+        "title": "Dawn Asakusa, Shimokitazawa + Koenji Thrifting & A5 Wagyu Yakiniku",
+        "detail": "Optional dawn classic (7:30–9:30 AM): Beat crowds at Senso-ji Temple (Asakusa) + piping-hot menchi-katsu beef croquettes at Niku no Suzuki in pre-war Yanaka Ginza. Late Morning & Sit-Down Lunch (Thrifting #1): 4 min from Shibuya to Shimokitazawa (New York Joe Exchange, Stick Out ¥1,000–¥2,000 racks, 2nd Street) + Hokkaido soup curry lunch at Rojiura Curry Samurai. Afternoon (Thrifting #2): 6–10 min west of Shinjuku to Koenji (Safari, Pigsty, Kissmet, Tanpopo House bargain bins & Pal Arcade), plus optional Meiji Jingu Shrine & Cat Street (skip Takeshita St!). Sit-Down Dinner #4: Upscale tableside A5 Wagyu tasting at Yakiniku Ushigoro (Shinjuku-Sanchome) or Yoroniku (Ebisu), plus free night skyline views at Tokyo Metro Gov Bldg & Omoide Yokocho photos. Night-4 Logistics: Hand big suitcases to your hotel desk by 6:00 PM for Yamato Takkyubin forwarding straight to Kyoto (~$15/bag) and pack only a light overnight bag for Hakone."
       },
       {
         "day": "Day 5",
-        "title": "Hakone Open-Air Museum, Ropeway & Luxury Private-Onsen Ryokan (Splurge #1)",
-        "detail": "Ride the Odakyu Romancecar luggage-free to Hakone, explore the Open-Air Museum, soar over steaming Owakudani Valley (black eggs!), and sail Lake Ashi. Check in by 3:00 PM to your luxury ryokan (e.g., Hakone Ginyu / Yama no Chaya) for a tattoo-safe private rotenburo soak and multi-course kaiseki dinner."
+        "title": "Hakone Open-Air Museum, Volcanic Ropeway & Private Kashikiri Ryokan",
+        "detail": "Ride the scenic Odakyu Romancecar luggage-free from Shinjuku → Hakone-Yumoto (~85 min) with a 2-Day Hakone Freepass. Late Morning & Sit-Down Lunch: Switchback mountain train to Hakone Open-Air Museum (sculpture valley + Picasso Pavilion — 10/10 even on cloudy spring days), then clay-pot tofu katsu-ni lunch at Tamura Ginkatsu-tei (Gora) or Hatsuhana Soba. Early Afternoon: Glide over steaming Owakudani Valley on the Hakone Ropeway (sulfur-boiled black eggs!) and cruise Lake Ashi past Hakone Shrine's red torii. 3:00 PM Sharp Check-In (Splurge #1): Check into Hakone Suimeisou, Tensui Saryo, Tokinoyu Setsugetsuka, or Mount View Hakone and lock prime sunset + 7:00 AM kashikiri private outdoor natural hot-spring bath slots (lockable from inside, zero public nudity, 100% tattoo-safe!). Sit-Down Dinner #5 (Included): Multi-course seasonal kaiseki dinner + starry private soak."
       },
       {
         "day": "Day 6",
-        "title": "Morning Soak → Shinkansen to Kyoto (Seats D/E) & Dusk Gion",
-        "detail": "Dawn private onsen soak + ryokan breakfast, drop to Odawara Station, and board SmartEX Hayatoku 21 Shinkansen to Kyoto (Seats D & E right side for Mt. Fuji views; bags already waiting at your hotel!). Explore Kiyomizu-dera at 4:00 PM+, Sannenzaka/Ninenzaka at dusk, and dine along lantern-lit Pontocho Alley."
+        "title": "Morning Kashikiri Soak → Shinkansen to Kyoto, Kiyomizu-dera & Pontocho",
+        "detail": "Start with a dawn private kashikiri soak + traditional ryokan breakfast (included), then descend to Odawara Station (~45 min) and grab an Ekiben bento lunch for the train. Board SmartEX Hayatoku 21 Shinkansen (Odawara → Kyoto, ~2 hrs; pick Seats D & E right side for Mt. Fuji views!). Check into your Kyoto Kawaramachi hotel (Cross Hotel Kyoto / Good Nature Hotel Kyoto) — your forwarded suitcases are already waiting! Late Afternoon (Anti-Crowd Timing 4:00 PM+): Explore Kiyomizu-dera's wooden stage in golden-hour light as tour buses depart, wind downhill through wooden Sannenzaka & Ninenzaka at dusk, and stroll lantern-lit Gion Shirakawa & Hanamikoji. Sit-Down Dinner #6: Authentic seasonal Kyoto obanzai along Pontocho Alley at Kyo no Obanzai Dokoro Rokkakuya or Pontocho Yakitori Torihara."
       },
       {
         "day": "Day 7",
-        "title": "6 AM Fushimi Inari, Fushimi Sake Canals & Uji Ceremonial Matcha",
-        "detail": "Walk Fushimi Inari's vermilion torii tunnels at 6:00 AM in quiet birdsong, loop down by 8:00 AM, hop 10 min to Fushimi Sake District for cheap willow-canal brewery flights, and spend the afternoon in Uji at UNESCO Byodoin Temple + Nakamura Tokichi matcha parfaits. Evening: Kyoto Isetan depachika or Gogyo charred miso ramen."
+        "title": "6 AM Fushimi Inari, Fushimi Sake, Uji Matcha & Kurama/Nara Choice",
+        "detail": "Arrive at 6:00 AM sharp (5-min JR Nara Line) at Fushimi Inari Taisha to hike 40 min through quiet vermilion torii tunnels to Yotsutsuji viewpoint before crowds arrive by 8:00 AM. Late Morning: 10 min on Keihan Line to Fushimi Sake District's willow canals — Gekkeikan Okura Sake Museum + multi-brewery tasting flight at Fushimi Sake Village. Sit-Down Lunch: 15 min south to Uji for UNESCO Byodoin Temple + handmade matcha soba and ceremonial matcha parfaits at Nakamura Tokichi Honten or Itoh Kyuemon. Afternoon Choice (Zero Rushing): Option 1 — Scenic Eizan Railway north to Kurama-to-Kibune mossy cedar mountain hike + May riverside kawadoko drinks at Kifune Shrine; OR Option 2 — 30 min straight south from Uji to Nara Park bowing deer, Todai-ji Great Buddha & warm mochi at Nakatanidou. Sit-Down Dinner #7: Kyoto farewell feast at historic 1873 Wagyu sukiyaki house Mishima-tei, Hafuu Honten, or charred miso ramen at Gogyo Kyoto, plus cocktails at speakeasy L'Escamoteur or Bee's Knees."
       },
       {
         "day": "Day 8",
-        "title": "Kurama-to-Kibune Cedar Forest Hike & May River Kawadoko Lunch",
-        "detail": "Ride the scenic Eizan Railway 30 min north of Kyoto and hike 2.5 hrs over mossy cedar mountains from Kurama-dera down to red-lantern Kifune Shrine. Dine on May-exclusive kawadoko platforms suspended directly over the mountain stream, then stroll Philosopher's Path and Kyoto cocktail speakeasies."
+        "title": "Kyoto → Osaka, Nakazakicho + Amerikamura Thrifting & Guided Old Town Izakaya Tour",
+        "detail": "Optional dawn Kyoto bonus (6:30 AM Arashiyama Bamboo Grove or slow Philosopher's Path coffee walk), then hop the 30-min JR Special Rapid (Kyoto → Osaka, ¥580) to drop bags at your Shinsaibashi/Namba hotel (Hotel The Flag Shinsaibashi / Cross Hotel Osaka). Late Morning & Sit-Down Lunch (Thrifting #3 & #4): Explore Nakazakicho's war-survived wooden rowhouse vintage boutiques (Sakura Building, LOWECO by JAM) + relaxed wooden-house curry or handmade soba lunch, then hit Amerikamura & Orange Street (Pigsty Amemura, Kinji) + fresh jiggly Rikuro's Cheesecake in Namba. Late Afternoon & Sit-Down Dinner #8 (Guided Old Town Osaka Food & Izakaya Night Tour): Walk retro neon Shinsekai & Janjan Yokocho, then join a bilingual local guide (MagicalTrip or Pinpoint Traveler — all food & drinks included!) for authentic Shinsekai kushikatsu (never double-dip!), sizzling doteyaki, mossy Hozenji Yokocho, and Tenma's buzzing locals-only standing bars & tiny izakayas! (Flexible NPB swap: Hanshin Tigers at Koshien Stadium.)"
       },
       {
         "day": "Day 9",
-        "title": "Nara Bowing Deer & Great Buddha (+ Optional 6:30 AM Arashiyama)",
-        "detail": "Optional dawn 6:30 AM Arashiyama Bamboo & Tenryu-ji visit, then ride the 40-min Kintetsu train to Nara Park to bow with deer, marvel at Todai-ji's colossal bronze Great Buddha, wander mossy Kasuga Taisha lanterns, and watch lightning-fast live mugwort mochi pounding at Nakatanidou."
+        "title": "Universal Studios Japan (USJ) Full Day — Super Nintendo World & Donkey Kong",
+        "detail": "Target a weekday to dodge peak weekend crowds and surge Express Pass pricing! Optional morning bag hack: drop big suitcases at your hotel desk 2 days ahead for Yamato Takkyubin delivery straight to Haneda Terminal 3 (HND). Ride JR Yumesaki Line to Universal City (~15 min) and arrive at turnstiles by 6:45–7:00 AM for USJ's unannounced early gate open. Splurge #2 Double-Dip Strategy: Rope-drop Super Nintendo World before timed entry locks in, knock out Donkey Kong: Mine Cart Madness or Mario Kart early, grab a QR return slot for sit-down lunch at Kinopio's Cafe + a DK Crush Sundae, hit Wizarding World of Harry Potter & The Flying Dinosaur (Single Rider works awesome here!) midday, then re-enter SNW & Donkey Kong Country at dusk using your evening Express Pass! (NEVER use Single Rider on Donkey Kong or Mario Kart!) Sit-Down Dinner #9: Slip into mossy Hozenji Yokocho to splash water on Fudo Myoo, then sit down for fluffy yamaimo okonomiyaki at Mizuno or Hozenji Sanpei + molten takoyaki at Wanaka under the Glico sign (or recovery ramen at Moeyo Mensuke)."
       },
       {
         "day": "Day 10",
-        "title": "30-Min Hop to Old Town Osaka: Nakazakicho, Shinsekai & Tenma Crawl",
-        "detail": "Quick JR Special Rapid to Osaka (¥580). Stroll bohemian wooden Nakazakicho cafés by afternoon, dive into neon Shinsekai & Janjan Yokocho at dusk for crispy kushikatsu (no double-dipping!), and bar-hop Tenma's buzzing local standing bars (or catch Hanshin Tigers at Koshien Stadium!)."
+        "title": "Kizu Wholesale Market Sushi, Himeji Castle, A5 Kobe Beef Lunch & Farewell Yakiniku",
+        "detail": "Early Breakfast (7:30–8:45 AM — skip overpriced Kuromon!): Walk 10 min from Namba to authentic working Kizu Wholesale Market for overflowing kaisendon or standing sushi at Kizu Uoichi Shokudo or Maruyoshi Sushi (~$28 for 2; check market open days). Late Morning: 30-min Shinkansen (Shin-Osaka → Himeji) to tour Japan's original 1609 wooden Himeji Castle (100x more authentic than concrete Osaka Castle) + tranquil Koko-en Garden. Sit-Down Lunch (Splurge #3A — Certified A5 Kobe Beef Teppanyaki): Hop 15 min east to Kobe (Sannomiya) for booked counter-side A5 Tajima Kobe beef lunch at Mouriya / Royal Mouriya or Aburi Niku Kobo Wakkoqu (40–50% off dinner prices, seared cube by cube with official cow lineage certificate, fresh wasabi & garlic chips). Late Afternoon: Return to Osaka for 10% tax-free souvenir shopping at MEGA Don Quijote (bring physical passports!). Sit-Down Dinner #10: Farewell Osaka Wagyu yakiniku victory feast at Tabelog Top-100 Yakiniku Manryo (Minami-Morimachi) or Tsurugyu, followed by a final Hozenji/Dotonbori toast."
       },
       {
         "day": "Day 11",
-        "title": "7:30 AM Kizu Market, Himeji Castle & A5 Kobe Beef Lunch (Splurge #3A)",
-        "detail": "Skip Kuromon for 7:30 AM kaisendon at working Kizu Wholesale Market, take the 30-min Shinkansen to original 1609 Himeji Castle + Koko-en Garden, then feast on certified A5 Kobe Beef teppanyaki lunch in Kobe (Mouriya/Ishida). Return to Osaka for mossy Hozenji Yokocho, takoyaki, and okonomiyaki under the Glico sign."
-      },
-      {
-        "day": "Day 12",
-        "title": "Universal Studios Japan Full Day — Donkey Kong Country (Splurge #2!)",
-        "detail": "Target Tuesday for lowest weekday crowds & pricing! Arrive at turnstiles by 6:45 AM for USJ's early gate open to rope-drop Super Nintendo World, hit Harry Potter & Flying Dinosaur (Single Rider works here!) midday, and re-enter SNW/Donkey Kong at dusk with your evening Express Pass (never Single Rider on DK/Mario Kart!)."
-      },
-      {
-        "day": "Day 13",
-        "title": "Osaka Finale → Nozomi Shinkansen to Tokyo & Nonstop Departure Home",
-        "detail": "Grab jiggly fresh Rikuro's Cheesecake in Namba, board midday SmartEX Nozomi back to Shinagawa/Ginza (Seats D & E left side for a farewell Mt. Fuji peek), knock out 10% tax-free MEGA Don Quijote shopping + Tokyo Station Ramen Street (Rokurinsha), spend your final night 15 min from Haneda, and enjoy Hamarikyu Gardens matcha before flying nonstop HND→IAD home!"
+        "title": "Morning Shinkansen to Haneda & Fly Home",
+        "detail": "Board a relaxed ~9:00–9:30 AM SmartEX Hayatoku 21 Nozomi Shinkansen (Shin-Osaka → Shinagawa, 2h 25m; pick Seats D & E left side for one final Mt. Fuji view!). Transfer directly at Shinagawa onto the Keikyu Airport Line (13–15 min straight into Haneda Terminal 3 [HND]; if departing NRT, take an earlier Nozomi → Tokyo Station → 55-min N'EX). Pick up any forwarded bags at the Yamato counter, enjoy a final sit-down udon or sushi lunch along Haneda's Edo Koji street (Tsurutontan Udon or Ariso Sushi), stock up on Tokyo Banana & Royce Nama Chocolate airside, and board your afternoon flight home!"
       }
     ]
   },

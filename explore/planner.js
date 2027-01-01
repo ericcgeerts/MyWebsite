@@ -276,16 +276,20 @@
 
     var links = d.links || {};
     var stats = safeArray(d.stats);
+    var isFinalized = Boolean(d.sampleFlow && d.sampleFlow.isFinalized === true && safeArray(d.sampleFlow.days).length);
 
     var actionsHtml = '<div class="hero-actions">';
+    if (isFinalized) {
+      actionsHtml += '<a class="hero-btn hero-btn-primary" href="#sample-flow">View Finalized Itinerary &darr;</a>';
+    }
     if (links.travelGuideDest) {
-      actionsHtml += '<a class="hero-btn hero-btn-primary" href="' + esc(links.travelGuideDest) + '">Flight &amp; Points Playbook &rarr;</a>';
+      actionsHtml += '<a class="hero-btn ' + (isFinalized ? 'hero-btn-glass' : 'hero-btn-primary') + '" href="' + esc(links.travelGuideDest) + '">Flight &amp; Points Playbook &rarr;</a>';
     }
     if (links.googleFlights) {
       actionsHtml += '<a class="hero-btn hero-btn-glass" href="' + esc(links.googleFlights) + '" target="_blank" rel="noopener noreferrer">Check Google Flights &#8599;</a>';
     }
     if (safeArray(d.questions).length) {
-      actionsHtml += '<a class="hero-btn hero-btn-glass" href="#decisions">Start Picking &darr;</a>';
+      actionsHtml += '<a class="hero-btn hero-btn-glass" href="#decisions">' + (isFinalized ? 'Reference Decisions &darr;' : 'Start Picking &darr;') + '</a>';
     }
     actionsHtml += '</div>';
 
@@ -322,6 +326,7 @@
     var hasMustDos = safeArray(d.mustDos).length > 0;
     var hasIntel = safeArray(d.foodHits).length > 0 || safeArray(d.trapsToSkip).length > 0;
     var hasFlow = d.sampleFlow && safeArray(d.sampleFlow.days).length > 0;
+    var isFinalized = Boolean(hasFlow && d.sampleFlow.isFinalized === true);
 
     var html = '<section class="callout-section"><div class="container">';
     if (hasCallout) {
@@ -336,10 +341,11 @@
 
     html += '<nav class="jump-bar" aria-label="Page sections">' +
       '<div class="jump-links">' +
+        (isFinalized ? '<a class="jump-link" href="#sample-flow">&#10003; Finalized Itinerary</a>' : '') +
         (hasQuestions ? '<a class="jump-link" href="#decisions">Decisions</a>' : '') +
         (hasMustDos ? '<a class="jump-link" href="#must-dos">Must-Dos &amp; Gems</a>' : '') +
         (hasIntel ? '<a class="jump-link" href="#food-traps">Food &amp; Traps</a>' : '') +
-        (hasFlow ? '<a class="jump-link" href="#sample-flow">Sample Flow</a>' : '') +
+        (hasFlow && !isFinalized ? '<a class="jump-link" href="#sample-flow">Sample Flow</a>' : '') +
       '</div>' +
       '<div class="jump-progress" id="jump-progress"></div>' +
     '</nav>';
@@ -354,13 +360,15 @@
     });
     if (!locked.length) return '';
 
+    var isFinalized = Boolean(d && d.sampleFlow && d.sampleFlow.isFinalized === true);
+
     return '<aside class="locked-panel" aria-label="Already Locked In Trip Decisions">' +
       '<div class="locked-panel-head">' +
         '<div class="locked-panel-title-group">' +
           '<span class="locked-panel-badge">&#10003; Already Locked In</span>' +
           '<h3 class="locked-panel-title">Your Confirmed Trip Foundations</h3>' +
         '</div>' +
-        '<p class="locked-panel-sub">Already set &mdash; the open decisions below build directly on these.</p>' +
+        '<p class="locked-panel-sub">' + (isFinalized ? 'All core choices locked in &mdash; powering your finalized 10-night custom itinerary below.' : 'Already set &mdash; the open decisions below build directly on these.') + '</p>' +
       '</div>' +
       '<div class="locked-grid">' +
         locked.map(function (item) {
@@ -645,16 +653,25 @@
     var days = flow ? safeArray(flow.days) : [];
     if (!days.length) return '';
 
+    var isFinalized = flow.isFinalized === true;
+    var kickerHtml = isFinalized
+      ? '<span class="locked-panel-badge" style="width:fit-content;margin-bottom:4px;">&#10003; Finalized Itinerary</span>'
+      : '<span class="section-kicker">Sample Pace Preview</span>';
+    var subText = isFinalized
+      ? 'Date-flexible 10-night day-by-day plan with all locked-in hotels, activities &amp; curated sit-down dining.'
+      : 'Expand to preview how a clean itinerary flows &mdash; your picks above will customize this.';
+    var countLabel = isFinalized ? (days.length + ' Days') : (days.length + ' Steps');
+
     return '<section id="sample-flow" class="section section-band">' +
       '<div class="container">' +
-        '<details class="flow-drawer">' +
+        '<details class="flow-drawer"' + (isFinalized ? ' open' : '') + '>' +
           '<summary class="flow-summary">' +
             '<div class="flow-summary-left">' +
-              '<span class="section-kicker">Sample Pace Preview</span>' +
+              kickerHtml +
               '<span class="flow-summary-title">' + esc(flow.title || 'Sample Day-by-Day Flow') + '</span>' +
-              '<span class="flow-summary-sub">Expand to preview how a clean itinerary flows &mdash; your picks above will customize this.</span>' +
+              '<span class="flow-summary-sub">' + subText + '</span>' +
             '</div>' +
-            '<span class="flow-toggle-meta">' + days.length + ' Steps</span>' +
+            '<span class="flow-toggle-meta">' + countLabel + '</span>' +
           '</summary>' +
           '<div class="flow-body">' +
             (flow.note ? '<div class="flow-note">' + esc(flow.note) + '</div>' : '') +
