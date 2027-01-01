@@ -2,7 +2,25 @@
   'use strict';
 
   var STORAGE_THEME = 'travel-theme';
-  var JAPAN_DAYS_URL = 'explore/japan-days.json?v=2';
+
+  var DEST_CONFIG = {
+    japan: {
+      slug: 'japan',
+      label: 'Japan',
+      daysUrl: 'explore/japan-days.json?v=2',
+      optionsUrl: 'japan.html',
+      fallbackQuery: 'Japan',
+      showShopping: true
+    },
+    hawaii: {
+      slug: 'hawaii',
+      label: 'Hawaii',
+      daysUrl: 'explore/hawaii-days.json?v=1',
+      optionsUrl: 'hawaii.html',
+      fallbackQuery: 'Hawaii',
+      showShopping: false
+    }
+  };
 
   var ESRI_TILES = {
     lightBase: 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}',
@@ -28,9 +46,28 @@
   var ICON_ZOOM = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>';
 
   var dataset = null;
+  var activeDest = 'japan';
   var activeDayNum = 1;
   var activeMapState = null;
   var lightboxTrigger = null;
+
+  function parseRequestedDest() {
+    var params = new URLSearchParams(window.location.search);
+    var raw = String(params.get('dest') || 'japan').trim().toLowerCase();
+    return DEST_CONFIG[raw] ? raw : 'japan';
+  }
+
+  function destCfg() {
+    return DEST_CONFIG[activeDest] || DEST_CONFIG.japan;
+  }
+
+  function overviewHref() {
+    return 'itinerary.html?dest=' + encodeURIComponent(activeDest);
+  }
+
+  function dayPageHref(dayNum) {
+    return 'day.html?dest=' + encodeURIComponent(activeDest) + '&day=' + encodeURIComponent(String(dayNum));
+  }
 
   function esc(str) {
     return String(str == null ? '' : str)
@@ -57,7 +94,7 @@
     if (typeof lat === 'number' && typeof lng === 'number' && isFinite(lat) && isFinite(lng)) {
       return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(String(lat) + ',' + String(lng));
     }
-    return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(String(queryLabel || 'Japan'));
+    return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(String(queryLabel || destCfg().fallbackQuery));
   }
 
   function getActiveTheme() {
@@ -97,17 +134,32 @@
     return fallbackSrc || '';
   }
 
+  function pickColor(val) {
+    if (!val) return '';
+    if (typeof val === 'string') return val;
+    if (typeof val === 'object' && typeof val.color === 'string') return val.color;
+    return '';
+  }
+
+  function pickInk(val, fallback) {
+    if (val && typeof val === 'object' && typeof val.ink === 'string') return val.ink;
+    return fallback;
+  }
+
   function resolveCategoryMeta(catKey, dataCategories) {
     var key = String(catKey || 'sight').trim().toLowerCase();
     var def = DEFAULT_CATEGORIES[key] || DEFAULT_CATEGORIES.sight;
     var custom = dataCategories && dataCategories[key] ? dataCategories[key] : null;
-    var theme = getActiveTheme();
-    var lightColor = (custom && (custom.color || custom.light || custom.lightColor)) || def.light;
-    var darkColor = (custom && (custom.darkColor || custom.dark || custom.color)) || def.dark;
+    var isDark = getActiveTheme() === 'dark';
+    var lightColor = pickColor(custom && custom.lightColor) || pickColor(custom && custom.light) || pickColor(custom && custom.color) || def.light;
+    var darkColor = pickColor(custom && custom.darkColor) || pickColor(custom && custom.dark) || pickColor(custom && custom.color) || def.dark;
+    var lightInk = pickInk(custom && custom.light, '#FFFDF9');
+    var darkInk = pickInk(custom && custom.dark, '#131210');
     return {
       key: DEFAULT_CATEGORIES[key] ? key : 'sight',
       label: (custom && custom.label) || def.label,
-      color: theme === 'dark' ? darkColor : lightColor,
+      color: isDark ? darkColor : lightColor,
+      ink: isDark ? darkInk : lightInk,
       light: lightColor,
       dark: darkColor
     };
@@ -128,7 +180,61 @@
     return days[0] || null;
   }
 
+  function syncChromeLinks(daysCount) {
+    var cfg = destCfg();
+    var backHref = overviewHref();
+    var backLabel = daysCount > 0 ? ('\u2190 All ' + daysCount + ' Days') : ('\u2190 All ' + cfg.label + ' Days');
+
+    var topBack = document.getElementById('topbar-back-link');
+    if (topBack) {
+      topBack.href = backHref;
+      topBack.textContent = backLabel;
+    }
+
+    var footerBack = document.getElementById('footer-back-link');
+    if (footerBack) {
+      footerBack.href = backHref;
+      footerBack.textContent = backLabel;
+    }
+
+    var topOptions = document.getElementById('topbar-options-link');
+    if (topOptions) {
+      topOptions.href = cfg.optionsUrl;
+      topOptions.textContent = cfg.label + ' Options';
+    }
+
+    var footerOptions = document.getElementById('footer-options-link');
+    if (footerOptions) {
+      footerOptions.href = cfg.optionsUrl;
+      footerOptions.textContent = cfg.label + ' Options';
+    }
+
+    var topShop = document.getElementById('topbar-shopping-link');
+    if (topShop) {
+      if (cfg.showShopping) {
+        topShop.href = 'shopping.html';
+        topShop.textContent = 'Shopping';
+      } else {
+        topShop.href = 'skincare.html#' + encodeURIComponent(cfg.slug);
+        topShop.textContent = 'Skincare';
+      }
+    }
+
+    var footerShop = document.getElementById('footer-shopping-link');
+    if (footerShop) {
+      if (cfg.showShopping) {
+        footerShop.href = 'shopping.html';
+        footerShop.textContent = 'Shopping';
+      } else {
+        footerShop.href = 'skincare.html#' + encodeURIComponent(cfg.slug);
+        footerShop.textContent = 'Skincare';
+      }
+    }
+  }
+
   function syncTopbarPills(days, currentDayNum) {
+    syncChromeLinks(days ? days.length : 0);
+
     var nav = document.getElementById('day-jump-nav');
     if (!nav) return;
 
@@ -136,11 +242,11 @@
       nav.innerHTML = days.map(function (d) {
         var n = Number(d.day);
         var isActive = n === Number(currentDayNum);
-        var titleAttr = (d.dayLabel || ('Day ' + n)) + (d.date ? ' · ' + d.date : '') + (d.title ? ' — ' + d.title : '');
+        var titleAttr = (d.dayLabel || ('Day ' + n)) + (d.date ? ' \u00b7 ' + d.date : '') + (d.title ? ' \u2014 ' + d.title : '');
         return (
           '<a class="day-jump-pill' + (isActive ? ' is-active' : '') + '"' +
             ' data-day="' + n + '"' +
-            ' href="day.html?dest=japan&amp;day=' + n + '"' +
+            ' href="' + esc(dayPageHref(n)) + '"' +
             ' title="' + esc(titleAttr) + '"' +
             (isActive ? ' aria-current="page"' : '') + '>' +
             'D' + n +
@@ -198,7 +304,7 @@
     var metaEl = document.getElementById('day-lightbox-meta');
     if (img) {
       img.src = src;
-      img.alt = alt || title || 'Japan stop photo';
+      img.alt = alt || title || (destCfg().label + ' stop photo');
     }
     if (titleEl) titleEl.textContent = title || '';
     if (metaEl) metaEl.textContent = meta || '';
@@ -395,10 +501,10 @@
       });
     }
 
-    function createPinIcon(num, color) {
+    function createPinIcon(num, color, ink) {
       return L.divIcon({
         className: 'day-pin-wrap',
-        html: '<div class="day-pin-circle" style="--pin-bg:' + esc(color) + '">' + esc(num) + '</div>',
+        html: '<div class="day-pin-circle" style="--pin-bg:' + esc(color) + ';color:' + esc(ink || '#FFFDF9') + '">' + esc(num) + '</div>',
         iconSize: [30, 30],
         iconAnchor: [15, 15],
         popupAnchor: [0, -17]
@@ -410,7 +516,7 @@
       var orderNum = stop.order || (idx + 1);
       var catMeta = resolveCategoryMeta(stop.category, categories);
       var marker = L.marker([stop.lat, stop.lng], {
-        icon: createPinIcon(orderNum, catMeta.color),
+        icon: createPinIcon(orderNum, catMeta.color, catMeta.ink),
         zIndexOffset: 200 + idx,
         title: orderNum + '. ' + stop.title
       }).addTo(map);
@@ -483,7 +589,7 @@
       Object.keys(markersById).forEach(function (id) {
         var entry = markersById[id];
         var cm = resolveCategoryMeta(entry.stop.category, categories);
-        entry.marker.setIcon(createPinIcon(entry.orderNum, cm.color));
+        entry.marker.setIcon(createPinIcon(entry.orderNum, cm.color, cm.ink));
       });
     }
 
@@ -607,18 +713,20 @@
     );
   }
 
-  function renderPagerCard(targetDay, direction, fallbackHero) {
+  function renderPagerCard(targetDay, direction, fallbackHero, totalDays) {
+    var cfg = destCfg();
+    var allDaysLabel = 'All ' + totalDays + ' Days';
     if (!targetDay) {
       var isPrev = direction === 'prev';
       return (
-        '<a class="day-pager-card ' + (isPrev ? 'is-prev' : 'is-next') + '" href="itinerary.html?dest=japan">' +
+        '<a class="day-pager-card ' + (isPrev ? 'is-prev' : 'is-next') + '" href="' + esc(overviewHref()) + '">' +
           '<div class="day-pager-thumb">' +
-            (fallbackHero ? '<img src="' + esc(fallbackHero) + '" alt="All 11 Days Japan Overview" loading="lazy">' : '') +
+            (fallbackHero ? '<img src="' + esc(fallbackHero) + '" alt="' + esc(allDaysLabel + ' ' + cfg.label + ' Overview') + '" loading="lazy">' : '') +
           '</div>' +
           '<div class="day-pager-text">' +
             '<span class="day-pager-dir">' + (isPrev ? '&larr; Trip Overview' : 'Back to Overview &rarr;') + '</span>' +
-            '<h3 class="day-pager-title">All 11 Days &amp; Interactive Map</h3>' +
-            '<span class="day-pager-meta">Explore cities, full route &amp; all days</span>' +
+            '<h3 class="day-pager-title">' + esc(allDaysLabel) + ' &amp; Interactive Map</h3>' +
+            '<span class="day-pager-meta">Explore ' + (activeDest === 'japan' ? 'cities' : 'regions') + ', full route &amp; all days</span>' +
           '</div>' +
         '</a>'
       );
@@ -631,7 +739,7 @@
       : ('&larr; Previous &middot; ' + esc(targetDay.dayLabel || ('Day ' + targetDay.day)));
 
     return (
-      '<a class="day-pager-card ' + (isNext ? 'is-next' : 'is-prev') + '" data-day-nav="' + Number(targetDay.day) + '" href="day.html?dest=japan&amp;day=' + Number(targetDay.day) + '">' +
+      '<a class="day-pager-card ' + (isNext ? 'is-next' : 'is-prev') + '" data-day-nav="' + Number(targetDay.day) + '" href="' + esc(dayPageHref(targetDay.day)) + '">' +
         (isNext ? '' : '<div class="day-pager-thumb">' + (thumb ? '<img src="' + esc(thumb) + '" alt="' + esc(targetDay.heroAlt || targetDay.title) + '" loading="lazy">' : '') + '</div>') +
         '<div class="day-pager-text">' +
           '<span class="day-pager-dir">' + kicker + '</span>' +
@@ -649,6 +757,7 @@
 
     destroyMap();
 
+    var cfg = destCfg();
     var days = Array.isArray(data.days) ? data.days : [];
     var dayObj = findDayByNumber(days, dayNum);
     if (!dayObj) {
@@ -667,25 +776,26 @@
     var categories = data.categories || {};
     var fallbackHero = resolveHeroSrc(data.heroPhoto, '');
     var heroSrc = resolveHeroSrc(dayObj.heroPhoto, fallbackHero);
-    var heroAlt = dayObj.heroAlt || dayObj.title || ('Japan ' + (dayObj.dayLabel || ('Day ' + activeDayNum)));
+    var heroAlt = dayObj.heroAlt || dayObj.title || (cfg.label + ' ' + (dayObj.dayLabel || ('Day ' + activeDayNum)));
     var dayLabel = dayObj.dayLabel || ('Day ' + activeDayNum);
     var kickerText = [dayLabel, dayObj.date, dayObj.base].filter(Boolean).join(' \u00b7 ');
+    var allDaysLabel = 'All ' + days.length + ' Days';
 
-    document.title = dayLabel + ' \u00b7 ' + (dayObj.title || 'Japan') + ' | May 2027 Travel Guide';
+    document.title = dayLabel + ' \u00b7 ' + (dayObj.title || cfg.label) + ' | ' + cfg.label + ' 2027 Travel Guide';
 
     var footerMeta = document.getElementById('footer-meta');
     if (footerMeta) {
-      footerMeta.textContent = kickerText + ' \u00b7 ' + stops.length + (stops.length === 1 ? ' Stop' : ' Stops');
+      footerMeta.textContent = cfg.label + ' \u00b7 ' + kickerText + ' \u00b7 ' + stops.length + (stops.length === 1 ? ' Stop' : ' Stops');
     }
 
     /* 1. Cinematic Day Hero */
     var prevBtnHtml = prevDay
-      ? '<a class="btn btn-hero-glass" data-day-nav="' + Number(prevDay.day) + '" href="day.html?dest=japan&amp;day=' + Number(prevDay.day) + '">&larr; ' + esc(prevDay.dayLabel || ('Day ' + prevDay.day)) + '</a>'
-      : '<a class="btn btn-hero-glass" href="itinerary.html?dest=japan">&larr; All 11 Days</a>';
+      ? '<a class="btn btn-hero-glass" data-day-nav="' + Number(prevDay.day) + '" href="' + esc(dayPageHref(prevDay.day)) + '">&larr; ' + esc(prevDay.dayLabel || ('Day ' + prevDay.day)) + '</a>'
+      : '<a class="btn btn-hero-glass" href="' + esc(overviewHref()) + '">&larr; ' + esc(allDaysLabel) + '</a>';
 
     var nextBtnHtml = nextDay
-      ? '<a class="btn btn-primary" data-day-nav="' + Number(nextDay.day) + '" href="day.html?dest=japan&amp;day=' + Number(nextDay.day) + '">' + esc(nextDay.dayLabel || ('Day ' + nextDay.day)) + ' &rarr;</a>'
-      : '<a class="btn btn-primary" href="itinerary.html?dest=japan">All 11 Days &rarr;</a>';
+      ? '<a class="btn btn-primary" data-day-nav="' + Number(nextDay.day) + '" href="' + esc(dayPageHref(nextDay.day)) + '">' + esc(nextDay.dayLabel || ('Day ' + nextDay.day)) + ' &rarr;</a>'
+      : '<a class="btn btn-primary" href="' + esc(overviewHref()) + '">' + esc(allDaysLabel) + ' &rarr;</a>';
 
     var heroHtml = (
       '<section class="day-hero" aria-labelledby="day-hero-title">' +
@@ -824,8 +934,8 @@
 
     var pagerHtml = (
       '<nav class="day-pager-grid" aria-label="Adjacent trip days">' +
-        renderPagerCard(prevDay, 'prev', fallbackHero) +
-        renderPagerCard(nextDay, 'next', fallbackHero) +
+        renderPagerCard(prevDay, 'prev', fallbackHero, days.length) +
+        renderPagerCard(nextDay, 'next', fallbackHero, days.length) +
       '</nav>'
     );
 
@@ -852,14 +962,16 @@
 
   function renderError(message) {
     destroyMap();
+    var cfg = destCfg();
+    syncChromeLinks(0);
     var root = document.getElementById('day-root');
     if (!root) return;
     root.innerHTML = (
       '<div class="day-shell">' +
         '<div class="day-status-card">' +
-          '<h2>Could not load Japan day guide</h2>' +
-          '<p>' + esc(message || 'Unable to fetch explore/japan-days.json.') + '</p>' +
-          '<a class="btn btn-primary" href="itinerary.html?dest=japan">&larr; Back to All 11 Days</a>' +
+          '<h2>Could not load ' + esc(cfg.label) + ' day guide</h2>' +
+          '<p>' + esc(message || ('Unable to fetch ' + cfg.daysUrl + '.')) + '</p>' +
+          '<a class="btn btn-primary" href="' + esc(overviewHref()) + '">&larr; Back to ' + esc(cfg.label) + ' Overview</a>' +
         '</div>' +
       '</div>'
     );
@@ -875,9 +987,9 @@
     if (pushHistory && window.history && typeof window.history.pushState === 'function') {
       try {
         window.history.pushState(
-          { day: resolvedNum },
+          { dest: activeDest, day: resolvedNum },
           '',
-          'day.html?dest=japan&day=' + encodeURIComponent(String(resolvedNum))
+          dayPageHref(resolvedNum)
         );
       } catch (e) {}
     }
@@ -945,6 +1057,12 @@
     });
 
     window.addEventListener('popstate', function () {
+      var nextDest = parseRequestedDest();
+      if (nextDest !== activeDest) {
+        activeDest = nextDest;
+        loadDestData();
+        return;
+      }
       if (!dataset) return;
       var days = Array.isArray(dataset.days) ? dataset.days : [];
       navigateToDay(parseRequestedDay(days), false);
@@ -958,24 +1076,34 @@
     }
   }
 
-  function bootstrap() {
-    initThemeToggle();
-    initEvents();
+  function loadDestData() {
+    var cfg = destCfg();
+    var reqDest = activeDest;
+    syncChromeLinks(0);
 
-    fetch(JAPAN_DAYS_URL)
+    fetch(cfg.daysUrl)
       .then(function (res) {
         if (!res.ok) throw new Error('HTTP ' + res.status);
         return res.json();
       })
       .then(function (json) {
+        if (activeDest !== reqDest) return;
         dataset = json;
         var days = Array.isArray(json.days) ? json.days : [];
         var requested = parseRequestedDay(days);
         renderDayPage(json, requested);
       })
       .catch(function (err) {
-        renderError(err && err.message ? err.message : 'Unable to fetch Japan day data.');
+        if (activeDest !== reqDest) return;
+        renderError(err && err.message ? err.message : ('Unable to fetch ' + cfg.label + ' day data.'));
       });
+  }
+
+  function bootstrap() {
+    activeDest = parseRequestedDest();
+    initThemeToggle();
+    initEvents();
+    loadDestData();
   }
 
   if (document.readyState === 'loading') {

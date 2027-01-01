@@ -1,0 +1,2454 @@
+{
+  "slug": "hawaii",
+  "title": "Hawaiʻi · Oct 21–30, 2027",
+  "subtitle": "9 Nights · Oʻahu & Big Island (Mid-Oct to Mid-Nov Ideal Window · Zero Closed-Day Traps) — Click any island region on the map or jump straight into any dedicated day page.",
+  "heroPhoto": "explore/media/hawaii-days/d01-waikiki-hero.jpg",
+  "heroAlt": "Golden-hour panorama across Waikīkī Beach with turquoise Pacific waves curving toward iconic Diamond Head volcanic crater on Oʻahu",
+  "overview": {
+    "center": [
+      20.42,
+      -156.65
+    ],
+    "zoom": 7,
+    "minZoom": 6,
+    "maxZoom": 16,
+    "bounds": [
+      [
+        19.05,
+        -158.32
+      ],
+      [
+        21.78,
+        -154.98
+      ]
+    ],
+    "clusters": [
+      {
+        "id": "oahu-honolulu",
+        "order": 1,
+        "name": "Waikīkī & Honolulu",
+        "shortName": "Waikīkī",
+        "pillLabel": "Waikīkī & Honolulu (Days 1–2, 5)",
+        "filterLabel": "Waikīkī & Honolulu",
+        "lat": 21.288,
+        "lng": -157.835,
+        "zoom": 13,
+        "days": [
+          1,
+          2,
+          5
+        ],
+        "daysLabel": "Days 1–2, 5",
+        "nights": "4n",
+        "baseHotel": "The Surfjack Hotel & Swim Club ($0 resort fee)",
+        "subtitle": "Car-free Waikīkī lagoon, Ono poke, ʻIolani Palace, K-beauty haul & Mount Tantalus sunset luau",
+        "bounds": [
+          [
+            21.268,
+            -157.875
+          ],
+          [
+            21.34,
+            -157.805
+          ]
+        ]
+      },
+      {
+        "id": "oahu-coast",
+        "order": 2,
+        "name": "Windward & North Shore",
+        "shortName": "North Shore",
+        "pillLabel": "Windward & North Shore (Days 3–4)",
+        "filterLabel": "Windward & North Shore",
+        "lat": 21.525,
+        "lng": -157.915,
+        "zoom": 11,
+        "days": [
+          3,
+          4
+        ],
+        "daysLabel": "Days 3–4",
+        "nights": "Car Days 3–4",
+        "baseHotel": "The Surfjack Hotel & Swim Club (2-Day Rental Car)",
+        "subtitle": "Kakaʻako market, Kualoa Jurassic UTV, Byodo-In Temple, Kuilima Cove & Waimea Falls",
+        "bounds": [
+          [
+            21.275,
+            -158.13
+          ],
+          [
+            21.72,
+            -157.635
+          ]
+        ]
+      },
+      {
+        "id": "kona-kohala",
+        "order": 3,
+        "name": "Kailua-Kona & Kohala",
+        "shortName": "Kona & Kohala",
+        "pillLabel": "Kailua-Kona & Kohala (Days 5–8)",
+        "filterLabel": "Kailua-Kona & Kohala",
+        "lat": 19.675,
+        "lng": -155.875,
+        "zoom": 10,
+        "days": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "daysLabel": "Days 5–8",
+        "nights": "4n",
+        "baseHotel": "Outrigger Kona Resort & Spa (Keauhou Bay)",
+        "subtitle": "Fair Wind II reef sail, Anelakai night manta canoe, Mauna Kea summit stars, Hāpuna & Merriman's",
+        "bounds": [
+          [
+            19.465,
+            -156.065
+          ],
+          [
+            20.05,
+            -155.435
+          ]
+        ]
+      },
+      {
+        "id": "volcano-hilo",
+        "order": 4,
+        "name": "Volcano & Hilo",
+        "shortName": "Volcano & Hilo",
+        "pillLabel": "Volcano & Hilo (Days 9–10)",
+        "filterLabel": "Volcano & Hilo",
+        "lat": 19.52,
+        "lng": -155.22,
+        "zoom": 10,
+        "days": [
+          9,
+          10
+        ],
+        "daysLabel": "Days 9–10",
+        "nights": "1n",
+        "baseHotel": "Volcano Village Rainforest Cabin / Kīlauea Lodge",
+        "subtitle": "Punaluʻu black sand turtles, reopened Kīlauea Volcano night glow, Suisan poke, Bioreserve & ʻAkaka Falls",
+        "bounds": [
+          [
+            19.12,
+            -155.53
+          ],
+          [
+            19.875,
+            -155.055
+          ]
+        ]
+      }
+    ],
+    "polylines": [
+      {
+        "id": "honolulu-to-oahu-coast",
+        "from": "oahu-honolulu",
+        "to": "oahu-coast",
+        "mode": "drive",
+        "railLine": "Oʻahu Scenic Coastal Loop · Car Rental Days 3–4",
+        "duration": "45m–1h",
+        "label": "Car Days 3–4 · Windward & North Shore Loop (Kualoa, Kailua, Makapuʻu, Haleʻiwa & Waimea)",
+        "shortLabel": "Windward & North Shore · Days 3–4",
+        "day": 3,
+        "dashed": false,
+        "isReturn": false,
+        "curveFactor": 0.08,
+        "points": [
+          [
+            21.288,
+            -157.835
+          ],
+          [
+            21.3976,
+            -157.7268
+          ],
+          [
+            21.5213,
+            -157.8373
+          ],
+          [
+            21.7064,
+            -157.9977
+          ],
+          [
+            21.5928,
+            -158.1035
+          ]
+        ]
+      },
+      {
+        "id": "oahu-to-kona",
+        "from": "oahu-honolulu",
+        "to": "kona-kohala",
+        "mode": "flight",
+        "railLine": "Inter-Island Flight · HNL → KOA",
+        "duration": "45m",
+        "label": "45m Inter-Island Flight · Honolulu (HNL) → Kona (KOA) · Carry-On Only!",
+        "shortLabel": "HNL → KOA · 45m Flight",
+        "day": 5,
+        "dashed": false,
+        "isReturn": false,
+        "curveFactor": 0.14,
+        "points": [
+          [
+            21.3245,
+            -157.9251
+          ],
+          [
+            20.85,
+            -157.2
+          ],
+          [
+            20.3,
+            -156.55
+          ],
+          [
+            19.7388,
+            -156.0456
+          ]
+        ]
+      },
+      {
+        "id": "kona-to-volcano",
+        "from": "kona-kohala",
+        "to": "volcano-hilo",
+        "mode": "drive",
+        "railLine": "Scenic Hwy 11 South Loop",
+        "duration": "2h 15m",
+        "label": "Scenic Hwy 11 South Loop · ~2h 15m (Keauhou → Punaluʻu Black Sand → Kīlauea Volcano)",
+        "shortLabel": "Hwy 11 South · 2h 15m",
+        "day": 9,
+        "dashed": false,
+        "isReturn": false,
+        "curveFactor": 0.06,
+        "points": [
+          [
+            19.5612,
+            -155.9675
+          ],
+          [
+            19.136,
+            -155.5044
+          ],
+          [
+            19.4137,
+            -155.2383
+          ]
+        ]
+      },
+      {
+        "id": "volcano-to-hilo-to-koa",
+        "from": "volcano-hilo",
+        "to": "kona-kohala",
+        "mode": "drive",
+        "railLine": "Hilo → Bioreserve → ʻAkaka Falls → Saddle Rd (Hwy 200) → KOA",
+        "duration": "2h 30m",
+        "label": "Hilo → Tropical Bioreserve → ʻAkaka Falls → Saddle Road Return to Kona Airport (KOA)",
+        "shortLabel": "Saddle Rd Return → KOA",
+        "day": 10,
+        "dashed": true,
+        "isReturn": true,
+        "curveFactor": 0.12,
+        "points": [
+          [
+            19.4317,
+            -155.2371
+          ],
+          [
+            19.7248,
+            -155.0757
+          ],
+          [
+            19.8051,
+            -155.0955
+          ],
+          [
+            19.8539,
+            -155.1528
+          ],
+          [
+            19.7069,
+            -155.4718
+          ],
+          [
+            19.7388,
+            -156.0456
+          ]
+        ]
+      }
+    ]
+  },
+  "cities": [
+    {
+      "id": "oahu-honolulu",
+      "order": 1,
+      "name": "Waikīkī & Honolulu",
+      "shortName": "Waikīkī",
+      "pillLabel": "Waikīkī & Honolulu (Days 1–2, 5)",
+      "filterLabel": "Waikīkī & Honolulu",
+      "lat": 21.288,
+      "lng": -157.835,
+      "zoom": 13,
+      "days": [
+        1,
+        2,
+        5
+      ],
+      "daysLabel": "Days 1–2, 5",
+      "nights": "4n",
+      "baseHotel": "The Surfjack Hotel & Swim Club ($0 resort fee)",
+      "subtitle": "Car-free Waikīkī lagoon, Ono poke, ʻIolani Palace, K-beauty haul & Mount Tantalus sunset luau",
+      "bounds": [
+        [
+          21.268,
+          -157.875
+        ],
+        [
+          21.34,
+          -157.805
+        ]
+      ]
+    },
+    {
+      "id": "oahu-coast",
+      "order": 2,
+      "name": "Windward & North Shore",
+      "shortName": "North Shore",
+      "pillLabel": "Windward & North Shore (Days 3–4)",
+      "filterLabel": "Windward & North Shore",
+      "lat": 21.525,
+      "lng": -157.915,
+      "zoom": 11,
+      "days": [
+        3,
+        4
+      ],
+      "daysLabel": "Days 3–4",
+      "nights": "Car Days 3–4",
+      "baseHotel": "The Surfjack Hotel & Swim Club (2-Day Rental Car)",
+      "subtitle": "Kakaʻako market, Kualoa Jurassic UTV, Byodo-In Temple, Kuilima Cove & Waimea Falls",
+      "bounds": [
+        [
+          21.275,
+          -158.13
+        ],
+        [
+          21.72,
+          -157.635
+        ]
+      ]
+    },
+    {
+      "id": "kona-kohala",
+      "order": 3,
+      "name": "Kailua-Kona & Kohala",
+      "shortName": "Kona & Kohala",
+      "pillLabel": "Kailua-Kona & Kohala (Days 5–8)",
+      "filterLabel": "Kailua-Kona & Kohala",
+      "lat": 19.675,
+      "lng": -155.875,
+      "zoom": 10,
+      "days": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "daysLabel": "Days 5–8",
+      "nights": "4n",
+      "baseHotel": "Outrigger Kona Resort & Spa (Keauhou Bay)",
+      "subtitle": "Fair Wind II reef sail, Anelakai night manta canoe, Mauna Kea summit stars, Hāpuna & Merriman's",
+      "bounds": [
+        [
+          19.465,
+          -156.065
+        ],
+        [
+          20.05,
+          -155.435
+        ]
+      ]
+    },
+    {
+      "id": "volcano-hilo",
+      "order": 4,
+      "name": "Volcano & Hilo",
+      "shortName": "Volcano & Hilo",
+      "pillLabel": "Volcano & Hilo (Days 9–10)",
+      "filterLabel": "Volcano & Hilo",
+      "lat": 19.52,
+      "lng": -155.22,
+      "zoom": 10,
+      "days": [
+        9,
+        10
+      ],
+      "daysLabel": "Days 9–10",
+      "nights": "1n",
+      "baseHotel": "Volcano Village Rainforest Cabin / Kīlauea Lodge",
+      "subtitle": "Punaluʻu black sand turtles, reopened Kīlauea Volcano night glow, Suisan poke, Bioreserve & ʻAkaka Falls",
+      "bounds": [
+        [
+          19.12,
+          -155.53
+        ],
+        [
+          19.875,
+          -155.055
+        ]
+      ]
+    }
+  ],
+  "cityBounds": {
+    "overview": [
+      [
+        19.05,
+        -158.32
+      ],
+      [
+        21.78,
+        -154.98
+      ]
+    ],
+    "oahu-honolulu": [
+      [
+        21.268,
+        -157.875
+      ],
+      [
+        21.34,
+        -157.805
+      ]
+    ],
+    "oahu-coast": [
+      [
+        21.275,
+        -158.13
+      ],
+      [
+        21.72,
+        -157.635
+      ]
+    ],
+    "kona-kohala": [
+      [
+        19.465,
+        -156.065
+      ],
+      [
+        20.05,
+        -155.435
+      ]
+    ],
+    "volcano-hilo": [
+      [
+        19.12,
+        -155.53
+      ],
+      [
+        19.875,
+        -155.055
+      ]
+    ]
+  },
+  "categories": {
+    "sight": {
+      "id": "sight",
+      "label": "Sights & Nature",
+      "shortLabel": "Sight",
+      "icon": "landmark",
+      "color": "#1D5482",
+      "lightColor": "#1D5482",
+      "darkColor": "#6EB0EC"
+    },
+    "food": {
+      "id": "food",
+      "label": "Food & Cafés",
+      "shortLabel": "Food",
+      "icon": "utensils",
+      "color": "#B8422C",
+      "lightColor": "#B8422C",
+      "darkColor": "#F08A75"
+    },
+    "hotel": {
+      "id": "hotel",
+      "label": "Hotels & Stays",
+      "shortLabel": "Hotel",
+      "icon": "bed",
+      "color": "#1F6A52",
+      "lightColor": "#1F6A52",
+      "darkColor": "#6AC8A4"
+    },
+    "shopping": {
+      "id": "shopping",
+      "label": "Shopping & Craft",
+      "shortLabel": "Shopping",
+      "icon": "bag",
+      "color": "#A46110",
+      "lightColor": "#A46110",
+      "darkColor": "#EBB96B"
+    },
+    "nightlife": {
+      "id": "nightlife",
+      "label": "Bars & Nightlife",
+      "shortLabel": "Nightlife",
+      "icon": "glass",
+      "color": "#6B3FA0",
+      "lightColor": "#6B3FA0",
+      "darkColor": "#C19AF2"
+    },
+    "transit": {
+      "id": "transit",
+      "label": "Flights & Drives",
+      "shortLabel": "Transit",
+      "icon": "train",
+      "color": "#4E5A68",
+      "lightColor": "#4E5A68",
+      "darkColor": "#A3B1C2"
+    }
+  },
+  "days": [
+    {
+      "day": 1,
+      "dayLabel": "Day 1",
+      "date": "Thu, Oct 21",
+      "cityId": "oahu-honolulu",
+      "base": "Oʻahu · Waikīkī (Car-Free)",
+      "title": "Waikīkī Welcome, Kapahulu Classics, Lagoon & Sunset Hula",
+      "tagline": "Land on a smart Thursday start that eliminates every closed-day trap across both islands, settle in car-free at The Surfjack, feast along Kapahulu Avenue, wade in calm saltwater, and toast dusk with oceanfront hula.",
+      "heroPhoto": "explore/media/hawaii-days/d01-waikiki-hero.jpg",
+      "heroAlt": "Golden-hour panorama across Waikīkī Beach with turquoise ocean waves curving toward Diamond Head volcanic crater",
+      "stops": [
+        {
+          "id": "d1-s1",
+          "order": 1,
+          "time": "12:30 PM",
+          "category": "hotel",
+          "title": "The Surfjack Hotel & Swim Club",
+          "neighborhood": "Central Waikīkī",
+          "lat": 21.2811,
+          "lng": -157.8266,
+          "photo": "explore/media/hawaii-days/d01-surfjack.jpg",
+          "photoAlt": "Retro mid-century pool deck and palm-lined courtyard at The Surfjack Hotel and Swim Club in Waikīkī",
+          "summary": "Check in or drop your carry-ons at Waikīkī's coolest retro boutique hotel — famous for its vintage surf-club design, lively Mahina & Sun's courtyard, and a rare $0 resort fee. Staying car-free on Days 1 and 2 saves roughly $120 in Waikīkī valet parking and lets you walk or take quick rideshares everywhere.",
+          "bullets": [
+            "Zero Resort Fee: Unlike mega-resorts charging $50–$65/night in hidden fees, The Surfjack keeps your 4-night Oʻahu base clean and transparent.",
+            "Ideal Travel Window: Starting on a Thursday in mid-October to mid-November (sample dates Thu Oct 21 – Sat Oct 30, or Thu Nov 4 – Sat Nov 13 for the Kona Coffee Cultural Festival) avoids the Oct 9 IRONMAN World Championship, the Dec 12 Honolulu Marathon, and every restaurant closed-day collision.",
+            "Carry-On Freedom: Pack light with carry-on bags only so you breeze out of Honolulu Airport (HNL) straight into Waikīkī in 25 minutes."
+          ],
+          "links": [
+            {
+              "label": "The Surfjack Official",
+              "url": "https://surfjack.com/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=The+Surfjack+Hotel+%26+Swim+Club+Waikiki"
+            }
+          ]
+        },
+        {
+          "id": "d1-s2",
+          "order": 2,
+          "time": "1:15 PM",
+          "category": "food",
+          "title": "Ono Seafood",
+          "neighborhood": "Kapahulu Avenue",
+          "lat": 21.2775,
+          "lng": -157.814,
+          "photo": "explore/media/hawaii-days/d01-ahi-poke.jpg",
+          "photoAlt": "Fresh cubed Hawaiian ahi tuna poke seasoned with soy sauce, sweet Maui onions, and toasted sesame over warm rice",
+          "summary": "Take a 6-minute rideshare up Kapahulu Avenue to one of Honolulu's most celebrated hole-in-the-wall poke counters. Every bowl is hand-tossed to order using never-frozen local ahi tuna — order the classic Shoyu Ahi alongside Spicy Ahi over hot white rice with a chilled Hawaiian Sun juice.",
+          "bullets": [
+            "Thursday Timing Win: Open Tuesday through Saturday only (closed Sunday & Monday), and popular ahi flavors regularly sell out by 3:30–4:00 PM.",
+            "Order Tip: Ask for half Shoyu Ahi and half Hawaiian Style (sea salt, green onion, kukui nut) to taste both traditional preparations.",
+            "Casual Patio: Grab one of the shaded picnic tables outside before walking 30 seconds next door to Bailey's."
+          ],
+          "links": [
+            {
+              "label": "Ono Seafood Info",
+              "url": "https://www.yelp.com/biz/ono-seafood-honolulu"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Ono+Seafood+747+Kapahulu+Ave+Honolulu"
+            }
+          ]
+        },
+        {
+          "id": "d1-s3",
+          "order": 3,
+          "time": "2:00 PM",
+          "category": "shopping",
+          "title": "Bailey's Antiques & Aloha Shirts",
+          "neighborhood": "Kapahulu Avenue",
+          "lat": 21.2776,
+          "lng": -157.8144,
+          "photo": "explore/media/hawaii-days/d01-aloha-shirts.jpg",
+          "photoAlt": "Colorful racks packed with vintage and collector Hawaiian aloha shirts in tropical floral and retro barkcloth prints",
+          "summary": "Step literally next door from Ono Seafood into a legendary treasure trove housing over 15,000 vintage, secondhand, and museum-grade Hawaiian aloha shirts. Whether you want an authentic $30 reverse-print Tori Richard shirt for dinner tonight or want to marvel at framed 1940s silk collectibles, this shop is pure Honolulu character.",
+          "bullets": [
+            "Zero Detour: Shares the same Kapahulu block as Ono Seafood, making it effortless to browse right after lunch.",
+            "Smart Souvenir: Look for breathable 100% rayon or cotton lawn reverse-print shirts made in Hawaiʻi — they pack flat in carry-ons and double as dinner attire for the rest of the trip.",
+            "Beyond Shirts: Also stocks vintage ukulele posters, old Hawaiiana glassware, and retro surf patches."
+          ],
+          "links": [
+            {
+              "label": "Bailey's Official Site",
+              "url": "https://alohashirts.com/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Baileys+Antiques+and+Aloha+Shirts+Honolulu"
+            }
+          ]
+        },
+        {
+          "id": "d1-s4",
+          "order": 4,
+          "time": "2:45 PM",
+          "category": "food",
+          "title": "Leonard's Bakery (Hot Malasadas)",
+          "neighborhood": "Kapahulu Avenue",
+          "lat": 21.2849,
+          "lng": -157.8133,
+          "photo": "explore/media/hawaii-days/d01-malasadas.jpg",
+          "photoAlt": "Warm golden Portuguese malasada doughnuts dusted generously with granulated sugar fresh from the fryer",
+          "summary": "Stroll 8 minutes north along Kapahulu to the neon pink-and-white bakery that introduced Portuguese malasadas — pillowy, hole-free fried doughnuts rolled in sugar — to Hawaiʻi in 1952. Every box is served piping hot straight from the kitchen.",
+          "bullets": [
+            "Must-Order Combo: Share one Original plain sugar, one Cinnamon Sugar, and one Haupia (coconut pudding) or Lilikoʻi (passionfruit) custard puff.",
+            "Eat Immediately: Malasadas are magic during the first five minutes while the exterior is crisp and the center is cloud-soft.",
+            "Mid-Afternoon Sweet Spot: Visiting around 2:45 PM dodges the long morning bakery queues."
+          ],
+          "links": [
+            {
+              "label": "Leonard's Bakery Official",
+              "url": "https://www.leonardshawaii.com/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Leonards+Bakery+Kapahulu+Honolulu"
+            }
+          ]
+        },
+        {
+          "id": "d1-s5",
+          "order": 5,
+          "time": "3:25 PM",
+          "category": "sight",
+          "title": "Duke Kahanamoku Lagoon",
+          "neighborhood": "West Waikīkī",
+          "lat": 21.283,
+          "lng": -157.8376,
+          "photo": "explore/media/hawaii-days/d01-duke-lagoon.jpg",
+          "photoAlt": "Calm turquoise five-acre saltwater Duke Kahanamoku Lagoon ringed by golden sand and swaying palm trees in Waikīkī",
+          "summary": "Change into swimwear and unwind at Waikīkī's most welcoming non-swimmer oasis: a 5-acre, crystal-clear saltwater lagoon completely shielded from open-ocean surf and currents. With gentle sandy entries and a maximum depth around 5 feet, both adults can wade, float, and shake off travel fatigue without a single crashing wave.",
+          "bullets": [
+            "100% Free & Public: All Hawaiian beaches and the lagoon shoreline are open to the public — no hotel wristband needed.",
+            "Non-Swimmer Friendly: Waist-deep calm water makes it the ideal zero-stress first dip before ocean adventures later in the week.",
+            "Reef-Safe Sun Care: Apply mineral-only zinc oxide or titanium dioxide sunscreen (no oxybenzone/octinoxate) to protect Hawaiʻi's marine life."
+          ],
+          "links": [
+            {
+              "label": "Waikīkī Beach Info",
+              "url": "https://www.gohawaii.com/islands/oahu/regions/honolulu/waikiki"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Duke+Kahanamoku+Lagoon+Waikiki"
+            }
+          ]
+        },
+        {
+          "id": "d1-s6",
+          "order": 6,
+          "time": "4:10 PM",
+          "category": "food",
+          "title": "Ululani's Hawaiian Shave Ice (Waikīkī)",
+          "neighborhood": "Seaside Avenue · Waikīkī",
+          "lat": 21.2804,
+          "lng": -157.8262,
+          "photo": "explore/media/hawaii-days/d01-shave-ice.jpg",
+          "photoAlt": "Finely shaved snow-like Hawaiian shave ice topped with vibrant tropical fruit syrups and a sweet condensed milk cap",
+          "summary": "Cool off just a 4-minute walk from The Surfjack at Ululani's newer Waikīkī storefront on Seaside Avenue. Famous across Maui and the Big Island for snow-fine ice and pure cane-sugar fruit syrups, it's the ultimate pre-sunset treat right in your home neighborhood.",
+          "bullets": [
+            "Location Check: Located at 349 Seaside Ave right in central Waikīkī — super convenient on foot (note that Ululani's does NOT have a North Shore shop).",
+            "Signature Order: Try the 'Haleakalā' or build your own with Lilikoʻi, Mango, and Guava over a scoop of macadamia nut ice cream with a toasted coconut or snow-cap drizzle.",
+            "Quick Refresh: Drop back by your hotel room 4 minutes away to change for sunset cocktails."
+          ],
+          "links": [
+            {
+              "label": "Ululani's Official Site",
+              "url": "https://www.ululanishawaiianshaveice.com/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Ululanis+Hawaiian+Shave+Ice+349+Seaside+Ave+Waikiki"
+            }
+          ]
+        },
+        {
+          "id": "d1-s7",
+          "order": 7,
+          "time": "4:45 PM",
+          "category": "nightlife",
+          "title": "House Without a Key at Halekulani",
+          "neighborhood": "Waikīkī Oceanfront",
+          "lat": 21.2782,
+          "lng": -157.8318,
+          "photo": "explore/media/hawaii-days/d01-halekulani-hula.jpg",
+          "photoAlt": "Oceanfront terrace beneath a sprawling kiawe tree with live Hawaiian music, sunset glow, and tropical cocktails at Halekulani",
+          "summary": "Walk 8 minutes to Waikīkī's most romantic golden-hour ritual: live Hawaiian steel guitar and graceful open-air hula performed beside a century-old kiawe tree with Diamond Head glowing pink in the distance. Entry to the lawn bar is free — simply order one of the island's best classic Mai Tais.",
+          "bullets": [
+            "Walk-In Queue Strategy: Outdoor cocktail lawn seating is first-come, first-served; join the host line by 4:45 PM to claim a prime view before live music and hula begin at 5:30 PM.",
+            "Signature Sip: Order the signature Halekulani Mai Tai (made with aged rums, fresh lime, and house orgeat) or a zero-proof tropical refresher.",
+            "Pacing Note: Enjoy the opening 5:30 PM hula set and golden light, then hop a 10-minute rideshare to Helena's before its 7:30 PM close."
+          ],
+          "links": [
+            {
+              "label": "Halekulani Dining",
+              "url": "https://www.halekulani.com/dining/house-without-a-key/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=House+Without+a+Key+Halekulani+Waikiki"
+            }
+          ]
+        },
+        {
+          "id": "d1-s8",
+          "order": 8,
+          "time": "6:15 PM",
+          "category": "food",
+          "title": "Helena's Hawaiian Food",
+          "neighborhood": "Kalihi · Honolulu",
+          "lat": 21.3316,
+          "lng": -157.8655,
+          "photo": "explore/media/hawaii-days/d01-kalua-pork.jpg",
+          "photoAlt": "Traditional Hawaiian feast plate featuring smoky shredded kalua pork, pipikaula short ribs, lomi salmon, and poi",
+          "summary": "Cap Day 1 at a cherished family-run institution honored with a James Beard America's Classics Award. Operating since 1946, Helena's serves deeply soulful, authentic Hawaiian comfort food — tender smoky kālua pig, crispy caramelized pipikaula short ribs, silky butterfish luau, and fresh lomi salmon.",
+          "bullets": [
+            "Strict Hours Rule: Open Tuesday through Friday ONLY and closes promptly at 7:30 PM — arrive by 6:00–6:15 PM so you never risk missing the last seating.",
+            "What to Order: Share Menu D (kālua pig, lomi salmon, laulau, poi or rice, haupia) plus an extra order of their famous Pipikaula Short Ribs.",
+            "Relaxed Backup Option: If you prefer lingering through full sunset at Halekulani, book Mud Hen Water in Kaimukī for elevated local Hawaiian plates instead (and grab Helena's for Friday lunch!)."
+          ],
+          "links": [
+            {
+              "label": "Helena's Official Site",
+              "url": "https://www.helenashawaiianfood.com/"
+            },
+            {
+              "label": "Mud Hen Water (Backup)",
+              "url": "https://www.mudhenwater.com/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Helenas+Hawaiian+Food+Honolulu"
+            }
+          ]
+        }
+      ],
+      "tips": [
+        "Stay 100% car-free today and tomorrow — Waikīkī hotel parking runs $50–$65/night and every stop is a quick walk or $10–$16 rideshare.",
+        "Bring cash or debit/credit just in case, though most Honolulu spots take tap-to-pay; Helena's accepts cards now but arrive before 6:15 PM.",
+        "Late October sunsets fall around 6:00 PM HST — perfect for lining up at House Without a Key at 4:45 PM."
+      ],
+      "flexNote": "Arriving on an afternoon mainland flight after 3:00 PM? Skip Kapahulu today, walk straight to Duke Lagoon + Ululani's + House Without a Key, and save Ono Seafood & Leonard's for Friday morning before ʻIolani Palace."
+    },
+    {
+      "day": 2,
+      "dayLabel": "Day 2",
+      "date": "Fri, Oct 22",
+      "cityId": "oahu-honolulu",
+      "base": "Oʻahu · Waikīkī (Car-Free + Shuttle)",
+      "title": "Royal Honolulu, K-Beauty & Kakaʻako Split, Mount Tantalus Sunset Luau",
+      "tagline": "Fuel up on warm artisan musubi, walk through America's only royal palace, enjoy a relaxed 90-minute K-beauty and craft-beer split, then ride a private shuttle up Mount Tantalus for an intimate sunset luau overlooking Diamond Head.",
+      "heroPhoto": "explore/media/hawaii-days/d02-tantalus-view.jpg",
+      "heroAlt": "Sweeping panoramic view from lush green Mount Tantalus ridge looking down over Honolulu skyline, Waikīkī, and Diamond Head crater",
+      "stops": [
+        {
+          "id": "d2-s1",
+          "order": 1,
+          "time": "8:15 AM",
+          "category": "food",
+          "title": "Musubi Cafe Iyasume & Mana Musubi",
+          "neighborhood": "Waikīkī & McCully",
+          "lat": 21.2797,
+          "lng": -157.826,
+          "photo": "explore/media/hawaii-days/d02-musubi.jpg",
+          "photoAlt": "Freshly wrapped Japanese-Hawaiian spam musubi and plump rice triangle onigiri wrapped in crisp roasted nori",
+          "summary": "Start the morning with Hawaiʻi's favorite handheld breakfast: warm, plump rice musubi and Japanese-style onigiri wrapped in crisp seaweed. Walk 3 minutes from The Surfjack to Musubi Cafe Iyasume (famous for bacon-egg-avocado spam musubi), or hop a 10-minute rideshare to cult favorite Mana Musubi (formerly Mana Bu's) before its 9:30 AM sellout.",
+          "bullets": [
+            "Walkable Convenience: Iyasume has multiple Waikīkī counters (including Seaside Ave & Royal Hawaiian Center) with zero wait early in the morning.",
+            "Artisan Upgrade: Mana Musubi (open Mon–Sat) crafts over 30 local fillings like spicy salmon, umeboshi, and grilled miso pork — go before 9:30 AM for the full tray.",
+            "Coffee Pairing: Grab a flaky kouign-amann pastry and espresso via Square mobile pre-order at nearby Kona Coffee Purveyors."
+          ],
+          "links": [
+            {
+              "label": "Musubi Cafe Iyasume",
+              "url": "https://www.iyasumehawaii.com/"
+            },
+            {
+              "label": "Google Maps (Iyasume)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Musubi+Cafe+Iyasume+Waikiki"
+            },
+            {
+              "label": "Google Maps (Mana Musubi)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Mana+Musubi+Honolulu"
+            }
+          ]
+        },
+        {
+          "id": "d2-s2",
+          "order": 2,
+          "time": "10:00 AM",
+          "category": "sight",
+          "title": "ʻIolani Palace",
+          "neighborhood": "Downtown Honolulu",
+          "lat": 21.3069,
+          "lng": -157.8588,
+          "photo": "explore/media/hawaii-days/d02-iolani-palace.jpg",
+          "photoAlt": "Grand American Florentine facade and manicured tropical lawn of historic ʻIolani Palace in Downtown Honolulu",
+          "summary": "Step inside the official royal residence of Hawaiʻi's last two reigning monarchs, King Kalākaua and Queen Liliʻuokalani — the only true royal palace in the United States. Built in 1882 with electricity and telephones years before the White House, its koa-wood staircases and throne room bring Hawaiian sovereignty history vividly to life.",
+          "bullets": [
+            "Advance Tickets Required: Open Tuesday through Saturday only; reserve the self-guided Audio Tour online 2–3 weeks in advance for guaranteed morning entry.",
+            "Respectful Attire: Wear comfortable walking shoes (cloth booties are provided over shoes inside to protect the antique koa floors).",
+            "Sun/Mon Backup: If your schedule ever shifts to Sunday or Monday, visit the world-class Bishop Museum instead (check promo code MAHALO20 for discounts)."
+          ],
+          "links": [
+            {
+              "label": "ʻIolani Palace Official",
+              "url": "https://www.iolanipalace.org/"
+            },
+            {
+              "label": "Book Palace Tickets",
+              "url": "https://www.iolanipalace.org/visit/tours-and-admission/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Iolani+Palace+Honolulu"
+            }
+          ]
+        },
+        {
+          "id": "d2-s3",
+          "order": 3,
+          "time": "12:30 PM",
+          "category": "shopping",
+          "title": "Ala Moana NARA Hawaii K-Beauty & Don Quijote Kaheka",
+          "neighborhood": "Ala Moana · Honolulu",
+          "lat": 21.2911,
+          "lng": -157.8435,
+          "photo": "explore/media/hawaii-days/d02-ala-moana-beauty.jpg",
+          "photoAlt": "Sunlit open-air walkways, palm trees, and boutique storefronts at Ala Moana Center in Honolulu",
+          "summary": "Head to Ala Moana Center for a curated K-beauty skincare consultation at NARA Hawaii, followed by a quick stroll to 24-hour Don Quijote Kaheka for Japanese skincare, hair masks, and Hawaiian snacks. By skipping a Honolulu head spa (saving ~$186 and reserving private luxury head spas for Japan!), the afternoon stays completely unhurried.",
+          "bullets": [
+            "Carry-On Liquid Hack (Beats TSA 3-1-1!): Full-size Don Quijote bottles (toners, shampoos, hair masks over 3.4 oz / 100 mL) WILL be confiscated at airport security on Day 5. Walk 3 minutes to the Ala Moana Post Office and mail everything home in an $18 USPS Priority Medium Flat-Rate Box!",
+            "Reef-Safe Sunscreen Check: Don't rely on chemical-UV Korean sunscreens for Big Island beaches — grab a mineral zinc oxide sunscreen stick here to satisfy Hawaiʻi County Ordinance 2022-081.",
+            "Head Spa Intentionally Skipped: Keeps today relaxed with zero 6:00 PM salon crunch."
+          ],
+          "links": [
+            {
+              "label": "Ala Moana Center",
+              "url": "https://www.alamoanacenter.com/"
+            },
+            {
+              "label": "Don Quijote Hawaii",
+              "url": "https://www.donquijotehawaii.com/"
+            },
+            {
+              "label": "Google Maps (Ala Moana)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Ala+Moana+Center+Honolulu"
+            }
+          ]
+        },
+        {
+          "id": "d2-s4",
+          "order": 4,
+          "time": "1:30 PM",
+          "category": "sight",
+          "title": "SALT at Our Kakaʻako & Nick Kuchar Art",
+          "neighborhood": "Kakaʻako · Honolulu",
+          "lat": 21.2977,
+          "lng": -157.861,
+          "photo": "explore/media/hawaii-days/d02-kakaako-murals.jpg",
+          "photoAlt": "Vibrant oversized Hawaiian street art murals brightening warehouse walls around SALT at Our Kakaʻako in Honolulu",
+          "summary": "Enjoy a relaxed 90-minute couples' split or meet up afterward at SALT at Our Kakaʻako — Honolulu's creative warehouse district wrapped in vibrant POW! WOW! street murals. Sip an Australian-style flat white at ARVO, sample local craft beers at Village Bottle Shop or Honolulu Beerworks, and browse vintage Hawaiʻi travel prints by local artist Nick Kuchar.",
+          "bullets": [
+            "Ideal 90-Minute Split: While one partner enjoys an unhurried K-beauty scan at Ala Moana, the other can relax 5 minutes away with craft beer, espresso, and street art — zero mall fatigue for anyone!",
+            "Art & Vinyl: Pick up lightweight retro surf-map postcards at Nick Kuchar Art & Design or browse Hawaiian funk/soul records at nearby Aloha Got Soul (best Fri–Mon).",
+            "Easy Return: Head back to The Surfjack by 3:30 PM to freshen up before the Nutridge Luau shuttle pickup."
+          ],
+          "links": [
+            {
+              "label": "SALT at Our Kakaʻako",
+              "url": "https://saltatkakaako.com/"
+            },
+            {
+              "label": "Nick Kuchar Art",
+              "url": "https://nickkuchar.com/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=SALT+at+Our+Kakaako+Honolulu"
+            }
+          ]
+        },
+        {
+          "id": "d2-s5",
+          "order": 5,
+          "time": "4:30 PM",
+          "category": "sight",
+          "title": "Mount Tantalus & Diamond Head Sunset Panorama",
+          "neighborhood": "Puʻu ʻUalakaʻa · Tantalus",
+          "lat": 21.3156,
+          "lng": -157.8211,
+          "photo": "explore/media/hawaii-days/d02-diamond-head-tantalus.jpg",
+          "photoAlt": "Golden sunset light washing across Diamond Head crater and sparkling Honolulu coastline from elevated Mount Tantalus",
+          "summary": "Leave the Waikīkī bustle behind as your round-trip shuttle winds up emerald rainforest switchbacks onto Mount Tantalus. Perched high above the city at historic Nutridge Estate, the sweeping golden-hour view across Diamond Head, Pearl Harbor, and the Pacific Ocean is one of the finest overlooks on all of Oʻahu.",
+          "bullets": [
+            "Zero Driving Stress: Round-trip Waikīkī van pickup is included with the luau package, meaning neither adult has to navigate narrow mountain hairpins in the dark.",
+            "Golden-Hour Photos: Arrive right as the sun dips low behind the Waiʻanae Range and Honolulu's shoreline lights begin to twinkle below.",
+            "Light Layer Tip: Mountain ridge breezes feel 5–8°F cooler than Waikīkī beach after sunset — bring a light linen shirt or cardigan."
+          ],
+          "links": [
+            {
+              "label": "Puʻu ʻUalakaʻa State Park Info",
+              "url": "https://dlnr.hawaii.gov/dsp/parks/oahu/puu-ualakaa-state-wayside/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Nutridge+Estate+Mount+Tantalus+Honolulu"
+            }
+          ]
+        },
+        {
+          "id": "d2-s6",
+          "order": 6,
+          "time": "5:15 PM",
+          "category": "food",
+          "title": "Experience Nutridge Luau",
+          "neighborhood": "Nutridge Estate · Mount Tantalus",
+          "lat": 21.3183,
+          "lng": -157.8226,
+          "photo": "explore/media/hawaii-days/d02-nutridge-luau.jpg",
+          "photoAlt": "Intimate Hawaiian luau gathering with tropical flowers, traditional hula storytelling, and warm evening torchlight",
+          "summary": "Our #1 Oʻahu luau pick: an intimate, Native Hawaiian-owned celebration capped under 80 guests on a historic macadamia nut estate — worlds apart from 800-person resort buffets. Learn traditional games, watch the underground imu roast, feast on fresh kālua pork and island dishes, and enjoy moving Polynesian storytelling while both adults drink freely thanks to the included Waikīkī shuttle.",
+          "bullets": [
+            "Why Nutridge Wins: Small-group intimacy (<80 guests), unforgettable Mount Tantalus sunset skyline views, and round-trip Waikīkī transportation (~$400/couple).",
+            "Alternate North Shore Swap: Prefer a daytime waterfall pairing? Swap to family-run Toa Luau inside Waimea Valley on Day 4 (operates Mon/Tue/Wed/Fri — includes valley admission, though one adult must drive back to Waikīkī).",
+            "Book Early: Because seating is tightly capped, reserve 45–60 days ahead."
+          ],
+          "links": [
+            {
+              "label": "Experience Nutridge Official",
+              "url": "https://experiencenutridge.com/"
+            },
+            {
+              "label": "Toa Luau (Alternate Swap)",
+              "url": "https://www.toaluau.com/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Experience+Nutridge+Luau+Honolulu"
+            }
+          ]
+        },
+        {
+          "id": "d2-s7",
+          "order": 7,
+          "time": "9:30 PM",
+          "category": "nightlife",
+          "title": "Bar Leather Apron or EP Bar (Optional Nightcap)",
+          "neighborhood": "Downtown & Chinatown",
+          "lat": 21.3095,
+          "lng": -157.8619,
+          "photo": "explore/media/hawaii-days/d02-craft-cocktails.jpg",
+          "photoAlt": "Artisanal craft cocktail served over hand-carved crystal clear ice in a moody Japanese-inspired Honolulu cocktail lounge",
+          "summary": "Still energized after the luau shuttle drops you back in Waikīkī? Take a 12-minute rideshare downtown for one unforgettable craft cocktail at James Beard Award-winning Bar Leather Apron (world-class Hawaiian-Japanese spirits over hand-carved ice), or slip into Chinatown's ultra-chill Japanese vinyl and highball lounge, EP Bar.",
+          "bullets": [
+            "Bar Leather Apron Booking Rule: Open Wednesday–Saturday ONLY (2-drink minimum); submit a manual web reservation inquiry ~30 days ahead on their official site (not on Resy!).",
+            "EP Bar Vibe: Open Monday–Saturday (closed Sunday) — warm analog vinyl records, crisp Japanese highballs, and walk-in friendly Chinatown energy.",
+            "Optional & Flexible: If you're happily full from the luau, save Chinatown nightlife for tomorrow evening after Fête!"
+          ],
+          "links": [
+            {
+              "label": "Bar Leather Apron Official",
+              "url": "https://www.barleatherapron.com/"
+            },
+            {
+              "label": "Google Maps (Bar Leather Apron)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Bar+Leather+Apron+Honolulu"
+            },
+            {
+              "label": "Google Maps (EP Bar)",
+              "url": "https://www.google.com/maps/search/?api=1&query=EP+Bar+Chinatown+Honolulu"
+            }
+          ]
+        }
+      ],
+      "tips": [
+        "Bring your empty USPS flat-rate box plan to Ala Moana Post Office right after Don Quijote Kaheka so full-size K-beauty liquids ship straight home for $18 instead of facing TSA confiscation.",
+        "Confirm your Experience Nutridge Waikīkī shuttle pickup time and meeting corner 24 hours ahead.",
+        "Save your energy slightly tonight — tomorrow morning kicks off your scenic 2-day Oʻahu rental car adventure!"
+      ],
+      "flexNote": "Want an upscale Waikīkī nightcap without leaving your block? Head to Green Lady Cocktail Room (walk-in only, 20 seats) or grab local craft beers right beside The Surfjack pool."
+    },
+    {
+      "day": 3,
+      "dayLabel": "Day 3",
+      "date": "Sat, Oct 23",
+      "cityId": "oahu-coast",
+      "base": "Oʻahu · Waikīkī (Rental Car Day 1 of 2)",
+      "title": "Kakaʻako Market, Jurassic Kualoa UTV, Windward Temples & Chinatown",
+      "tagline": "Start Saturday morning at Honolulu's best farmers market, pick up your 2-day Oʻahu car, race through Jurassic Park's emerald valley, savor handmade taro pasta, explore sacred valleys and cliffs, then feast in Chinatown.",
+      "heroPhoto": "explore/media/hawaii-days/d03-kualoa-valley.jpg",
+      "heroAlt": "Towering serrated emerald cliffs of Kaʻaʻawa Valley at Kualoa Ranch rising dramatically over lush green ranchland on Windward Oʻahu",
+      "stops": [
+        {
+          "id": "d3-s1",
+          "order": 1,
+          "time": "8:00 AM",
+          "category": "food",
+          "title": "Kakaʻako Farmers Market",
+          "neighborhood": "Ward Village · Kakaʻako",
+          "lat": 21.294,
+          "lng": -157.8555,
+          "photo": "explore/media/hawaii-days/d03-farmers-market.jpg",
+          "photoAlt": "Bustling open-air Hawaiian farmers market stalls brimming with tropical papayas, fresh pastries, and island coffee",
+          "summary": "Saturday morning in Honolulu belongs to the Kakaʻako Farmers Market — 140+ local farms, bakers, and artisan kitchens spanning both sides of Ala Moana Boulevard. Graze on fresh-cut apple bananas, Omao Man smoothies, warm butter mochi, and local Kona cold brew before picking up your rental car for Days 3–4.",
+          "bullets": [
+            "Saturday-Only Gem: Runs Saturdays 8:00 AM – 12:00 PM; arriving right at 8:00 AM beats both the heat and peak lines.",
+            "Rental Car Strategy: Pick up your 2-day rental car from a Waikīkī counter or Hui Car Share at 8:45 AM (only renting for Days 3–4 avoids paying for city parking on Days 1–2!).",
+            "Quick Fuel: Grab a couple of fresh tropical pastries to keep in the car for the scenic Pali Highway drive over the Koʻolau Mountains."
+          ],
+          "links": [
+            {
+              "label": "FarmLovers Markets Official",
+              "url": "https://www.farmloversmarkets.com/kakaako-farmers-market"
+            },
+            {
+              "label": "Hui Car Share (Oʻahu)",
+              "url": "https://www.drivehui.com/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Kakaako+Farmers+Market+Honolulu"
+            }
+          ]
+        },
+        {
+          "id": "d3-s2",
+          "order": 2,
+          "time": "10:15 AM",
+          "category": "sight",
+          "title": "Kualoa Ranch 2-Hr UTV Raptor Tour",
+          "neighborhood": "Kaʻaʻawa · Windward Oʻahu",
+          "lat": 21.5213,
+          "lng": -157.8373,
+          "photo": "explore/media/hawaii-days/d03-kualoa-valley.jpg",
+          "photoAlt": "Jagged emerald volcanic peaks surrounding wide green Jurassic Park filming pastures at Kualoa Ranch",
+          "summary": "Slide behind the wheel of a multi-passenger open-air UTV (Utility Terrain Vehicle — like a rugged dune buggy) and follow a ranch guide deep into dramatic Kaʻaʻawa Valley, the real-life filming location for Jurassic Park, Kong: Skull Island, and Jumanji. It is 100% dry, wildly scenic, and thrilling for both adults.",
+          "bullets": [
+            "Book 60–90 Days Ahead: The 2-Hour UTV Raptor Tour is Oʻahu's fastest-selling land activity; drivers must be 21+ with a valid driver's license.",
+            "Dress for Red Dirt: Wear closed-toe sneakers and darker clothes you don't mind getting slightly dusty (bandanas and goggles are provided).",
+            "100% Non-Swimmer Thrill: Pure epic Hawaiian mountains, coastal bunkers, and movie sets with zero ocean swimming required."
+          ],
+          "links": [
+            {
+              "label": "Kualoa Ranch Official",
+              "url": "https://www.kualoa.com/"
+            },
+            {
+              "label": "Book UTV Raptor Tour",
+              "url": "https://www.kualoa.com/toursactivities/utv-raptor-tour/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Kualoa+Ranch+Kaneohe+HI"
+            }
+          ]
+        },
+        {
+          "id": "d3-s3",
+          "order": 3,
+          "time": "1:00 PM",
+          "category": "food",
+          "title": "Adela's Country Eatery",
+          "neighborhood": "Kāneʻohe · Windward Oʻahu",
+          "lat": 21.4139,
+          "lng": -157.8017,
+          "photo": "explore/media/hawaii-days/d03-windward-noodles.jpg",
+          "photoAlt": "Freshly made purple Okinawan sweet potato and taro pasta noodles tossed in creamy garlic seafood sauce",
+          "summary": "Skip generic roadside stops for Windward Oʻahu's viral culinary gem: tiny strip-mall noodle shop Adela's Country Eatery, where fresh pastas are handcrafted daily from local taro, ʻulu (breadfruit), moringa, and purple Okinawan sweet potato. Order the crispy lechon pasta or creamy garlic shrimp over ʻulu noodles!",
+          "bullets": [
+            "Call-Ahead Essential: Every plate is cooked to order and waits can hit 45–60 minutes — call your order in right as you leave Kualoa Ranch!",
+            "Hours Check: Open Saturday (closed Sunday) — another reason our Thursday trip start clicks seamlessly.",
+            "Sweet Alternate: Want iconic Hawaiian sweets instead? Stop 10 minutes earlier at Waiāhole Poi Factory for warm kulolo topped with haupia ice cream ('Sweet Lady of Waiāhole')."
+          ],
+          "links": [
+            {
+              "label": "Adela's Country Eatery",
+              "url": "https://www.adelascountryeatery.com/"
+            },
+            {
+              "label": "Waiāhole Poi Factory (Alt)",
+              "url": "https://www.waiaholepoifactory.com/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Adelas+Country+Eatery+Kaneohe"
+            }
+          ]
+        },
+        {
+          "id": "d3-s4",
+          "order": 4,
+          "time": "2:00 PM",
+          "category": "sight",
+          "title": "Byodo-In Temple",
+          "neighborhood": "Valley of the Temples · Kāneʻohe",
+          "lat": 21.4309,
+          "lng": -157.8318,
+          "photo": "explore/media/hawaii-days/d03-byodo-in.jpg",
+          "photoAlt": "Vermilion-red Byodo-In Buddhist temple reflected in a tranquil koi pond beneath steep cloud-draped Koʻolau cliffs",
+          "summary": "Drive five minutes into the Valley of the Temples to discover a breathtaking non-denominational replica of Uji, Japan's 950-year-old Byodo-In Temple — built without a single nail to honor Hawaiʻi's first Japanese immigrants. Ring the 3-ton brass peace bell and watch golden koi glide beneath soaring emerald cliffs.",
+          "bullets": [
+            "Entry Fee (Card-Only): $10 per adult plus $6 vehicle parking fee — card-only at the temple gate (cash is no longer accepted).",
+            "Peaceful 35-Minute Stop: Feed the koi with approved food from the gift shop and step barefoot inside to view the towering golden Amida Buddha.",
+            "Photo Dream: Even misty Windward clouds make the red temple lacquer pop dramatically against the cliffs."
+          ],
+          "links": [
+            {
+              "label": "Byodo-In Temple Official",
+              "url": "https://byodo-in.com/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Byodo-In+Temple+Kaneohe"
+            }
+          ]
+        },
+        {
+          "id": "d3-s5",
+          "order": 5,
+          "time": "2:50 PM",
+          "category": "sight",
+          "title": "Hoʻomaluhia Botanical Garden Scenic Drive",
+          "neighborhood": "Kāneʻohe · Windward Oʻahu",
+          "lat": 21.3853,
+          "lng": -157.8075,
+          "photo": "explore/media/hawaii-days/d03-hoomaluhia.jpg",
+          "photoAlt": "Palm-lined rainforest drive leading directly toward towering cathedral-like emerald walls of the Koʻolau Mountains",
+          "summary": "Cruise into a free 400-acre rainforest sanctuary cradled directly against the vertical green walls of the Koʻolau Range. Take a slow scenic drive through the botanical collections, stop at the serene mountain-framed lake lookout, and breathe in fragrant tropical ginger and towering bamboo.",
+          "bullets": [
+            "Critical Entry-Road Rule: Security guards strictly forbid stopping or taking photos on the famous palm-lined entrance road — keep rolling smoothly and park inside the designated visitor lots!",
+            "Open Saturday: Closed on Thursdays; visiting Saturday keeps your loop completely smooth (gates close promptly at 4:00 PM).",
+            "Free Entry: Completely free municipal botanical garden with paved lake viewpoints."
+          ],
+          "links": [
+            {
+              "label": "Honolulu Botanical Gardens",
+              "url": "https://www.honolulu.gov/parks/hbg/honolulu-botanical-gardens/182-site-dpr-cat/570-ho-omaluhia-botanical-garden.html"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Hoomaluhia+Botanical+Garden+Kaneohe"
+            }
+          ]
+        },
+        {
+          "id": "d3-s6",
+          "order": 6,
+          "time": "3:30 PM",
+          "category": "sight",
+          "title": "Kailua Beach Park",
+          "neighborhood": "Kailua · Windward Oʻahu",
+          "lat": 21.3976,
+          "lng": -157.7268,
+          "photo": "explore/media/hawaii-days/d03-kailua-beach.jpg",
+          "photoAlt": "Powdery white sand beach and glowing turquoise ocean waters framed by gentle Windward trade winds at Kailua Beach",
+          "summary": "Swing 15 minutes east to feel why locals adore Kailua Beach: miles of soft, flour-fine white sand glowing beside impossibly bright turquoise water. Skipping Ko Olina's west-side parking lockout and H-1 rush-hour gridlock keeps your entire afternoon breezy along the Windward coast.",
+          "bullets": [
+            "Easy Public Parking: Free beach-park lots make it far simpler than neighboring Lanikai (where street parking is heavily restricted).",
+            "Quick Coastal Pause: Kick off your shoes for a 25-minute shoreline walk and coastal photos before heading south toward Makapuʻu.",
+            "Smart Geography: Continuing south via Kalanianaʻole Highway loops you effortlessly back toward Waikīkī along Oʻahu's most dramatic oceanfront road."
+          ],
+          "links": [
+            {
+              "label": "Kailua Beach Park Info",
+              "url": "https://www.gohawaii.com/islands/oahu/regions/windward-coast/kailua-beach"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Kailua+Beach+Park+Oahu"
+            }
+          ]
+        },
+        {
+          "id": "d3-s7",
+          "order": 7,
+          "time": "4:15 PM",
+          "category": "sight",
+          "title": "Makapuʻu Point Lighthouse Paved Trail",
+          "neighborhood": "Southeast Oʻahu",
+          "lat": 21.3099,
+          "lng": -157.6499,
+          "photo": "explore/media/hawaii-days/d03-makapuu-lighthouse.jpg",
+          "photoAlt": "Scenic paved cliffside walking trail overlooking dramatic turquoise sea cliffs and a red-roofed lighthouse at Makapuʻu Point",
+          "summary": "Stretch your legs on Oʻahu's best free, stress-free coastal walk: a smooth 2-mile round-trip fully paved trail climbing gently above dramatic lava sea cliffs to a historic 1909 red-roofed lighthouse. On clear late-afternoon skies you can spot Molokaʻi across the channel — with zero reservations or fees.",
+          "bullets": [
+            "100% Free & Paved: Accessible in regular sneakers with gentle grades and endless blue-water lookouts (far easier and less crowded than Diamond Head).",
+            "Waiola Shave Ice Note: Craving iconic Waiola Shave Ice on your way back into town? It closes promptly at 6:00 PM (5:55 PM last call, closed Tuesdays) — visit at 4:45 PM before dinner if you prefer a shorter walk at Makapuʻu.",
+            "Scenic Return Drive: Drive back to Waikīkī past Halona Blowhole and Sandy Beach as golden hour settles over the southern coastline."
+          ],
+          "links": [
+            {
+              "label": "Kaiwi State Scenic Shoreline",
+              "url": "https://dlnr.hawaii.gov/dsp/hiking/oahu/makapuu-point-lighthouse-trail/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Makapuu+Point+Lighthouse+Trail+Oahu"
+            }
+          ]
+        },
+        {
+          "id": "d3-s8",
+          "order": 8,
+          "time": "7:15 PM",
+          "category": "nightlife",
+          "title": "Chinatown Night: Fête + Skull & Crown / EP Bar",
+          "neighborhood": "Chinatown · Honolulu",
+          "lat": 21.3119,
+          "lng": -157.8617,
+          "photo": "explore/media/hawaii-days/d03-chinatown-tiki.jpg",
+          "photoAlt": "Warm moody tropical tiki cocktail bar glow with lush botanicals and artisanal rum drinks in Honolulu Chinatown",
+          "summary": "Park the car back near your hotel, shower off the ranch dust, and rideshare into historic Chinatown for Saturday night! Begin with inventive local-ingredient cooking at James Beard Award-winning Fête (don't miss the Korean-fried broccoli and local catch), then walk 2 minutes to atmospheric tiki den Skull & Crown Trading Co. or Japanese vinyl lounge EP Bar.",
+          "bullets": [
+            "Saturday Open-Everywhere Win: Fête, Skull & Crown (closed Sun/Mon), and EP Bar (closed Sun) are all humming at peak weekend energy tonight.",
+            "Reserve Ahead: Book Fête on OpenTable/Resy 30 days ahead and reserve a Skull & Crown patio/indoor table 2–3 weeks out.",
+            "Rideshare Smart: Never drive after cocktails — a 12-minute rideshare returns you straight to The Surfjack door."
+          ],
+          "links": [
+            {
+              "label": "Fête Hawaii Official",
+              "url": "https://www.fetehawaii.com/"
+            },
+            {
+              "label": "Skull & Crown Trading Co.",
+              "url": "https://www.skullandcrowntrading.com/"
+            },
+            {
+              "label": "Google Maps (Fête)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Fete+2+N+Hotel+St+Honolulu"
+            }
+          ]
+        }
+      ],
+      "tips": [
+        "Park overnight tonight at a nearby Waikīkī public garage (like Hyatt Centric / Waikīkī Trade Center or Banyan) or use Hui Car Share to keep overnight parking costs reasonable.",
+        "Call Adela's Country Eatery right after your Kualoa UTV wraps so your handmade pasta is hot and waiting when you pull into Kāneʻohe.",
+        "Bring a reusable water bottle and sunglasses for Makapuʻu Point — the paved cliff trail has zero shade."
+      ],
+      "flexNote": "If rain clouds roll heavily over Windward Oʻahu, swap Makapuʻu Point for an unhurried afternoon coffee and Waiola Shave Ice stop before 5:30 PM, then relax poolside before Chinatown dinner."
+    },
+    {
+      "day": 4,
+      "dayLabel": "Day 4",
+      "date": "Sun, Oct 24",
+      "cityId": "oahu-coast",
+      "base": "Oʻahu · Waikīkī (Rental Car Day 2 of 2)",
+      "title": "North Shore Shrimp, Calm Turtle Bay Cove, Waimea Falls & Sunset Sail",
+      "tagline": "Cruise up to legendary Haleʻiwa and the North Shore early, feast on garlic shrimp, wade in reef-protected Kuilima Cove, stroll paved Waimea Falls, return the car cleanly by 3:30 PM, and toast Oʻahu aboard a dry-boarding Waikīkī sunset catamaran.",
+      "heroPhoto": "explore/media/hawaii-days/d04-waimea-falls.jpg",
+      "heroAlt": "Tall tropical waterfall plunging into a misty emerald pool framed by lush Hawaiian rainforest foliage at Waimea Falls",
+      "stops": [
+        {
+          "id": "d4-s1",
+          "order": 1,
+          "time": "8:45 AM",
+          "category": "food",
+          "title": "Haleʻiwa Historic Surf Town & Green World Coffee",
+          "neighborhood": "Haleʻiwa · North Shore",
+          "lat": 21.5928,
+          "lng": -158.1035,
+          "photo": "explore/media/hawaii-days/d04-haleiwa-town.jpg",
+          "photoAlt": "Charming wooden plantation-style surf shops, palm trees, and laid-back main street of historic Haleʻiwa on Oʻahu's North Shore",
+          "summary": "Roll out of Waikīkī by 8:00 AM to beat Sunday North Shore traffic! Pull in at Green World Coffee Farm just north of Wahiawā for freshly roasted espresso beside coffee rows, then cruise across the iconic concrete Rainbow Bridge into plantation-era Haleʻiwa for surf boutiques and relaxed North Shore vibes.",
+          "bullets": [
+            "Early-Bird Traffic Rule: Leaving Waikīkī by 8:00 AM keeps the drive to Haleʻiwa under 45 minutes — wait until 10:30 AM and single-lane Kamehameha Highway backs up fast.",
+            "Local Shave Ice Note: Want classic North Shore shave ice? Hit Matsumoto Shave Ice or Aoki's right on Kamehameha Hwy (Ululani's is in Waikīkī and Kona, not Haleʻiwa).",
+            "Quick Browse: Stroll past vintage surf galleries and pick up fresh tropical fruit along the road north."
+          ],
+          "links": [
+            {
+              "label": "Green World Coffee Farm",
+              "url": "https://www.greenworldcoffeefarm.com/"
+            },
+            {
+              "label": "Haleʻiwa Town Info",
+              "url": "https://www.gohawaii.com/islands/oahu/regions/north-shore/haleiwa"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Haleiwa+Town+Oahu"
+            }
+          ]
+        },
+        {
+          "id": "d4-s2",
+          "order": 2,
+          "time": "10:45 AM",
+          "category": "food",
+          "title": "Giovanni's / Jenny's Shrimp Truck & Kahuku Superette",
+          "neighborhood": "Kahuku · North Shore",
+          "lat": 21.6788,
+          "lng": -157.951,
+          "photo": "explore/media/hawaii-days/d04-garlic-shrimp.jpg",
+          "photoAlt": "Generous North Shore plate of butter-garlic sautéed shrimp served with two scoops of rice and lemon wedges",
+          "summary": "Head straight to North Shore's world-famous Kahuku shrimp farms for an early lunch before the noon crowds hit! Share a gloriously garlicky shrimp scampi plate from Giovanni's or Jenny's Shrimp Truck, then pop across the road to unassuming Kahuku Superette — long whispered by locals as one of the finest fresh shoyu poke counters on Oʻahu.",
+          "bullets": [
+            "Beat the Noon Line: Eating around 10:45–11:15 AM means zero 45-minute waits under the sun.",
+            "Cash & Wet Wipes: Bring $25–$30 cash (some trucks add card fees) and grab extra napkins — peeling buttery garlic shrimp is wonderfully messy!",
+            "Insider Pairing: Split one garlic shrimp plate + one spicy/shoyu ahi poke bowl from Kahuku Superette so you taste both icons without overeating."
+          ],
+          "links": [
+            {
+              "label": "Giovanni's Shrimp Truck",
+              "url": "https://www.giovannisshrimptruck.com/"
+            },
+            {
+              "label": "Google Maps (Kahuku Shrimp)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Giovannis+Shrimp+Truck+Kahuku"
+            },
+            {
+              "label": "Google Maps (Kahuku Superette)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Kahuku+Superette+Oahu"
+            }
+          ]
+        },
+        {
+          "id": "d4-s3",
+          "order": 3,
+          "time": "11:45 AM",
+          "category": "sight",
+          "title": "Kuilima Cove at Turtle Bay",
+          "neighborhood": "Kahuku · North Shore",
+          "lat": 21.7064,
+          "lng": -157.9977,
+          "photo": "explore/media/hawaii-days/d04-kuilima-cove.jpg",
+          "photoAlt": "Protected crescent-shaped turquoise bay sheltered by natural volcanic reef rock at Kuilima Cove on the North Shore",
+          "summary": "While famous North Shore surf breaks like Pipeline roar with autumn swells in October and November, Kuilima Cove sits tucked behind a natural volcanic reef barrier that calms the ocean into a crystal-clear wading pool. It's the North Shore's safest, most relaxing spot for a non-swimmer to wade waist-deep and watch colorful reef fish glide past.",
+          "bullets": [
+            "Free Public Beach Parking: Follow signs for 'Public Beach Access' at the resort entrance for complimentary daytime beach parking.",
+            "Non-Swimmer Sanctuary: Gentle sandy floor and calm protected water make this an easy, fun practice cove before Big Island's Kealakekua Bay.",
+            "Autumn Surf Safety: Never turn your back on open North Shore waves at Sunset Beach or Pipeline — admire big swells strictly from dry sand."
+          ],
+          "links": [
+            {
+              "label": "North Shore Beach Safety",
+              "url": "https://hawaiibeachsafety.com/oahu/north-shore"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Kuilima+Cove+Turtle+Bay+Oahu"
+            }
+          ]
+        },
+        {
+          "id": "d4-s4",
+          "order": 4,
+          "time": "1:00 PM",
+          "category": "sight",
+          "title": "Waimea Valley Botanical Walk",
+          "neighborhood": "Waimea · North Shore",
+          "lat": 21.6376,
+          "lng": -158.0545,
+          "photo": "explore/media/hawaii-days/d04-waimea-valley.jpg",
+          "photoAlt": "Shaded paved botanical pathway winding past vibrant tropical hibiscus, towering palms, and ancient Hawaiian stone sites in Waimea Valley",
+          "summary": "Turn inland just 15 minutes south to stroll through sacred Waimea Valley — a living cultural heritage park preserving over 5,000 documented tropical plant species and ancient Hawaiian archaeological sites along a flat, shaded, 0.75-mile paved pathway.",
+          "bullets": [
+            "Admission & Cutoff: $25 per adult, open Tuesday through Sunday (closed Mondays Sep–May). Always arrive well before 3:30 PM — the falls trail closes at 4:00 PM sharp!",
+            "Zero Hiking Stress: Fully paved, gentle walk under cool rainforest canopy (optional golf-cart shuttle available if you want to save steps).",
+            "Alternate Luau Swap Note: If you ever swap luaus from Day 2 Nutridge, family-run Toa Luau takes place right inside this valley on Mon/Tue/Wed/Fri."
+          ],
+          "links": [
+            {
+              "label": "Waimea Valley Official",
+              "url": "https://www.waimeavalley.net/"
+            },
+            {
+              "label": "Toa Luau Info (Alt Swap)",
+              "url": "https://www.toaluau.com/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Waimea+Valley+Haleiwa+Oahu"
+            }
+          ]
+        },
+        {
+          "id": "d4-s5",
+          "order": 5,
+          "time": "1:45 PM",
+          "category": "sight",
+          "title": "Waimea Falls (Lifeguarded Waterfall Pool)",
+          "neighborhood": "Waimea Valley · North Shore",
+          "lat": 21.6327,
+          "lng": -158.0468,
+          "photo": "explore/media/hawaii-days/d04-waimea-falls.jpg",
+          "photoAlt": "Forty-five-foot Waimea Falls cascading down mossy basalt cliff into a natural freshwater swimming pool",
+          "summary": "At the head of the botanical path, a 45-foot freshwater waterfall tumbles down mossy volcanic rock into a cool emerald basin. Changing cabanas, full-time lifeguards, and complimentary flotation life vests make taking a quick dip effortless — or simply snap photos from the lush rock terrace and stay completely dry.",
+          "bullets": [
+            "Life Vests Included: Free required life jackets let even cautious non-swimmers float calmly beneath the waterfall mist (or simply admire dry from the deck!).",
+            "Watch the Clock: Head back toward the valley exit by 2:30 PM so you cruise smoothly down H-2 freeway and return your Waikīkī car with plenty of buffer.",
+            "Dry Change: Pack a light microfiber towel if you decide to dip in."
+          ],
+          "links": [
+            {
+              "label": "Waimea Falls Swim Status",
+              "url": "https://www.waimeavalley.net/explore-the-valley"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Waimea+Falls+Oahu"
+            }
+          ]
+        },
+        {
+          "id": "d4-s6",
+          "order": 6,
+          "time": "5:00 PM",
+          "category": "sight",
+          "title": "Waikīkī Sunset Catamaran Sail (Kewalo Basin Dry Boarding)",
+          "neighborhood": "Kewalo Basin Harbor",
+          "lat": 21.2923,
+          "lng": -157.8586,
+          "photo": "explore/media/hawaii-days/d04-sunset-catamaran.jpg",
+          "photoAlt": "Sleek sailing catamaran gliding across golden Pacific waters off Waikīkī with Diamond Head silhouetted at sunset",
+          "summary": "Return your rental car cleanly by 3:30 PM (beating Waikīkī's 4:00 PM rental counter closings and saving a second overnight parking fee!), freshen up, and hop a 7-minute rideshare to Kewalo Basin Harbor. Unlike Waikīkī beach-launch boats that require barefoot knee-deep wading through breaking surf, Kewalo Basin catamarans offer 100% dry dock boarding straight onto the deck.",
+          "bullets": [
+            "Why Kewalo Basin Wins: Step cleanly from the harbor pier onto stable sailing catamarans (such as Sail Honu or Living Ocean Adventures) in regular evening attire — zero wet shorts or sandy shoes.",
+            "Car Return Rule: Waikīkī agency counters often close at 4:00 PM sharp; returning by 3:30 PM (or using 24/7 Hui Car Share) eliminates extra-day fees and keeps tomorrow's morning airport hop effortless.",
+            "Golden Skyline: Sip a cold drink while gliding past Diamond Head as Waikīkī's waterfront lights reflect across the calm evening swell."
+          ],
+          "links": [
+            {
+              "label": "Kewalo Basin Harbor",
+              "url": "https://www.kewalobasinharbor.com/"
+            },
+            {
+              "label": "Living Ocean Adventures",
+              "url": "https://www.livingoceanscuba.com/waikiki-sunset-sail/"
+            },
+            {
+              "label": "Google Maps (Kewalo Basin)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Kewalo+Basin+Harbor+Honolulu"
+            }
+          ]
+        },
+        {
+          "id": "d4-s7",
+          "order": 7,
+          "time": "7:30 PM",
+          "category": "food",
+          "title": "Katsumidori Sushi Tokyo (Prince Waikiki)",
+          "neighborhood": "Ala Wai Marina · West Waikīkī",
+          "lat": 21.2844,
+          "lng": -157.8427,
+          "photo": "explore/media/hawaii-days/d04-katsumidori-sushi.jpg",
+          "photoAlt": "Gleaming platter of generous Tokyo-style nigiri sushi featuring toro, salmon belly, and local Hawaiian ahi",
+          "summary": "Walk 10 minutes from Kewalo Basin straight into Prince Waikiki for your Oʻahu farewell feast at Katsumidori Sushi Tokyo — the beloved Tokyo value-king sushi house famous for thick, gleaming cuts of toro, uni, Hokkaido scallop, and fresh local fish at remarkably fair prices.",
+          "bullets": [
+            "Hidden Omakase Gem: Order à la carte nigiri plates or reserve their high-value $105 dinner omakase — generous Tokyo portions without $400+ hotel markups.",
+            "Walkable Finale: Easy harborfront walk straight from your sunset catamaran pier, followed by a quick stroll back to The Surfjack.",
+            "Edomae Omakase Option: Craving an intimate counter splurge instead? Book Sushi Murayama (~$250–$375/couple value Edomae omakase, closed Mondays) — Honolulu's best-value chef counter!"
+          ],
+          "links": [
+            {
+              "label": "Katsumidori Sushi Tokyo",
+              "url": "https://www.princewaikiki.com/dine/katsumidori-sushi-tokyo/"
+            },
+            {
+              "label": "Sushi Murayama (Omakase Opt)",
+              "url": "https://www.sushimurayama.com/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Katsumidori+Sushi+Tokyo+Prince+Waikiki"
+            }
+          ]
+        }
+      ],
+      "tips": [
+        "Set a 2:30 PM departure alarm at Waimea Valley so you smoothly hit the 3:30 PM Waikīkī rental car drop-off with zero stress.",
+        "Double-check tonight that all liquids in your carry-on bags comply with TSA's 3-1-1 rule (3.4 oz / 100 mL max) ahead of tomorrow's morning inter-island flight to Kona!",
+        "Book your Kewalo Basin sunset catamaran 2–3 weeks in advance for guaranteed Sunday seats."
+      ],
+      "flexNote": "Prefer an earlier, quieter final Oʻahu evening? Skip the catamaran, linger an extra hour in Haleʻiwa browsing local art shops, and enjoy Katsumidori Sushi at an early 5:30 PM seating."
+    },
+    {
+      "day": 5,
+      "dayLabel": "Day 5",
+      "date": "Mon, Oct 25",
+      "cityId": "kona-kohala",
+      "base": "Big Island · Keauhou Bay, Kailua-Kona",
+      "title": "Fly HNL → KOA, Da Poke Shack, Lava-Cliff Resort & Kona Izakaya",
+      "tagline": "Take a breezy 45-minute morning inter-island hop from Oʻahu to Hawaiʻi Island, pick up an enclosed-trunk sedan, catch Da Poke Shack before sellout, settle onto Keauhou Bay's lava cliffs, and toast Big Island over Kona craft beer and sashimi.",
+      "heroPhoto": "explore/media/hawaii-days/d05-kona-coast.jpg",
+      "heroAlt": "Sun-drenched volcanic black lava coastline meeting deep cobalt Pacific waters along the Kona coast of Hawaiʻi Island",
+      "stops": [
+        {
+          "id": "d5-s1",
+          "order": 1,
+          "time": "8:30 AM",
+          "category": "transit",
+          "title": "Morning Inter-Island Flight (HNL → KOA) & Enclosed-Trunk Sedan",
+          "neighborhood": "Honolulu (HNL) → Kona Airport (KOA)",
+          "lat": 19.7388,
+          "lng": -156.0456,
+          "photo": "explore/media/hawaii-days/d05-kona-coast.jpg",
+          "photoAlt": "Aerial view of the open-air Kona coastline with dark volcanic lava fields stretching toward shimmering blue ocean",
+          "summary": "Fly out of Honolulu on an 8:30–9:30 AM inter-island flight (Hawaiian or Southwest) and step straight off the airstairs into Kona's famous open-air thatched-roof terminal just 45 minutes later. Pick up your Big Island rental car — specifically choosing a standard enclosed-trunk sedan rather than a hatchback or SUV so luggage stays completely hidden out of sight on Day 10 in Hilo.",
+          "bullets": [
+            "Carry-On Only Advantage: Skipping checked bags saves both inter-island baggage fees and 30+ minutes at baggage claim, landing you at Da Poke Shack right before peak sellout!",
+            "Why an Enclosed-Trunk Sedan Matters: Popular Day 10 East-side trailheads like ʻAkaka Falls have known rental-car smash-and-grab risk — a locked trunk completely conceals bags.",
+            "Optional Pre-Flight HNL Treat: Have extra time near Honolulu Airport? Mitch's Fish Market & Sushi Bar sits just 5 minutes from HNL (check opening hours)."
+          ],
+          "links": [
+            {
+              "label": "Kona Airport (KOA) Info",
+              "url": "https://airports.hawaii.gov/koa/"
+            },
+            {
+              "label": "Hawaiian Airlines Inter-Island",
+              "url": "https://www.hawaiianairlines.com/"
+            },
+            {
+              "label": "Google Maps (KOA Airport)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Ellison+Onizuka+Kona+International+Airport"
+            }
+          ]
+        },
+        {
+          "id": "d5-s2",
+          "order": 2,
+          "time": "11:30 AM",
+          "category": "food",
+          "title": "Da Poke Shack",
+          "neighborhood": "Aliʻi Drive · Kailua-Kona",
+          "lat": 19.613,
+          "lng": -155.9803,
+          "photo": "explore/media/hawaii-days/d05-kona-poke.jpg",
+          "photoAlt": "Freshly prepared Big Island ahi tuna poke plate with seaweed salad, macadamia accents, and warm rice at Da Poke Shack",
+          "summary": "Drive straight south along Aliʻi Drive from the airport to the Big Island's reigning poke legend. Tucked beside a waterfront condo complex, Da Poke Shack serves pristine, locally caught Kona ahi tossed in signature creations like Shack Special, Dynamite, and Wet Hawaiian with standout homemade sides.",
+          "bullets": [
+            "Monday Schedule Win: Open Monday through Friday ONLY (closed Saturday & Sunday) — our Thursday trip start lands you in Kona on Monday so you never miss it!",
+            "Beat the Sellout: Popular poke flavors routinely sell out between 12:30 PM and 1:30 PM — arriving around 11:30 AM straight from KOA guarantees full selection.",
+            "Side Dishes Shine: Pair your two-choice poke plate with Korean Taegu (sweet-spicy dried cod) or creamy Pele's Kiss avocado-ahi salad."
+          ],
+          "links": [
+            {
+              "label": "Da Poke Shack Official",
+              "url": "https://dapokeshack.com/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Da+Poke+Shack+Kailua+Kona"
+            }
+          ]
+        },
+        {
+          "id": "d5-s3",
+          "order": 3,
+          "time": "2:00 PM",
+          "category": "hotel",
+          "title": "Outrigger Kona Resort & Spa at Keauhou Bay",
+          "neighborhood": "Keauhou Bay · South Kona",
+          "lat": 19.5612,
+          "lng": -155.9675,
+          "photo": "explore/media/hawaii-days/d05-keauhou-bay.jpg",
+          "photoAlt": "Oceanfront lava-rock cliffs and palm-fringed pool terrace overlooking calm blue Keauhou Bay at Outrigger Kona Resort",
+          "summary": "Check into your 4-night Big Island home base dramatically perched atop dark volcanic cliffs directly above the world-famous Keauhou manta ray feeding grounds. You are just a 3-minute drive from tomorrow's Fair Wind II catamaran pier and Anelakai night manta canoe launch — zero long commutes.",
+          "bullets": [
+            "2026–2027 Resort Update: Note that the old cliffside restaurant 'Rays on the Bay' is permanently closed and redeveloping into Duke's Kona — however, the glowing coastal manta floodlights and public cliff viewing rail remain active every night!",
+            "Bonus Dry-Land Manta Preview: Stroll down to the illuminated shoreline rail after dusk tonight to spot graceful 12-foot mantas swooping beneath the ocean surface from dry land.",
+            "Pool & Sunset Deck: Unwind by the multi-level oceanfront pool with a refreshing afternoon swim before heading back into town."
+          ],
+          "links": [
+            {
+              "label": "Outrigger Kona Official",
+              "url": "https://www.outrigger.com/hawaii/hawaii-island/outrigger-kona-resort-and-spa"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Outrigger+Kona+Resort+and+Spa+Keauhou"
+            }
+          ]
+        },
+        {
+          "id": "d5-s4",
+          "order": 4,
+          "time": "4:30 PM",
+          "category": "nightlife",
+          "title": "Kona Brewing Pub",
+          "neighborhood": "Kailua-Kona",
+          "lat": 19.6421,
+          "lng": -155.9969,
+          "photo": "explore/media/hawaii-days/d05-kona-brewing.jpg",
+          "photoAlt": "Tropical open-air Kona Brewing beer garden surrounded by lush greenery and craft beer tasting flights",
+          "summary": "Kick off your first Kona afternoon beneath shady banyan trees and tiki torches at the original Kona Brewing Pub. While Longboard Lager and Big Wave are sold nationwide, the brewery pub pours exclusive small-batch island creations like Lilikoʻi Wheat, Koko Brown, and fresh-hopped IPAs you can only taste on Hawaiʻi Island.",
+          "bullets": [
+            "Best Tasting Strategy: Order a 4-pour sampler flight of brewery-only drafts alongside a light appetizer before tonight's izakaya dinner.",
+            "Relaxed Open-Air Garden: Tropical landscaping and breezy lanai tables make it one of Kona's happiest golden-hour hangouts.",
+            "Nearby Alternative: Also check out Ola Brew Co. just 2 minutes away on Pawai Place for 100% locally owned Hawaiian hard ciders and craft beers."
+          ],
+          "links": [
+            {
+              "label": "Kona Brewing Pub Official",
+              "url": "https://www.konabrewingpubs.com/kona-pub/"
+            },
+            {
+              "label": "Ola Brew Co. (Nearby Alt)",
+              "url": "https://www.olabrewco.com/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Kona+Brewing+Co+Kailua+Kona"
+            }
+          ]
+        },
+        {
+          "id": "d5-s5",
+          "order": 5,
+          "time": "6:45 PM",
+          "category": "food",
+          "title": "Izakaya Shiono",
+          "neighborhood": "Kailua-Kona",
+          "lat": 19.6442,
+          "lng": -155.9939,
+          "photo": "explore/media/hawaii-days/d05-izakaya-sashimi.jpg",
+          "photoAlt": "Pristine Japanese izakaya spread of glistening Kona ahi sashimi, charcoal-grilled skewers, and chilled sake",
+          "summary": "Cap your travel day at Kona's most beloved authentic Japanese izakaya — a lively, lantern-warm neighborhood gem serving sparkling-fresh local Kona sashimi, crisp karaage fried chicken, savory grilled skewers, and house-made udon.",
+          "bullets": [
+            "Monday-Open Win: Open Monday through Saturday (closed Sundays) — reserve a dinner table 2–3 weeks ahead since locals pack it nightly.",
+            "Must-Order Plates: Share the local Ahi & Kampachi Sashimi platter, pork belly skewers, garlic edamame, and agedashi tofu.",
+            "Easy Return: Just a 15-minute scenic cruise back down Aliʻi Drive to Outrigger Kona for a good night's sleep ahead of tomorrow's morning catamaran."
+          ],
+          "links": [
+            {
+              "label": "Izakaya Shiono Info",
+              "url": "https://www.shionokona.com/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Izakaya+Shiono+Kailua+Kona"
+            }
+          ]
+        }
+      ],
+      "tips": [
+        "Pick up a bottle of Big Island-compliant mineral-only sunscreen (zinc oxide / titanium dioxide only — chemical sunscreens are banned by Hawaiʻi County Ordinance 2022-081) and water/snacks at Kona Costco or Target near KOA.",
+        "Book your HNL → KOA flight between 8:30 AM and 9:30 AM so you reach Da Poke Shack comfortably before 12:30 PM sellout.",
+        "Confirm your Fair Wind II morning check-in time (8:15 AM at Keauhou Bay Pier) before turning in tonight."
+      ],
+      "flexNote": "Feeling tired after the flight? Pick up Da Poke Shack + Kona Brewing takeaway, enjoy sunset from your Keauhou lanai, and stroll down to watch the glowing manta rays from the resort cliff rail!"
+    },
+    {
+      "day": 6,
+      "dayLabel": "Day 6",
+      "date": "Tue, Oct 26",
+      "cityId": "kona-kohala",
+      "base": "Big Island · Keauhou Bay, Kailua-Kona",
+      "title": "Fair Wind II Reef Catamaran & Anelakai Night Manta Canoe",
+      "tagline": "Experience the Big Island's two greatest ocean magic days — both thoughtfully built so a non-swimmer sees every glowing coral reef and barrel-rolling manta ray completely comfortably, with zero open-ocean stress.",
+      "heroPhoto": "explore/media/hawaii-days/d06-kealakekua-bay.jpg",
+      "heroAlt": "Crystal-clear turquoise marine sanctuary waters of Kealakekua Bay framed by towering volcanic sea cliffs and lush green slopes",
+      "stops": [
+        {
+          "id": "d6-s1",
+          "order": 1,
+          "time": "8:15 AM",
+          "category": "sight",
+          "title": "Fair Wind II 60-ft Catamaran (Keauhou Bay)",
+          "neighborhood": "Keauhou Bay Pier",
+          "lat": 19.5618,
+          "lng": -155.9628,
+          "photo": "explore/media/hawaii-days/d06-kealakekua-bay.jpg",
+          "photoAlt": "Spacious stable 60-foot sailing catamaran anchored inside calm turquoise Kealakekua Bay",
+          "summary": "Drive just 3 minutes from Outrigger Kona to Keauhou Bay Pier to board the Fair Wind II — a remarkably spacious, ultra-stable 60-foot double-deck catamaran. Booking the MORNING departure is essential: Kona's ocean is glass-smooth before noon, minimizing motion sickness and maximizing underwater clarity.",
+          "bullets": [
+            "Morning Sail Only Rule: Afternoon trade winds kick up choppy swells; the 8:30 AM morning voyage delivers glassy water and the best wildlife sightings.",
+            "Built for Non-Swimmers: Features a huge shaded main cabin, freshwater showers, a 15-foot waterslide, wide ocean-entry stairs, and attentive in-water lifeguards.",
+            "Fresh Island Lunch Included: Breakfast pastries on the cruise out plus hot grilled burgers, teriyaki chicken, and tropical fruit onboard after snorkeling."
+          ],
+          "links": [
+            {
+              "label": "Fair Wind Cruises Official",
+              "url": "https://www.fair-wind.com/"
+            },
+            {
+              "label": "Book Morning Sail",
+              "url": "https://www.fair-wind.com/tours/morning-kealakekua-bay-snorkel/"
+            },
+            {
+              "label": "Google Maps (Keauhou Pier)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Keauhou+Bay+Pier+Kailua+Kona"
+            }
+          ]
+        },
+        {
+          "id": "d6-s2",
+          "order": 2,
+          "time": "9:30 AM",
+          "category": "sight",
+          "title": "Kealakekua Bay & Captain Cook Reef Sanctuary",
+          "neighborhood": "Kealakekua Bay · South Kona",
+          "lat": 19.4811,
+          "lng": -155.9325,
+          "photo": "explore/media/hawaii-days/d06-catamaran-reef.jpg",
+          "photoAlt": "Vibrant yellow tangs and tropical coral gardens shimmering beneath crystal-clear blue sanctuary water in Kealakekua Bay",
+          "summary": "Drop anchor in Hawaiʻi's most pristine marine life conservation district beneath the white Captain Cook Monument. With 100-foot visibility, vibrant yellow tangs, parrotfish, and occasional wild spinner dolphins glide right beneath the boat — and Fair Wind's optical glass-bottom view boards let a non-swimmer gaze straight down at the reef without ever submerging their face!",
+          "bullets": [
+            "Optical View-Window Boards: Complimentary floating boogie boards with clear viewing windows (plus flotation noodles and vests) let non-swimmers see 100% of the coral reef effortlessly.",
+            "Safety Note: Full-face snorkel masks are banned on Kona boats for CO2 safety — use the clean traditional masks or optical view boards provided onboard.",
+            "Afternoon Resort Rest: Dock back at Keauhou Bay by 1:00 PM — plenty of time for a relaxing resort nap and a refreshing stop at Ululani's Hawaiian Shave Ice in Kona!"
+          ],
+          "links": [
+            {
+              "label": "Kealakekua Bay State Park",
+              "url": "https://dlnr.hawaii.gov/dsp/parks/hawaii/kealakekua-bay-state-historical-park/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Kealakekua+Bay+Captain+Cook+Monument"
+            }
+          ]
+        },
+        {
+          "id": "d6-s3",
+          "order": 3,
+          "time": "4:00 PM",
+          "category": "food",
+          "title": "Umekes Fish Market Bar & Grill (4:00 PM Sharp)",
+          "neighborhood": "Pawai Place · Kailua-Kona",
+          "lat": 19.6458,
+          "lng": -155.9922,
+          "photo": "explore/media/hawaii-days/d06-umekes-grill.jpg",
+          "photoAlt": "Crispy wonton poke nachos, seared fresh Kona catch, and tropical cocktails at Umekes Fish Market Bar and Grill",
+          "summary": "After your afternoon rest, arrive right at 4:00 PM sharp for an unhurried early dinner at Kona's most vibrant modern Hawaiian fish house. Eating right at opening guarantees quick seating, hot crispy poke nachos, and fresh island fish tacos — getting you back to Keauhou Pier calmly before your 5:45 PM manta canoe check-in.",
+          "bullets": [
+            "Timing Precision: Arrive at 4:00 PM sharp (not 4:45 PM!) so you finish comfortably by 5:10 PM for the 15-minute drive south to Keauhou Bay.",
+            "Must-Order Favorites: Famous Poke Nachos (wonton chips, ahi poke, avocado, unagi glaze), Beer-Battered Fresh Catch Tacos, and kalua pork sliders.",
+            "Keep Dinner Light-to-Moderate: Save heavy meals for tomorrow — feeling comfortably fueled makes evening paddling on the bay pure bliss."
+          ],
+          "links": [
+            {
+              "label": "Umekes Official Site",
+              "url": "https://www.umekesfishmarketbarandgrill.com/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Umekes+Fish+Market+Bar+and+Grill+Kailua+Kona"
+            }
+          ]
+        },
+        {
+          "id": "d6-s4",
+          "order": 4,
+          "time": "5:45 PM",
+          "category": "sight",
+          "title": "Anelakai Adventures Double-Hull Outrigger Canoe",
+          "neighborhood": "Keauhou Bay Pier",
+          "lat": 19.5619,
+          "lng": -155.9626,
+          "photo": "explore/media/hawaii-days/d06-manta-canoe.jpg",
+          "photoAlt": "Traditional Hawaiian double-hull wooden outrigger canoe gliding across calm dusk waters of Keauhou Bay",
+          "summary": "Meet your guides right back at Keauhou Bay Pier (3 minutes from your resort!) to board a traditional Hawaiian double-hull outrigger canoe — our locked-in #1 night manta ray pick for a couple with a non-swimmer. Because Keauhou's manta feeding site sits just 5 minutes from the pier (avoiding the bumpy 25-minute dark boat ride from Honokōhau Harbor), it feels peaceful, intimate, and whisper-quiet.",
+          "bullets": [
+            "Why Anelakai Crushes High-Deck Boats: On tall motorboats, dry riders sit 6+ feet above choppy water with glare; on Anelakai's low double-hull canoe (~$360–$380 total for 2), the non-swimmer sits comfortably dry literally 12 inches above the glowing ocean surface for 10× clearer viewing!",
+            "Zero Motor Fumes or Roar: Quiet paddle out under twilight skies with small-group Native Hawaiian hospitality.",
+            "Budget Alternate Option: Prefer a larger boat with a discounted ride-along seat? Sea Paradise (Hoku Nui) departs the same Keauhou pier with a verified $65 + tax dry observer ticket (~$220–$255 total for 2)."
+          ],
+          "links": [
+            {
+              "label": "Anelakai Adventures Official",
+              "url": "https://www.anelakaiadventures.com/"
+            },
+            {
+              "label": "Sea Paradise (Budget Alt)",
+              "url": "https://www.seaparadise.com/"
+            },
+            {
+              "label": "Google Maps (Keauhou Pier)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Anelakai+Adventures+Keauhou+Bay"
+            }
+          ]
+        },
+        {
+          "id": "d6-s5",
+          "order": 5,
+          "time": "6:30 PM",
+          "category": "sight",
+          "title": "Glowing Night Manta Ray Ballet",
+          "neighborhood": "Manta Village · Keauhou Bay",
+          "lat": 19.56,
+          "lng": -155.969,
+          "photo": "explore/media/hawaii-days/d06-manta-ray-night.jpg",
+          "photoAlt": "Giant graceful Hawaiian manta rays swooping and barrel-rolling beneath glowing underwater plankton lights at night",
+          "summary": "The moment you will talk about for the rest of your lives: bright underwater lights strapped beneath the double-hull canoe attract clouds of microscopic plankton, summoning gentle, toothless 12-to-16-foot Pacific manta rays to perform hypnotic underwater barrel-rolls inches below your eyes. One partner floats right beside the glowing hull while the other watches effortlessly dry from the canoe seat right above!",
+          "bullets": [
+            "100% Harmless Giants: Manta rays have NO stingers, NO barbs, and NO teeth — they are pure filter-feeding ocean ballerinas (strictly look, never touch!).",
+            "Dry-Seat Magic: Expect minor ocean splash on the paddle out, so wear quick-dry shorts and bring a dry resort towel + warm fleece for the 3-minute drive back to Outrigger Kona.",
+            "Book 60 Days Ahead: Anelakai's small-group double-hull canoes sell out weeks in advance during October–November."
+          ],
+          "links": [
+            {
+              "label": "Book Anelakai Manta Canoe",
+              "url": "https://www.anelakaiadventures.com/manta-ray-snorkel"
+            },
+            {
+              "label": "Manta Pacific Research Info",
+              "url": "https://www.mantapacific.org/"
+            },
+            {
+              "label": "Google Maps (Manta Village)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Keauhou+Manta+Ray+Viewing+Kailua+Kona"
+            }
+          ]
+        }
+      ],
+      "tips": [
+        "Bring two swimsuits or quick-dry gear today so you have fresh, dry clothes between the morning Fair Wind II sail and evening Anelakai canoe.",
+        "Only use mineral zinc oxide or titanium dioxide sunscreen — Fair Wind crews check sunscreens to protect Kealakekua Bay's pristine corals.",
+        "Keep a warm hoodie and two hotel towels waiting in your car trunk at Keauhou Bay Pier for right after the night manta tour."
+      ],
+      "flexNote": "Want an afternoon sweet stop between Fair Wind II and Umekes? Drive 10 minutes into Kona town for Ululani's Hawaiian Shave Ice or browse local woodcraft shops along Aliʻi Drive."
+    },
+    {
+      "day": 7,
+      "dayLabel": "Day 7",
+      "date": "Wed, Oct 27",
+      "cityId": "kona-kohala",
+      "base": "Big Island · Keauhou Bay, Kailua-Kona",
+      "title": "100% Kona Coffee, Waist-Deep Sea Turtles & Mauna Kea Summit Stars",
+      "tagline": "Sip true single-estate Kona coffee before upland clouds roll in, wade beside green sea turtles in lifeguarded Kahaluʻu Bay, then ascend 13,796 feet in a guided 4×4 van for a cloud-sea summit sunset and deep-space telescope stargazing.",
+      "heroPhoto": "explore/media/hawaii-days/d07-mauna-kea-sunset.jpg",
+      "heroAlt": "Fiery orange and magenta sunset glowing above a vast sea of clouds from the 13,796-foot volcanic summit of Mauna Kea",
+      "stops": [
+        {
+          "id": "d7-s1",
+          "order": 1,
+          "time": "9:00 AM",
+          "category": "food",
+          "title": "Greenwell Farms or Heavenly Hawaiian (100% Kona Coffee)",
+          "neighborhood": "Kealakekua · Kona Coffee Belt",
+          "lat": 19.5123,
+          "lng": -155.9181,
+          "photo": "explore/media/hawaii-days/d07-kona-coffee-farm.jpg",
+          "photoAlt": "Lush green Kona coffee trees laden with glossy red coffee cherries cascading down sunny volcanic upland slopes",
+          "summary": "Head 15 minutes up into Kona's famous volcanic coffee belt in the clear morning air before afternoon upland clouds settle over the slopes. Take a complimentary walking tour and tasting at historic Greenwell Farms (operating since 1850) or enjoy panoramic ocean-deck tastings at Heavenly Hawaiian.",
+          "bullets": [
+            "Morning Weather Rule: Kona's upland slopes are crisp, sunny, and ocean-clear every morning, then turn misty by 1:00 PM — always tour coffee farms in the AM!",
+            "100% Single-Estate Quality: Look specifically for '100% Kona Coffee' bags (Hawaiʻi's HB 2298 raises blend minimums from 10% to 51% starting July 1, 2027, making true single-estate farm bags even more special).",
+            "Carry-On & USDA Safe: Commercially sealed roasted coffee beans pass both TSA carry-on rules and Hawaiʻi USDA Agricultural departure inspections effortlessly!"
+          ],
+          "links": [
+            {
+              "label": "Greenwell Farms Official",
+              "url": "https://www.greenwellfarms.com/"
+            },
+            {
+              "label": "Heavenly Hawaiian Coffee",
+              "url": "https://www.heavenlyhawaiian.com/"
+            },
+            {
+              "label": "Google Maps (Greenwell)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Greenwell+Farms+Kealakekua+HI"
+            }
+          ]
+        },
+        {
+          "id": "d7-s2",
+          "order": 2,
+          "time": "11:15 AM",
+          "category": "sight",
+          "title": "Kahaluʻu Beach Park (Waist-Deep Sea Turtles)",
+          "neighborhood": "Kahaluʻu · South Kona",
+          "lat": 19.5797,
+          "lng": -155.9665,
+          "photo": "explore/media/hawaii-days/d07-kahaluu-turtle.jpg",
+          "photoAlt": "Hawaiian green sea turtle gliding gracefully through clear shallow turquoise reef waters at Kahaluʻu Beach Park",
+          "summary": "Just 5 minutes from Outrigger Kona lies the Big Island's easiest, most rewarding turtle-spotting cove. Sheltered by an ancient Hawaiian rock breakwater and staffed by daily county lifeguards, Kahaluʻu's waist-deep water lets both adults watch Hawaiian green sea turtles (honu) and schools of rainbow reef fish just yards from shore.",
+          "bullets": [
+            "Reef Shoes Mandatory: The entry floor is rocky volcanic coral — pack lightweight neoprene water/reef shoes so wading feels comfortable and protects fragile coral.",
+            "Strict Mineral Sunscreen Law: Big Island Ordinance 2022-081 bans all non-mineral sunscreens; bring zinc oxide / titanium dioxide only (and never stand on living coral or approach turtles closer than 10 feet).",
+            "Lunch & Rest: Head back to Outrigger Kona by 1:00 PM to shower, grab a light lunch, and put on long pants & sneakers for tonight's high-altitude mountain adventure!"
+          ],
+          "links": [
+            {
+              "label": "Kahaluʻu Bay Education Center",
+              "url": "https://kohalacenter.org/kbec"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Kahaluu+Beach+Park+Kailua+Kona"
+            }
+          ]
+        },
+        {
+          "id": "d7-s3",
+          "order": 3,
+          "time": "2:30 PM",
+          "category": "transit",
+          "title": "Guided 4×4 Ascent to Mauna Kea Summit (13,796 ft)",
+          "neighborhood": "Mauna Kea Access Road",
+          "lat": 19.8207,
+          "lng": -155.4681,
+          "photo": "explore/media/hawaii-days/d07-mauna-kea-summit.jpg",
+          "photoAlt": "White astronomical observatory domes standing atop red cinder cones high above the clouds on Mauna Kea summit",
+          "summary": "Board a custom 4×4 mountain expedition van with Hawaii Forest & Trail or Mauna Kea Summit Adventures (~$330/person direct + 4.712% Hawaiʻi General Excise Tax ≈ $691 for 2 all-in) to climb from tropical beaches all the way up to 13,796 feet — Reddit's unanimous #1 dry Big Island experience. Placing Mauna Kea on a dedicated Kona evening solves both carry-on cold-gear packing and late-night flight timing!",
+          "bullets": [
+            "Why Guided Wins for Carry-On Travelers: Summit temperatures plunge into the 30s°F — your operator supplies heavy arctic hooded parkas, warm gloves, hot cocoa, and a warm dinner so you never pack winter coats in carry-on bags!",
+            "4×4 & Altitude Safety: Rental sedan contracts forbid driving past the 9,200-ft Visitor Station; trained guides stop for altitude acclimation and handle the steep unpaved grade down in the dark.",
+            "Free $0 DIY Backup Option: Prefer zero tour spend? Drive your sedan up Saddle Road to the free 9,200-ft Visitor Information Station (VIS) with compact packable puffer jackets for gorgeous sunset and stars — zero 4×4 needed!"
+          ],
+          "links": [
+            {
+              "label": "Hawaii Forest & Trail",
+              "url": "https://hawaii-forest.com/tours/maunakea-summit-and-stars/"
+            },
+            {
+              "label": "Mauna Kea Summit Adventures",
+              "url": "https://www.maunakea.com/"
+            },
+            {
+              "label": "Mauna Kea VIS (Free $0 DIY)",
+              "url": "https://hilo.hawaii.edu/maunakea/visitor-information/"
+            }
+          ]
+        },
+        {
+          "id": "d7-s4",
+          "order": 4,
+          "time": "5:45 PM",
+          "category": "sight",
+          "title": "Above-the-Clouds Mauna Kea Summit Sunset",
+          "neighborhood": "Mauna Kea Summit · 13,796 ft",
+          "lat": 19.8225,
+          "lng": -155.4695,
+          "photo": "explore/media/hawaii-days/d07-mauna-kea-sunset.jpg",
+          "photoAlt": "Brilliant golden sunset glowing over a blanket of white clouds surrounding Mauna Kea's towering summit ridge",
+          "summary": "Step out above 40% of Earth's atmosphere among the world's largest astronomical observatories (including the twin Keck domes) as sunset transforms an endless ocean of clouds below into glowing lava-orange, rose, and deep violet. Few places on Earth let you swim with tropical turtles at noon and stand above the clouds in an arctic parka before dinner.",
+          "bullets": [
+            "Health & Safety Check: Never scuba dive within 24 hours of ascending Mauna Kea (regular snorkeling like yesterday's Fair Wind II is completely safe!).",
+            "Sip Water Steadily: Hydrate well all morning and walk slowly at the summit — oxygen levels are noticeably thinner at nearly 14,000 feet.",
+            "Dress Smart Underneath: Wear long jeans/leggings, warm socks, and closed-toe sneakers under your guide's provided arctic parka."
+          ],
+          "links": [
+            {
+              "label": "Mauna Kea Live Weather & Cams",
+              "url": "http://mkwc.ifa.hawaii.edu/current/cams/"
+            },
+            {
+              "label": "Google Maps (Summit)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Mauna+Kea+Summit+Hawaii"
+            }
+          ]
+        },
+        {
+          "id": "d7-s5",
+          "order": 5,
+          "time": "7:15 PM",
+          "category": "sight",
+          "title": "Deep-Space 11-Inch Telescope Stargazing",
+          "neighborhood": "Mauna Kea Lower Slopes · ~9,200 ft",
+          "lat": 19.7604,
+          "lng": -155.4561,
+          "photo": "explore/media/hawaii-days/d07-mauna-kea-stars.jpg",
+          "photoAlt": "Dense glowing ribbon of the Milky Way arching across razor-sharp pitch-black skies above Mauna Kea",
+          "summary": "After sunset, descend back into oxygen-rich air around 9,000 feet — where your eyes gain dramatically sharper night vision — as your guide sets up a computer-tracked 11-inch Celestron telescope. Sip hot chocolate while viewing Saturn's rings, Jupiter's moons, star clusters, and the glowing arch of the Milky Way overhead.",
+          "bullets": [
+            "Crystal-Clear Dark Skies: Big Island lighting ordinances keep the night sky virtually free of light pollution — far clearer than mainland skies.",
+            "Stress-Free Return: Relax in the van while your guide drives you safely back to your Kona pickup spot around 9:30–10:00 PM.",
+            "Moon-Phase Bonus: Late October 2027 (around Oct 27–30) brings waning crescent-to-new-moon skies — ideal peak darkness for stargazing!"
+          ],
+          "links": [
+            {
+              "label": "Mauna Kea Stargazing Info",
+              "url": "https://hilo.hawaii.edu/maunakea/visitor-information/stargazing"
+            },
+            {
+              "label": "Google Maps (VIS 9,200 ft)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Mauna+Kea+Visitor+Information+Station"
+            }
+          ]
+        }
+      ],
+      "tips": [
+        "Book Hawaii Forest & Trail or Mauna Kea Summit Adventures direct on their official website 45–60 days ahead (saves third-party booking markups).",
+        "No scuba diving within 24 hours prior to ascending Mauna Kea; yesterday's snorkeling and today's shallow wading are 100% safe.",
+        "Wear long pants, warm socks, and closed-toe shoes for the tour — your operator supplies arctic parkas and gloves."
+      ],
+      "flexNote": "Prefer the Free $0 DIY option? Pack compact packable down jackets, grab poke bowls in Kona at 3:30 PM, drive Saddle Road up to the free 9,200-ft Visitor Information Station by 5:15 PM for sunset + stars, and cruise cleanly back to Kona by 8:45 PM!"
+    },
+    {
+      "day": 8,
+      "dayLabel": "Day 8",
+      "date": "Thu, Oct 28",
+      "cityId": "kona-kohala",
+      "base": "Big Island · Keauhou Bay, Kailua-Kona",
+      "title": "Hāpuna White Sand, Royal Heiau, Waimea & Merriman's 1988 Flagship",
+      "tagline": "Sleep in after stargazing, soak up the sun on Kohala's finest powdery white-sand beach (zero parking lockouts!), walk King Kamehameha's ancient seaside temple, explore cool cowboy upcountry, and feast at Merriman's legendary 1988 flagship.",
+      "heroPhoto": "explore/media/hawaii-days/d08-hapuna-beach.jpg",
+      "heroAlt": "Wide half-mile crescent of golden-white sand and dazzling turquoise surf curving along Hāpuna Beach on the Kohala Coast",
+      "stops": [
+        {
+          "id": "d8-s1",
+          "order": 1,
+          "time": "10:00 AM",
+          "category": "sight",
+          "title": "Hāpuna Beach State Recreation Area",
+          "neighborhood": "Kohala Coast",
+          "lat": 19.9927,
+          "lng": -155.8245,
+          "photo": "explore/media/hawaii-days/d08-hapuna-beach.jpg",
+          "photoAlt": "Sun-drenched white sands, palm-shaded grassy terraces, and crystal blue waters at Hāpuna Beach State Recreation Area",
+          "summary": "Sleep in after last night's stargazing and cruise 50 minutes north through black-lava desert landscapes to Kohala's crown jewel: a gleaming half-mile crescent of powdery white sand consistently ranked among America's finest beaches. Best of all, its large state-park lot welcomes relaxed 10:00 AM arrivals — completely dodging neighboring Mauna Kea Beach's 8:30 AM public-pass lockout!",
+          "bullets": [
+            "Non-Resident Fee (Card-Only): $20 total for 2 adults ($10 vehicle + $5/person) payable via automated kiosk — abundant parking, clean restrooms, showers, and lifeguards.",
+            "Non-Swimmer Comfort: Stick to the calmer left/center shallows when surf is mellow, or lounge beneath shady trees with a beach chair and ocean breeze.",
+            "Sun Protection: Bring a beach umbrella or rent shade right on the sand — Kohala is the sunniest, driest coastline on the entire island."
+          ],
+          "links": [
+            {
+              "label": "Hāpuna Beach State Park",
+              "url": "https://dlnr.hawaii.gov/dsp/parks/hawaii/hapuna-beach-state-recreation-area/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Hapuna+Beach+State+Recreation+Area+Hawaii"
+            }
+          ]
+        },
+        {
+          "id": "d8-s2",
+          "order": 2,
+          "time": "1:15 PM",
+          "category": "sight",
+          "title": "Puʻukoholā Heiau National Historic Site",
+          "neighborhood": "Kawaihae · Kohala Coast",
+          "lat": 20.027,
+          "lng": -155.8205,
+          "photo": "explore/media/hawaii-days/d08-puukohola-heiau.jpg",
+          "photoAlt": "Monumental hand-stacked dark volcanic rock temple walls of Puʻukoholā Heiau rising above sparkling turquoise Kawaihae Bay",
+          "summary": "Drive just 7 minutes north to stand before one of the last monumental temples built in ancient Hawaiʻi. Constructed entirely by hand without mortar in 1791 by thousands of warriors forming a 20-mile human chain for King Kamehameha I, this sacred hilltop stone fortress marks the birthplace of the unified Hawaiian Kingdom.",
+          "bullets": [
+            "Free National Park Site: $0 admission, excellent air-conditioned visitor center exhibits, and an easy 0.5-mile paved loop overlooking the bay.",
+            "Wildlife Watch: Peer down into Pelekane Bay below the bluff — blacktip reef sharks and green sea turtles often cruise the turquoise shallows.",
+            "Kawaihae Bite: Grab a quick tropical smoothie or fresh fish taco down in tiny Kawaihae Harbor right next door if you want a midday snack."
+          ],
+          "links": [
+            {
+              "label": "NPS Puʻukoholā Heiau",
+              "url": "https://www.nps.gov/puhe/index.htm"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Puukohola+Heiau+National+Historic+Site"
+            }
+          ]
+        },
+        {
+          "id": "d8-s3",
+          "order": 3,
+          "time": "2:45 PM",
+          "category": "sight",
+          "title": "Upcountry Waimea (Kamuela) Cowboy Town",
+          "neighborhood": "Waimea · 2,670 ft Elevation",
+          "lat": 20.0234,
+          "lng": -155.6728,
+          "photo": "explore/media/hawaii-days/d08-waimea-upcountry.jpg",
+          "photoAlt": "Rolling misty emerald green cattle pastures and cypress trees of upcountry Waimea ranchland beneath Kohala hills",
+          "summary": "Climb 20 minutes inland from arid lava beaches into an unexpected emerald Switzerland of rolling green pastures, white ranch fences, and crisp mountain air. Home to Hawaiʻi's historic paniolo (Hawaiian cowboy) heritage and Parker Ranch, Waimea feels delightfully worlds away from coastal resort strips.",
+          "bullets": [
+            "Afternoon Stroll: Warm up with a macadamia nut latte at Waimea Coffee Company, browse local koa-wood galleries, and explore historic Parker Ranch Center.",
+            "Skip Waipiʻo Valley Road: Note that the steep Waipiʻo Valley access road remains closed to general tourist vehicles — enjoying relaxed Waimea and Hāpuna instead saves 90 minutes of wasted driving.",
+            "Pack a Light Sweater: At 2,670 feet elevation, Waimea drops into the pleasant low-60s°F by early evening!"
+          ],
+          "links": [
+            {
+              "label": "Waimea Town & Paniolo Info",
+              "url": "https://www.gohawaii.com/islands/hawaii-island/regions/hamakua-coast/waimea"
+            },
+            {
+              "label": "Parker Ranch Historic Homes",
+              "url": "https://parkerranch.com/"
+            },
+            {
+              "label": "Google Maps (Waimea)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Waimea+Kamuela+Hawaii"
+            }
+          ]
+        },
+        {
+          "id": "d8-s4",
+          "order": 4,
+          "time": "5:00 PM",
+          "category": "food",
+          "title": "Merriman's Waimea (1988 Flagship · 5:00 PM Seating)",
+          "neighborhood": "Opelo Plaza · Waimea",
+          "lat": 20.0217,
+          "lng": -155.6761,
+          "photo": "explore/media/hawaii-days/d08-merrimans-waimea.jpg",
+          "photoAlt": "Refined Hawaii Regional Cuisine dish of seared local macadamia-crusted fish and farm-fresh vegetables at Merriman's Waimea",
+          "summary": "Celebrate your final Kona-side evening at the historic restaurant that launched Hawaii Regional Cuisine in 1988. Chef Peter Merriman sources 90%+ of every plate from neighboring Big Island farms, ranches, and day-boat fishermen — think wok-charred local ahi, macadamia-crusted monchong, Kahua Ranch lamb, and famous lilikoi-foam Mai Tais.",
+          "bullets": [
+            "60-Day Booking Rule: Reservations drop exactly 60 days ahead at 12:00 AM HST on OpenTable (note a standard 4% kitchen-team food surcharge on the check).",
+            "Smart 5:00 PM Flip Strategy: Dining at 5:00 PM FIRST avoids Merriman's strict 8:30 PM close AND leaves you free for an optional 7:30 PM sunset/dark-sky cocktail reservation at Copper Bar inside Mauna Kea Beach Hotel (valet + dining res required for evening Manta Point cliff access!).",
+            "Relaxed Drive Home: Prefer heading straight back? Enjoy a gentle 55-minute evening cruise down Queen Kaʻahumanu Highway back to Outrigger Kona."
+          ],
+          "links": [
+            {
+              "label": "Merriman's Waimea Official",
+              "url": "https://www.merrimanshawaii.com/waimea/"
+            },
+            {
+              "label": "Copper Bar at Mauna Kea (Opt)",
+              "url": "https://www.maunakeabeachhotel.com/dining/copper-bar/"
+            },
+            {
+              "label": "Google Maps (Merriman's)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Merrimans+Waimea+Hawaii"
+            }
+          ]
+        }
+      ],
+      "tips": [
+        "Set a calendar reminder 60 days ahead at 12:00 AM HST (6:00 AM ET / 5:00 AM EST) to lock in your 5:00 PM Merriman's Waimea table.",
+        "If you want to visit Mauna Kea Beach Hotel's glowing Manta Point after Merriman's, book a 7:30 PM Copper Bar cocktail reservation — gate security turns away evening walk-ins without a dining reservation!",
+        "Pack up your carry-ons tonight before bed — tomorrow morning you check out of Outrigger Kona and road-trip south to Kīlauea Volcano!"
+      ],
+      "flexNote": "Want an even earlier drive back to Kona? Merriman's Waimea also serves a phenomenal farm-to-table lunch (11:30 AM – 2:00 PM) if you prefer a casual beachside sunset dinner back near Keauhou."
+    },
+    {
+      "day": 9,
+      "dayLabel": "Day 9",
+      "date": "Fri, Oct 29",
+      "cityId": "volcano-hilo",
+      "base": "Big Island · Volcano Village (1 Night)",
+      "title": "Black Sand Turtles, Reopened Kīlauea Volcano & After-Dark Crater Glow",
+      "tagline": "Road-trip south along Highway 11 to visit basking green sea turtles on jet-black volcanic sand, check into a misty tree-fern rainforest cabin, explore the newly reopened Kīlauea Visitor Center and lava tube, dine early by the hearth, and gaze into Halemaʻumaʻu Crater under the stars.",
+      "heroPhoto": "explore/media/hawaii-days/d09-kilauea-glow.jpg",
+      "heroAlt": "Dramatic fiery orange volcanic glow radiating upward from Halemaʻumaʻu Crater into the star-filled night sky at Hawaiʻi Volcanoes National Park",
+      "stops": [
+        {
+          "id": "d9-s1",
+          "order": 1,
+          "time": "10:15 AM",
+          "category": "sight",
+          "title": "Punaluʻu Black Sand Beach",
+          "neighborhood": "Kaʻū District · South Big Island",
+          "lat": 19.136,
+          "lng": -155.5044,
+          "photo": "explore/media/hawaii-days/d09-punaluu-black-sand.jpg",
+          "photoAlt": "Endangered green sea turtles resting calmly on glistening jet-black basalt sand beneath coconut palms at Punaluʻu Beach",
+          "summary": "Check out of Outrigger Kona by 8:45 AM and wind south along scenic Highway 11 through coffee hills and sweeping Kaʻū lava plains to Hawaiʻi's most iconic black sand beach. Fine jet-black basalt grains sparkle beneath swaying coconut palms while endangered green sea turtles (honu) bask peacefully along the shore.",
+          "bullets": [
+            "Respect the Turtles: Keep at least 10 feet back from resting sea turtles and never walk between them and the ocean.",
+            "Punaluʻu Bake Shop Alert: Following the August 2026 Hurricane Lala flood damage to the visitor center/retail building, verify Punaluʻu Bake Shop's live retail reopening status before making a special stop in Nāʻālehu.",
+            "Skip Papakōlea Green Sand Beach: Local 4×4 shuttles there are illegal and damaging to protected land, and the exposed 5.5-mile round-trip hike eats half your volcano day."
+          ],
+          "links": [
+            {
+              "label": "Punaluʻu Beach Park Info",
+              "url": "https://www.gohawaii.com/islands/hawaii-island/regions/kau/punaluu-black-sand-beach"
+            },
+            {
+              "label": "Punaluʻu Bake Shop Status",
+              "url": "https://www.bakeshophawaii.com/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Punaluu+Black+Sand+Beach+Hawaii"
+            }
+          ]
+        },
+        {
+          "id": "d9-s2",
+          "order": 2,
+          "time": "1:00 PM",
+          "category": "hotel",
+          "title": "Volcano Village Rainforest Cabin / Kīlauea Lodge",
+          "neighborhood": "Volcano Village · 3,800 ft Elevation",
+          "lat": 19.4317,
+          "lng": -155.2371,
+          "photo": "explore/media/hawaii-days/d09-volcano-rainforest.jpg",
+          "photoAlt": "Cozy mist-wrapped Hawaiian rainforest lodge nestled among towering native hāpuʻu tree ferns and ʻōhiʻa trees in Volcano Village",
+          "summary": "Drop your bags in cool, enchanting Volcano Village — a misty upland hamlet hidden inside native ʻōhiʻa and giant hāpuʻu tree-fern rainforest just 5 minutes outside the national park entrance. Staying one night here is one of the smartest moves on the entire itinerary: it completely eliminates a grueling 5-hour pitch-black midnight drive back to Kona!",
+          "bullets": [
+            "Why 1 Night Here Transforms the Trip: Enjoy Kīlauea completely unhurried after dark, sleep 5 minutes away beside a cozy fireplace, and start tomorrow's Hilo + Waterfall day refreshed.",
+            "Top Lodging Picks: Kīlauea Lodge (historic charm + fireplace rooms + best restaurant in town) or a private Rainforest Cabin / Volcano Rainforest Retreat cottage.",
+            "Cool Rainforest Climate: Pack a light rain jacket and fleece — Volcano sits at 3,800 feet with crisp 55–68°F temperatures and passing mist."
+          ],
+          "links": [
+            {
+              "label": "Kīlauea Lodge Official",
+              "url": "https://www.kilauealodge.com/"
+            },
+            {
+              "label": "Volcano Rainforest Retreat",
+              "url": "https://www.volcanoretreat.com/"
+            },
+            {
+              "label": "Google Maps (Volcano Village)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Kilauea+Lodge+Volcano+HI"
+            }
+          ]
+        },
+        {
+          "id": "d9-s3",
+          "order": 3,
+          "time": "2:00 PM",
+          "category": "sight",
+          "title": "Reopened Kīlauea Visitor Center & Nāhuku Lava Tube",
+          "neighborhood": "Hawaiʻi Volcanoes National Park",
+          "lat": 19.4137,
+          "lng": -155.2383,
+          "photo": "explore/media/hawaii-days/d09-thurston-lava-tube.jpg",
+          "photoAlt": "Warmly illuminated cavernous underground basalt tunnel of Nāhuku Thurston Lava Tube surrounded by lush tropical fern forest",
+          "summary": "Enter Hawaiʻi Volcanoes National Park ($30 per vehicle, card-only — good for 7 days) and step straight into the newly renovated Kīlauea Visitor Center (officially reopened December 1, 2026!). Grab live eruption updates from park rangers, walk past steaming Sulphur Banks, then descend through lush tree ferns to stroll right through Nāhuku (Thurston) Lava Tube — a glowing 500-year-old underground tunnel carved by a river of molten lava.",
+          "bullets": [
+            "Reopened Dec 1, 2026: Enjoy brand-new volcanic exhibits, clean facilities, and park ranger talks inside the renovated visitor center.",
+            "Easy Rainforest Loop: The Nāhuku Lava Tube loop is an effortless 0.4-mile paved rainforest walk (lit daily 8:00 AM – 8:00 PM).",
+            "Bonus Quick Stop: Pause at Steam Vents and Kīlauea Iki Overlook to peer down into a solidified lava lake floor."
+          ],
+          "links": [
+            {
+              "label": "NPS Hawaiʻi Volcanoes",
+              "url": "https://www.nps.gov/havo/index.htm"
+            },
+            {
+              "label": "Nāhuku Lava Tube Guide",
+              "url": "https://www.nps.gov/havo/planyourvisit/nahuku.htm"
+            },
+            {
+              "label": "Google Maps (Nāhuku)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Nahuku+Thurston+Lava+Tube+Hawaii"
+            }
+          ]
+        },
+        {
+          "id": "d9-s4",
+          "order": 4,
+          "time": "3:15 PM",
+          "category": "sight",
+          "title": "Chain of Craters Road & Hōlei Sea Arch",
+          "neighborhood": "Hawaiʻi Volcanoes National Park",
+          "lat": 19.2869,
+          "lng": -155.1011,
+          "photo": "explore/media/hawaii-days/d09-holei-sea-arch.jpg",
+          "photoAlt": "Dramatic 90-foot dark volcanic basalt Hōlei Sea Arch jutting into crashing white Pacific surf at the end of Chain of Craters Road",
+          "summary": "Embark on one of the most dramatic scenic drives in the American National Park system: 19 winding miles dropping 3,700 feet from misty summit craters across layered black pahoehoe lava flows all the way down to the crashing Pacific Ocean at the 90-foot Hōlei Sea Arch.",
+          "bullets": [
+            "Allow 90–105 Minutes Round-Trip: Stop at Luamanu Crater, Mau Loa o Maunaulu lava field, and Kealakomo Overlook on the descent.",
+            "No Gas Inside the Park: Fill up your tank in Captain Cook, Nāʻālehu, or Volcano Village before starting down Chain of Craters Road!",
+            "Turn Back by 4:45 PM: Climb smoothly back up to Volcano Village right in time for your 5:30 PM fireside dinner."
+          ],
+          "links": [
+            {
+              "label": "Chain of Craters Road Guide",
+              "url": "https://www.nps.gov/havo/planyourvisit/ccr.htm"
+            },
+            {
+              "label": "Google Maps (Hōlei Sea Arch)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Holei+Sea+Arch+Hawaii+Volcanoes+National+Park"
+            }
+          ]
+        },
+        {
+          "id": "d9-s5",
+          "order": 5,
+          "time": "5:30 PM",
+          "category": "food",
+          "title": "Early Fireside Dinner + After-Dark Halemaʻumaʻu Crater Glow",
+          "neighborhood": "Volcano Village & Kīlauea Overlook",
+          "lat": 19.4069,
+          "lng": -155.2834,
+          "photo": "explore/media/hawaii-days/d09-kilauea-glow.jpg",
+          "photoAlt": "Glowing magma light reflecting off rising volcanic plumes inside Halemaʻumaʻu Crater beneath deep indigo twilight skies",
+          "summary": "CRITICAL TIMING RULE: Eat your warm fireside dinner at Kīlauea Lodge (our #1 Volcano restaurant pick!) or The Rim inside Volcano House at 5:30 PM BEFORE dusk, because Volcano kitchens close promptly at 8:00–8:30 PM! Afterward, drive 5 minutes back into the 24-hour park to Kīlauea Overlook or Uēkahuna to witness Halemaʻumaʻu Crater under the stars.",
+          "bullets": [
+            "Honest Volcanic Reality Check: Kīlauea eruptions are episodic — active fountaining or lava-lake episodes light up the entire caldera in surreal crimson glow, while quiet pauses leave the crater pitch-black and serenely starlit. Check the USGS Hawaiian Volcano Observatory (HVO) live webcams before heading out!",
+            "Bring a Small Flashlight: Your phone flashlight works great for the short paved walk from the Uēkahuna parking lot to the caldera rim.",
+            "Book Dinner Ahead: Reserve Kīlauea Lodge (8:00 PM close) or The Rim (8:30 PM close) 30 days in advance."
+          ],
+          "links": [
+            {
+              "label": "USGS HVO Live Volcano Cams",
+              "url": "https://www.usgs.gov/volcanoes/kilauea/webcams"
+            },
+            {
+              "label": "Kīlauea Lodge Dining",
+              "url": "https://www.kilauealodge.com/restaurant"
+            },
+            {
+              "label": "Google Maps (Uēkahuna)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Uekahuna+Overlook+Hawaii+Volcanoes+National+Park"
+            }
+          ]
+        }
+      ],
+      "tips": [
+        "Fill your rental sedan gas tank before entering Hawaiʻi Volcanoes National Park — there are zero fuel stations inside the park.",
+        "Always check USGS HVO live webcams the afternoon of Day 9 to see whether Halemaʻumaʻu Crater is actively glowing — if an episode sparks up, the park is open 24/7!",
+        "Wear warm layers and carry a compact rain shell for the after-dark caldera overlook walk."
+      ],
+      "flexNote": "If Halemaʻumaʻu is actively fountaining when you arrive at 1:30 PM, head straight to Uēkahuna Overlook first to watch daytime lava fountains before tackling Chain of Craters Road, then return after dinner for the fiery night show!"
+    },
+    {
+      "day": 10,
+      "dayLabel": "Day 10",
+      "date": "Sat, Oct 30",
+      "cityId": "volcano-hilo",
+      "base": "Big Island · Hilo → Kona Airport (KOA) Departure",
+      "title": "Hilo Waterfront Poké, Tropical Bioreserve, ʻAkaka Falls & Saddle Rd Flight Home",
+      "tagline": "Descend 40 minutes into lush Hilo town for Saturday waterfront poke and dipped shortbread, wander Reddit's #1 Big Island botanical hidden gem, marvel at 442-foot ʻAkaka Falls, then glide across scenic Saddle Road back to Kona Airport for your evening flight home.",
+      "heroPhoto": "explore/media/hawaii-days/d10-akaka-falls.jpg",
+      "heroAlt": "Towering 442-foot silver ribbon of ʻAkaka Falls plunging straight down a lush green jungle gorge on the Hāmākua Coast",
+      "stops": [
+        {
+          "id": "d10-s1",
+          "order": 1,
+          "time": "9:15 AM",
+          "category": "food",
+          "title": "Suisan Fish Market, Hilo Bay & Big Island Candies",
+          "neighborhood": "Hilo Waterfront · East Big Island",
+          "lat": 19.7248,
+          "lng": -155.0757,
+          "photo": "explore/media/hawaii-days/d10-hilo-suisan.jpg",
+          "photoAlt": "Classic Hilo Bay waterfront poke counter and serene Japanese-style bridges of adjacent Liliʻuokalani Gardens",
+          "summary": "Check out of Volcano Village by 8:30 AM and descend 40 minutes into charming, rain-kissed Hilo. Start at historic Suisan Fish Market (serving fishermen since 1907!) for glistening fresh ahi poke right beside peaceful Liliʻuokalani Gardens, then swing 5 minutes to the flagship Big Island Candies factory for warm macadamia nut shortbread dipped in dark chocolate.",
+          "bullets": [
+            "Saturday-Open Triumph: Suisan is closed Wednesdays & Sundays, and Two Ladies Kitchen (famous fresh strawberry mochi — call ahead to pre-order!) is open Tue–Sat — our Thursday start makes Day 10 Saturday a clean sweep!",
+            "Trunk Luggage Security Rule: Lock EVERY carry-on bag and backpack completely out of sight inside your enclosed sedan trunk BEFORE pulling into Hilo or trailhead parking lots — zero visible bags in the cabin!",
+            "Local Shop Note: Iconic Hawaiian textile shop Sig Zane is open Mon–Fri only (closed Saturdays), so enjoy Big Island Candies and the vibrant Saturday Hilo Farmers Market instead!"
+          ],
+          "links": [
+            {
+              "label": "Suisan Fish Market Official",
+              "url": "https://www.suisan.com/fish-market/"
+            },
+            {
+              "label": "Big Island Candies Flagship",
+              "url": "https://www.bigislandcandies.com/"
+            },
+            {
+              "label": "Google Maps (Suisan Hilo)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Suisan+Fish+Market+Hilo+HI"
+            }
+          ]
+        },
+        {
+          "id": "d10-s2",
+          "order": 2,
+          "time": "11:15 AM",
+          "category": "sight",
+          "title": "Hawaiʻi Tropical Bioreserve & Garden",
+          "neighborhood": "Onomea Bay · 4-Mile Scenic Route",
+          "lat": 19.8051,
+          "lng": -155.0955,
+          "photo": "explore/media/hawaii-days/d10-tropical-bioreserve.jpg",
+          "photoAlt": "Lush emerald botanical valley filled with giant tropical palms, vibrant orchids, and oceanfront views over Onomea Bay",
+          "summary": "Drive just 15 minutes north along the enchanting 4-Mile Old Māmalahoa Scenic Route to discover Reddit's unanimous #1 Big Island hidden gem: a breathtaking 40-acre natural volcanic valley sanctuary overflowing with over 2,500 tropical plant species, cascading jungle waterfalls, macaw parrots, and dramatic oceanfront lava cliffs at Onomea Bay.",
+          "bullets": [
+            "Admission & Hours: $35 per adult, open daily 10:00 AM – 6:00 PM (last admission 4:30 PM); allow 75–90 unhurried minutes.",
+            "Paved & Lush: Winding paved paths and wooden boardwalks descend gently through towering banyans, heliconias, and orchids — easily walkable in regular sneakers (bring a compact umbrella just in case of passing Hilo mist!).",
+            "Onomea Bay Lookout: Don't miss the coastal overlook at the bottom of the valley where foaming Pacific waves crash against emerald jungle cliffs."
+          ],
+          "links": [
+            {
+              "label": "Hawaiʻi Tropical Bioreserve",
+              "url": "https://htbg.com/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Hawaii+Tropical+Bioreserve+and+Garden"
+            }
+          ]
+        },
+        {
+          "id": "d10-s3",
+          "order": 3,
+          "time": "1:15 PM",
+          "category": "sight",
+          "title": "ʻAkaka Falls State Park",
+          "neighborhood": "Honomū · Hāmākua Coast",
+          "lat": 19.8539,
+          "lng": -155.1528,
+          "photo": "explore/media/hawaii-days/d10-akaka-falls.jpg",
+          "photoAlt": "Towering 442-foot ʻAkaka Falls plummeting gracefully down an emerald moss-covered jungle canyon wall",
+          "summary": "Continue 12 minutes north through tiny plantation-era Honomū town to stand face-to-face with Hawaiʻi's most dramatic single-drop waterfall: 442-foot ʻAkaka Falls plunging straight down a lush moss-draped volcanic gorge along an effortless 0.4-mile paved rainforest loop.",
+          "bullets": [
+            "Park Fee (Card-Only): $20 total for 2 adults ($10 vehicle + $5/person) payable via automated card kiosk — allow 35–45 minutes for the full loop (also passes 100-foot Kahūnā Falls).",
+            "Trunk Safety Reminder: Keep all luggage sealed out of sight inside your locked sedan trunk before turning into the state park lot.",
+            "Sweet Honomū Pause: Grab a quick scoop of local Hilo Homemade Ice Cream or goat-milk fudge in colorful Honomū village on your way back toward Highway 19."
+          ],
+          "links": [
+            {
+              "label": "ʻAkaka Falls State Park",
+              "url": "https://dlnr.hawaii.gov/dsp/parks/hawaii/akaka-falls-state-park/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Akaka+Falls+State+Park+Hawaii"
+            }
+          ]
+        },
+        {
+          "id": "d10-s4",
+          "order": 4,
+          "time": "2:45 PM",
+          "category": "transit",
+          "title": "Scenic Saddle Road (Hwy 200) → Kona Airport (KOA) Evening Flight Home",
+          "neighborhood": "Daniel K. Inouye Hwy → Kona Airport (KOA)",
+          "lat": 19.7069,
+          "lng": -155.4718,
+          "photo": "explore/media/hawaii-days/d10-saddle-road.jpg",
+          "photoAlt": "Wide modern Saddle Road gliding across high-altitude volcanic plains between towering Mauna Kea and Mauna Loa peaks",
+          "summary": "Bid aloha to the lush windward coast and glide straight across the heart of Hawaiʻi Island on smooth, modern Saddle Road (Daniel K. Inouye Highway / Route 200) — climbing past 6,600 feet right between 13,796-foot Mauna Kea and 13,679-foot Mauna Loa on a breathtaking 2-hour cross-island drive directly back to Kona Airport (KOA) for your evening flight home.",
+          "bullets": [
+            "Airport Buffer Rule (2h 15m): Plan to reach Kona Airport by ~4:45–5:15 PM for evening mainland red-eye departures (e.g., 7:00–9:30 PM). Allow ample time for fuel top-off, rental car drop, mandatory USDA Agricultural luggage X-ray scan, and open-air TSA security.",
+            "Why Mauna Kea Sunset Is NOT Today: Attempting Mauna Kea sunset on departure night creates an impossible 9:30 PM airport crunch — having conquered the summit relaxed on Day 7 makes your flight home completely stress-free!",
+            "USDA Ag Check Reminder: Sealed roasted Kona coffee, Big Island Candies shortbread, and macadamia nuts fly straight home cleanly; leave any fresh uninspected fruit behind before the USDA scanner."
+          ],
+          "links": [
+            {
+              "label": "Kona Airport (KOA) Departures",
+              "url": "https://airports.hawaii.gov/koa/"
+            },
+            {
+              "label": "USDA Hawaiʻi Travel Rules",
+              "url": "https://www.aphis.usda.gov/traveling-with-ag-products/hawaii"
+            },
+            {
+              "label": "Google Maps (KOA Airport)",
+              "url": "https://www.google.com/maps/search/?api=1&query=Ellison+Onizuka+Kona+International+Airport"
+            }
+          ]
+        }
+      ],
+      "tips": [
+        "Never leave any bags visible inside the car cabin at Suisan, Hilo Farmers Market, Bioreserve, or ʻAkaka Falls — load everything invisibly into the enclosed sedan trunk before arriving!",
+        "Top off your rental car fuel tank at the Kona Costco or Shell station 5 minutes south of KOA Airport before returning the car.",
+        "Every Hawaiian Airlines / mainland departure from KOA passes through a mandatory USDA Agricultural bag scanner BEFORE TSA — keep sealed Kona coffee and Big Island Candies easily accessible."
+      ],
+      "flexNote": "Booked on a late 9:30 PM+ KOA red-eye? Enjoy an unhurried early farewell dinner at Umekes or Kona Brewing back in Kailua-Kona around 5:30 PM before heading 15 minutes north to Kona Airport!"
+    }
+  ]
+}

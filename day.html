@@ -8,8 +8,8 @@
   <meta name="theme-color" content="#131210" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
-  <title>Japan Day Guide · May 2027 | Travel Guide</title>
-  <meta name="description" content="Dedicated day-by-day visual editorial guide with interactive route map, stop photography, and verified venue links for May 2027 Japan.">
+  <title>Day Guide · 2027 | Travel Guide</title>
+  <meta name="description" content="Dedicated day-by-day visual editorial guide with interactive route map, stop photography, and verified venue links.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500;1,6..72,600&display=swap" rel="stylesheet">
@@ -27,29 +27,18 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
   <link rel="stylesheet" href="explore/day.css?v=1">
   <script defer src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script defer src="explore/day.js?v=2"></script>
+  <script defer src="explore/day.js?v=3"></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <header class="topbar">
     <div class="topbar-inner">
-      <a class="topbar-back" href="itinerary.html?dest=japan">&larr; All 11 Days</a>
-      <nav class="day-jump-bar" id="day-jump-nav" aria-label="Jump to trip day">
-        <a class="day-jump-pill" data-day="1" href="day.html?dest=japan&amp;day=1">D1</a>
-        <a class="day-jump-pill" data-day="2" href="day.html?dest=japan&amp;day=2">D2</a>
-        <a class="day-jump-pill" data-day="3" href="day.html?dest=japan&amp;day=3">D3</a>
-        <a class="day-jump-pill" data-day="4" href="day.html?dest=japan&amp;day=4">D4</a>
-        <a class="day-jump-pill" data-day="5" href="day.html?dest=japan&amp;day=5">D5</a>
-        <a class="day-jump-pill" data-day="6" href="day.html?dest=japan&amp;day=6">D6</a>
-        <a class="day-jump-pill" data-day="7" href="day.html?dest=japan&amp;day=7">D7</a>
-        <a class="day-jump-pill" data-day="8" href="day.html?dest=japan&amp;day=8">D8</a>
-        <a class="day-jump-pill" data-day="9" href="day.html?dest=japan&amp;day=9">D9</a>
-        <a class="day-jump-pill" data-day="10" href="day.html?dest=japan&amp;day=10">D10</a>
-        <a class="day-jump-pill" data-day="11" href="day.html?dest=japan&amp;day=11">D11</a>
-      </nav>
+      <a class="topbar-back" id="topbar-back-link" href="itinerary.html">&larr; All Days</a>
+      <nav class="day-jump-bar" id="day-jump-nav" aria-label="Jump to trip day"></nav>
       <div class="topbar-actions">
-        <a class="topbar-util-link" href="shopping.html">Shopping</a>
+        <a class="topbar-util-link" id="topbar-options-link" href="japan.html">Options</a>
+        <a class="topbar-util-link" id="topbar-shopping-link" href="shopping.html">Shopping</a>
         <a class="topbar-util-link" href="budget.html">Budget</a>
         <button type="button" id="theme-toggle" class="icon-btn" aria-label="Switch color theme" title="Toggle light / dark theme"></button>
       </div>
@@ -69,7 +58,7 @@
       <div class="day-shell">
         <div class="day-status-card">
           <h2>JavaScript Required</h2>
-          <p>Enable JavaScript to view the interactive Japan day-by-day visual guide.</p>
+          <p>Enable JavaScript to view the interactive day-by-day visual guide.</p>
         </div>
       </div>
     </noscript>
@@ -77,10 +66,11 @@
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <p id="footer-meta">Japan &middot; May 20&ndash;30, 2027 &middot; Editorial Day Guide</p>
+      <p id="footer-meta">2027 Travel Guide &middot; Editorial Day Guide</p>
       <div class="footer-actions">
-        <a href="itinerary.html?dest=japan" class="btn btn-ghost btn-sm">&larr; All 11 Days</a>
-        <a href="shopping.html" class="btn btn-ghost btn-sm">Shopping</a>
+        <a id="footer-back-link" href="itinerary.html" class="btn btn-ghost btn-sm">&larr; All Days</a>
+        <a id="footer-options-link" href="japan.html" class="btn btn-ghost btn-sm">Options</a>
+        <a id="footer-shopping-link" href="shopping.html" class="btn btn-ghost btn-sm">Shopping</a>
         <a href="budget.html" class="btn btn-ghost btn-sm">Budget</a>
         <button type="button" id="print-day-btn" class="btn btn-ghost btn-sm">Print Day</button>
       </div>

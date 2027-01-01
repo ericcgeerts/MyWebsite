@@ -43,12 +43,12 @@
     {
       "stat": "+24.7%",
       "title": "20% Tips + 4.712% GET Every Meal & Tour",
-      "detail": "Every Hawaii sit-down dinner, bar, boat tour, UTV ride, and head spa adds 4.712% GET + 18%–20% gratuity (plus 4% surcharge at Merriman's). Japan has 0% tipping and tax-included menus."
+      "detail": "Every Hawaii sit-down dinner, bar, boat tour, UTV ride, luau, and summit tour adds 4.712% GET + 18%–20% gratuity (plus 4% surcharge at Merriman's). Japan has 0% tipping and tax-included menus."
     },
     {
       "stat": "$1,151 vs. $813",
       "title": "Rental Cars, $5.60/gal Gas & $8/day RMVST",
-      "detail": "Hawaii requires airport rental cars (35%–51% tax stack incl. 2027's $8/day RMVST), $5.45–$5.65/gal fuel across 500+ Big Island miles, and $30–$60/night parking — vs. $813 all-in rail, Suica & $150 GO-app taxi cushion in Japan."
+      "detail": "Hawaii requires rental cars (35%–51% airport tax stack incl. 2027's $8/day RMVST; enclosed-trunk sedan on Big Island for Hilo luggage safety), $5.45–$5.65/gal fuel across 500+ Big Island miles, and $30–$60/night parking — vs. $813 all-in rail, Suica & $150 GO-app taxi cushion in Japan."
     },
     {
       "stat": "162.5 ¥/$",
@@ -545,7 +545,7 @@
       "id": "hawaii",
       "name": "Hawaii",
       "nights": 9,
-      "dates": "May 8–17, 2027 (Flexible)",
+      "dates": "Mid-Oct to Mid-Nov 2027 (Thu Start)",
       "route": "Oʻahu Waikīkī 4n → HNL→KOA → Kona 4n → Volcano 1n",
       "pointsRange": "60k–82k pts",
       "pointsMid": 71000,
@@ -557,86 +557,95 @@
           "lodgingBase": 2038,
           "flights": 172,
           "transit": 908,
-          "food": 1715,
-          "activitiesBase": 904,
+          "food": 1740,
+          "activitiesBase": 1107,
           "misc": 90,
           "lodgingSummary": "Surfjack 4n ($787, $0 resort fee) · Royal Kona 4n ($946) · Volcano House 1n ($305)",
-          "foodNote": "Condo breakfast ($180) + poke/shrimp lunches ($465) + 8 dinners w/ 3 casual nights ($1,070)"
+          "foodNote": "Condo breakfast ($180) + musubi/poke/Adela's/shrimp lunches ($485) + 8 dinners incl. DIY Mauna Kea takeout ($1,075)"
         },
         "target": {
           "lodgingBase": 2679,
           "flights": 202,
           "transit": 1151,
-          "food": 2260,
-          "activitiesBase": 1004,
+          "food": 2234,
+          "activitiesBase": 1161,
           "misc": 100,
-          "lodgingSummary": "Surfjack / Wayfinder 4n ($945 avg; $787 Surfjack!) · Outrigger Kona 4n ($1,380) · Volcano House / Kīlauea 1n ($354)",
-          "foodNote": "Full Dining Hall of Fame (8 sit-down dinners + Bar Leather Apron), poke lunches & Kona coffee w/ GET + 20% tip"
+          "lodgingSummary": "Surfjack / Wayfinder 4n ($945 avg; $787 Surfjack!) · Outrigger Kona 4n ($1,380) · Kīlauea Lodge / Volcano Cabin 1n ($354)",
+          "foodNote": "Helena's, House Without a Key, Fête, Katsumidori, Izakaya Shiono, Umekes, Merriman's Waimea + Copper Bar & Kīlauea Lodge (Nutridge & Mauna Kea dinners incl. in tours!)"
         },
         "splurge": {
           "lodgingBase": 3771,
           "flights": 202,
           "transit": 1328,
-          "food": 2750,
-          "activitiesBase": 1229,
-          "misc": 395,
-          "lodgingSummary": "Halepuna Waikiki 4n ($1,557) · Courtyard / Outrigger Oceanfront 4n ($1,637) · Volcano Village Lodge 1n ($577)",
-          "foodNote": "Upgrades Night 8 to CanoeHouse (+$190), adds resort breakfasts/cocktails (+$300) & defaults ON Honolulu Omakase Upgrade (+$240)"
+          "food": 2647,
+          "activitiesBase": 1407,
+          "misc": 125,
+          "lodgingSummary": "Halepuna Waikiki 4n ($1,557, $0 fee) · Courtyard / Outrigger Oceanfront 4n ($1,637) · Volcano Village Lodge 1n ($577)",
+          "foodNote": "Adds resort breakfasts/cocktails, CanoeHouse/wine upgrade & defaults ON Sushi Murayama Value Omakase (+$180) + Korean Facial (+$165)"
         }
       },
       "toggles": [
         {
-          "id": "hi-headspa-1",
-          "label": "1× J Salon Head Spa + DonKi Haul",
-          "amount": 343,
-          "amountLabel": "$343",
-          "category": "addons",
-          "note": "J Salon 75–90m Japanese head spa ($149 + 4.712% GET + 20% tip = $186) + $157 DonKi K-Beauty haul + $0 OPATRA AI scan.",
-          "defaults": { "value": true, "target": true, "splurge": true }
-        },
-        {
-          "id": "hi-headspa-2",
-          "label": "2nd J Salon Head Spa",
-          "amount": 186,
-          "amountLabel": "+$186",
-          "category": "addons",
-          "note": "Adds 2nd adult at J Salon Kakaʻako ($149 base + 4.712% GET + 20% tip = $185.82).",
-          "defaults": { "value": false, "target": false, "splurge": true }
-        },
-        {
-          "id": "hi-fairwind-am",
-          "label": "Captain Cook Fair Wind II Morning vs. PM",
-          "amount": 120,
-          "amountLabel": "+$120",
+          "id": "hi-maunakea",
+          "label": "Mauna Kea Guided 4×4 Summit & Telescope Tour (vs. $0 DIY VIS)",
+          "amount": 691,
+          "amountLabel": "$691",
           "category": "activities",
-          "note": "Upgrades 3.5-hr afternoon sail ($334) to 4.5-hr glassier morning bay + hot BBQ lunch ($454). Promo Morning10 saves ~$40!",
+          "note": "Day 7 Wed locked pick: Hawaii Forest & Trail or Mauna Kea Summit Adventures (~$330/pp direct + 4.712% GET = $691 for 2 all-in) w/ arctic parkas, gloves, warm dinner, 13,796-ft cloud-sea sunset & 11-inch Celestron telescope. Uncheck for the $0 Free DIY Visitor Information Station (9,200 ft, paved 2WD)!",
           "defaults": { "value": false, "target": true, "splurge": true }
         },
         {
           "id": "hi-manta",
-          "label": "Big Island Manta Boat (1 Swim + 1 Observer)",
-          "amount": 258,
-          "amountLabel": "$258",
+          "label": "Anelakai Adventures Double-Hull Manta Canoe (Dry Seat + Swim)",
+          "amount": 370,
+          "amountLabel": "$370",
           "category": "activities",
-          "note": "Sea Paradise Hoku Nui ($130 swimmer + $65 ride-along observer + GET + $2 DLNR + tip = $245–$271). Saves $75 vs. initial est.!",
+          "note": "Day 6 Tue locked pick (~$370 for 2 all-in, 5:45 PM Keauhou check-in): Non-swimmer stays 100% dry seated 12 inches above glowing mantas while swimmer floats beside! Budget alt: Sea Paradise tour boat (1 swim + 1 observer = $258, saves $112).",
           "defaults": { "value": true, "target": true, "splurge": true }
         },
         {
           "id": "hi-kualoa",
-          "label": "Kualoa Ranch 2-Hr UTV Raptor",
+          "label": "Kualoa Ranch 2-Hr UTV Raptor (100% Dry)",
           "amount": 383,
           "amountLabel": "$383",
           "category": "activities",
-          "note": "Official 2-Hr rate is $154.95/pp ($309.90 + 4.712% GET + 18–20% tip = $380–$386; 3-Hr Deluxe is +$112).",
+          "note": "Day 3 Sat official 2-Hr rate is $154.95/pp ($309.90 + 4.712% GET + 18–20% tip = $380–$386; 3-Hr Deluxe is +$120 in T3).",
+          "defaults": { "value": true, "target": true, "splurge": true }
+        },
+        {
+          "id": "hi-fairwind-am",
+          "label": "Fair Wind II 60-ft Catamaran Morning Sail + Hot BBQ",
+          "amount": 120,
+          "amountLabel": "+$120",
+          "category": "activities",
+          "note": "Day 6 Tue Morning-Only lock: upgrades 3.5-hr afternoon sail ($334) to 4.5-hr glassiest morning Kealakekua Bay + hot BBQ lunch ($454, shaded cabin, stairs & optical view boards). Promo Morning10 saves ~$40!",
+          "defaults": { "value": false, "target": true, "splurge": true }
+        },
+        {
+          "id": "hi-kbeauty-usps",
+          "label": "DonKi K-Beauty Haul + $18 USPS Mail-Home Box (Head Spa Skipped!)",
+          "amount": 175,
+          "amountLabel": "$175",
+          "category": "addons",
+          "note": "Head Spa SKIPPED in Hawaii (-$186 saved — saved for Japan!). Includes $0 Ala Moana NARA AI skin scan + $157 Don Quijote Kaheka K-beauty haul + $18 USPS Priority Medium Flat-Rate Box from Ala Moana Post Office to mail full-size liquids home (beats TSA 3-1-1!).",
           "defaults": { "value": true, "target": true, "splurge": true }
         },
         {
           "id": "hi-omakase",
-          "label": "Honolulu Omakase Upgrade: Omakase by Aung / Murayama",
-          "amount": 240,
-          "amountLabel": "+$240",
+          "label": "Honolulu Value Omakase Upgrade: Sushi Murayama (~$300 for 2)",
+          "amount": 180,
+          "amountLabel": "+$180",
           "category": "food",
-          "note": "Clean net upgrade over a standard $150 Waikīkī dinner — Omakase by Aung (~$280–$380 for 2) or Sushi Murayama (~$450–$550 for 2) w/ GET + 20% tip (Sushi Sho is $400+/pp ultra-splurge); reserve weeks ahead.",
+          "note": "Clean net upgrade over Day 4 Katsumidori Sushi Tokyo ($125) to Sushi Murayama's acclaimed value Edomae omakase (~$305 all-in for 2, closed Mon; Omakase by Aung is ~$450 all-in BYOB).",
+          "defaults": { "value": false, "target": false, "splurge": true }
+        },
+        {
+          "id": "hi-facial",
+          "label": "Optional Korean Facial at NARA Hawaii (Ala Moana 3F)",
+          "amount": 165,
+          "amountLabel": "+$165",
+          "category": "addons",
+          "note": "Optional Splurge-tier Korean RF/barrier facial after the complimentary OPATRA AI skin scan (incl. 4.712% GET + 20% tip).",
           "defaults": { "value": false, "target": false, "splurge": true }
         },
         {
@@ -650,24 +659,24 @@
         },
         {
           "id": "hi-parking-info",
-          "label": "Waikīkī Parking Trap Avoidance Check",
+          "label": "Waikīkī Parking, Carry-On & Head-Spa Savings Check",
           "amount": 0,
-          "amountLabel": "Saves $480+",
+          "amountLabel": "Saves $880+",
           "category": "info",
           "infoOnly": true,
-          "note": "Already baked in! Staying car-free on Oʻahu Days 1–2 and renting only Days 3–4 avoids $45–$73/night parking & airport surcharges.",
+          "note": "Already baked in! Car-free Oʻahu Days 1–2 + Day 4 3:30 PM car drop saves $480+, $18 USPS mail-home box saves $222 vs. $240 bag fees, and skipping the Hawaii Head Spa saves $186 for Japan.",
           "defaults": { "value": true, "target": true, "splurge": true }
         }
       ],
       "hotelQuotes": [
         {
-          "leg": "Oʻahu — Waikīkī (4n · May 8–12 · All-In w/ 18.712% Tax & Fees)",
+          "leg": "Oʻahu — Waikīkī (Nights 1–4 · Thu–Mon · Mid-Oct to Mid-Nov 2027 · Incl. 18.712% Tax)",
           "options": [
             {
               "name": "The Surfjack Hotel & Swim Club",
               "nightly": "$166/nt base ($0 resort fee!)",
               "stay": "$787 Official ($1,078 Expedia)",
-              "otaNote": "$0 resort fee! Parking $45/d (only 1n needed)",
+              "otaNote": "$0 resort fee! Parking $45/d (only Night 3 needed; return car Day 4 3:30 PM)",
               "activeTiers": ["value", "target"]
             },
             {
@@ -686,15 +695,15 @@
             },
             {
               "name": "Halepuna Waikiki by Halekulani",
-              "nightly": "$295–$328/nt w/ fees",
+              "nightly": "$295–$328/nt w/ fees ($0 resort fee!)",
               "stay": "$1,401–$1,557 (4n)",
-              "otaNote": "Boutique luxury · Parking $60/d",
+              "otaNote": "$0 resort fee quiet luxury · Parking $60/d",
               "activeTiers": ["splurge"]
             }
           ]
         },
         {
-          "leg": "Big Island — Kailua-Kona / Keauhou (4n · May 12–16)",
+          "leg": "Big Island — Kailua-Kona / Keauhou (Nights 5–8 · Mon–Fri · Incl. 18.712% Tax)",
           "options": [
             {
               "name": "Royal Kona Resort",
@@ -707,7 +716,7 @@
               "name": "Outrigger Kona Resort & Spa",
               "nightly": "$277–$304/nt w/ fees",
               "stay": "$1,316–$1,444 (4n; $1,380 mid)",
-              "otaNote": "Steps to manta pier + Rays on the Bay · Park ~$31.50/d",
+              "otaNote": "Steps to Keauhou Fair Wind/Anelakai pier + active cliff manta lights (Rays on the Bay closed/rebuilding into Duke's Kona) · Park ~$31.50/d",
               "activeTiers": ["target"]
             },
             {
@@ -728,7 +737,7 @@
           ]
         },
         {
-          "leg": "Big Island — Volcano Village (1n · May 16–17)",
+          "leg": "Big Island — Volcano Village (Night 9 · Fri–Sat · Incl. 18.712% Tax)",
           "options": [
             {
               "name": "Volcano House (Crater Rim)",
@@ -738,10 +747,10 @@
               "activeTiers": ["value", "target"]
             },
             {
-              "name": "Kīlauea Lodge",
+              "name": "Kīlauea Lodge (Top Volcano Pick)",
               "nightly": "$312/nt base",
               "stay": "~$370 (1n)",
-              "otaNote": "Free parking · Books fast (check dates early)",
+              "otaNote": "Free parking · Cozy rainforest rooms + fireplace dinner; book early!",
               "activeTiers": ["target"]
             },
             {
@@ -760,48 +769,49 @@
           "items": [
             {
               "name": "Mainland ↔ Hawaii Open-Jaw Award Taxes (WAS→HNL / KOA→WAS)",
-              "unit": "$5.60 × 2 dirs × 2 adults",
+              "unit": "$5.60 × 2 dirs × 2 adults (Target Thu Start · Oct–Nov 2027)",
               "cost": { "value": 22, "target": 22, "splurge": 22 },
-              "note": "60k Finnair→AA or 82k KrisFlyer→UA ($0 YQ). Backup LifeMiles adds $50–$100 partner fees.",
+              "note": "60k Finnair→AA or 82k KrisFlyer→UA ($0 YQ). Mid-Oct to Mid-Nov dodges Oct 9 IRONMAN Kona & Dec 12 Honolulu Marathon; Thu Nov 4–13 catches Kona Coffee Festival!",
               "tag": "Domestic"
             },
             {
-              "name": "Inter-Island 1-Way Cash Hop (HNL → KOA)",
-              "unit": "$75–$90/pp × 2 (carry-on only)",
+              "name": "Inter-Island 1-Way Cash Hop (HNL → KOA · Day 5 Morning)",
+              "unit": "$75–$90/pp × 2 (carry-on only = $0 bag fees)",
               "cost": { "value": 150, "target": 180, "splurge": 180 },
-              "note": "Avoid checked bag trap ($200–$240 across trip; SW raised mainland 1st bag to $45 in Apr 2026!).",
+              "note": "8:30–9:30 AM flight beats Da Poke Shack sellout. Mail DonKi liquids home via $18 USPS box to dodge $200–$240 checked bag fees!",
               "tag": "$0 Bag Rule"
             }
           ]
         },
         "transit": {
-          "summary": "Live KAYAK quotes: KOA SUV $344–$376 · HNL 2d $132–$143 (incl. $8/d RMVST!)",
+          "summary": "Live KAYAK quotes: KOA Enclosed Sedan/SUV $287–$376 · Oʻahu 2d $132–$143 (incl. $8/d RMVST!)",
           "items": [
             {
-              "name": "Oʻahu Airport + Car-Free Honolulu Ubers (Days 1–2)",
-              "unit": "HNL RT $80–$100 + 6 city hops $105–$132",
+              "name": "Oʻahu Airport + Car-Free Honolulu Ubers (Days 1–2 & Day 5 AM)",
+              "unit": "HNL RT $80–$100 + city hops $105–$132 (Nutridge shuttle incl.!)",
               "cost": { "value": 185, "target": 208, "splurge": 232 },
-              "note": "Audit fix: adds Day 1–2 Honolulu Ubers (Kaimukī, ʻIolani, Bishop, Helena's, Ala Moana, J Salon, BLA).",
+              "note": "Covers HNL↔Surfjack, Helena's, ʻIolani, Ala Moana/SALT & late-night Chinatown hops. Day 2 Experience Nutridge Luau includes round-trip Waikīkī van shuttle!",
+              "tag": "Shuttle Incl."
+            },
+            {
+              "name": "Oʻahu 2-Day Rental Car (Days 3–4 Only) + 1n Parking + Gas",
+              "unit": "Live KAYAK $132–$143 · Return Day 4 by 3:30 PM!",
+              "cost": { "value": 235, "target": 252, "splurge": 288 },
+              "note": "Audit fix: traditional Waikīkī key-fob counter avoids Hui North Shore cell lockouts; returning by 3:30 PM Day 4 avoids a 2nd parking night before sunset catamaran! Includes 2027 $8/day RMVST + GET + Night 3 parking ($45–$60) + ~$32 gas.",
               "tag": "Audit Fix"
             },
             {
-              "name": "Oʻahu 2-Day Rental Car + 1n Waikīkī Parking + Gas",
-              "unit": "Live KAYAK HNL $132–$143 · Waikīkī $170",
-              "cost": { "value": 235, "target": 252, "splurge": 288 },
-              "note": "Includes 2027 $8/day Act 237 RMVST + 4.712% GET + 1n parking ($45–$60) + ~$32 gas ($5.45/gal). Hui Prius is $293 all-in."
-            },
-            {
-              "name": "Big Island 5-Day Rental Car (KOA ↔ KOA, $0 OW Fee)",
-              "unit": "Live KAYAK Hertz SUV $344–$376 (audit buf $460)",
+              "name": "Big Island 5-Day Enclosed-Trunk Sedan (KOA ↔ KOA, $0 OW Fee)",
+              "unit": "Live KAYAK $287–$376 (audit buf $460 incl. 2027 $8/d RMVST)",
               "cost": { "value": 390, "target": 460, "splurge": 510 },
-              "note": "Includes 35%–51% KOA airport fee stack (11.11% concession + $40 RMVST + CFC + GET). Primary CDW via card = $0.",
+              "note": "Audit fix: book an enclosed-trunk sedan (not open hatchback/SUV) to hide carry-ons at Hilo/Suisan/Bioreserve/ʻAkaka on Day 10! Includes 35%–51% KOA airport fee stack ($40 RMVST + 11.11% concession + CFC + GET); primary CDW via card = $0.",
               "tag": "2027 $8/d RMVST"
             },
             {
               "name": "Big Island Gas (~510–550 mi @ $5.60/gal)",
-              "unit": "17–20 gal (Kona, Kohala, HVNP, Hilo, Saddle Rd)",
+              "unit": "17–20 gal (Kona, Kohala, Waimea, HVNP, Hilo, Saddle Rd)",
               "cost": { "value": 98, "target": 105, "splurge": 110 },
-              "note": "Audit fix: true full-island route mileage is ~510–550 mi (vs. 400 mi rough estimate)."
+              "note": "Audit fix: true full-island route mileage is ~510–550 mi."
             },
             {
               "name": "Big Island Overnight Parking (4n Kona; Volcano Free)",
@@ -812,103 +822,108 @@
           ]
         },
         "food": {
-          "summary": "All tabs include 4.712% GET + 20% tip (1.247×; Merriman's 1.289× w/ 4% surcharge)",
+          "summary": "All tabs include 4.712% GET + 20% tip (1.247×; Merriman's 1.289×); Nutridge & Mauna Kea dinners incl. in tours!",
           "items": [
             {
-              "name": "N1 Mud Hen Water + N3 Fête (Oʻahu)",
-              "unit": "Mud Hen $147 + Fête $177 (easy swap: Katsumidori Sushi Tokyo ~$95–$130)",
-              "cost": { "value": 240, "target": 324, "splurge": 324 },
-              "note": "Kaimukī modern Hawaiian & Chinatown James Beard brasserie — or swap in Katsumidori Sushi Tokyo (Prince Waikiki) / Mitch's near HNL (~$110–$140), or toggle Honolulu Omakase Upgrade (+$240) above."
+              "name": "N1 House Without a Key + Helena's & N2 Late-Night Bar Leather Apron / EP Bar",
+              "unit": "HWAK mai tais $55 + Helena's $90 (Thu! Tue–Fri only) + BLA/EP $90",
+              "cost": { "value": 180, "target": 235, "splurge": 235 },
+              "note": "Audit fix: Day 1 Thu catches Helena's before 7:30 PM close (backup Mud Hen Water $147) after 4:45 PM walk-in hula at Halekulani; Day 2 dinner is included at Experience Nutridge Luau, leaving room for Bar Leather Apron (2-drink min, Wed–Sat) or EP Bar!",
+              "tag": "Audit Fix"
             },
             {
-              "name": "N2 Merriman's Honolulu + Bar Leather Apron",
-              "unit": "Merriman's $197 (+4% surch.) + BLA $90 (2-drink min)",
-              "cost": { "value": 210, "target": 287, "splurge": 287 },
-              "note": "Audit fix: Bar Leather Apron enforces strict 2-drink minimum per guest ($90–$115 all-in).",
-              "tag": "2-Drink Min"
+              "name": "N3 Fête + Skull & Crown / EP Bar & N4 Katsumidori Sushi Tokyo",
+              "unit": "Fête $177 + tiki/vinyl bar $50 + Katsumidori Prince Waikiki $125",
+              "cost": { "value": 265, "target": 352, "splurge": 352 },
+              "note": "Day 3 Chinatown brasserie + bar; Day 4 walkable Tokyo value king sushi after Kewalo sunset catamaran (toggle Sushi Murayama ~$300 value omakase +$180 above!)."
             },
             {
-              "name": "N5 Umekes + N6 Jackie Rey's + N8 Izakaya Shiono (Kona Sushi Boat & Sashimi)",
-              "unit": "Umekes $125 + Jackie Rey's $162 + Izakaya Shiono $150 (T3 CanoeHouse $340)",
-              "cost": { "value": 310, "target": 437, "splurge": 627 },
-              "note": "Chef Kenichi Shiono's flagship on Pawai Place 'Brewery Block' (old Aliʻi Dr closed! ~$135–$175 for 2 w/ GET+tip; reserve ahead; backup: Sushi Cocoro)."
+              "name": "N5 Kona Brewing + Izakaya Shiono & N6 Umekes (4:00 PM Sharp)",
+              "unit": "Kona Brewing $40 + Izakaya Shiono $155 (Mon–Sat) + Umekes $125",
+              "cost": { "value": 240, "target": 320, "splurge": 320 },
+              "note": "Izakaya Shiono on Pawai Place (old Aliʻi Dr closed; closed Sun!). Day 6 Umekes at 4:00 PM sharp finishes cleanly before 5:45 PM Anelakai Manta Canoe check-in."
             },
             {
-              "name": "N7 Merriman's Waimea + N9 Kīlauea Lodge / The Rim",
-              "unit": "Merriman's $222 (+4% surch.) + Kīlauea Lodge $182",
-              "cost": { "value": 310, "target": 404, "splurge": 404 },
-              "note": "Upcountry flagship + Volcano fireplace dinner (entrees $48–$52 + 20% svc/tip)."
+              "name": "N7 Mauna Kea Dinner (Tour Incl.) · N8 Merriman's Waimea + Copper Bar · N9 Kīlauea Lodge",
+              "unit": "N7 $0 tour ($55 DIY V) + N8 Merriman's 5 PM $222 & Copper Bar $55 + N9 5:30 PM $182",
+              "cost": { "value": 390, "target": 459, "splurge": 590 },
+              "note": "Audit fix: Day 8 flips Merriman's Waimea to 5:00 PM FIRST (+4% surcharge) → optional 7:30 PM Copper Bar / Manta Point reservation SECOND (gate requires res + valet!); Day 9 eats 5:30 PM BEFORE dusk crater glow (kitchens close 8–8:30 PM).",
+              "tag": "Audit Fix"
             },
             {
-              "name": "9 Daytime Lunches, Fresh Poke, Helena's & Shave Ice",
-              "unit": "Helena's $94 + Ono/Da Poke/Suisan/KTA sushi/Shrimp + treats $88",
-              "cost": { "value": 465, "target": 523, "splurge": 523 },
-              "note": "Helena's Hawaiian Food is Day 2 Lunch (Tue–Fri only!). Day 6 lunch included on Fair Wind II; KTA Super Stores stocks Chef Shiono's daily picnic sushi in Kona."
+              "name": "10 Daytime Lunches, Musubi, Poke, Adela's, Shrimp, Shave Ice & Hilo Treats",
+              "unit": "Ono, Leonard's, Ululani's Waikīkī, Iyasume/Mana Musubi, Kakaʻako Mkt, Adela's, Waiola 4:30 PM, Jenny's Shrimp, Da Poke Shack, Suisan & Big Island Candies",
+              "cost": { "value": 485, "target": 618, "splurge": 660 },
+              "note": "Audit fixes: Ululani's Waikīkī (349 Seaside Ave), Waiola at 4:30 PM (closes 6 PM!), Adela's Windward lunch, Day 6 Fair Wind BBQ ($0), verify Punaluʻu Bake Shop live post-Hurricane Lala, Suisan open Sat!",
+              "tag": "Audit Fix"
             },
             {
               "name": "Breakfasts & Kona Coffee / Açaí Bowls (9 Mornings)",
-              "unit": "T1 $20/d · T2 $31.50/d · T3 $65/d resort",
-              "cost": { "value": 180, "target": 285, "splurge": 585 },
-              "note": "Kona latte $6.50–$8.50; açaí bowls $14–$16. T3 covers sit-down resort breakfasts & pool drinks."
+              "unit": "T1 $20/d · T2 $28/d · T3 $54/d resort",
+              "cost": { "value": 180, "target": 250, "splurge": 490 },
+              "note": "100% single-estate Kona coffee (Act 198 July 2027), musubi & açaí bowls. T3 covers sit-down resort breakfasts & pool drinks."
             }
           ]
         },
         "activities": {
-          "summary": "Core $1,004 + Fair Wind AM (+$120) + Manta ($258) + Kualoa ($383) = $1,765 in T2",
+          "summary": "Core $1,161 + Kualoa ($383) + Fair Wind AM (+$120) + Anelakai Manta ($370) + Mauna Kea 4×4 ($691) = $2,725 in T2 ($2,034 w/ $0 DIY VIS!)",
           "items": [
             {
-              "name": "Toa Luau (Waimea Valley + Falls Included ±7 Days)",
-              "unit": "Silver $359 · Gold $437 · VIP $519 (w/ GET + tip)",
-              "cost": { "value": 359, "target": 437, "splurge": 519 },
-              "note": "Evening Gold includes 2 drinks, rows 3–4, Waimea botanical garden & Samoan fire-knife finale."
+              "name": "Experience Nutridge Luau (Mount Tantalus w/ Waikīkī Shuttle · Alt: Toa Luau)",
+              "unit": "Day 2 Fri · <80 guests, fire-knife & shuttle (~$400 for 2; VIP $460)",
+              "cost": { "value": 390, "target": 400, "splurge": 460 },
+              "note": "Locked primary luau: sweeping Diamond Head/Honolulu sunset panorama + round-trip Waikīkī van shuttle so BOTH drink freely! Alternate North Shore swap: Toa Luau at Waimea Valley (~$359–$437, bundles $50 Waimea entry).",
+              "tag": "Locked Pick"
             },
             {
-              "name": "Fair Wind II Catamaran Base (Afternoon 3.5-Hr Sail)",
-              "unit": "$130/pp + GET + $2 DLNR + tip",
+              "name": "Waikīkī Sunset Catamaran Sail (Kewalo Basin — 100% Dry Boarding)",
+              "unit": "Day 4 Sun · ~$60–$80/pp + GET + $2 DLNR + tip",
+              "cost": { "value": 120, "target": 155, "splurge": 195 },
+              "note": "Audit fix: Kewalo Basin harbor dock boarding keeps non-swimmers 100% dry (beach-launch Waikīkī boats require knee-deep surf wading!).",
+              "tag": "Dry Boarding"
+            },
+            {
+              "name": "Fair Wind II 60-ft Catamaran Base (Kealakekua Bay)",
+              "unit": "Day 6 Tue · Base $130/pp + GET + $2 DLNR + tip (Toggle AM +$120 above)",
               "cost": { "value": 325, "target": 334, "splurge": 348 },
-              "note": "50-ft luxury catamaran w/ optical view boards & stairs. Toggle Morning (+$120) above for 4.5-hr sail + BBQ."
+              "note": "60-ft luxury catamaran w/ shaded cabin, ocean stairs & optical view boards. Morning Sail (+$120 toggle ON in T2/T3) locked for glassiest water + BBQ lunch!",
+              "tag": "60-ft Cat"
             },
             {
-              "name": "6 Itinerary Parks & Museums (All Tariffs Audited!)",
-              "unit": "ʻIolani $56–$68 · Bishop $68–$78 · Byodo-In $26 · Puʻuhonua $20 · HVNP $30 · ʻAkaka $20",
-              "cost": { "value": 220, "target": 233, "splurge": 242 },
-              "note": "Audit fix: adds Puʻuhonua ($20), ʻAkaka Falls ($20) & Byodo-In's updated $10/pp + $6 parking rate.",
+              "name": "7 Audited Parks, Gardens & Museums (All 2027 Card-Only Tariffs!)",
+              "unit": "ʻIolani $56 ($68 S) · Byodo-In $26 · Waimea Valley $50 · Hāpuna $20 · HVNP $30 · Tropical Bioreserve $70 · ʻAkaka $20",
+              "cost": { "value": 272, "target": 272, "splurge": 284 },
+              "note": "Audit fix: single Oʻahu museum (ʻIolani Tue–Sat; Bishop backup), Byodo-In $26 card-only, Waimea Valley $50 (since Nutridge is Day 2), Hāpuna $20 (beats Mauna Kea 8:30 AM lockout), reopened Kīlauea VC $30, Hawaiʻi Tropical Bioreserve $70 & ʻAkaka Falls $20!",
               "tag": "Audit Fix"
             },
             {
               "name": "T3 Upgrade: Kualoa Ranch 3-Hr Deluxe UTV Delta",
               "unit": "Only in Tier 3 (+$120 over 2-Hr UTV)",
               "cost": { "value": 0, "target": 0, "splurge": 120 },
-              "note": "Upgrades 2-Hr UTV Raptor ($383 toggle) to the 3-Hr Deluxe Raptor tour (~$495–$503 all-in)."
+              "note": "Upgrades 2-Hr UTV Raptor ($383 toggle) to the 3-Hr Deluxe Raptor tour (~$503 all-in)."
             }
           ]
         },
         "misc": {
-          "summary": "$0 domestic card insurance · Act 104 reef-safe mineral SPF · T3 spa upgrade",
+          "summary": "$0 domestic card insurance · Big Island mineral zinc SPF · Head Spa skipped (-$186)",
           "items": [
             {
-              "name": "Reef-Safe Mineral Sunscreen (Act 104) & Trip Misc",
-              "unit": "Mineral SPF + Kualoa locker + housekeeping tips",
+              "name": "Reef-Safe Mineral Zinc Sunscreen (Ord. 2022-081) & Trip Misc",
+              "unit": "Solid mineral SPF sticks + reef shoes/Kualoa locker + housekeeping tips",
               "cost": { "value": 90, "target": 100, "splurge": 125 },
-              "note": "Hawaii bans oxybenzone/octinoxate; buy zinc/titanium SPF."
+              "note": "Audit fix: Big Island Ord. 2022-081 bans chemical UV filters (save chemical K-beauty sunscreens for mainland); bring reef shoes for Kahaluʻu Beach Park!"
             },
             {
               "name": "Travel Insurance & Domestic Health Coverage",
-              "unit": "$0 (CSP trip protections + US health plan)",
+              "unit": "$0 (Card trip protections + US health plan)",
               "cost": { "value": 0, "target": 0, "splurge": 0 },
-              "note": "Optional 3rd-party/CFAR policy adds $300–$600 if desired; standard US 5G roaming = $0."
+              "note": "Standard US 5G roaming & domestic health insurance = $0. Optional 3rd-party/CFAR policy adds $300–$600 if desired."
             },
             {
-              "name": "NARA Hawaii OPATRA DOME PRO AI Skin Scan",
-              "unit": "$0 complimentary w/ consultation",
+              "name": "NARA Hawaii OPATRA AI Skin Scan (Head Spa Skipped in Hawaii!)",
+              "unit": "$0 complimentary scan · Head Spa skipped (-$186 saved for Japan!)",
               "cost": { "value": 0, "target": 0, "splurge": 0 },
-              "note": "Ala Moana Level 3. Paid J Salon head spa(s) & DonKi haul controlled by toggles above."
-            },
-            {
-              "name": "T3 Wellness Upgrade: Korean Facial + Expanded DonKi Haul",
-              "unit": "Only in Tier 3 (Facial $165 + extra haul $105)",
-              "cost": { "value": 0, "target": 0, "splurge": 270 },
-              "note": "Brings T3 total beauty & wellness to $799 (2 head spas + Korean facial + $262 DonKi haul)."
+              "note": "Ala Moana Level 3. DonKi K-beauty haul + $18 USPS mail-home box ($175) controlled by toggle above."
             }
           ]
         }
