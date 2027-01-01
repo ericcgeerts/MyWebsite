@@ -47,4 +47,4 @@ Delegate to the `browser` subagent at desktop `1280x800`:
 - Verify interactive controls (map region/day filters, theme toggle light/dark pin contrast, cart/budget toggles) and at least 1 regression check on an existing destination.
 
 ## 5. Record Session Handoff
-Append a structured entry (date, task ID, commit SHA, verification results, live URLs, and next ready task) to `C:\Users\ericc\.gemini\config\travel-harness\progress.md` and mark `[x]` in `roadmap.md`.
+Append a structured entry (date, task ID, commit SHA, verification results, live URLs, and next ready task) to `C:\Users\ericc\.gemini\antigravity\scratch\travel-harness\progress.md` and mark `[x]` in `roadmap.md`.

@@ -6,7 +6,7 @@ This repository hosts the static travel-planning hub deployed to `https://ericco
 - **Root HTML pages only** (`travel.html`, `itinerary.html`, `day.html`, `budget.html`, `shopping.html`, `skincare.html`, `japan.html`, `hawaii.html`, `korea.html`, `europe.html`, `alaska.html`, `rio.html`).
 - **Editorial Magazine Engine:** `itinerary.html?dest=<slug>` (`explore/itinerary.js`) and dedicated per-day guides `day.html?dest=<slug>&day=<n>` (`explore/day.js`) driven by `explore/<slug>-days.json` and local curated JPEGs in `explore/media/<slug>-days/`.
 - **Reference & Budget Data:** `explore/<slug>.json`, `explore/budget-data.json`, `explore/route-maps.json`.
-- **Private Local Harness (Machine-Local, Outside Git):** When running on the owner's workstation, read `C:\Users\ericc\.gemini\config\travel-harness\` (`profile.md`, `roadmap.md`, `progress.md`) for traveler constraints, task queue, and session history.
+- **Private Local Harness (Machine-Local, Outside Git):** When running on the owner's workstation, read `C:\Users\ericc\.gemini\antigravity\scratch\travel-harness\` (`profile.md`, `roadmap.md`, `progress.md`) for traveler constraints, task queue, and session history.
 
 ## Non-Negotiable Guardrails
 1. **ZERO PII IN THIS PUBLIC REPO:** Never commit partner first/last names, personal emails, or exact private credit-card point balances into any travel file, JSON, JS, HTML, or skill in this repo. Always write `"Partner"`, `"Traveler 2"`, `"2 Adults"`, or `"Non-Swimmer"`.

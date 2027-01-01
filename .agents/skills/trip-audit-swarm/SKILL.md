@@ -11,7 +11,7 @@ description: >-
 Use this skill when executing an audit task (`T-*-01` or pre-booking re-audit) for any destination (`japan`, `hawaii`, `korea`, `europe`).
 
 ## 1. Load Private Traveler Context First
-Read `C:\Users\ericc\.gemini\config\travel-harness\profile.md` (local only — never copy PII into `MyWebsite`). Confirm destination-specific constraints:
+Read `C:\Users\ericc\.gemini\antigravity\scratch\travel-harness\profile.md` (local only — never copy PII into `MyWebsite`). Confirm destination-specific constraints:
 - 2 adults in their 20s departing DC-area airports only (`IAD`/`DCA`/`BWI`), nonstop or <=1-stop.
 - Non-swimmer water safety & dry-thrill requirements where applicable.
 - Dual-passport entry rules (e.g., Japan e-Passport chip, South Korea mandatory K-ETA for non-waiver passports + AAA IDP for Jeju driving, Europe Q2 2027 ETIAS & LHR/CDG tax-dodge rules).
@@ -33,4 +33,4 @@ Write a single consolidated Master KB (`<dest>-2027-master-kb-and-audit.md`) str
 
 ## 4. Strict Boundary
 - Do NOT edit any live files in `MyWebsite` during an audit task.
-- Append a concise summary to `C:\Users\ericc\.gemini\config\travel-harness\progress.md` and update `roadmap.md`.
+- Append a concise summary to `C:\Users\ericc\.gemini\antigravity\scratch\travel-harness\progress.md` and update `roadmap.md`.
