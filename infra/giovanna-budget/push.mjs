@@ -2,8 +2,8 @@
 /**
  * Push a sanitized /giovanna budget snapshot JSON to the AWS Lambda hook URL.
  *
- * Reads credentials from %USERPROFILE%\.gemini\config\giovanna-budget-hook.json
- * (never committed to git).
+ * Reads credentials from %USERPROFILE%\.giovanna-budget-hook.json
+ * (or fallback %USERPROFILE%\.gemini\config\giovanna-budget-hook.json).
  *
  * Usage:
  *   node infra/giovanna-budget/push.mjs path/to/payload.json
@@ -14,16 +14,19 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 
-const cfgPath =
-  process.env.GIOVANNA_HOOK_CONFIG ||
-  path.join(os.homedir(), ".gemini", "config", "giovanna-budget-hook.json");
+const stripBom = (s) => s.replace(/^\uFEFF/, "");
 
-if (!fs.existsSync(cfgPath)) {
-  console.error(`Hook config not found at ${cfgPath}`);
+const candidates = [
+  process.env.GIOVANNA_HOOK_CONFIG,
+  path.join(os.homedir(), ".giovanna-budget-hook.json"),
+  path.join(os.homedir(), ".gemini", "config", "giovanna-budget-hook.json"),
+].filter(Boolean);
+
+const cfgPath = candidates.find((p) => fs.existsSync(p));
+if (!cfgPath) {
+  console.error(`Hook config not found. Checked: ${candidates.join(", ")}`);
   process.exit(1);
 }
-
-const stripBom = (s) => s.replace(/^\uFEFF/, "");
 
 const { apiUrl, token } = JSON.parse(stripBom(fs.readFileSync(cfgPath, "utf8")));
 if (!apiUrl || !token) {
@@ -38,7 +41,6 @@ const raw = stripBom(
     : fs.readFileSync(inputArg, "utf8")
 );
 
-// Validate JSON locally before sending
 const payload = JSON.parse(raw);
 
 const res = await fetch(apiUrl, {
