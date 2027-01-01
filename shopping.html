@@ -8,8 +8,8 @@
   <meta name="theme-color" content="#131210" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
-  <title>Japan 2027 Shopping Guide — Watches, Wall Art &amp; Cult Finds | Travel Guide</title>
-  <meta name="description" content="Interactive May 2027 Japan shopping planner comparing Japan tax-free pricing against US market value for Grand Seiko watches, Kyoto woodblock prints, vintage posters, knives, and daily upgrades.">
+  <title>Watch-Free Shopping Hub — Japan &amp; Hawaii 2027 | Travel Guide</title>
+  <meta name="description" content="Watch-free dual shopping hub for Japan (May 2027) and Hawaii (Oct-Nov 2027): real US arbitrage, value-holding heirlooms, wall art, spirits, carry-on/USPS/USDA rules, and tourist traps to skip.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500;1,6..72,600&display=swap" rel="stylesheet">
@@ -24,8 +24,8 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="explore/shopping.css?v=1">
-  <script defer src="explore/shopping.js?v=1"></script>
+  <link rel="stylesheet" href="explore/shopping.css?v=2">
+  <script defer src="explore/shopping.js?v=2"></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -49,115 +49,112 @@
   <main id="main-content">
     <section class="shop-hero">
       <div class="shop-shell">
-        <p class="hero-eyebrow">May 2027 Japan Shopping Planner &middot; Tokyo, Kyoto &amp; Osaka</p>
-        <h1 class="hero-title">What to Bring Home from Japan</h1>
-        <p class="hero-subtitle">Value-holding watches, frame-worthy wall art, and everyday upgrades &mdash; priced against US resale so every yen works harder.</p>
-        <div class="hero-meta-strip" aria-label="Shopping baseline">
-          <span class="meta-chip">FX Baseline: <strong>&yen;162.5 / $1</strong></span>
-          <span class="meta-chip">Tax-Free: <strong>&yen;5,000+ (~$31) w/ Passport</strong></span>
-          <span class="meta-chip">Section Jumps:
-            <a href="#sec-watches">Watches</a> &middot;
-            <a href="#sec-wall-art">Wall &amp; Home</a> &middot;
-            <a href="#sec-daily">Daily Upgrades</a>
-          </span>
+        <div class="dest-switcher" role="tablist" aria-label="Shopping destination">
+          <button type="button" role="tab" class="switcher-btn is-active" data-dest-tab="japan" aria-selected="true">
+            <span class="switcher-dot" aria-hidden="true"></span>
+            Japan <span class="switcher-sub">May 2027</span>
+          </button>
+          <button type="button" role="tab" class="switcher-btn" data-dest-tab="hawaii" aria-selected="false">
+            <span class="switcher-dot" aria-hidden="true"></span>
+            Hawaii <span class="switcher-sub">Oct&ndash;Nov 2027</span>
+          </button>
+          <button type="button" role="tab" class="switcher-btn is-soon" data-dest-tab="korea" aria-selected="false">
+            South Korea <span class="switcher-soon-pill">Soon</span>
+          </button>
+          <button type="button" role="tab" class="switcher-btn is-soon" data-dest-tab="europe" aria-selected="false">
+            Europe <span class="switcher-soon-pill">Soon</span>
+          </button>
         </div>
+
+        <p class="hero-eyebrow" id="hero-eyebrow">May 2027 Japan Shopping Guide &middot; Watch-Free Audit</p>
+        <h1 class="hero-title" id="hero-title">What to Bring Home from Japan</h1>
+        <p class="hero-subtitle" id="hero-subtitle">Zero watches, zero raw denim, zero filler. Verified 35&ndash;65% arbitrage across heirloom style, frame-worthy wall art, Japanese spirits, fountain pens, eyewear, and everyday BIFL upgrades.</p>
+        <div class="hero-meta-strip" id="hero-meta-strip" aria-label="Shopping baseline"></div>
       </div>
     </section>
 
     <div class="shop-shell">
-      <!-- Live Budget Builder Dashboard -->
-      <section class="dashboard-card" aria-labelledby="dash-heading">
-        <div class="dash-top">
-          <div class="dash-title-group">
-            <span class="section-kicker">Interactive Cart &amp; Arbitrage Calculator</span>
-            <h2 id="dash-heading" class="dash-heading">Live Shopping Budget Builder</h2>
+      <!-- Placeholder for Upcoming Destinations (Korea / Europe) -->
+      <div id="coming-soon-root" hidden></div>
+
+      <!-- Active Destination Content (Japan / Hawaii) -->
+      <div id="active-dest-root">
+        <!-- Live Budget Builder Dashboard -->
+        <section class="dashboard-card" aria-labelledby="dash-heading">
+          <div class="dash-top">
+            <div class="dash-title-group">
+              <span class="section-kicker" id="dash-kicker">Interactive Cart &amp; Arbitrage Calculator</span>
+              <h2 id="dash-heading" class="dash-heading">Live Shopping Budget Builder</h2>
+            </div>
+
+            <div class="cap-toggle" id="cap-toggle" role="group" aria-label="Select shopping budget cap"></div>
           </div>
 
-          <div class="cap-toggle" role="group" aria-label="Select shopping budget cap">
-            <button type="button" class="cap-btn is-active" data-cap="1000" aria-pressed="true">$1,000 Sweet Spot</button>
-            <button type="button" class="cap-btn" data-cap="2000" aria-pressed="false">$2,000 Max Cap</button>
+          <div class="preset-bar" id="preset-bar" role="group" aria-label="One-click preset carts"></div>
+
+          <div class="metrics-grid">
+            <div class="metric-tile">
+              <span class="metric-label" id="m-cost-label">Japan Tax-Free Est.</span>
+              <div class="metric-val" id="m-cost">$0</div>
+              <div class="metric-sub" id="m-cost-sub">Select items below or tap a preset</div>
+            </div>
+            <div class="metric-tile">
+              <span class="metric-label" id="m-us-label">Est. US Market Value</span>
+              <div class="metric-val" id="m-us-val">$0</div>
+              <div class="metric-sub" id="m-us-sub">Comparable US retail / secondary market</div>
+            </div>
+            <div class="metric-tile is-accent">
+              <span class="metric-label" id="m-saved-label">Instant Arbitrage Saved</span>
+              <div class="metric-val" id="m-saved">$0</div>
+              <div class="metric-sub" id="m-saved-sub">0% below US market</div>
+            </div>
+            <div class="metric-tile is-anchor">
+              <span class="metric-label" id="m-anchor-label">Value-Hold &amp; Customs Check</span>
+              <div class="metric-anchor-title" id="m-anchor-title">No items selected</div>
+              <div class="metric-sub" id="m-anchor-sub">Add pieces below to check packing, shipping, and duty status live.</div>
+            </div>
           </div>
+
+          <div class="progress-wrap">
+            <div class="progress-head">
+              <span id="progress-status" class="progress-status">$0 used</span>
+              <span id="progress-pct" class="progress-pct">0%</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-bar-aria">
+              <div class="progress-fill" id="progress-fill"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Honest Straight Talk / Logistics Callout -->
+        <aside class="straight-talk" id="straight-talk" aria-labelledby="straight-talk-title"></aside>
+
+        <!-- Category Filter Bar -->
+        <div class="filter-bar" role="region" aria-label="Filter shopping picks">
+          <div class="filter-pills" id="filter-pills" role="group" aria-label="Category filters"></div>
+          <span class="filter-count" id="filter-count"></span>
         </div>
 
-        <div class="preset-bar" role="group" aria-label="One-click preset carts">
-          <span class="preset-label">Presets:</span>
-          <button type="button" class="preset-chip" data-preset="smart-1k">$1k Smart Watch + Wall Art</button>
-          <button type="button" class="preset-chip" data-preset="grail-2k">$2k Grand Seiko Grail + Wall Art</button>
-          <button type="button" class="preset-chip" data-preset="lifestyle-2k">$2k Lifestyle + Wall Art Mix</button>
-          <button type="button" class="preset-chip is-clear" data-preset="clear">Clear</button>
-        </div>
+        <!-- Rendered Product Sections -->
+        <div id="catalog-root"></div>
 
-        <div class="metrics-grid">
-          <div class="metric-tile">
-            <span class="metric-label">Japan Tax-Free Cost</span>
-            <div class="metric-val" id="m-jp-cost">$0</div>
-            <div class="metric-sub" id="m-jp-sub">Select items below or tap a preset</div>
-          </div>
-          <div class="metric-tile">
-            <span class="metric-label">Est. US Market Value</span>
-            <div class="metric-val" id="m-us-val">$0</div>
-            <div class="metric-sub" id="m-us-sub">Comparable US retail / secondary market</div>
-          </div>
-          <div class="metric-tile is-accent">
-            <span class="metric-label">Instant Japan Arbitrage Saved</span>
-            <div class="metric-val" id="m-saved">$0</div>
-            <div class="metric-sub" id="m-saved-sub">0% below US market</div>
-          </div>
-          <div class="metric-tile is-anchor">
-            <span class="metric-label">Value-Hold Anchor Note</span>
-            <div class="metric-anchor-title" id="m-anchor-title">No watch anchor yet</div>
-            <div class="metric-sub" id="m-anchor-sub">Add a pre-owned Grand Seiko or JDM Citizen to lock 95&ndash;105% resale retention.</div>
-          </div>
-        </div>
+        <!-- Bonus / Niche Specialty Picks -->
+        <section id="sec-bonus" class="ref-section" aria-labelledby="sec-bonus-h"></section>
 
-        <div class="progress-wrap">
-          <div class="progress-head">
-            <span id="progress-status" class="progress-status">$0 of $1,000 Sweet Spot used</span>
-            <span id="progress-pct" class="progress-pct">0%</span>
-          </div>
-          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-bar-aria">
-            <div class="progress-fill" id="progress-fill"></div>
-          </div>
-        </div>
-      </section>
+        <!-- Skip These Traps -->
+        <section id="sec-traps" class="traps-section" aria-labelledby="sec-traps-h"></section>
 
-      <!-- Honest Straight Talk Callout -->
-      <aside class="straight-talk" aria-labelledby="straight-talk-title">
-        <div class="straight-talk-media">
-          <img
-            src="explore/media/shopping/nakano-broadway.jpg"
-            alt="Inside Nakano Broadway shopping arcade in Tokyo, home to pre-owned luxury watch dealers"
-            width="930"
-            height="523"
-            loading="lazy"
-          >
-          <span class="straight-talk-caption">Nakano Broadway 3F &middot; Tokyo</span>
-        </div>
-        <div class="straight-talk-body">
-          <span class="callout-pill">Honest Watch Value Audit</span>
-          <h2 id="straight-talk-title">Straight Talk: Will a Grand Seiko Hold Value?</h2>
-          <p class="straight-talk-lead">
-            <strong>Brand-new at US retail? No</strong> &mdash; it drops 25&ndash;35% the moment you leave the boutique.
-            <strong>Bought right in Japan? Yes.</strong> The entire edge comes from letting someone else eat initial depreciation &mdash; or stacking yen weakness with tax-free coupons.
-          </p>
-          <ul class="straight-talk-list">
-            <li><strong>Best Resale Floor (~95&ndash;105% US retention):</strong> Mint pre-owned at <strong>Nakano Broadway</strong> (<em>Jackroad</em>, <em>Kame-Kichi</em>, <em>Watchnian</em>). An <code>SBGX261</code> (~$1,350&ndash;$1,600) or automatic <code>SBGR253</code> (~$2,000) already absorbed its retail drop and trades near break-even or slightly above in the US.</li>
-            <li><strong>Brand-New Arbitrage (~75&ndash;85% retention):</strong> <strong>Bic Camera / Yodobashi</strong> with 10% tax-free + stacked 7% tourist coupon brings a new <code>SBGX261</code> to ~$1,850 vs. $2,600 US retail.</li>
-            <li><strong>Sleeper Value King (~100%+ US resale):</strong> Japan-only <strong><code>Citizen NB1050</code></strong> (~$310 tax-free) regularly flips for $420&ndash;$450 on US watch forums &mdash; arguably the cleanest under-$500 arbitrage in Tokyo.</li>
-          </ul>
-          <p class="straight-talk-foot">
-            <strong>Nov 2026 Tax-Free Note:</strong> Bring your physical passport. Keep knives &amp; full-size bottles in <em>checked luggage</em>; carry watches, posters, and prints in your personal item.
-          </p>
-        </div>
-      </aside>
+        <!-- Route-Aligned Store Playbook -->
+        <section id="sec-route" class="ref-section" aria-labelledby="sec-route-h"></section>
 
-      <!-- Rendered Product Sections -->
-      <div id="catalog-root"></div>
+        <!-- Customs / Tax / Shipping / USDA Reference Matrix -->
+        <section id="sec-rules" class="ref-section" aria-labelledby="sec-rules-h"></section>
+      </div>
 
       <noscript>
         <div class="status-card">
           <h2>JavaScript Required</h2>
-          <p>Enable JavaScript to browse the interactive Japan shopping planner and live arbitrage calculator.</p>
+          <p>Enable JavaScript to browse the interactive watch-free Japan &amp; Hawaii shopping planner and live arbitrage calculator.</p>
         </div>
       </noscript>
     </div>
@@ -165,10 +162,11 @@
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <p class="footer-meta">May 2027 Japan Shopping Planner &middot; Prices estimated in USD at &yen;162.5/$1 (Tax-Free) &middot; Cart saved locally in your browser</p>
-      <div class="footer-actions">
+      <p class="footer-meta" id="footer-meta">2027 Watch-Free Dual Shopping Hub &middot; Separate carts saved locally per destination &middot; Zero PII</p>
+      <div class="footer-actions" id="footer-actions">
         <a href="travel.html" class="btn btn-ghost btn-sm">&larr; Travel Guide</a>
         <a href="itinerary.html?dest=japan" class="btn btn-ghost btn-sm">Japan Itinerary</a>
+        <a href="itinerary.html?dest=hawaii" class="btn btn-ghost btn-sm">Hawaii Itinerary</a>
         <a href="skincare.html" class="btn btn-ghost btn-sm">Skincare</a>
         <a href="budget.html" class="btn btn-ghost btn-sm">2027 Budget</a>
       </div>
@@ -181,8 +179,8 @@
     <div class="drawer-panel" tabindex="-1">
       <div class="drawer-head">
         <div>
-          <span class="section-kicker">Selected Plan</span>
-          <h3 id="drawer-title">Your Japan Shopping Cart</h3>
+          <span class="section-kicker" id="drawer-kicker">Selected Plan</span>
+          <h3 id="drawer-title">Your Shopping Cart</h3>
         </div>
         <button type="button" class="drawer-close" data-drawer-close aria-label="Close cart review">&times;</button>
       </div>
@@ -202,7 +200,7 @@
           <span class="dock-badge" id="dock-count">0</span>
           <span class="dock-summary-text">
             <strong id="dock-total">$0</strong>
-            <span class="dock-cap-meta" id="dock-cap-meta">/ $1,000 cap &middot; Save $0</span>
+            <span class="dock-cap-meta" id="dock-cap-meta">/ cap &middot; Save $0</span>
           </span>
           <span class="dock-caret" aria-hidden="true">&#9652;</span>
         </button>
