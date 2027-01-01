@@ -2,6 +2,7 @@
   'use strict';
 
   var STORAGE_THEME = 'travel-theme';
+  var ROUTE_MAPS_URL = 'explore/route-maps.json?v=1';
 
   var ICON_SUN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>';
   var ICON_MOON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>';
@@ -53,8 +54,13 @@
   };
 
   var cache = Object.create(null);
+  var routeMapsCache = null;
+  var routeMapsPromise = null;
   var activeSlug = 'japan';
   var lightboxTrigger = null;
+
+  /* Active Leaflet Route Map state (cleaned up on destination switch) */
+  var activeMapState = null;
 
   function esc(str) {
     return String(str == null ? '' : str)
@@ -69,6 +75,25 @@
     var key = String(raw || '').trim().toLowerCase();
     if (ALIAS_MAP[key]) key = ALIAS_MAP[key];
     return DEST_CONFIG[key] ? key : 'japan';
+  }
+
+  function fetchRouteMaps() {
+    if (routeMapsCache) return Promise.resolve(routeMapsCache);
+    if (routeMapsPromise) return routeMapsPromise;
+    routeMapsPromise = fetch(ROUTE_MAPS_URL)
+      .then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.json();
+      })
+      .then(function (json) {
+        routeMapsCache = json || null;
+        return routeMapsCache;
+      })
+      .catch(function () {
+        routeMapsPromise = null;
+        return null;
+      });
+    return routeMapsPromise;
   }
 
   /* ── Theme Toggle (Synced with travel-theme) ─────────────── */
@@ -336,11 +361,438 @@
     }
   }
 
+  /* ── Interactive Leaflet Route Map ───────────────────────── */
+
+  function destroyRouteMap() {
+    if (!activeMapState) return;
+    if (activeMapState.observer) {
+      try { activeMapState.observer.disconnect(); } catch (e) {}
+    }
+    if (activeMapState.mediaQuery && activeMapState.mediaListener) {
+      try {
+        if (typeof activeMapState.mediaQuery.removeEventListener === 'function') {
+          activeMapState.mediaQuery.removeEventListener('change', activeMapState.mediaListener);
+        } else if (typeof activeMapState.mediaQuery.removeListener === 'function') {
+          activeMapState.mediaQuery.removeListener(activeMapState.mediaListener);
+        }
+      } catch (e) {}
+    }
+    if (activeMapState.map) {
+      try { activeMapState.map.remove(); } catch (e) {}
+    }
+    activeMapState = null;
+  }
+
+  function googleMapsUrl(lat, lng) {
+    return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(String(lat) + ',' + String(lng));
+  }
+
+  function buildArcPoints(fromLatLng, toLatLng, curveFactor) {
+    var lat1 = fromLatLng[0];
+    var lng1 = fromLatLng[1];
+    var lat2 = toLatLng[0];
+    var lng2 = toLatLng[1];
+    if (!curveFactor) return [fromLatLng, toLatLng];
+
+    var midLat = (lat1 + lat2) / 2;
+    var midLng = (lng1 + lng2) / 2;
+    var dLat = lat2 - lat1;
+    var dLng = lng2 - lng1;
+    var ctrlLat = midLat - dLng * curveFactor;
+    var ctrlLng = midLng + dLat * curveFactor;
+
+    var steps = 20;
+    var pts = [];
+    for (var i = 0; i <= steps; i++) {
+      var t = i / steps;
+      var inv = 1 - t;
+      var lat = inv * inv * lat1 + 2 * inv * t * ctrlLat + t * t * lat2;
+      var lng = inv * inv * lng1 + 2 * inv * t * ctrlLng + t * t * lng2;
+      pts.push([lat, lng]);
+    }
+    return pts;
+  }
+
+  function getSegmentStyle(seg, isFinalized, theme) {
+    var isDark = theme === 'dark';
+    var primaryColor = isFinalized
+      ? (isDark ? '#7CC5A8' : '#1F6A52')
+      : (isDark ? '#7FB3E6' : '#1D5482');
+    var accentAmber = isDark ? '#E2B066' : '#9A5B13';
+    var returnSlate = isDark ? '#9E978B' : '#5E5A52';
+
+    if (seg.isReturn) {
+      return {
+        color: returnSlate,
+        weight: 2.5,
+        opacity: isDark ? 0.78 : 0.72,
+        dashArray: '6 7'
+      };
+    }
+    if (seg.mode === 'flight' || seg.isDayTrip || seg.dashed) {
+      return {
+        color: accentAmber,
+        weight: seg.isDayTrip ? 2.4 : 2.8,
+        opacity: isDark ? 0.90 : 0.84,
+        dashArray: '6 7'
+      };
+    }
+    return {
+      color: primaryColor,
+      weight: 3.3,
+      opacity: isDark ? 0.92 : 0.88,
+      dashArray: null
+    };
+  }
+
+  function buildStopPopupHtml(stop) {
+    var isBase = stop.kind === 'base';
+    var kickerParts = [];
+    if (isBase && stop.order != null) {
+      kickerParts.push('Stop ' + stop.order);
+    } else {
+      kickerParts.push('Day Trip');
+    }
+    if (stop.nights) kickerParts.push(stop.nights);
+    if (stop.days) kickerParts.push(stop.days);
+
+    return (
+      '<div class="rmp-body">' +
+        '<div class="rmp-kicker ' + (isBase ? 'is-base' : 'is-daytrip') + '">' + esc(kickerParts.join(' \u00b7 ')) + '</div>' +
+        '<h4 class="rmp-title">' + esc(stop.name) + '</h4>' +
+        (stop.highlights ? '<p class="rmp-highlights">' + esc(stop.highlights) + '</p>' : '') +
+        '<a class="rmp-gmaps" href="' + esc(googleMapsUrl(stop.lat, stop.lng)) + '" target="_blank" rel="noopener noreferrer">Open in Google Maps &nearr;</a>' +
+      '</div>'
+    );
+  }
+
+  function renderRouteMapSection(routeData, isFinalized) {
+    if (!routeData || !Array.isArray(routeData.stops) || routeData.stops.length === 0) return '';
+
+    var bases = routeData.stops.filter(function (s) { return s.kind === 'base'; });
+    var daytrips = routeData.stops.filter(function (s) { return s.kind !== 'base'; });
+
+    bases.sort(function (a, b) { return (a.order || 0) - (b.order || 0); });
+
+    var countLabel = bases.length + (bases.length === 1 ? ' Base' : ' Bases') +
+      (daytrips.length > 0 ? ' \u00b7 ' + daytrips.length + (daytrips.length === 1 ? ' Excursion' : ' Excursions') : '');
+
+    var chipsHtml = (
+      '<button type="button" class="map-chip is-reset is-active" data-map-stop="full-route">Full Route</button>' +
+      bases.map(function (stop) {
+        return (
+          '<button type="button" class="map-chip is-base" data-map-stop="' + esc(stop.id) + '">' +
+            '<span class="map-chip-num">' + esc(stop.order) + '</span>' +
+            '<span>' + esc(stop.shortName || stop.name) + '</span>' +
+          '</button>'
+        );
+      }).join('') +
+      daytrips.map(function (stop) {
+        return (
+          '<button type="button" class="map-chip is-daytrip" data-map-stop="' + esc(stop.id) + '">' +
+            '<span class="map-chip-star" aria-hidden="true">&#9733;</span>' +
+            '<span>' + esc(stop.shortName || stop.name) + '</span>' +
+          '</button>'
+        );
+      }).join('')
+    );
+
+    var fallbackItemsHtml = bases.concat(daytrips).map(function (stop) {
+      var isBase = stop.kind === 'base';
+      var badge = isBase ? ('Base ' + stop.order) : 'Day Trip';
+      var meta = [stop.nights, stop.days].filter(Boolean).join(' \u00b7 ');
+      return (
+        '<li class="route-fallback-item">' +
+          '<div class="route-fallback-head">' +
+            '<span class="route-fallback-badge ' + (isBase ? 'is-base' : 'is-daytrip') + '">' + esc(badge) + '</span>' +
+            (meta ? '<span class="route-fallback-note">' + esc(meta) + '</span>' : '') +
+          '</div>' +
+          '<p class="route-fallback-name">' + esc(stop.name) + '</p>' +
+          (stop.highlights ? '<p class="route-fallback-desc">' + esc(stop.highlights) + '</p>' : '') +
+          '<a class="rmp-gmaps" href="' + esc(googleMapsUrl(stop.lat, stop.lng)) + '" target="_blank" rel="noopener noreferrer">Open in Google Maps &nearr;</a>' +
+        '</li>'
+      );
+    }).join('');
+
+    return (
+      '<section class="itin-section' + (isFinalized ? ' is-finalized-map' : '') + '" id="route-map-section" aria-labelledby="route-map-heading">' +
+        '<div class="itin-section-head">' +
+          '<div>' +
+            '<p class="itin-kicker">Route Map</p>' +
+            '<h2 class="itin-section-title" id="route-map-heading">' + esc(routeData.title || 'Interactive Route Map') + '</h2>' +
+          '</div>' +
+          '<span class="itin-meta-pill">' + esc(countLabel) + '</span>' +
+        '</div>' +
+        '<div class="route-map-card">' +
+          '<div class="route-map-meta">' +
+            (routeData.routeSummary ? '<p class="route-map-summary">' + esc(routeData.routeSummary) + '</p>' : '') +
+            '<div class="route-map-legend" aria-label="Map legend">' +
+              '<span class="route-legend-item"><span class="legend-dot is-base" aria-hidden="true"></span>Base</span>' +
+              '<span class="route-legend-item"><span class="legend-dot is-daytrip" aria-hidden="true"></span>Day Trip</span>' +
+              '<span class="route-legend-item"><span class="legend-line is-solid" aria-hidden="true"></span>Rail / Drive</span>' +
+              '<span class="route-legend-item"><span class="legend-line is-dashed" aria-hidden="true"></span>Flight / Return</span>' +
+            '</div>' +
+          '</div>' +
+          '<div class="map-stop-chips" id="route-map-chips" role="toolbar" aria-label="Jump to route stop">' +
+            chipsHtml +
+          '</div>' +
+          '<div id="route-map" class="route-map-canvas" role="region" aria-label="' + esc(routeData.title || 'Interactive route map') + '"></div>' +
+          '<div id="route-map-fallback" class="route-map-fallback" hidden>' +
+            '<p class="route-fallback-note">Interactive map tiles could not load. Every route stop and Google Maps link is listed below:</p>' +
+            '<ol class="route-fallback-list">' + fallbackItemsHtml + '</ol>' +
+          '</div>' +
+        '</div>' +
+      '</section>'
+    );
+  }
+
+  function initRouteMap(routeData, meta, isFinalized) {
+    destroyRouteMap();
+    if (!routeData || !Array.isArray(routeData.stops) || routeData.stops.length === 0) return;
+
+    var mapEl = document.getElementById('route-map');
+    var chipsEl = document.getElementById('route-map-chips');
+    var fallbackEl = document.getElementById('route-map-fallback');
+    if (!mapEl) return;
+
+    /* Graceful fallback if Leaflet failed to load */
+    if (!window.L || typeof window.L.map !== 'function') {
+      mapEl.hidden = true;
+      if (chipsEl) chipsEl.hidden = true;
+      if (fallbackEl) fallbackEl.hidden = false;
+      return;
+    }
+
+    var L = window.L;
+    var tilesMeta = (meta && meta.tiles) || {};
+    var lightTileUrl = tilesMeta.light || 'https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png';
+    var darkTileUrl = tilesMeta.dark || 'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png';
+    var tileSubdomains = tilesMeta.subdomains || 'abcd';
+    var tileMaxZoom = tilesMeta.maxZoom || 19;
+    var tileAttribution = tilesMeta.attribution || '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>';
+
+    var currentTheme = getActiveTheme();
+    var center = Array.isArray(routeData.defaultCenter) ? routeData.defaultCenter : [routeData.stops[0].lat, routeData.stops[0].lng];
+    var defaultZoom = typeof routeData.defaultZoom === 'number' ? routeData.defaultZoom : 6;
+    var boundsPadding = Array.isArray(routeData.boundsPadding) ? routeData.boundsPadding : [36, 36];
+
+    var map = L.map(mapEl, {
+      center: center,
+      zoom: defaultZoom,
+      scrollWheelZoom: false,
+      zoomControl: true
+    });
+
+    var tileLayer = L.tileLayer(currentTheme === 'dark' ? darkTileUrl : lightTileUrl, {
+      subdomains: tileSubdomains,
+      maxZoom: tileMaxZoom,
+      attribution: tileAttribution
+    }).addTo(map);
+
+    var stopById = Object.create(null);
+    var markersById = Object.create(null);
+    var latLngs = [];
+
+    routeData.stops.forEach(function (stop) {
+      stopById[stop.id] = stop;
+      latLngs.push([stop.lat, stop.lng]);
+    });
+
+    /* Draw route polylines first so markers sit crisply on top */
+    var segmentEntries = [];
+    var segments = Array.isArray(routeData.segments) ? routeData.segments : [];
+    segments.forEach(function (seg) {
+      var fromStop = stopById[seg.from];
+      var toStop = stopById[seg.to];
+      if (!fromStop || !toStop) return;
+
+      var curveFactor = 0;
+      if (seg.isReturn) {
+        curveFactor = 0.18;
+      } else if (seg.mode === 'flight') {
+        curveFactor = 0.14;
+      } else if (seg.isDayTrip) {
+        curveFactor = 0.10;
+      }
+
+      var pts = buildArcPoints([fromStop.lat, fromStop.lng], [toStop.lat, toStop.lng], curveFactor);
+      var style = getSegmentStyle(seg, isFinalized, currentTheme);
+      var line = L.polyline(pts, style).addTo(map);
+
+      if (seg.label) {
+        line.bindTooltip(esc(seg.label), {
+          sticky: true,
+          direction: 'top',
+          offset: [0, -6],
+          className: 'route-map-tooltip',
+          opacity: 0.96
+        });
+      }
+
+      line.on('mouseover', function () {
+        var base = getSegmentStyle(seg, isFinalized, getActiveTheme());
+        line.setStyle({ weight: base.weight + 1.4, opacity: 1 });
+      });
+      line.on('mouseout', function () {
+        line.setStyle(getSegmentStyle(seg, isFinalized, getActiveTheme()));
+      });
+
+      segmentEntries.push({ seg: seg, line: line });
+    });
+
+    function setActiveChip(stopId) {
+      if (!chipsEl) return;
+      var chips = chipsEl.querySelectorAll('[data-map-stop]');
+      for (var i = 0; i < chips.length; i++) {
+        var isMatch = chips[i].getAttribute('data-map-stop') === stopId;
+        chips[i].classList.toggle('is-active', isMatch);
+      }
+      Object.keys(markersById).forEach(function (id) {
+        var el = markersById[id].getElement();
+        if (el) el.classList.toggle('is-selected', id === stopId);
+      });
+    }
+
+    /* Draw day-trip markers first, then base markers on top (higher zIndexOffset) */
+    var orderedStops = routeData.stops.slice().sort(function (a, b) {
+      var aBase = a.kind === 'base' ? 1 : 0;
+      var bBase = b.kind === 'base' ? 1 : 0;
+      if (aBase !== bBase) return aBase - bBase;
+      return (a.order || 0) - (b.order || 0);
+    });
+
+    orderedStops.forEach(function (stop) {
+      var isBase = stop.kind === 'base';
+      var icon = isBase
+        ? L.divIcon({
+            className: 'route-marker-wrapper',
+            html: '<div class="route-marker-base">' + esc(stop.order) + '</div>',
+            iconSize: [28, 28],
+            iconAnchor: [14, 14],
+            popupAnchor: [0, -16]
+          })
+        : L.divIcon({
+            className: 'route-marker-wrapper',
+            html: '<div class="route-marker-daytrip"><span aria-hidden="true">&#9733;</span></div>',
+            iconSize: [20, 20],
+            iconAnchor: [10, 10],
+            popupAnchor: [0, -12]
+          });
+
+      var marker = L.marker([stop.lat, stop.lng], {
+        icon: icon,
+        zIndexOffset: isBase ? 300 : 120,
+        title: stop.name
+      }).addTo(map);
+
+      marker.bindPopup(buildStopPopupHtml(stop), {
+        className: 'route-map-popup',
+        maxWidth: 272,
+        minWidth: 210
+      });
+
+      marker.on('click', function () {
+        setActiveChip(stop.id);
+      });
+
+      markersById[stop.id] = marker;
+    });
+
+    var bounds = L.latLngBounds(latLngs);
+    if (bounds.isValid()) {
+      map.fitBounds(bounds, { padding: boundsPadding, maxZoom: 11 });
+    }
+
+    var prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    if (chipsEl) {
+      chipsEl.addEventListener('click', function (e) {
+        var btn = e.target.closest('[data-map-stop]');
+        if (!btn) return;
+        var targetId = btn.getAttribute('data-map-stop');
+        if (targetId === 'full-route') {
+          map.closePopup();
+          setActiveChip('full-route');
+          if (bounds.isValid()) {
+            map.fitBounds(bounds, {
+              padding: boundsPadding,
+              maxZoom: 11,
+              animate: !prefersReducedMotion
+            });
+          }
+          return;
+        }
+
+        var stop = stopById[targetId];
+        var marker = markersById[targetId];
+        if (!stop || !marker) return;
+
+        setActiveChip(targetId);
+        var focusZoom = stop.kind === 'daytrip' ? 11 : Math.min(11, Math.max(defaultZoom + 3, 10));
+        if (prefersReducedMotion) {
+          map.setView([stop.lat, stop.lng], focusZoom, { animate: false });
+          marker.openPopup();
+        } else {
+          map.flyTo([stop.lat, stop.lng], focusZoom, { duration: 0.7 });
+          marker.openPopup();
+        }
+      });
+    }
+
+    /* Seamless Light/Dark tile & polyline switching */
+    function applyMapTheme() {
+      var nextTheme = getActiveTheme();
+      if (nextTheme === currentTheme) return;
+      currentTheme = nextTheme;
+      tileLayer.setUrl(currentTheme === 'dark' ? darkTileUrl : lightTileUrl);
+      segmentEntries.forEach(function (entry) {
+        entry.line.setStyle(getSegmentStyle(entry.seg, isFinalized, currentTheme));
+      });
+    }
+
+    var observer = null;
+    if (typeof window.MutationObserver === 'function') {
+      observer = new MutationObserver(function () {
+        applyMapTheme();
+      });
+      observer.observe(document.documentElement, {
+        attributes: true,
+        attributeFilter: ['data-theme']
+      });
+    }
+
+    var mediaQuery = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+    var mediaListener = function () { applyMapTheme(); };
+    if (mediaQuery) {
+      if (typeof mediaQuery.addEventListener === 'function') {
+        mediaQuery.addEventListener('change', mediaListener);
+      } else if (typeof mediaQuery.addListener === 'function') {
+        mediaQuery.addListener(mediaListener);
+      }
+    }
+
+    /* Ensure tile sizing settles cleanly after layout paint */
+    window.requestAnimationFrame(function () {
+      if (activeMapState && activeMapState.map === map) {
+        map.invalidateSize(false);
+      }
+    });
+
+    activeMapState = {
+      map: map,
+      observer: observer,
+      mediaQuery: mediaQuery,
+      mediaListener: mediaListener
+    };
+  }
+
   /* ── Render Itinerary Page ───────────────────────────────── */
 
-  function renderItinerary(slug, data) {
+  function renderItinerary(slug, data, routeMaps) {
     var root = document.getElementById('itinerary-root');
     if (!root) return;
+
+    destroyRouteMap();
 
     var cfg = DEST_CONFIG[slug];
     var flow = data.sampleFlow || {};
@@ -454,7 +906,11 @@
       );
     }
 
-    /* 4. Visual Day-by-Day Schedule */
+    /* 4. Interactive Editorial Route Map (between Overview and Day-by-Day) */
+    var routeData = routeMaps && routeMaps[slug] ? routeMaps[slug] : null;
+    var routeMapHtml = renderRouteMapSection(routeData, isFinal);
+
+    /* 5. Visual Day-by-Day Schedule */
     var scheduleHtml = '';
     if (days.length > 0) {
       scheduleHtml = (
@@ -535,13 +991,19 @@
       '<div class="itin-shell">' +
         lockedHtml +
         overviewHtml +
+        routeMapHtml +
         scheduleHtml +
         drawersHtml +
       '</div>'
     );
+
+    if (routeData) {
+      initRouteMap(routeData, routeMaps && routeMaps.meta, isFinal);
+    }
   }
 
   function renderError(slug, err) {
+    destroyRouteMap();
     var root = document.getElementById('itinerary-root');
     if (!root) return;
     var cfg = DEST_CONFIG[slug] || DEST_CONFIG.japan;
@@ -570,14 +1032,18 @@
     }
 
     if (cache[resolved]) {
-      renderItinerary(resolved, cache[resolved]);
-      window.scrollTo({ top: 0, behavior: 'auto' });
+      fetchRouteMaps().then(function (maps) {
+        if (activeSlug !== resolved) return;
+        renderItinerary(resolved, cache[resolved], maps);
+        window.scrollTo({ top: 0, behavior: 'auto' });
+      });
       return;
     }
 
     var cfg = DEST_CONFIG[resolved];
     var root = document.getElementById('itinerary-root');
     if (root) {
+      destroyRouteMap();
       root.innerHTML = (
         '<div class="itin-shell">' +
           '<div class="itin-status-card">' +
@@ -588,15 +1054,19 @@
       );
     }
 
-    fetch(cfg.jsonUrl)
-      .then(function (res) {
+    Promise.all([
+      fetch(cfg.jsonUrl).then(function (res) {
         if (!res.ok) throw new Error('HTTP ' + res.status);
         return res.json();
-      })
-      .then(function (data) {
+      }),
+      fetchRouteMaps()
+    ])
+      .then(function (results) {
+        var data = results[0];
+        var maps = results[1];
         cache[resolved] = data;
         if (activeSlug !== resolved) return;
-        renderItinerary(resolved, data);
+        renderItinerary(resolved, data, maps);
         window.scrollTo({ top: 0, behavior: 'auto' });
       })
       .catch(function (err) {

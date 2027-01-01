@@ -1,0 +1,612 @@
+{
+  "meta": {
+    "version": 1,
+    "library": {
+      "name": "Leaflet",
+      "version": "1.9.4",
+      "css": "https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css",
+      "js": "https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"
+    },
+    "tiles": {
+      "light": "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png",
+      "dark": "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
+      "subdomains": "abcd",
+      "maxZoom": 19,
+      "attribution": "&copy; <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> contributors &copy; <a href=\"https://carto.com/attributions\">CARTO</a>"
+    }
+  },
+  "japan": {
+    "slug": "japan",
+    "title": "Japan · 10-Night Finalized Route",
+    "routeSummary": "3n Tokyo → 1n Hakone → 2n Kyoto → 3n Osaka → 1n Tokyo",
+    "status": "finalized",
+    "defaultCenter": [35.15, 137.35],
+    "defaultZoom": 6,
+    "boundsPadding": [36, 36],
+    "stops": [
+      {
+        "id": "tokyo",
+        "kind": "base",
+        "order": 1,
+        "name": "Tokyo (Shibuya / Shinjuku-Sanchome)",
+        "shortName": "Tokyo",
+        "lat": 35.6619,
+        "lng": 139.702,
+        "nights": "3n + 1n",
+        "days": "Days 1–3 & 10–11",
+        "highlights": "DisneySea / PARCO / Sumo / Baseball / Thrifting / @cosme"
+      },
+      {
+        "id": "hakone",
+        "kind": "base",
+        "order": 2,
+        "name": "Hakone (Gora / Yumoto)",
+        "shortName": "Hakone",
+        "lat": 35.2323,
+        "lng": 139.1069,
+        "nights": "1n",
+        "days": "Day 4",
+        "highlights": "Private Balcony Onsen + Kaiseki + Open-Air Museum"
+      },
+      {
+        "id": "kyoto",
+        "kind": "base",
+        "order": 3,
+        "name": "Kyoto (Kawaramachi)",
+        "shortName": "Kyoto",
+        "lat": 35.0037,
+        "lng": 135.7681,
+        "nights": "2n",
+        "days": "Days 5–6",
+        "highlights": "Ace Hotel / Fushimi Inari / Kiyomizu / Uji & Nara"
+      },
+      {
+        "id": "osaka",
+        "kind": "base",
+        "order": 4,
+        "name": "Osaka (Shinsaibashi / Namba)",
+        "shortName": "Osaka",
+        "lat": 34.6713,
+        "lng": 135.5015,
+        "nights": "3n",
+        "days": "Days 7–9",
+        "highlights": "USJ Donkey Kong / Old Town Food Tour / Kizu Market / @cosme Osaka"
+      },
+      {
+        "id": "disneysea",
+        "kind": "daytrip",
+        "parentBase": "tokyo",
+        "name": "Tokyo DisneySea",
+        "shortName": "DisneySea",
+        "lat": 35.6267,
+        "lng": 139.8851,
+        "nights": "Day Trip",
+        "days": "Day 2",
+        "highlights": "Fantasy Springs DPA & Mediterranean Harbor"
+      },
+      {
+        "id": "uji-nara",
+        "kind": "daytrip",
+        "parentBase": "kyoto",
+        "name": "Uji & Nara",
+        "shortName": "Uji & Nara",
+        "lat": 34.6851,
+        "lng": 135.8048,
+        "nights": "Day Trip",
+        "days": "Day 6",
+        "highlights": "Uji Ceremonial Matcha + Nara Park Deer & Tōdai-ji"
+      },
+      {
+        "id": "himeji-kobe",
+        "kind": "daytrip",
+        "parentBase": "osaka",
+        "name": "Himeji Castle & Kobe",
+        "shortName": "Himeji & Kobe",
+        "lat": 34.8394,
+        "lng": 134.6939,
+        "nights": "Day Trip",
+        "days": "Day 9",
+        "highlights": "A5 Kobe Lunch + Original 1609 Castle"
+      }
+    ],
+    "segments": [
+      {
+        "from": "tokyo",
+        "to": "hakone",
+        "mode": "rail",
+        "label": "Romancecar · 85m",
+        "dashed": false
+      },
+      {
+        "from": "hakone",
+        "to": "kyoto",
+        "mode": "rail",
+        "label": "Hikari Shinkansen · 2h",
+        "dashed": false
+      },
+      {
+        "from": "kyoto",
+        "to": "osaka",
+        "mode": "rail",
+        "label": "JR Rapid · 30m",
+        "dashed": false
+      },
+      {
+        "from": "osaka",
+        "to": "himeji-kobe",
+        "mode": "rail",
+        "label": "Shinkansen · 30m",
+        "dashed": true,
+        "isDayTrip": true
+      },
+      {
+        "from": "osaka",
+        "to": "tokyo",
+        "mode": "rail",
+        "label": "Nozomi Shinkansen · 2h25m",
+        "dashed": false,
+        "isReturn": true
+      }
+    ]
+  },
+  "hawaii": {
+    "slug": "hawaii",
+    "title": "Hawaii · 9-Day Finalized Route",
+    "routeSummary": "Oʻahu 4n ✈ Big Island 5n (4n Kona + 1n Volcano Village)",
+    "status": "finalized",
+    "defaultCenter": [20.52, -156.65],
+    "defaultZoom": 7,
+    "boundsPadding": [36, 36],
+    "stops": [
+      {
+        "id": "waikiki",
+        "kind": "base",
+        "order": 1,
+        "name": "Waikīkī / Honolulu (Oʻahu)",
+        "shortName": "Waikīkī",
+        "lat": 21.2793,
+        "lng": -157.8292,
+        "nights": "4n",
+        "days": "Days 1–4",
+        "highlights": "Surfjack / Dining Hall of Fame / J Salon Head Spa & Don Quijote K-Beauty"
+      },
+      {
+        "id": "kona",
+        "kind": "base",
+        "order": 2,
+        "name": "Kailua-Kona / Keauhou (Big Island)",
+        "shortName": "Kailua-Kona",
+        "lat": 19.5612,
+        "lng": -155.9612,
+        "nights": "4n",
+        "days": "Days 5–8",
+        "highlights": "Manta Ray Ride-Along Boat / Fair Wind II Catamaran / Umekes"
+      },
+      {
+        "id": "volcano",
+        "kind": "base",
+        "order": 3,
+        "name": "Volcano Village / Kīlauea",
+        "shortName": "Volcano Village",
+        "lat": 19.4316,
+        "lng": -155.2356,
+        "nights": "1n",
+        "days": "Days 9–10",
+        "highlights": "Dusk Crater Glow + Reopened Dec 2026 Visitor Center + Lava Tube"
+      },
+      {
+        "id": "kualoa-ranch",
+        "kind": "daytrip",
+        "parentBase": "waikiki",
+        "name": "Kualoa Ranch",
+        "shortName": "Kualoa Ranch",
+        "lat": 21.5213,
+        "lng": -157.8373,
+        "nights": "Excursion",
+        "days": "Day 3",
+        "highlights": "2-Hr UTV Raptor Adventure & Kaʻaʻawa Valley"
+      },
+      {
+        "id": "waimea-valley",
+        "kind": "daytrip",
+        "parentBase": "waikiki",
+        "name": "Waimea Valley / Toa Fire-Knife Luau",
+        "shortName": "Toa Luau",
+        "lat": 21.6363,
+        "lng": -158.055,
+        "nights": "Excursion",
+        "days": "Day 4",
+        "highlights": "Botanical Waterfall Walk + Evening Gold Samoan Fire-Knife Finale"
+      },
+      {
+        "id": "ko-olina",
+        "kind": "daytrip",
+        "parentBase": "waikiki",
+        "name": "Ko Olina Calm Lagoons",
+        "shortName": "Ko Olina",
+        "lat": 21.3372,
+        "lng": -158.1225,
+        "nights": "Excursion",
+        "days": "Day 3",
+        "highlights": "Sheltered Non-Swimmer-Friendly Reef Lagoons"
+      },
+      {
+        "id": "captain-cook",
+        "kind": "daytrip",
+        "parentBase": "kona",
+        "name": "Captain Cook / Kealakekua Bay",
+        "shortName": "Captain Cook",
+        "lat": 19.4806,
+        "lng": -155.9228,
+        "nights": "Excursion",
+        "days": "Day 6",
+        "highlights": "Fair Wind II 50-ft Luxury Catamaran + Optical Viewing Floats"
+      }
+    ],
+    "segments": [
+      {
+        "from": "waikiki",
+        "to": "kona",
+        "mode": "flight",
+        "label": "Inter-Island Hop · 45m",
+        "dashed": true
+      },
+      {
+        "from": "kona",
+        "to": "volcano",
+        "mode": "drive",
+        "label": "Scenic Drive · 2h15m",
+        "dashed": false
+      }
+    ]
+  },
+  "korea": {
+    "slug": "korea",
+    "title": "South Korea · 10-Night Finalized Route",
+    "routeSummary": "Seoul 4n → Gyeongju 1n → Busan 2n ✈ Jeju 2n ✈ INSPIRE Incheon 1n",
+    "status": "finalized",
+    "defaultCenter": [35.65, 127.75],
+    "defaultZoom": 6,
+    "boundsPadding": [36, 36],
+    "stops": [
+      {
+        "id": "seoul",
+        "kind": "base",
+        "order": 1,
+        "name": "Seoul (Hongdae / Seongsu)",
+        "shortName": "Seoul",
+        "lat": 37.5563,
+        "lng": 126.9237,
+        "nights": "4n",
+        "days": "Days 1–4",
+        "highlights": "Hongdae Hub / Changdeokgung Secret Garden / Hanwoo 1++ BBQ / 15-Step Head Spa"
+      },
+      {
+        "id": "gyeongju",
+        "kind": "base",
+        "order": 2,
+        "name": "Gyeongju (Hanok & Wolji Pond)",
+        "shortName": "Gyeongju",
+        "lat": 35.8347,
+        "lng": 129.2266,
+        "nights": "1n",
+        "days": "Day 5",
+        "highlights": "Boutique Hanok Stay + Night-Lit Wolji Pond + Autumn Bulguksa"
+      },
+      {
+        "id": "busan",
+        "kind": "base",
+        "order": 3,
+        "name": "Busan (Haeundae / Spa Land / Paradise Casino)",
+        "shortName": "Busan",
+        "lat": 35.1587,
+        "lng": 129.1604,
+        "nights": "2n",
+        "days": "Days 6–7",
+        "highlights": "Haeundae Coast / Shinsegae Spa Land / Cliff Temple / Paradise Casino"
+      },
+      {
+        "id": "jeju",
+        "kind": "base",
+        "order": 4,
+        "name": "Jeju Island (Dream Tower Casino & Volcanoes)",
+        "shortName": "Jeju Island",
+        "lat": 33.489,
+        "lng": 126.4983,
+        "nights": "2n",
+        "days": "Days 8–9",
+        "highlights": "Dream Tower Casino / Volcanic Road Trip / Black Pork BBQ"
+      },
+      {
+        "id": "incheon",
+        "kind": "base",
+        "order": 5,
+        "name": "INSPIRE Resort Incheon (Casino + 15m to ICN)",
+        "shortName": "INSPIRE Incheon",
+        "lat": 37.4659,
+        "lng": 126.3895,
+        "nights": "1n",
+        "days": "Days 10–11",
+        "highlights": "150m Aurora Whale Ceiling / Mohegan Casino / Free 15m ICN Shuttle"
+      },
+      {
+        "id": "seongsan-manjanggul",
+        "kind": "daytrip",
+        "parentBase": "jeju",
+        "name": "Seongsan Ilchulbong & Manjanggul",
+        "shortName": "Seongsan & Lava Tube",
+        "lat": 33.4581,
+        "lng": 126.9425,
+        "nights": "Day Trip",
+        "days": "Day 8",
+        "highlights": "Sunrise Volcanic Crater + Reopened Manjanggul Lava Tube + Haenyeo"
+      },
+      {
+        "id": "hwadam-botanic",
+        "kind": "daytrip",
+        "parentBase": "seoul",
+        "name": "Hwadam Botanic Garden (Maple Monorail)",
+        "shortName": "Hwadam",
+        "lat": 37.3413,
+        "lng": 127.2913,
+        "nights": "Day Trip",
+        "days": "Day 3",
+        "highlights": "Peak Crimson Autumn Foliage Monorail Excursion"
+      },
+      {
+        "id": "noryangjin",
+        "kind": "daytrip",
+        "parentBase": "seoul",
+        "name": "Noryangjin Fisheries Market",
+        "shortName": "Noryangjin",
+        "lat": 37.5136,
+        "lng": 126.9408,
+        "nights": "Excursion",
+        "days": "Day 2",
+        "highlights": "Live King Crab Feast & Upstairs Cooking Restaurants"
+      }
+    ],
+    "segments": [
+      {
+        "from": "seoul",
+        "to": "gyeongju",
+        "mode": "rail",
+        "label": "KTX · 2h05m",
+        "dashed": false
+      },
+      {
+        "from": "gyeongju",
+        "to": "busan",
+        "mode": "rail",
+        "label": "KTX · 30m",
+        "dashed": false
+      },
+      {
+        "from": "busan",
+        "to": "jeju",
+        "mode": "flight",
+        "label": "Flight · 55m",
+        "dashed": true
+      },
+      {
+        "from": "jeju",
+        "to": "incheon",
+        "mode": "flight",
+        "label": "Flight · 1h10m",
+        "dashed": true
+      }
+    ]
+  },
+  "europe": {
+    "slug": "europe",
+    "title": "Europe · Paris & Amsterdam Open-Jaw Eurostar",
+    "routeSummary": "Paris 4n → Amsterdam 4n → Brussels / BRU Open-Jaw Home",
+    "status": "draft",
+    "defaultCenter": [50.7, 3.65],
+    "defaultZoom": 6,
+    "boundsPadding": [36, 36],
+    "stops": [
+      {
+        "id": "paris",
+        "kind": "base",
+        "order": 1,
+        "name": "Paris (Le Marais / CDG Inbound)",
+        "shortName": "Paris",
+        "lat": 48.8566,
+        "lng": 2.3522,
+        "nights": "4n",
+        "days": "Days 1–4",
+        "highlights": "Le Marais Cafés / Musée d'Orsay / Vintage Thrifting / Twilight Louvre"
+      },
+      {
+        "id": "amsterdam",
+        "kind": "base",
+        "order": 2,
+        "name": "Amsterdam (Canal Ring / Haarlem)",
+        "shortName": "Amsterdam",
+        "lat": 52.3676,
+        "lng": 4.9041,
+        "nights": "4n",
+        "days": "Days 5–8",
+        "highlights": "Open-Air Canal Boat / Nine Streets / Rijksmuseum / Indonesian Rijsttafel"
+      },
+      {
+        "id": "brussels",
+        "kind": "base",
+        "order": 3,
+        "name": "Brussels / Bruges (BRU Direct SN516 $0 YQ Home)",
+        "shortName": "Brussels (BRU)",
+        "lat": 50.8503,
+        "lng": 4.3517,
+        "nights": "Half-Day + Departure",
+        "days": "Day 9",
+        "highlights": "Tax-Smart Low-Fee Exit via Brussels Airport (BRU Direct SN516)"
+      },
+      {
+        "id": "bruges",
+        "kind": "daytrip",
+        "parentBase": "brussels",
+        "name": "Bruges",
+        "shortName": "Bruges",
+        "lat": 51.2093,
+        "lng": 3.2247,
+        "nights": "Day Trip",
+        "days": "Optional Extension",
+        "highlights": "Medieval Canals, Belfry Views & Belgian Frites"
+      },
+      {
+        "id": "haarlem",
+        "kind": "daytrip",
+        "parentBase": "amsterdam",
+        "name": "Haarlem",
+        "shortName": "Haarlem",
+        "lat": 52.3874,
+        "lng": 4.6462,
+        "nights": "Day Trip",
+        "days": "Day 8",
+        "highlights": "15-Min Rail Escape, Grote Markt & Hidden Hofjes"
+      }
+    ],
+    "segments": [
+      {
+        "from": "paris",
+        "to": "amsterdam",
+        "mode": "rail",
+        "label": "Direct Eurostar · 3h20m",
+        "dashed": false
+      },
+      {
+        "from": "amsterdam",
+        "to": "brussels",
+        "mode": "rail",
+        "label": "Eurocity / Eurostar · ~2h",
+        "dashed": false
+      }
+    ]
+  },
+  "alaska": {
+    "slug": "alaska",
+    "title": "Alaska · 10-Day Hybrid Route",
+    "routeSummary": "Anchorage → Seward → Talkeetna → Denali → Fairbanks",
+    "status": "draft",
+    "defaultCenter": [62.55, -148.8],
+    "defaultZoom": 5,
+    "boundsPadding": [36, 36],
+    "stops": [
+      {
+        "id": "anchorage",
+        "kind": "base",
+        "order": 1,
+        "name": "Anchorage",
+        "shortName": "Anchorage",
+        "lat": 61.2181,
+        "lng": -149.9003,
+        "nights": "Arrival Hub",
+        "days": "Day 1",
+        "highlights": "Direct ANC Touchdown & Turnagain Arm Scenic Kickoff"
+      },
+      {
+        "id": "seward",
+        "kind": "base",
+        "order": 2,
+        "name": "Seward / Kenai Fjords",
+        "shortName": "Seward",
+        "lat": 60.1042,
+        "lng": -149.4422,
+        "nights": "3n",
+        "days": "Days 1–3",
+        "highlights": "Kenai Fjords Glacier & Wildlife Cruise + Harding Icefield Trail"
+      },
+      {
+        "id": "talkeetna",
+        "kind": "base",
+        "order": 3,
+        "name": "Talkeetna (Denali Glacier Landing)",
+        "shortName": "Talkeetna",
+        "lat": 62.3209,
+        "lng": -150.1066,
+        "nights": "1n",
+        "days": "Days 4–5",
+        "highlights": "Hatcher Pass Detour + Denali Flightseeing & Glacier Landing"
+      },
+      {
+        "id": "denali",
+        "kind": "base",
+        "order": 4,
+        "name": "Denali National Park (92-Mile Road)",
+        "shortName": "Denali NP",
+        "lat": 63.733,
+        "lng": -148.9167,
+        "nights": "3n",
+        "days": "Days 5–7",
+        "highlights": "Reopened 92-Mile Park Road to Wonder Lake + Savage Alpine Trail"
+      },
+      {
+        "id": "fairbanks",
+        "kind": "base",
+        "order": 5,
+        "name": "Fairbanks (Aurora Ridges)",
+        "shortName": "Fairbanks",
+        "lat": 64.8378,
+        "lng": -147.7164,
+        "nights": "3n",
+        "days": "Days 8–10",
+        "highlights": "Late-Aug/Sep Aurora Ridges + Chena Hot Springs + Red-Eye Home"
+      },
+      {
+        "id": "wonder-lake",
+        "kind": "daytrip",
+        "parentBase": "denali",
+        "name": "Wonder Lake (Denali Mile 85)",
+        "shortName": "Wonder Lake",
+        "lat": 63.4761,
+        "lng": -150.8769,
+        "nights": "Day Trip",
+        "days": "Day 6",
+        "highlights": "Full 92-Mile Green Transit Bus Finale & Denali Reflection Views"
+      },
+      {
+        "id": "chena-hot-springs",
+        "kind": "daytrip",
+        "parentBase": "fairbanks",
+        "name": "Chena Hot Springs",
+        "shortName": "Chena Hot Springs",
+        "lat": 65.0531,
+        "lng": -146.0556,
+        "nights": "Day Trip",
+        "days": "Day 9",
+        "highlights": "Geothermal Outdoor Rock Pool Day Soak & Aurora Corridor"
+      }
+    ],
+    "segments": [
+      {
+        "from": "anchorage",
+        "to": "seward",
+        "mode": "drive",
+        "label": "Seward Hwy / Turnagain Arm · 2h30m",
+        "dashed": false
+      },
+      {
+        "from": "seward",
+        "to": "talkeetna",
+        "mode": "drive",
+        "label": "Via Hatcher Pass · 4h45m",
+        "dashed": false
+      },
+      {
+        "from": "talkeetna",
+        "to": "denali",
+        "mode": "drive",
+        "label": "Parks Hwy · 2h30m",
+        "dashed": false
+      },
+      {
+        "from": "denali",
+        "to": "fairbanks",
+        "mode": "drive",
+        "label": "Parks Hwy · 2h15m",
+        "dashed": false
+      }
+    ]
+  }
+}
