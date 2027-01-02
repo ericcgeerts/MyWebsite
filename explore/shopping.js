@@ -74,7 +74,7 @@
           kicker: 'Section 2 \u00b7 Uniquely Japanese Artifacts, Wall Art, Kitchen & Spirits',
           title: 'Samurai Artifacts, Wall Art, Kitchen & Spirits',
           desc: 'Unmistakably Japanese statement pieces ("like a sword, not a sword"): authentic Edo samurai tsuba, Kuniyoshi woodblocks, master Yosegi boxes, 24K hon-kintsugi, Seki Damascus folders, vintage B2 film posters, wooden masks, plus precision knives & real Japanese spirits.',
-          badge: '17 Artifact & Bar Picks'
+          badge: '18 Artifact & Bar Picks'
         },
         {
           id: 'sec-jp-daily',
@@ -230,6 +230,25 @@
         },
 
         // Section 2: Uniquely Japanese Artifacts, Wall Art, Ceramics, Kitchen & Spirits
+        {
+          id: 'antique-wakizashi',
+          section: 'sec-jp-art',
+          tags: ['holds-value', 'wall-art'],
+          packType: 'ship',
+          packBadges: [{ label: '0% US Antique Duty', tone: 'is-hold' }, { label: '3\u20135 Wk Dealer Export', tone: 'is-warn' }],
+          title: 'Authentic 1600s\u20131800s Edo Antique Wakizashi (Short Sword)',
+          where: 'Day 3 Sat \u00b7 Ginza Seiyudo / Ginza Choshuya / Aoi Art (Yoyogi)',
+          image: 'explore/media/shopping/jp-wakizashi-sword.jpg',
+          alt: 'Authentic Edo-period Japanese antique wakizashi short sword and lacquer koshirae mounting',
+          badge: '20\u201335% Off US Dealers \u00b7 0% Duty',
+          badgeTone: 'is-hold',
+          isArtDutyFree: true,
+          jpPrice: 1800,
+          usPrice: 2700,
+          isValueAnchor: true,
+          desc: 'Real NBTHK Hozon-papered 18\u201324\u2033 samurai sidearm ($1,200\u2013$1,800 plain shirasaya / $1,600\u2013$2,800 full koshirae). Inspecting the hamon &amp; unlisted drawer stock in person in Ginza beats guessing from flat online photos!',
+          tip: '<strong>Export rule:</strong> Cannot fly home on your plane. Dealer files the 3\u20135 wk Bunkach\u014d export permit &amp; FedExes legally to your US door (+$100\u2013$250; 0% US antique duty). Browse 30 min at <strong>Ginza Seiyudo</strong> (daily 10\u20137) right beside their $380 tsuba!'
+        },
         {
           id: 'samurai-tsuba',
           section: 'sec-jp-art',
@@ -772,6 +791,7 @@
         { col1: '<strong>Original Ukiyo-e Prints</strong> (pre-1927 / signed originals)', col2: '<span class="status-pill is-pass">Carry-On Flat</span>', col3: '<strong>0% US duty</strong> under HTSUS 9702 (original prints) / 9706 (antiques &gt;100 yrs). Ask shop for artist, title &amp; year on receipt.' },
         { col1: '<strong>Spirits &le;24% ABV</strong> (<em>Yamazaki Umeshu, sake</em>)', col2: '<span class="status-pill is-pass">Checked Sleeves</span>', col3: '<strong>NO FAA 5L cap!</strong> Counts toward 1L/pp (2L couple) CBP duty-free allowance; overage is only ~$3\u2013$6/bottle.' },
         { col1: '<strong>Spirits 24\u201370% ABV</strong> (<em>Whisky, Ki No Bi gin</em>)', col2: '<span class="status-pill is-warn">Checked (&le;5L/pp)</span>', col3: 'Factory-sealed only; max 5L/adult (10L/couple) checked. <strong>Skip airside HND T3 duty-free on 1-stop Air Canada!</strong>' },
+        { col1: '<strong>Antique Wakizashi / Nihont\u014d (&ge;15 cm)</strong>', col2: '<span class="status-pill is-warn">Dealer Export Ship</span>', col3: 'Never bring to airport! Dealer secures 3\u20135 wk <em>Bunkach\u014d</em> export permit &amp; FedExes to US (+$100\u2013$250); <strong>0% US antique duty</strong> (HTSUS 9706).' },
         { col1: '<strong>Edo Tsuba, Petty Knife &amp; Folding Blades</strong>', col2: '<span class="status-pill is-fail">Checked ONLY</span>', col3: 'Keep blades shop-sealed in box in Japan (&gt;6 cm pocket carry = arrest!). Edo <em>tsuba</em> enter at <strong>0% US antique duty</strong> (HTSUS 9706), checked bag only.' },
         { col1: '<strong>Luxury Jewelry, Eyewear &amp; High-Ticket Bags</strong>', col2: '<span class="status-pill is-pass">Personal Item</span>', col3: 'Hauls near/above \u00a51M (~$6,250) often trigger <strong>Red Check</strong> inspection before bag drop \u2014 keep boxes &amp; receipts handy.' },
         { col1: '<strong>Matcha, Beauty, Incense &amp; BIFL</strong>', col2: '<span class="status-pill is-pass">No Sealed Bags!</span>', col3: 'Nov 2026 abolished sealed plastic bags &amp; \u00a5500k cap \u2014 just don\u2019t open/use consumables before clearing airport customs.' }
