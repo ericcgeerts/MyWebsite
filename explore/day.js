@@ -7,7 +7,7 @@
     japan: {
       slug: 'japan',
       label: 'Japan',
-      daysUrl: 'explore/japan-days.json?v=2',
+      daysUrl: 'explore/japan-days.json?v=3',
       optionsUrl: 'japan.html',
       fallbackQuery: 'Japan',
       showShopping: true

@@ -924,8 +924,8 @@
       "date": "Sat, May 22",
       "cityId": "tokyo",
       "base": "Tokyo · East-Central → Shinjuku",
-      "title": "teamLab Borderless, Grand Sumo Finals, Tokyo Dome & Late-Night Wagyu",
-      "tagline": "A zero-backtracking East-Central Saturday: digital art at Azabudai Hills, our #1 locked Grand Sumo Day 14 Championship Finals, an optional 6-minute Tokyo Dome pop-in (or Night-Lit Senso-ji), and 9:30 PM A5 Wagyu.",
+      "title": "teamLab, Ginza Swords/Tsuba, Jimbocho Prints/Posters, Sumo Finals & Wagyu",
+      "tagline": "Action-packed East-Central Saturday: morning digital art, Ginza antique wakizashi & Edo tsuba, Jimbocho Kuniyoshi prints & vintage B2 cinema posters, Sumida wooden masks, Grand Sumo Finals & late-night A5 Wagyu.",
       "heroPhoto": "explore/media/japan-days/d3-grand-sumo.jpg",
       "heroAlt": "Two top-division Grand Sumo wrestlers clashing intensely inside the clay dohyo ring during a Tokyo tournament",
       "stops": [
@@ -962,9 +962,41 @@
           ]
         },
         {
+          "id": "d3-ginza-swords-tsuba",
+          "time": "10:45 AM",
+          "category": "shopping",
+          "title": "Ginza Samurai Blades & Steel: Wakizashi, Edo Tsuba & Seki Damascus",
+          "neighborhood": "Ginza, Tokyo",
+          "lat": 35.6712,
+          "lng": 139.7666,
+          "photo": "explore/media/shopping/jp-wakizashi-sword.jpg",
+          "photoAlt": "Authentic Edo-period Japanese antique wakizashi short sword and koshirae mounting",
+          "summary": "30-minute zero-pressure collector browse at Ginza Seiyudo (daily 10–7) & Ginza Choshuya to inspect real 1600s–1800s NBTHK-papered Antique Wakizashi short swords ($1,200–$2,800) right beside genuine Edo Samurai Tsuba sword guards ($250–$900), plus Ginza Kikufuji for Mcusta Seki Damascus / Nagao Aogami Higonokami folders ($95–$240).",
+          "bullets": [
+            "Antique Wakizashi: inspect the hamon temper line & unlisted drawer stock in person; dealer handles the 3–5 wk Bunkacho export permit & FedExes to your US door (+$100–$250, 0% US antique duty).",
+            "Edo Samurai Tsuba ($250–$900): zero sword permit needed, 0% US antique duty (HTSUS 9706), walks out same day — pack strictly in checked luggage!",
+            "Folding knives at Ginza Kikufuji: STRICT JAPAN LAW — keep shop-sealed in box, never carry loose in pocket (>6 cm = arrest!), checked bag ONLY.",
+            "Audit catch: Antique Mall Ginza permanently closed — use Ginza Seiyudo, Ginza Choshuya, Ginza Seikodo, or Aoi Art (Yoyogi, email 1+ day ahead)."
+          ],
+          "links": [
+            {
+              "label": "Ginza Seiyudo",
+              "url": "https://www.ginzaseiyudo.com/"
+            },
+            {
+              "label": "Aoi Art Catalog",
+              "url": "https://www.aoijapan.com/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Ginza+Seiyudo+Tokyo"
+            }
+          ]
+        },
+        {
           "id": "d3-s2",
           "order": 2,
-          "time": "11:30 AM",
+          "time": "11:35 AM",
           "category": "food",
           "title": "East-Central Lunch: Artisan Onigiri, Iruca Ramen or Saturday Omakase",
           "neighborhood": "Roppongi / Ginza",
@@ -990,6 +1022,63 @@
             {
               "label": "Google Maps",
               "url": "https://www.google.com/maps/search/?api=1&query=Iruca+Tokyo+Roppongi"
+            }
+          ]
+        },
+        {
+          "id": "d3-jimbocho-prints-posters",
+          "time": "12:00 PM",
+          "category": "shopping",
+          "title": "Jimbocho 1800s Kuniyoshi Ukiyo-e & Vintage B2 Cinema Posters",
+          "neighborhood": "Kanda Jimbocho, Tokyo",
+          "lat": 35.6959,
+          "lng": 139.7576,
+          "photo": "explore/media/shopping/jp-kuniyoshi-print.jpg",
+          "photoAlt": "Bold 1800s Utagawa Kuniyoshi samurai woodblock print on handmade washi paper",
+          "summary": "Open Saturdays (CLOSED Sun/Mon!): Hara Shobo (2F) & Yamada Shoten for museum-presence 1840s–1860s Utagawa Kuniyoshi samurai/yokai woodblocks ($250–$815, 0% US duty), literally steps from the Jimbocho Poster Trio (Vintage Jimbocho, Yaguchi Shoten, @Wonder) for original 1970s–90s Japanese B2 cinema posters ($63–$450).",
+          "bullets": [
+            "Hara Shobo (Tue–Sat 11–6) & Yamada Shoten (Mon–Sat 10:30–6:30) pack authentic 1800s washi flat in acid-free boards for your carry-on — NEVER roll!",
+            "Jimbocho Poster Trio: theater-issued Kurosawa, Godzilla, Ghibli & Hollywood-in-Japan B2 posters roll cleanly into a 22-inch carry-on tube (bring cash for Yaguchi Shoten!).",
+            "0% US Customs Duty (HTSUS 9702) on original >100-year prints — ask staff to write artist & era on your receipt."
+          ],
+          "links": [
+            {
+              "label": "Hara Shobo",
+              "url": "https://www.harashobo.com/english/"
+            },
+            {
+              "label": "Yamada Shoten",
+              "url": "https://www.yamada-shoten.com/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Hara+Shobo+Jimbocho+Tokyo"
+            }
+          ]
+        },
+        {
+          "id": "d3-kamenya-omote-masks",
+          "time": "1:25 PM",
+          "category": "shopping",
+          "title": "Kamenya Omote — Hand-Carved Wooden Kitsune & Noh Masks",
+          "neighborhood": "Kyojima, Sumida (15m From Sumo!)",
+          "lat": 35.7145,
+          "lng": 139.8188,
+          "photo": "explore/media/shopping/jp-kitsune-mask.jpg",
+          "photoAlt": "Traditional hand-carved Japanese wooden theatrical mask",
+          "summary": "Quick pre-Sumo stop at Tokyo’s cult mask atelier — open SAT–SUN ONLY (1:00–6:00 PM) just 15 minutes from Ryogoku Kokugikan! Browse hand-crafted wooden Kitsune (fox) & Noh wall masks ($95–$400) before heading straight to the arena.",
+          "bullets": [
+            "Strict hours: open ONLY Sat & Sun 1:00–6:00 PM (perfectly hits your Day 3 Saturday window en route to 2:15 PM Sumo!).",
+            "Alternative wearable/wall tapestry: Tailor Toyo embroidered Sukajan jackets at Hinoya Honten (Ueno, daily 10:30–8:10)."
+          ],
+          "links": [
+            {
+              "label": "Kamenya Omote",
+              "url": "https://kamenyaomote.com/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Kamenya+Omote+Sumida+Tokyo"
             }
           ]
         },
@@ -1119,6 +1208,7 @@
         }
       ],
       "tips": [
+        "ACTION-PACKED AUDIT FLAG: Day 3 now stacks teamLab + Ginza Swords/Tsuba + Jimbocho Prints/Posters + Sumida Masks + Grand Sumo + Optional Tokyo Dome. Review & shift 1–2 shops to Day 10 Saturday if you want a looser morning!",
         "Sumo Day 14 tickets drop Fri, Apr 9, 2027 @ 9:00 PM EDT (Sat Apr 10 10:00 AM JST) — have sumo.pia.jp/en open 10 minutes early AND keep buysumotickets.com as backup.",
         "Pick up physical Pia sumo tickets at any Japanese 7-Eleven on Day 1 or Day 2 using your reservation code.",
         "Pack your main suitcases before bed tonight (leaving a light 2-day overnight backpack out) for tomorrow's 8:00 AM Yamato suitcase drop!"
@@ -1131,7 +1221,7 @@
       "date": "Sun, May 23",
       "cityId": "hakone",
       "base": "Hakone · Gora & Kowakidani",
-      "title": "Yamato Luggage Drop, Odakyu Romancecar & Ten-yu Private Balcony Onsen",
+      "title": "Yamato Drop, Romancecar, Master Hakone Yosegi Box & Ten-yu Onsen",
       "tagline": "Send big bags straight to Kyoto at 8:00 AM, glide into the volcanic mountains aboard the Odakyu Romancecar, beat the Sunday lunch rush at Tamura Ginkatsu-tei, and check in sharp at 3:00 PM for unlimited private balcony hot-spring soaking.",
       "heroPhoto": "explore/media/japan/hakone-ryokan.jpg",
       "heroAlt": "Steaming natural stone open-air rotenburo hot spring bath framed by greenery and bamboo privacy at a luxury Hakone ryokan",
@@ -1169,6 +1259,32 @@
             {
               "label": "Google Maps (Shinjuku Odakyu)",
               "url": "https://www.google.com/maps/search/?api=1&query=Odakyu+Shinjuku+Station+Tokyo"
+            }
+          ]
+        },
+        {
+          "id": "d4-hakone-yosegi-master",
+          "time": "10:25 AM",
+          "category": "shopping",
+          "title": "Hatajuku / Hakone-Yumoto: Master-Signed 27–54-Step Yosegi Secret Box",
+          "neighborhood": "Hakone-Yumoto & Hatajuku, Hakone",
+          "lat": 35.2208,
+          "lng": 139.0764,
+          "photo": "explore/media/shopping/jp-yosegi-master.jpg",
+          "photoAlt": "Master-crafted Hakone Yosegi-zaiku solid wood geometric puzzle box",
+          "summary": "Skip the $30 tourist veneer boxes for a signed master-craftsman 27-to-54-step solid muku-zukuri Himitsu-bako secret puzzle box ($138–$438 vs. $350–$750+ US) made from natural colored Japanese woods with zero nails or paint.",
+          "bullets": [
+            "Hop Hakone Tozan Bus Route K from Hakone-Yumoto to historic Hatajuku craft village (Kanazashi Woodcraft & Hamamatsuya) or hit Honma Yosegi Museum.",
+            "Fits effortlessly into your overnight backpack while your big bags ride Yamato Takkyubin straight to Kyoto!"
+          ],
+          "links": [
+            {
+              "label": "Kanazashi Woodcraft",
+              "url": "https://www.yosegi.jp/en/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=Kanazashi+Woodcraft+Hatajuku+Hakone"
             }
           ]
         },
@@ -1412,6 +1528,36 @@
             {
               "label": "Google Maps",
               "url": "https://www.google.com/maps/search/?api=1&query=Ace+Hotel+Kyoto"
+            }
+          ]
+        },
+        {
+          "id": "d5-kyoto-hon-kintsugi",
+          "time": "3:25 PM",
+          "category": "shopping",
+          "title": "POJ Studio / Tsugu Tsugu Kyoto — Authentic 24K Gold Hon-Kintsugi",
+          "neighborhood": "Central / Higashiyama, Kyoto",
+          "lat": 35.0044,
+          "lng": 135.7745,
+          "photo": "explore/media/shopping/jp-hon-kintsugi.jpg",
+          "photoAlt": "Japanese ceramic vessel repaired with natural urushi lacquer and 24-karat gold kintsugi",
+          "summary": "Browse genuine one-of-a-kind ceramic sake cups & bowls repaired with natural tree-sap urushi lacquer and pure 24K gold dust ($150–$450) — 100% food-safe traditional hon-kintsugi, never fake epoxy/brass tourist craft.",
+          "bullets": [
+            "Ask explicitly for hon-kintsugi (natural urushi + pure 24K gold) — carries real artisan craft value and packs safely in carry-on.",
+            "Easy pairing right between Ace Hotel Kyoto check-in (2:45 PM) and Sanjusangendo Hall (4:00 PM)!"
+          ],
+          "links": [
+            {
+              "label": "POJ Studio Kyoto",
+              "url": "https://pojstudio.com/"
+            },
+            {
+              "label": "Tsugu Tsugu Kintsugi",
+              "url": "https://kintsugi-girl.com/"
+            },
+            {
+              "label": "Google Maps",
+              "url": "https://www.google.com/maps/search/?api=1&query=POJ+Studio+Kyoto"
             }
           ]
         },
@@ -1830,17 +1976,18 @@
           "order": 5,
           "time": "4:15 PM",
           "category": "shopping",
-          "title": "Tower Knives Osaka (Sakai Hand-Forged Chef Blades)",
+          "title": "Tower Knives Osaka (Sakai Petty/Ko-Bunka & Seki Damascus Folders)",
           "neighborhood": "Shinsekai, Osaka",
           "lat": 34.652,
           "lng": 135.5063,
           "photo": "explore/media/shopping/chef-knife.jpg",
           "photoAlt": "Hand-forged Japanese carbon steel chef knife resting cleanly on a wooden cutting board",
-          "summary": "Sitting right beside Shinsekai's retro Tsutenkaku Tower, English-friendly Tower Knives Osaka lets you test-slice real vegetables with hand-forged blades from nearby Sakai (Japan's 600-year swordsmithing capital). Pick up a lifetime 150mm petty knife or 210mm gyuto and have your name hand-chiseled onto the steel in minutes.",
+          "summary": "English-speaking knife specialists in Shinsekai — pick up a nimble 135–150mm Sakai hand-forged petty or ko-bunka kitchen blade ($115–$200, complimentary hand-chiseled kanji engraving!) to complement a full-size MAC chef knife, plus cross-check Mcusta Seki Damascus folding knives ($205–$240).",
           "bullets": [
             "Staff explain carbon vs. stainless steel care in plain English with zero sales pressure — bring your passport for tax-free savings.",
             "CRITICAL PACKING RULE: Any chef knife MUST travel inside your checked suitcase (never carry-on!) and stay sealed/unopened for the Nov 2026 airport tax-free kiosk.",
-            "Timed right at 4:15 PM so you step straight outside into Shinsekai for your 6:00 PM night food tour!"
+            "Timed right at 4:15 PM so you step straight outside into Shinsekai for your 6:00 PM night food tour!",
+            "STRICT LAW: Keep all kitchen & folding blades boxed/sealed straight back to Hotel The Flag and pack 100% in checked luggage for Friday Yamato forwarding!"
           ],
           "links": [
             {

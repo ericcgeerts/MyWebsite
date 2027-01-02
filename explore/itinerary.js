@@ -4,7 +4,7 @@
   var STORAGE_THEME = 'travel-theme';
   var ROUTE_MAPS_URL = 'explore/route-maps.json?v=2';
   var MAGAZINE_URLS = {
-    japan: 'explore/japan-days.json?v=2',
+    japan: 'explore/japan-days.json?v=3',
     hawaii: 'explore/hawaii-days.json?v=1'
   };
 
