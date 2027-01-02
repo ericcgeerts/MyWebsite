@@ -991,11 +991,12 @@
               "label": "Google Maps",
               "url": "https://www.google.com/maps/search/?api=1&query=Ginza+Seiyudo+Tokyo"
             }
-          ]
+          ],
+          "order": 2
         },
         {
           "id": "d3-s2",
-          "order": 2,
+          "order": 3,
           "time": "11:35 AM",
           "category": "food",
           "title": "East-Central Lunch: Artisan Onigiri, Iruca Ramen or Saturday Omakase",
@@ -1054,7 +1055,8 @@
               "label": "Google Maps",
               "url": "https://www.google.com/maps/search/?api=1&query=Hara+Shobo+Jimbocho+Tokyo"
             }
-          ]
+          ],
+          "order": 4
         },
         {
           "id": "d3-kamenya-omote-masks",
@@ -1080,11 +1082,12 @@
               "label": "Google Maps",
               "url": "https://www.google.com/maps/search/?api=1&query=Kamenya+Omote+Sumida+Tokyo"
             }
-          ]
+          ],
+          "order": 5
         },
         {
           "id": "d3-s3",
-          "order": 3,
+          "order": 6,
           "time": "2:15 PM",
           "category": "sight",
           "title": "#1 Locked: Grand Sumo Natsu Basho Day 14 Finals",
@@ -1116,7 +1119,7 @@
         },
         {
           "id": "d3-s4",
-          "order": 4,
+          "order": 7,
           "time": "6:15 PM",
           "category": "sight",
           "title": "Optional 6-Min Tokyo Dome Pop-In (Giants vs. Swallows) OR Night-Lit Senso-ji",
@@ -1148,7 +1151,7 @@
         },
         {
           "id": "d3-s5",
-          "order": 5,
+          "order": 8,
           "time": "9:30 PM",
           "category": "food",
           "title": "Yakiniku Ushigoro (Shinjuku-Sanchome A5 Wagyu)",
@@ -1176,7 +1179,7 @@
         },
         {
           "id": "d3-s6",
-          "order": 6,
+          "order": 9,
           "time": "11:15 PM",
           "category": "nightlife",
           "title": "Shinjuku Golden Gai, 4 AM Batting Cages or Bar Benfiddich",
@@ -1286,11 +1289,12 @@
               "label": "Google Maps",
               "url": "https://www.google.com/maps/search/?api=1&query=Kanazashi+Woodcraft+Hatajuku+Hakone"
             }
-          ]
+          ],
+          "order": 2
         },
         {
           "id": "d4-s2",
-          "order": 2,
+          "order": 3,
           "time": "11:15 AM",
           "category": "food",
           "title": "Flipped Sunday Lunch First: Tamura Ginkatsu-tei (Tofu Katsu-ni)",
@@ -1318,7 +1322,7 @@
         },
         {
           "id": "d4-s3",
-          "order": 3,
+          "order": 4,
           "time": "12:45 PM",
           "category": "sight",
           "title": "Hakone Open-Air Museum & Picasso Pavilion",
@@ -1346,7 +1350,7 @@
         },
         {
           "id": "d4-s4",
-          "order": 4,
+          "order": 5,
           "time": "3:00 PM",
           "category": "hotel",
           "title": "Check-In: Hakone Kowakien Ten-yu Private Balcony Onsen",
@@ -1374,7 +1378,7 @@
         },
         {
           "id": "d4-s5",
-          "order": 5,
+          "order": 6,
           "time": "6:30 PM",
           "category": "food",
           "title": "Multi-Course Seasonal Kaiseki Dinner & Midnight Balcony Soak",
@@ -1559,11 +1563,12 @@
               "label": "Google Maps",
               "url": "https://www.google.com/maps/search/?api=1&query=POJ+Studio+Kyoto"
             }
-          ]
+          ],
+          "order": 5
         },
         {
           "id": "d5-s5",
-          "order": 5,
+          "order": 6,
           "time": "4:00 PM",
           "category": "sight",
           "title": "Sanjusangendo Hall (1,001 Golden Kannon Statues)",
@@ -1595,7 +1600,7 @@
         },
         {
           "id": "d5-s6",
-          "order": 6,
+          "order": 7,
           "time": "6:15 PM",
           "category": "food",
           "title": "Dusk Gion Shirakawa, Oryori Menami & Kamogawa Noryo-yuka",
